@@ -5,7 +5,7 @@ Five levels, from "look at the file" to "train everything". Each one says what y
 | Level | You need | Time | Result |
 |---|---|---|---|
 | [A. Use the files](#a-use-the-submission-files) | a browser | minutes | all 50 submission files |
-| [B. Rebuild the final file](#b-rebuild-the-final-file-cpu) | CPU machine, 128 GB RAM, ~250 GB disk | ~1 h preparation + ~5 h | `s96_pool` from the published predictions |
+| [B. Rebuild the final file](#b-rebuild-the-final-file-cpu) | CPU machine, 128 GB RAM, ~250 GB disk | ~45 min preparation + ~4.5 h | `s96_pool` from the published predictions |
 | [C. Run the tracing models yourself](#c-run-the-tracing-models-gpu) | + one GPU with 40 GB or more | + ~1 day | predictions, then level B |
 | [D. Train the models](#d-train-the-models-gpu) | + one GPU with 80 GB | + about 5 days on one card | all 24 models |
 | [E. Earlier submissions](#e-earlier-submissions) | as B | 2-5 h each | `s84`, `s82`, `s81`, `s75`, `s52a1` |
@@ -96,14 +96,16 @@ bash reproduce/run.sh solution rogii_data rogii_artifacts run_train RUN_PREP=Tru
 | Package | Rebuilds | Public / private | CSV MD5 |
 |---|---|---|---|
 | `packages/s84` | file 49 | 0.9192 / 0.9265 | `ad4a0273a062881989902871bd3ac888` |
-| `packages/s81_s82` | file 48, and `s81` (never submitted) | 0.9071 / 0.9160 | see `submissions/index.csv` |
-| `packages/s75` | file 46 | 0.9167 / 0.9246 | see `submissions/index.csv` |
+| `packages/s81_s82` | file 48, and `s81` (never submitted) | 0.9071 / 0.9160 | `e41fb4aa97c9f93d185fe1c6ead50951`, needs `--version s82` |
+| `packages/s75` | file 46 | 0.9167 / 0.9246 | `e805ae348b504acd74166ed6ff4b48a1`, needs `--version s75`; not verified, see below |
 | `packages/s52a1_with_strokes` | files 31 and 39 | 0.9128 / 0.9182 | `b015ae1e2131a0a25c28dcd1779239b4` |
 | `packages/s52a1_without_strokes` | file 40 | 0.9078 / 0.9138 | `7e9ff059ac4815958db4bb39a2f3db69` |
 
 ```bash
 bash reproduce/run.sh packages/s84 rogii_data rogii_artifacts run_s84 RUN_PREP=True
 ```
+
+`s75` and `s81_s82` were built before the last correction of the single-copy predictions (one scan's border, three scans more). Use a separate artifacts folder for them and download it with `--version s75` or `--version s82`; everything else is identical.
 
 The submissions before 12 December were built by queues of single scripts, not by a package. Their recipes are documented to the level of commands: the [pipeline manifest](../journal/pipeline_manifest_12-08_12-15.md) for files 11 to 38, the [journal](../journal) for files 1 to 10, the scripts in [`research/`](../research). The models `d10_cst`, `d11_cst`, `d12_cst`, `g31_cst`, `e22_cst` and the bundle specialists are published, so files 11 to 22 can be rebuilt without training, apart from `e21_cst` (files 12 to 14), which has to be trained from `runs/e21_cst/cfg.json`.
 
@@ -120,7 +122,8 @@ What we checked after the competition, from the position of somebody who only ha
 | Published checkpoints | all tensors bit-identical to the trained ones; only the folder names in the stored configuration were replaced by neutral ones |
 | Package `s84` (file 49) | CSV rebuilt **bit for bit** on 20 December |
 | Package `s52a1_with_strokes` (files 31 and 39) | CSV rebuilt **bit for bit** on 15 December |
-| Package `s81_s82` (file 48) | 0 of 1,000 wells differ |
-| **Final package `s96_pool` (file 50), complete run** | <!-- accept -->running, result will be added here<!-- /accept --> |
+| Package `s81_s82` (file 48) | CSV rebuilt **bit for bit** on 20 December, with the single-copy predictions of `--version s82` |
+| Package `s75` (file 46) | **not verified**: the check run of 20 December stopped at cell 11 because a folder was not created; the line is fixed, the package was not run again |
+| **Final package `s96_pool` (file 50), complete run** | **bit for bit**: CSV MD5 `3c7778a49020756c45efecb9de720151` = the submitted file, 1,000 wells, official parser ok. 4 h 26 min after the preparation, every process limited to 10 cores and 50 GB. Logs: `logs/acceptance_run.tar` on Hugging Face |
 
 **One table is not exactly repeatable.** `prep/agree.py` measures for every training well how well annotation and ink agree, on randomly placed windows whose seed depends on Python's string hash and therefore changes with every start. Only training uses it, to leave out wells with a low agreement; the final file does not depend on it. In our repetition 23 of 5,498 training wells were left out, as in the original run, and two of them were different ones. Set `PYTHONHASHSEED=0` if you want the same table every time.

@@ -17,7 +17,7 @@ Everything too large for git is in the dataset **[aneeshm44/rogii-wellbore-curve
 | `submissions/` | 53 | 31.1 GB | all 50 submission files, two variants, keep/drop models of the earlier files |
 | `research_tables/` | 14 | 0.2 GB | raw results of the experiments, mostly scores per well |
 | `research_predictions/` | 3 | 0.2 GB | further predictions of the bundle specialist on the held-out wells |
-| `logs/` | 1 | 0.0 GB | GPU and memory usage of every training run, logs of the package runs |
+| `logs/` | 2 | 0.0 GB | GPU and memory usage of every training run, logs of the package runs |
 
 Total: 76 GB.
 <!-- /tree -->
@@ -58,6 +58,8 @@ To trace scans with a model, use `lib/infer.py` as in cell 3 of the notebook (`d
 | `plo`, `phi`, `PR` | intervals in the context rows, used to link windows |
 
 `lib/infer.py: load_dump` turns a file back into a list of windows.
+
+`dumps_versions/s75/` and `dumps_versions/s82/` hold the earlier versions of the `fmask` predictions (31 and 34 instead of 35 scans; one scan with a different border) that the packages `s75` and `s81_s82` were built with. `get_artifacts.py --version s75|s82` puts them in place.
 
 ## `bundle/` - strands of the specialists
 

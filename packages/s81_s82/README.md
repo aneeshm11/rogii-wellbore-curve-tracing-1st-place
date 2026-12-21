@@ -2,7 +2,7 @@
 
 Learned fill and joins, track edges left out, 26 scans with repeated tracks. `s82` uses the standard decoder, `s81` adds ranked strokes.
 
-Both files were rebuilt; 0 of 1,000 wells differ.
+Rebuilt on 20 December: the CSV of `s82` is bit-identical to file 48 (MD5 `e41fb4aa97c9f93d185fe1c6ead50951`). This package was built with an older version of the single-copy predictions: download them with `python reproduce/get_artifacts.py <artifacts> --what cpu --version s82`.
 
 Run it like the final package:
 

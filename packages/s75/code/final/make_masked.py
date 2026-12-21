@@ -24,6 +24,7 @@ def one(wid):
 
 
 if __name__ == "__main__":
+    os.makedirs(OUT, exist_ok=True)
     with get_context("fork").Pool(4) as pool:
         for wid, n, x1 in pool.imap_unordered(one, sorted(REP)):
             print(wid, "bytes", n, "| kept columns < ", x1, "of", REP[wid]["W"], flush=True)
