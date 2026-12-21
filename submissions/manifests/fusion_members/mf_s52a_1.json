@@ -1,0 +1,676 @@
+[
+ {
+  "member": "d10tr53fh",
+  "weight": "2",
+  "pipeline": "s28s_d10tr53f",
+  "runs": {
+   "d10tr53f_cst": [
+    {
+     "run": "d10tr53f_cst",
+     "cfg": null
+    }
+   ],
+   "d10t": [
+    {
+     "run": "d10t",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 70,
+     "pseudo": "s24_carve_t",
+     "boost_part": {
+      "ptest": 2.0
+     },
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ],
+   "r53_ribc": [
+    {
+     "run": "r53_ribc",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 53,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/r51_rib/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "r51_rib",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 51,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ],
+   "r51_rib": [
+    {
+     "run": "r51_rib",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 51,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ },
+ {
+  "member": "d10xr53fh",
+  "weight": "2",
+  "pipeline": "s52s_d10xr53f",
+  "runs": {
+   "d10xr53f_cst": [
+    {
+     "run": "d10xr53f_cst",
+     "cfg": null
+    }
+   ],
+   "d10x": [
+    {
+     "run": "d10x",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 110,
+     "pseudo": "s24_carve_t",
+     "boost_part": {
+      "ptest": 2.0
+     },
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ],
+   "r53_ribc": [
+    {
+     "run": "r53_ribc",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 53,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/r51_rib/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "r51_rib",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 51,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ],
+   "r51_rib": [
+    {
+     "run": "r51_rib",
+     "steps": 5000,
+     "lr": 0.0001,
+     "seed": 51,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ },
+ {
+  "member": "s27s_d11h",
+  "weight": "2",
+  "pipeline": "s27s_d11h",
+  "runs": {
+   "d11h": [
+    {
+     "run": "d11h",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 51,
+     "pseudo": "s24_carve",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d11_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d11_cst",
+     "steps": 13000,
+     "lr": 0.0001,
+     "seed": 21,
+     "pseudo": "s13_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c11_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c11_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 11,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c10_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c10_long",
+     "steps": 24000,
+     "lr": 0.00015,
+     "seed": 10,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ },
+ {
+  "member": "s28s_d12t",
+  "weight": "2",
+  "pipeline": "s28s_d12t",
+  "runs": {
+   "d12t": [
+    {
+     "run": "d12t",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 72,
+     "pseudo": "s24_carve_t",
+     "boost_part": {
+      "ptest": 2.0
+     },
+     "init": "/workspace/rogii/work/runs/d12_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d12_cst",
+     "steps": 13000,
+     "lr": 0.0001,
+     "seed": 22,
+     "pseudo": "s13_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/d10_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "d10_cst",
+     "steps": 15000,
+     "lr": 0.0001,
+     "seed": 20,
+     "pseudo": "s11_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c04_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c04_st",
+     "steps": 2400,
+     "lr": 6e-05,
+     "seed": 7,
+     "pseudo": "s04m_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ },
+ {
+  "member": "s28s_g31t",
+  "weight": "2",
+  "pipeline": "s28s_g31t",
+  "runs": {
+   "g31t": [
+    {
+     "run": "g31t",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 73,
+     "pseudo": "s24_carve_t",
+     "boost_part": {
+      "ptest": 2.0
+     },
+     "init": "/workspace/rogii/work/runs/g31_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "g31_cst",
+     "steps": 13000,
+     "lr": 0.0001,
+     "seed": 31,
+     "pseudo": "s14_carve",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c05_st/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c05_st",
+     "steps": 3000,
+     "lr": 6e-05,
+     "seed": 8,
+     "pseudo": "s06_carve",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ },
+ {
+  "member": "s28s_e22t",
+  "weight": "2",
+  "pipeline": "s28s_e22t",
+  "runs": {
+   "e22t": [
+    {
+     "run": "e22t",
+     "steps": 8000,
+     "lr": 0.0001,
+     "seed": 74,
+     "pseudo": "s24_carve_t",
+     "boost_part": {
+      "ptest": 2.0
+     },
+     "init": "/workspace/rogii/work/runs/e22_cst/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "e22_cst",
+     "steps": 13000,
+     "lr": 0.0001,
+     "seed": 32,
+     "pseudo": "s14_h06_l02",
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c12_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c12_long",
+     "steps": 24000,
+     "lr": 0.00015,
+     "seed": 12,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c10_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c10_long",
+     "steps": 24000,
+     "lr": 0.00015,
+     "seed": 10,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c03_long/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c03_long",
+     "steps": 22000,
+     "lr": 0.00015,
+     "seed": 6,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/rogii/work/runs/c01_r3/final.pt",
+     "has_final": true
+    },
+    {
+     "run": "c01_r3",
+     "steps": 24000,
+     "lr": 0.0002,
+     "seed": 2,
+     "pseudo": null,
+     "boost_part": null,
+     "init": "/workspace/scratch/a01r_init_r3.pt",
+     "has_final": true
+    },
+    {
+     "run": "rogii",
+     "cfg": null
+    }
+   ]
+  }
+ }
+]

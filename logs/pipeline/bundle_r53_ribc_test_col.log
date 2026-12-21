@@ -1,0 +1,55 @@
+05:53:35 === ribbon (colour by colour) start | 9570 regions | zoom 3 | cores [47, 58, 59, 60, 61, 62]
+05:53:35 preflight {'avail_gb': 827.3, 'load1': 38.9, 'ncpu': 176, 'gpu': 1, 'gpu_used_gb': 5.0, 'gpu_total_gb': 79.6} OK
+05:53:38 model from /workspace/rogii/work/runs/r53_ribc/final.pt step 5000 | zone head True | end head True
+05:54:39 colours listed in 61s | exact-colour regions 8317 of 9570 | (region, colour) crops 45098 | colours per region 5.4
+05:55:02 267/8317 regions, 100/5057 batches, 23s
+05:55:21 615/8317 regions, 200/5057 batches, 42s
+05:55:37 866/8317 regions, 300/5057 batches, 59s
+05:55:56 1039/8317 regions, 400/5057 batches, 77s
+05:56:10 1244/8317 regions, 500/5057 batches, 91s
+05:56:24 1441/8317 regions, 600/5057 batches, 106s
+05:56:38 1599/8317 regions, 700/5057 batches, 119s
+05:56:52 1796/8317 regions, 800/5057 batches, 134s
+05:57:06 1943/8317 regions, 900/5057 batches, 147s
+05:57:20 2128/8317 regions, 1000/5057 batches, 161s
+05:57:34 2345/8317 regions, 1100/5057 batches, 175s
+05:57:48 2522/8317 regions, 1200/5057 batches, 189s
+05:58:02 2680/8317 regions, 1300/5057 batches, 203s
+05:58:16 2854/8317 regions, 1400/5057 batches, 217s
+05:58:31 3097/8317 regions, 1500/5057 batches, 232s
+05:58:45 3303/8317 regions, 1600/5057 batches, 247s
+05:58:59 3453/8317 regions, 1700/5057 batches, 260s
+05:59:13 3648/8317 regions, 1800/5057 batches, 274s
+05:59:27 3845/8317 regions, 1900/5057 batches, 288s
+05:59:41 4016/8317 regions, 2000/5057 batches, 302s
+05:59:56 4215/8317 regions, 2100/5057 batches, 317s
+06:00:10 4414/8317 regions, 2200/5057 batches, 332s
+06:00:24 4627/8317 regions, 2300/5057 batches, 346s
+06:00:38 4818/8317 regions, 2400/5057 batches, 360s
+06:00:52 5010/8317 regions, 2500/5057 batches, 374s
+06:01:07 5209/8317 regions, 2600/5057 batches, 388s
+06:01:21 5401/8317 regions, 2700/5057 batches, 402s
+06:01:35 5582/8317 regions, 2800/5057 batches, 416s
+06:01:48 5758/8317 regions, 2900/5057 batches, 429s
+06:02:03 5973/8317 regions, 3000/5057 batches, 444s
+06:02:20 6116/8317 regions, 3100/5057 batches, 461s
+06:02:34 6221/8317 regions, 3200/5057 batches, 475s
+06:02:48 6343/8317 regions, 3300/5057 batches, 490s
+06:03:03 6465/8317 regions, 3400/5057 batches, 504s
+06:03:16 6571/8317 regions, 3500/5057 batches, 518s
+06:03:31 6712/8317 regions, 3600/5057 batches, 532s
+06:03:45 6860/8317 regions, 3700/5057 batches, 546s
+06:04:00 6996/8317 regions, 3800/5057 batches, 561s
+06:04:14 7155/8317 regions, 3900/5057 batches, 575s
+06:04:28 7316/8317 regions, 4000/5057 batches, 590s
+06:04:43 7461/8317 regions, 4100/5057 batches, 604s
+06:05:00 7557/8317 regions, 4200/5057 batches, 621s
+06:05:15 7648/8317 regions, 4300/5057 batches, 637s
+06:05:32 7762/8317 regions, 4400/5057 batches, 653s
+06:05:48 7880/8317 regions, 4500/5057 batches, 669s
+06:06:05 7994/8317 regions, 4600/5057 batches, 686s
+06:06:19 8052/8317 regions, 4700/5057 batches, 701s
+06:06:34 8106/8317 regions, 4800/5057 batches, 715s
+06:06:48 8183/8317 regions, 4900/5057 batches, 729s
+06:07:03 8264/8317 regions, 5000/5057 batches, 744s
+06:07:12 === done 8317 regions (45098 colour crops) in 753s

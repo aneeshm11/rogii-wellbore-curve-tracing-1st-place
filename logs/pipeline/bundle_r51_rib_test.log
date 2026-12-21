@@ -1,0 +1,26 @@
+03:23:32 === ribbon (batched) start | 9570 crops | zoom 3 | cores [4, 5, 10, 13, 16, 20]
+03:23:32 preflight {'avail_gb': 787.3, 'load1': 14.7, 'ncpu': 176, 'gpu': 2, 'gpu_used_gb': 12.7, 'gpu_total_gb': 79.6} OK
+03:23:34 model from /workspace/rogii/work/runs/r51_rib/final.pt step 5000 | zone head True | end head True
+03:23:34 9570 crops to do in 1080 batches | per bucket {288: 1198, 480: 5665, 672: 1704, 864: 595, 1056: 408}
+03:23:47 900/9570 crops, 14s, gpu 68.4G
+03:24:03 1528/9570 crops, 29s, gpu 68.4G
+03:24:13 2028/9570 crops, 39s, gpu 68.4G
+03:24:23 2528/9570 crops, 49s, gpu 68.4G
+03:24:32 3028/9570 crops, 59s, gpu 68.4G
+03:24:42 3528/9570 crops, 68s, gpu 68.4G
+03:24:52 4028/9570 crops, 78s, gpu 68.4G
+03:25:01 4528/9570 crops, 87s, gpu 68.4G
+03:25:10 5028/9570 crops, 96s, gpu 68.4G
+03:25:19 5528/9570 crops, 105s, gpu 68.4G
+03:25:29 6028/9570 crops, 115s, gpu 68.4G
+03:25:38 6528/9570 crops, 124s, gpu 68.4G
+03:25:49 6975/9570 crops, 135s, gpu 68.4G
+03:25:57 7325/9570 crops, 144s, gpu 68.4G
+03:26:07 7675/9570 crops, 153s, gpu 68.4G
+03:26:16 8025/9570 crops, 162s, gpu 68.4G
+03:26:25 8375/9570 crops, 171s, gpu 68.4G
+03:26:36 8699/9570 crops, 182s, gpu 68.4G
+03:26:45 8999/9570 crops, 192s, gpu 68.4G
+03:26:55 9250/9570 crops, 202s, gpu 68.4G
+03:27:04 9450/9570 crops, 210s, gpu 68.4G
+03:27:09 === done 9570 crops in 215s

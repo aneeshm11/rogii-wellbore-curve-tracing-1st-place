@@ -1,0 +1,6 @@
+03:39:29 === ribbon (colour by colour) start | 237 regions | zoom 3 | cores [8, 25, 31, 33, 34, 35]
+03:39:29 preflight {'avail_gb': 792.5, 'load1': 30.0, 'ncpu': 176, 'gpu': 2, 'gpu_used_gb': 12.7, 'gpu_total_gb': 79.6} OK
+03:39:31 model from /workspace/rogii/work/runs/r51_rib/final.pt step 5000 | zone head True | end head True
+03:39:33 colours listed in 1s | exact-colour regions 206 of 237 | (region, colour) crops 1178 | colours per region 5.7
+03:40:07 177/206 regions, 100/131 batches, 34s
+03:40:20 === done 206 regions (1178 colour crops) in 47s

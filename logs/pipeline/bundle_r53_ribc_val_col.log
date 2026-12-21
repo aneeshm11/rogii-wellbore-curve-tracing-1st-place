@@ -1,0 +1,28 @@
+05:18:46 === ribbon (colour by colour) start | 4394 regions | zoom 3 | cores [21, 23, 24, 32, 38, 39]
+05:18:46 preflight {'avail_gb': 798.6, 'load1': 25.9, 'ncpu': 176, 'gpu': 2, 'gpu_used_gb': 12.7, 'gpu_total_gb': 79.6} OK
+05:18:48 model from /workspace/rogii/work/runs/r53_ribc/final.pt step 5000 | zone head True | end head True
+05:19:11 colours listed in 24s | exact-colour regions 3936 of 4394 | (region, colour) crops 21618 | colours per region 5.5
+05:19:30 325/3936 regions, 100/2308 batches, 18s
+05:19:49 553/3936 regions, 200/2308 batches, 38s
+05:20:03 767/3936 regions, 300/2308 batches, 52s
+05:20:17 935/3936 regions, 400/2308 batches, 66s
+05:20:31 1096/3936 regions, 500/2308 batches, 80s
+05:20:45 1256/3936 regions, 600/2308 batches, 94s
+05:20:59 1456/3936 regions, 700/2308 batches, 108s
+05:21:13 1656/3936 regions, 800/2308 batches, 122s
+05:21:27 1850/3936 regions, 900/2308 batches, 136s
+05:21:41 2048/3936 regions, 1000/2308 batches, 149s
+05:21:54 2230/3936 regions, 1100/2308 batches, 163s
+05:22:08 2409/3936 regions, 1200/2308 batches, 177s
+05:22:22 2608/3936 regions, 1300/2308 batches, 191s
+05:22:36 2777/3936 regions, 1400/2308 batches, 204s
+05:22:49 2954/3936 regions, 1500/2308 batches, 218s
+05:23:03 3121/3936 regions, 1600/2308 batches, 232s
+05:23:19 3232/3936 regions, 1700/2308 batches, 247s
+05:23:33 3357/3936 regions, 1800/2308 batches, 262s
+05:23:47 3495/3936 regions, 1900/2308 batches, 276s
+05:24:02 3626/3936 regions, 2000/2308 batches, 290s
+05:24:17 3753/3936 regions, 2100/2308 batches, 305s
+05:24:33 3857/3936 regions, 2200/2308 batches, 322s
+05:24:50 3932/3936 regions, 2300/2308 batches, 338s
+05:24:52 === done 3936 regions (21618 colour crops) in 341s

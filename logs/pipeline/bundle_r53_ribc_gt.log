@@ -1,0 +1,5 @@
+05:18:30 === ribbon (batched) start | 237 crops | zoom 3 | cores [2, 7, 10, 15, 17, 20]
+05:18:30 preflight {'avail_gb': 802.1, 'load1': 26.0, 'ncpu': 176, 'gpu': 2, 'gpu_used_gb': 12.7, 'gpu_total_gb': 79.6} OK
+05:18:32 model from /workspace/rogii/work/runs/r53_ribc/final.pt step 5000 | zone head True | end head True
+05:18:32 237 crops to do in 27 batches | per bucket {288: 35, 480: 136, 672: 34, 864: 24, 1056: 8}
+05:18:46 === done 237 crops in 14s
