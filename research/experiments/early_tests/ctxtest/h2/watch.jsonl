@@ -1,0 +1,2 @@
+{"t": 1796593530.7, "job": "predict", "rss_gb": 0.75, "avail_gb": 855.3, "gpu_used_gb": NaN, "stop": null}
+{"t": 1796593560.7, "job": "predict", "rss_gb": 2.85, "avail_gb": 853.6, "gpu_used_gb": NaN, "stop": null}

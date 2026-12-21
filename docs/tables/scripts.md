@@ -519,6 +519,23 @@ Generated from the first line of documentation of every script. Folders are expl
 | `L8_testside/wellstats.py` | L8: per-well UNLABELLED statistics of submission 15's pipeline (fused score f, member scores p0..p4, candidate features) for the 415 held-out wells (b12) and the 1,000 test wells. Labels are never used here (except copied through for b12: the per-well official |
 | `shared/build_shared.sh` | Shared artifacts for the 12-10 deep dive: the CURRENT best pipeline (submission 15 = s24_fuse5g: five-model fusion |
 
+## `research/experiments/early_tests` (12 scripts)
+
+| Script | What it does |
+|---|---|
+| `lib_backup_1310/data.py` | Training / validation data: crops of the scans with every annotated curve as per-row intervals. A sample is a full-width (or x-cropped when the scan is wider than the bucket) window of `crop_h` rows: img uint8 (H, W, 3) white padded lohi float32 (K, H, 2) per- |
+| `lib_backup_1310/geom.py` | Curve geometry: annotated polylines <-> per-row intervals (the natural form of a curve x(y)). A curve is a function x(y). For an integer row r the curve covers the x-interval swept between y = r-0.5 and y = r+0.5: lo[r] <= x <= hi[r]. Rows where the curve is a |
+| `lib_backup_1310/guard.py` | Resource guard shared by every job (CPU and GPU). Rules enforced here (cluster policy): * a job uses at most MAX_CORES (10) CPU cores -> affinity mask on the calling thread (inherited by threads / forked children created afterwards) + BLAS/OMP/torch thread cap |
+| `lib_backup_1310/imio.py` | Image access for the well-log scans. The TIFFs come in several encodings (RGB / RGBA / palette / gray / 1-bit, LZW / CCITT / ...), all stripped. `read_rows(path, y0, y1)` decodes only the strips that cover the requested rows and always returns RGB uint8. `read |
+| `lib_backup_1310/infer.py` | Inference: scan -> metric windows -> CurveFormer -> per-window curve candidates (dumped) -> polylines. GPU stage (`predict_wells`, runs as a job in the GPU host process): for every 1600-row metric window of a well the model sees the window plus `pad` rows of c |
+| `lib_backup_1310/loss.py` | Set loss for CurveFormer: Hungarian matching of queries to annotated curves, zone-aware. Only the evaluation zone carries supervision: * mask losses are computed on zone pixels only (outside it real curves exist but nobody annotated them); * an unmatched query |
+| `lib_backup_1310/model.py` | CurveFormer: set prediction of curves as instance masks (one query = one curve). backbone (timm, strides 4..32) + a shallow full-resolution stem (stride 2) neck: transformer encoder on C5, FPN top-down -> P3, P4, P5 (memory of the decoder), mask features at st |
+| `lib_backup_1310/mt.py` | Metric helpers: the official metric module + per-window diagnostics built on its own internals. Everything here calls the organisers' code for sampling / clipping / matching, so the numbers are the official numbers; the extra functions only expose the intermed |
+| `lib_backup_1310/probe.py` | GPU probe: peak memory and speed of train / inference steps at several input sizes (synthetic input). Used before a real run to size batches under the shared-GPU memory cap. |
+| `lib_backup_1310/store.py` | Chunked, zstd-compressed RGB store with random row access (one file per scan). Layout: b"RGZ1" / H, W, C, CH, n (int64 x5) / offsets (int64 x (n+1), relative to the data start) / chunk bytes ... Every chunk holds CH rows (the last one fewer) of the (H, W, 3) u |
+| `lib_backup_1310/targets.py` | GPU-side targets and augmentation. rasterize(lohi, H, W) per-curve masks from per-row intervals (a curve is the set of pixels lo[y]-hw <= x <= hi[y]+hw, dilated by `vdil` rows so that horizontal sweeps are as thick as vertical strokes) zone_mask(zone, nz, H, W |
+| `lib_backup_1310/train.py` | Training loop for CurveFormer. Runs as a job inside the shared GPU host process (a thread of that process), so: * no reliance on sys.argv / __main__, no spawn-based multiprocessing (fork only, workers never touch CUDA); * all logging goes to files in the run d |
+
 ## `research/experiments/final_two_days` (359 scripts)
 
 | Script | What it does |

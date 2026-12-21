@@ -24,5 +24,6 @@ Everything that was written on the way to the final package, as it was used: scr
 | [`final_two_days`](experiments/final_two_days) | 19-20 Dec | everything of the last two days: ranker, fill, joins, edges, helper models, pooled keep/drop model |
 | [`package_builders`](experiments/package_builders) | 15-20 Dec | generators of the packages, notebook runners, checks |
 | [`package_drafts`](experiments/package_drafts) | 20 Dec | three drafts of the final package that were not submitted: the files that differ from `solution/` |
+| [`early_tests`](experiments/early_tests) | 4-6 Dec | first runs of the pipeline: smoke tests, link and probability probes, oracle grids, a backup of the library from 4 December |
 | [`side_tests`](experiments/side_tests) | 8 Dec | the bundle idea with the ordinary model on enlarged regions, before a specialist was trained; the model that reads printed curve names |
 | [`twins`](experiments/twins), [`board_and_forum_readers`](experiments/board_and_forum_readers), [`board_watcher`](experiments/board_watcher) | | small helpers |

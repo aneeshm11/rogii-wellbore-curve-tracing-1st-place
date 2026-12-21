@@ -1,0 +1,4 @@
+13:30:41 === predict start | 15 wells | cores [0, 17, 28, 31, 33, 35, 38, 39]
+13:30:41 preflight {'avail_gb': 690.8, 'load1': 41.8, 'ncpu': 176} OK
+13:30:42 model from /workspace/rogii/work/runs/a01r_s1024/ema_012000.pt step 12000
+13:32:25 === done 15 windows in 103s (oom retries 0)

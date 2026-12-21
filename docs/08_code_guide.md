@@ -12,7 +12,7 @@ research/
   tools/                  command-line tools: tables, second stage, fusion, pseudo-labels, analyses
   eda/                    first look at the data, oracles of the metric
   prep/                   first version of the image store script
-  notes/                  literature review, notes on an earlier competition of the organisers
+  notes/                  literature review (and the survey notes behind it), notes on an earlier competition of the organisers
   experiments/            everything else, by phase
 journal/                  the research log day by day
 logs/                     logs of pipelines, package runs, storage clean-ups
@@ -62,6 +62,7 @@ The packages were generated from the research scripts: comments removed, absolut
 | `final_two_days` | 19-20 Dec | everything of the last two days: ranker, fill, joins, edges, helper models, pooled keep/drop model |
 | `package_builders` | 15-20 Dec | generators of the packages, notebook runners, checks |
 | `package_drafts` | 20 Dec | three drafts of the final package that were not submitted: the files that differ from `solution/` |
+| `early_tests` | 4-6 Dec | first runs of the pipeline: smoke tests, link and probability probes, oracle grids, a backup of the library from 4 December |
 | `side_tests` | 8 Dec | the bundle idea with the ordinary model on enlarged regions, before a specialist was trained; the model that reads printed curve names |
 | `twins`, `board_and_forum_readers`, `board_watcher` | | small helpers |
 

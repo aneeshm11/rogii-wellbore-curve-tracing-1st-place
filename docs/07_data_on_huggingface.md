@@ -16,7 +16,8 @@ Everything too large for git is in the dataset **[aneeshm44/rogii-wellbore-curve
 | `intermediate/` | 51 | 9.1 GB | merged candidates of every model, members of the two fusions |
 | `submissions/` | 53 | 31.1 GB | all 50 submission files, two variants, keep/drop models of the earlier files |
 | `research_tables/` | 14 | 0.2 GB | raw results of the experiments, mostly scores per well |
-| `research_predictions/` | 3 | 0.2 GB | further predictions of the bundle specialist on the held-out wells |
+| `research_predictions/` | 6 | 0.4 GB | further predictions: bundle specialist, row confidences, early test runs |
+| `research_models/` | 1 | 0.0 GB | about 40 variant models that were tried and not used |
 | `logs/` | 2 | 0.0 GB | GPU and memory usage of every training run, logs of the package runs |
 
 Total: 76 GB.
@@ -121,6 +122,12 @@ Tables that carry positions or labels from the annotations are left out.
 ## `research_predictions/` - more output of the bundle specialist
 
 `r53_ribc` on the held-out wells in three other settings: all colours at once (`val`), the colour pass on 4,047 regions with only two close curves (`val2_col`), and the union of bundles and pairs (`val_colG`). The final file does not use them: tracing ordinary pairs colour by colour gained 0.01 points ([experiment catalogue](04_experiments.md)).
+
+Also in this folder: `bundle_early.tar`, the first bundle experiments of 8 December (the ordinary model on enlarged regions `zs_d10`, the first specialist `sp_r51_s1000`, its colour version `col_r53_s2000`); `deep_dive_rowp.tar`, row confidences of the best model on the held-out wells used in the analyses of 10 December; `early_tests.tar`, outputs of the first test runs, the first test submission and small result tables of the first days.
+
+## `research_models/` - models that were tried and not used
+
+`variant_models.tar`: about 40 LightGBM models of the last two days (variants of the row ranker `rk2A`, of fill `alt_acc*`, joins `join_p*`, smooth curves `th_p*` and edges `strip_p*`), the keep/drop models of the learning-curve test (`learning_curve/m_<share>.txt`: trained on 12 to 100 % of the wells) and the first keep/drop model. The `.json` next to a model lists its features and training data. The experiment catalogue says which variant was chosen and why.
 
 ## `logs/`
 

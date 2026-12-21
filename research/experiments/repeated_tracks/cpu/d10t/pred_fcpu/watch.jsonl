@@ -1,0 +1,6 @@
+{"t": 1797693922.3, "job": "predict", "rss_gb": 0.75, "avail_gb": 863.2, "gpu_used_gb": NaN, "stop": null}
+{"t": 1797693952.3, "job": "predict", "rss_gb": 3.11, "avail_gb": 860.4, "gpu_used_gb": NaN, "stop": null}
+{"t": 1797693982.4, "job": "predict", "rss_gb": 2.62, "avail_gb": 860.2, "gpu_used_gb": NaN, "stop": null}
+{"t": 1797694012.4, "job": "predict", "rss_gb": 2.87, "avail_gb": 859.0, "gpu_used_gb": NaN, "stop": null}
+{"t": 1797694042.4, "job": "predict", "rss_gb": 3.18, "avail_gb": 856.6, "gpu_used_gb": NaN, "stop": null}
+{"t": 1797694072.4, "job": "predict", "rss_gb": 2.81, "avail_gb": 862.0, "gpu_used_gb": NaN, "stop": null}

@@ -1,0 +1,13 @@
+tue-mps/eomt                                            lic=MIT  stars=661  pushed=2026-10-12  desc=[CVPR 2025 Highlight] Official code and models for Encoder-only Mask Transformer
+open-mmlab/mmdetection                                  lic=Apache-2.0  stars=33063  pushed=2024-08-21  desc=OpenMMLab Detection Toolbox and Benchmark
+huggingface/transformers                                lic=Apache-2.0  stars=169603  pushed=2026-12-04  desc=🤗 Transformers: the model-definition framework for state-of-the-art machine lear
+google/or-tools                                         lic=Apache-2.0  stars=14499  pushed=2026-12-03  desc=Google's Operations Research tools:
+masoudrahimi39/ECG-code                                 lic=None  stars=1  pushed=2026-10-17  desc=None
+Vahe1994/Deep-Vectorization-of-Technical-Drawings       lic=MPL-2.0  stars=159  pushed=2026-10-16  desc=Official Pytorch repository for Deep Vectorization of Technical Drawings https:/
+facebookresearch/dinov3                                 lic=NOASSERTION  stars=11859  pushed=2026-11-02  desc=Reference PyTorch implementation and models for DINOv3
+facebookresearch/ConvNeXt-V2                            lic=NOASSERTION  stars=2067  pushed=2024-08-14  desc=Code release for ConvNeXt V2 model
+qubvel-org/segmentation_models.pytorch                  lic=MIT  stars=11823  pushed=2026-11-30  desc=Semantic segmentation models with 500+ pretrained convolutional and transformer-
+xingyizhou/GTR                                          lic=None  stars=381  pushed=2022-08-02  desc=Global Tracking Transformers, CVPR 2022
+dvlab-research/SUSHI                                    ERR Not Found
+PengchengShi1220/cbDice                                 lic=Apache-2.0  stars=100  pushed=2025-12-09  desc=[MICCAI 2024] Centerline Boundary Dice Loss for Vascular Segmentation
+fr1ll/ras2las                                           lic=MIT  stars=26  pushed=2023-06-03  desc=Well log digitalization

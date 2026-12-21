@@ -1,0 +1,30 @@
+TheJaeLal/LineFormer                          lic=None  stars=69  pushed=2025-11-26  size_kb=25680  desc=Line Chart Data Extraction: Official code for LineFormer -  ICDAR23 Paper
+Shiva-sankaran/LineEX                         lic=Apache-2.0  stars=29  pushed=2025-07-21  size_kb=2748  desc=Data Extraction from Scientific Line Charts
+soap117/DeepRule                              lic=BSD-3-Clause  stars=152  pushed=2023-07-01  size_kb=3893  desc=None
+facebookresearch/Mask2Former                  lic=MIT  stars=3411  pushed=2024-07-29  size_kb=426  desc=Code release for "Masked-attention Mask Transformer for Universal Image Segmentation"
+IDEA-Research/MaskDINO                        lic=Apache-2.0  stars=1574  pushed=2023-12-20  size_kb=2347  desc=[CVPR 2023] Official implementation of the paper "Mask DINO: Towards A Unified Transformer
+aliyun/conditional-lane-detection             lic=Apache-2.0  stars=429  pushed=2023-10-13  size_kb=7378  desc=None
+cfzd/Ultra-Fast-Lane-Detection                lic=MIT  stars=2073  pushed=2022-12-14  size_kb=164  desc=Ultra Fast Structure-aware Deep Lane Detection (ECCV 2020)
+cfzd/Ultra-Fast-Lane-Detection-v2             lic=MIT  stars=865  pushed=2024-04-15  size_kb=24888  desc=Ultra Fast Deep Lane Detection With Hybrid Anchor Driven Ordinal Classification (TPAMI 202
+Turoad/CLRNet                                 lic=Apache-2.0  stars=601  pushed=2024-07-16  size_kb=328  desc=Pytorch implementation of our paper "CLRNet: Cross Layer Refinement Network for Lane Detec
+lucastabelini/LaneATT                         lic=MIT  stars=700  pushed=2022-10-09  size_kb=814  desc=Code for the paper entitled "Keep your Eyes on the Lane: Real-time Attention-guided Lane D
+liuruijin17/LSTR                              lic=BSD-3-Clause  stars=662  pushed=2021-12-27  size_kb=13415  desc=This is an official repository of End-to-end Lane Shape Prediction with Transformers.
+hustvl/MapTR                                  lic=MIT  stars=1574  pushed=2025-03-03  size_kb=9161  desc=[ICLR'23 Spotlight & ECCV'24 & IJCV'24] MapTR: Structured Modeling and Learning for Online
+amazon-science/polygon-transformer            lic=Apache-2.0  stars=165  pushed=2023-07-19  size_kb=172485  desc=None
+jocpae/clDice                                 lic=MIT  stars=304  pushed=2024-02-14  size_kb=2384  desc=None
+MIC-DKFZ/Skeleton-Recall                      lic=Apache-2.0  stars=167  pushed=2026-10-05  size_kb=27005  desc=Skeleton Recall Loss for Connectivity Conserving and Resource Efficient Segmentation of Th
+YaoleiQi/DSCNet                               lic=MIT  stars=580  pushed=2026-05-29  size_kb=46198  desc=Pytorch Implement of Dynamic Snake Convolution (ICCV2023)
+songtaohe/Sat2Graph                           lic=MIT  stars=220  pushed=2023-04-09  size_kb=57124  desc=Sat2Graph: Road Graph Extraction through Graph-Tensor Encoding
+TonyXuQAQ/RNGDetPlusPlus                      lic=GPL-3.0  stars=113  pushed=2026-02-25  size_kb=231  desc=[RAL 2023] RNGDet++: Road Network Graph Detection by Transformer with Instance Segmentatio
+htcr/sam_road                                 lic=MIT  stars=303  pushed=2024-08-10  size_kb=3229  desc=Segment Anything Model for large-scale, vectorized road network extraction from aerial ima
+mitroadmaps/roadtracer                        lic=MIT  stars=259  pushed=2019-08-20  size_kb=71  desc=None
+StructuresComp/mBEST                          lic=GPL-3.0  stars=28  pushed=2023-07-18  size_kb=54172  desc=mBEST: Realtime detection of DLOs via minimal bending energy skeleton pixel traversals
+lar-unibo/fastdlo                             lic=None  stars=49  pushed=2025-06-09  size_kb=41436  desc=Implementation of the paper "FASTDLO: Fast Deformable Linear Objects Instance Segmentation
+yu-lab-vt/muSSP                               lic=Apache-2.0  stars=122  pushed=2021-06-23  size_kb=6139  desc=An exact and efficient min-cost flow algorithm for data-association in multi-object tracki
+looooongChen/instSeg                          lic=GPL-3.0  stars=14  pushed=2023-04-13  size_kb=140290  desc=Instance segmtnation via pixel embedding learning
+davyneven/SpatialEmbeddings                   lic=NOASSERTION  stars=221  pushed=2022-07-18  size_kb=45  desc=Instance Segmentation by Jointly Optimizing Spatial Embeddings and Clustering Bandwidth
+sel118/LaneAF                                 lic=None  stars=199  pushed=2021-07-08  size_kb=16076  desc=None
+dangnh0611/kaggle_ecg_digitization            lic=MIT  stars=6  pushed=2026-02-06  size_kb=215375  desc=5th place solution for the PhysioNet - Digitization of ECG Images on Kaggle: https://www.k
+uchiyama33/physionet_4th_place                lic=None  stars=6  pushed=2026-01-29  size_kb=356338  desc=None
+felixkrones/ECG-Digitiser                     lic=BSD-2-Clause  stars=96  pushed=2025-06-18  size_kb=154005  desc=PhysioNet Challenge 2024 Winner: Combining Hough Transform and Deep Learning Approaches to
+alphanumericslab/ecg-image-kit                lic=BSD-3-Clause  stars=170  pushed=2024-10-24  size_kb=717361  desc=A toolkit for analysis, synthesis, and digitization of electrocardiogram images
