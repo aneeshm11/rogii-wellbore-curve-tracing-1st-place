@@ -1,23 +1,24 @@
 """Downloads the published data from Hugging Face and unpacks it into the folder layout that the packages expect.
 
-  python reproduce/get_artifacts.py <target folder> [--what cpu|gpu|train|final_stage|all] [--source <local copy of the dataset>]
+  python reproduce/get_artifacts.py <target folder> [--what cpu|gpu|train|final_stage|intermediate|all] [--source <local copy of the dataset>]
 
-  cpu          raw predictions, bundle strands, id lists       -> rebuild the final file on a CPU (about 11 GB)
+  cpu          raw predictions, bundle strands, id lists       -> rebuild the final file on a CPU (about 12 GB)
   gpu          + the 24 models                                  -> also run the tracing models yourself
   train        + the pseudo-label sets                          -> also train the lineage again
   final_stage  test-side results and learned models of the final run (inspection, quick experiments)
+  intermediate merged candidates of every model and the members of the fusions (skips the slowest part of the rebuild)
 """
 import argparse, os, shutil, sys, tarfile
 
 REPO = "aneeshm44/rogii-wellbore-curve-tracing-1st-place"
-SETS = {"cpu": ["dumps/*", "bundle/*", "extra/*"], "gpu": ["models/*"], "train": ["pseudo/*"], "final_stage": ["final_stage/*"]}
+SETS = {"cpu": ["dumps/*", "bundle/*", "extra/*"], "gpu": ["models/*"], "train": ["pseudo/*"], "final_stage": ["final_stage/*"], "intermediate": ["intermediate/*"]}
 
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("target"); a.add_argument("--what", default="cpu", choices=["cpu", "gpu", "train", "final_stage", "all"]); a.add_argument("--source", default=None)
+    a.add_argument("target"); a.add_argument("--what", default="cpu", choices=["cpu", "gpu", "train", "final_stage", "intermediate", "all"]); a.add_argument("--source", default=None)
     a = a.parse_args(); os.makedirs(a.target, exist_ok=True)
-    chain = {"cpu": ["cpu"], "gpu": ["cpu", "gpu"], "train": ["cpu", "gpu", "train"], "final_stage": ["final_stage"], "all": list(SETS)}[a.what]
+    chain = {"cpu": ["cpu"], "gpu": ["cpu", "gpu"], "train": ["cpu", "gpu", "train"], "final_stage": ["final_stage"], "intermediate": ["intermediate"], "all": list(SETS)}[a.what]
     pat = [p for s in chain for p in SETS[s]]
     if a.source: src = a.source
     else:
@@ -28,7 +29,7 @@ def main():
             for f in sorted(fs):
                 p = os.path.join(d, f); rel = os.path.relpath(p, src)
                 if f.endswith(".tar"):
-                    out = a.target if top != "final_stage" else os.path.join(a.target, "final_stage")
+                    out = a.target if top not in ("final_stage", "intermediate") else os.path.join(a.target, top)
                     with tarfile.open(p) as t: t.extractall(out, filter="data")
                     print("unpacked", rel, flush=True)
                 else:

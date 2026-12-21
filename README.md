@@ -47,7 +47,7 @@ flowchart LR
 ```bash
 git clone https://github.com/aneeshm11/rogii-wellbore-curve-tracing-1st-place && cd rogii-wellbore-curve-tracing-1st-place
 pip install -r solution/requirements.txt huggingface_hub kaggle                       # Python 3.12
-python reproduce/get_artifacts.py rogii_artifacts --what cpu                          # our predictions, ~11 GB
+python reproduce/get_artifacts.py rogii_artifacts --what cpu                          # our predictions, ~12 GB
 # download the competition data from Kaggle into rogii_data (see the reproduction guide), then:
 bash reproduce/run.sh solution rogii_data rogii_artifacts run_final RUN_PREP=True     # CPU, about 6 hours
 ```

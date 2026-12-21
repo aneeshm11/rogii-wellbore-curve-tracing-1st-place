@@ -13,12 +13,13 @@ Everything too large for git is in the dataset **[aneeshm44/rogii-wellbore-curve
 | `pseudo/` | 7 | 11.3 GB | seven sets of machine labels used for self-training |
 | `extra/` | 4 | 0.0 GB | lists of the wells each helper model never saw |
 | `final_stage/` | 75 | 12.0 GB | test-side results and learned models of the final run |
+| `intermediate/` | 51 | 9.1 GB | merged candidates of every model, members of the two fusions |
 | `submissions/` | 53 | 31.1 GB | all 50 submission files, two variants, keep/drop models of the earlier files |
 | `research_tables/` | 14 | 0.2 GB | raw results of the experiments, mostly scores per well |
 | `research_predictions/` | 3 | 0.2 GB | further predictions of the bundle specialist on the held-out wells |
 | `logs/` | 1 | 0.0 GB | GPU and memory usage of every training run, logs of the package runs |
 
-Total: 67 GB.
+Total: 76 GB.
 <!-- /tree -->
 
 ## `models/` - 24 networks and the start point
@@ -88,6 +89,16 @@ For readers who want to study or change the last steps without running the whole
 - `fx/*.tar`: test-side tables and decisions: rows for strokes (`rk_test`, `rk_t`), smooth curves (`th_test`, `th_p_t`), paths of all twelve models (`alt12_t`), fills (`alt_acc_t`), joins (`join_p_t`), edges (`split_p_t`), scores of the pooled model (`pool`).
 - `learned_models/`: the small models as text files: `pool/pooled_0.ubj` (XGBoost keep/drop), `keep_drop_own/` (LightGBM per tracing model), `rk/`, `th_p/`, `alt_acc/`, `join_p/`, `split_p/`.
 - `dup/`: the detected repeated tracks and their first copies.
+
+## `intermediate/` - candidate sets between the raw predictions and the fusion
+
+The slowest part of the rebuild is turning raw predictions into merged candidates. These are the results of that step, geometry and scores only.
+
+- `merged/<name>.tar`: candidates of one model after merging overlapping windows, for the 415 held-out wells (`val/`) and the 1,000 test wells (`test/`), with the keep/drop scores of the pooled model (`cands_s2p.parquet`: `id`, `ya` = first row of the window, `k` = candidate, `s2` = score). The name is the pipeline name plus the model: `s28s_d10t` is `d10t`, `s20s_d10r53f`, `s28s_d10tr53f` and `s52s_d10xr53f` are `d10_cst`, `d10t` and `d10x` with the bundle strands of `r53_ribc` put in. `*_fmask` = the single-copy images of the 27 scans with repeated tracks.
+- `fusion_members/`: the members of the two fusions with short gaps filled, in the order of the scores `p0`, `p1`, ... `s24p` (1-bit scans): `d10_cst` with bundles, `d11_cst`, `d12_cst`, `g31_cst`, `e22_cst`. `s52p` (other scans): `d10t` with bundles, `d10x` with bundles, `d11h`, `d12t`, `g31t`, `e22t`. `i02` is the independent model that votes on fills and joins.
+- `bundle_hybrid/`: raw predictions of the three base models after the transplant of the bundle strands.
+
+The candidate tables with the 98 features are not included because they also hold the match with the annotation; `tools/stage2.py` rebuilds them.
 
 ## `submissions/` - all files
 
