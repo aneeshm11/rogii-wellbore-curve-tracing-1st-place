@@ -1,0 +1,13 @@
+[d12first_d12] best tau 0.35 | mean 0.9157 | reweighted 0.9035 | bw:0.889 pal:0.855 rgb:0.919 rgba:0.956 | unfamiliar 0.8488 familiar 0.9299 | 51s
+[d12first_d12d10] best tau 0.35 | mean 0.9160 | reweighted 0.9042 | bw:0.892 pal:0.856 rgb:0.919 rgba:0.955 | unfamiliar 0.8525 familiar 0.9296 | 97s
+[d12first_d12d11] best tau 0.35 | mean 0.9152 | reweighted 0.9038 | bw:0.893 pal:0.857 rgb:0.918 rgba:0.953 | unfamiliar 0.8498 familiar 0.9291 | 142s
+[d12first_all] best tau 0.35 | mean 0.9153 | reweighted 0.9041 | bw:0.894 pal:0.857 rgb:0.918 rgba:0.956 | unfamiliar 0.8512 familiar 0.9290 | 180s
+[d12first_all211] best tau 0.35 | mean 0.9165 | reweighted 0.9050 | bw:0.895 pal:0.857 rgb:0.919 rgba:0.957 | unfamiliar 0.8518 familiar 0.9303 | 216s
+[d11first_d11] best tau 0.35 | mean 0.9160 | reweighted 0.9049 | bw:0.894 pal:0.859 rgb:0.919 rgba:0.954 | unfamiliar 0.8514 familiar 0.9298 | 45s
+[d11first_d11d10] best tau 0.35 | mean 0.9159 | reweighted 0.9045 | bw:0.895 pal:0.856 rgb:0.919 rgba:0.953 | unfamiliar 0.8504 familiar 0.9298 | 85s
+[d11first_all] best tau 0.35 | mean 0.9156 | reweighted 0.9042 | bw:0.895 pal:0.855 rgb:0.918 rgba:0.957 | unfamiliar 0.8509 familiar 0.9294 | 122s
+[d11first_all211] best tau 0.35 | mean 0.9159 | reweighted 0.9045 | bw:0.895 pal:0.856 rgb:0.919 rgba:0.954 | unfamiliar 0.8503 familiar 0.9299 | 158s
+[d10first_d10] best tau 0.35 | mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9292 | 47s
+[d10first_all] best tau 0.35 | mean 0.9154 | reweighted 0.9048 | bw:0.899 pal:0.857 rgb:0.918 rgba:0.957 | unfamiliar 0.8527 familiar 0.9288 | 88s
+[d10first_all211] best tau 0.35 | mean 0.9165 | reweighted 0.9055 | bw:0.899 pal:0.856 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9300 | 130s
+FINAL VAL DONE

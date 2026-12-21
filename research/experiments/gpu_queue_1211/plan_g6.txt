@@ -1,0 +1,33 @@
+train d10u d10t 6000 {"init":"/workspace/rogii/work/runs/d10t/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":90}
+dump d10u fvall,ftest
+train d12u d12t 6000 {"init":"/workspace/rogii/work/runs/d12t/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":92}
+dump d12u fvall,ftest
+train d11u d11h 6000 {"init":"/workspace/rogii/work/runs/d11h/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":91}
+dump d11u fvall,ftest
+train e22u e22t 6000 {"init":"/workspace/rogii/work/runs/e22t/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":94}
+dump e22u fvall,ftest
+train g31u g31t 6000 {"init":"/workspace/rogii/work/runs/g31t/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":93}
+dump g31u fvall,ftest
+train d10v d10t 6000 {"init":"/workspace/rogii/work/runs/d10t/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s40_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":4.0},"seed":95}
+dump d10v fvall,ftest
+wait /workspace/scratch/g1/ps50.out PS50
+train d10w d10u 6000 {"init":"/workspace/rogii/work/runs/d10u/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":100}
+dump d10w fvall,ftest
+train d12w d12u 6000 {"init":"/workspace/rogii/work/runs/d12u/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":102}
+dump d12w fvall,ftest
+train d11w d11u 6000 {"init":"/workspace/rogii/work/runs/d11u/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":101}
+dump d11w fvall,ftest
+train e22w e22u 6000 {"init":"/workspace/rogii/work/runs/e22u/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":104}
+dump e22w fvall,ftest
+train g31w g31u 6000 {"init":"/workspace/rogii/work/runs/g31u/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":103}
+dump g31w fvall,ftest
+train d10x d10_cst 8000 {"init":"/workspace/rogii/work/runs/d10_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":110}
+dump d10x fvall,ftest
+train d12x d12_cst 8000 {"init":"/workspace/rogii/work/runs/d12_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":112}
+dump d12x fvall,ftest
+train d11x d11_cst 8000 {"init":"/workspace/rogii/work/runs/d11_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":111}
+dump d11x fvall,ftest
+train e22x e22_cst 8000 {"init":"/workspace/rogii/work/runs/e22_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":114}
+dump e22x fvall,ftest
+train g31x g31_cst 8000 {"init":"/workspace/rogii/work/runs/g31_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s50_carve_pm","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":113}
+dump g31x fvall,ftest

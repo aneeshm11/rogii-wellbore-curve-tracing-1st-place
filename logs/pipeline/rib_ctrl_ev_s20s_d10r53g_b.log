@@ -1,0 +1,1 @@
+[ctrl_s20s_d10r53g_sA tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9181 | reweighted 0.9063 | bw:0.895 pal:0.858 rgb:0.921 rgba:0.958 | 47s

@@ -1,0 +1,9 @@
+120 wells | emitted 20980 | partly inside the true zone but < 50%: 635 (3.027%)
+[base] mean 0.8611 | vs base +0.0000 +- 0.0000 (wells better 0, worse 0) | bw:0.859 pal:0.824 rgb:0.872 rgba:0.916
+[xleak0.5] mean 0.8647 | vs base +0.0036 +- 0.0014 (wells better 21, worse 2) | bw:0.861 pal:0.830 rgb:0.876 rgba:0.916
+[xleak0.35] mean 0.8649 | vs base +0.0038 +- 0.0014 (wells better 21, worse 3) | bw:0.861 pal:0.830 rgb:0.876 rgba:0.916
+[xleak0.2] mean 0.8654 | vs base +0.0043 +- 0.0015 (wells better 24, worse 4) | bw:0.862 pal:0.830 rgb:0.877 rgba:0.916
+[xleak0.1] mean 0.8659 | vs base +0.0048 +- 0.0017 (wells better 28, worse 5) | bw:0.863 pal:0.829 rgb:0.878 rgba:0.916
+[xleak0.05] mean 0.8660 | vs base +0.0049 +- 0.0018 (wells better 28, worse 6) | bw:0.863 pal:0.827 rgb:0.879 rgba:0.916
+[xleak0.2_pad10] mean 0.8652 | vs base +0.0041 +- 0.0014 (wells better 23, worse 4) | bw:0.861 pal:0.830 rgb:0.877 rgba:0.916
+[xleak0.1_pad10] mean 0.8657 | vs base +0.0046 +- 0.0015 (wells better 26, worse 5) | bw:0.862 pal:0.829 rgb:0.878 rgba:0.916

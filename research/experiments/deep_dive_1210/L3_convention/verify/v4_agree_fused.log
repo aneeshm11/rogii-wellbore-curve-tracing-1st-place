@@ -1,0 +1,40 @@
+fused: chains 15654 labelled 12589 | match rows 917670 | 0s
+(1) re-derived kappa, S3all, all ordered pairs of families >= 3 wells
+  thr 0.5                                      n   49045 wells  219 | agree 0.813 chance 0.749 kappa 0.255 | unweighted kappa 0.380
+  thr 1.0                                      n  178984 wells  288 | agree 0.707 chance 0.637 kappa 0.195 | unweighted kappa 0.220
+  thr 1.5                                      n  266177 wells  315 | agree 0.665 chance 0.597 kappa 0.170 | unweighted kappa 0.177
+  thr 3.0                                      n  508882 wells  324 | agree 0.605 chance 0.555 kappa 0.112 | unweighted kappa 0.120
+(a) by distance bin
+  d in [0, 0.25)                               n    5828 wells  140 | agree 0.909 chance 0.848 kappa 0.400 | unweighted kappa 0.512
+  d in [0.25, 0.5)                             n   43217 wells  213 | agree 0.797 chance 0.733 kappa 0.237 | unweighted kappa 0.361
+  d in [0.5, 0.75)                             n   70970 wells  250 | agree 0.646 chance 0.591 kappa 0.135 | unweighted kappa 0.171
+  d in [0.75, 1.0)                             n   58969 wells  264 | agree 0.586 chance 0.532 kappa 0.115 | unweighted kappa 0.095
+  d in [1.0, 1.5)                              n   87193 wells  301 | agree 0.529 chance 0.494 kappa 0.070 | unweighted kappa 0.064
+  d in [1.5, 2.5)                              n  167493 wells  310 | agree 0.511 chance 0.489 kappa 0.043 | unweighted kappa 0.054
+  d in [2.5, 1000000000.0)                     n  484000 wells  312 | agree 0.590 chance 0.564 kappa 0.058 | unweighted kappa 0.033
+(b) ordered well pairs 22076 | layout coverage (share of chains matched within 0.5, min of both directions): median 0.000, q90 0.185, pairs >= 0.5: 1244, >= 0.7: 392
+  pair coverage [0,0.1) & d<=1.0               n   64064 wells  283 | agree 0.576 chance 0.545 kappa 0.069 | unweighted kappa 0.114
+  pair coverage [0,0.1) & d<=0.5               n    7655 wells  186 | agree 0.578 chance 0.542 kappa 0.080 | unweighted kappa 0.187
+  pair coverage [0.1,0.3) & d<=1.0             n   33650 wells  119 | agree 0.673 chance 0.609 kappa 0.163 | unweighted kappa 0.208
+  pair coverage [0.1,0.3) & d<=0.5             n    9514 wells  119 | agree 0.691 chance 0.635 kappa 0.154 | unweighted kappa 0.278
+  pair coverage [0.3,0.5) & d<=1.0             n   24530 wells  107 | agree 0.766 chance 0.673 kappa 0.286 | unweighted kappa 0.264
+  pair coverage [0.3,0.5) & d<=0.5             n    8349 wells  107 | agree 0.810 chance 0.748 kappa 0.246 | unweighted kappa 0.362
+  pair coverage [0.5,0.7) & d<=1.0             n   39849 wells   93 | agree 0.833 chance 0.742 kappa 0.353 | unweighted kappa 0.301
+  pair coverage [0.5,0.7) & d<=0.5             n   15633 wells   93 | agree 0.876 chance 0.819 kappa 0.317 | unweighted kappa 0.443
+  pair coverage [0.7,1.01) & d<=1.0            n   16891 wells   80 | agree 0.875 chance 0.773 kappa 0.451 | unweighted kappa 0.350
+  pair coverage [0.7,1.01) & d<=0.5            n    7894 wells   80 | agree 0.901 chance 0.827 kappa 0.429 | unweighted kappa 0.485
+(c) mutual NN share of match rows 0.113
+  mutual NN, thr 0.5                           n   25952 wells  219 | agree 0.807 chance 0.734 kappa 0.275 | unweighted kappa 0.402
+  mutual NN, thr 1.0                           n   54724 wells  288 | agree 0.741 chance 0.668 kappa 0.218 | unweighted kappa 0.338
+  mutual NN, thr 1.5                           n   67154 wells  315 | agree 0.709 chance 0.641 kappa 0.191 | unweighted kappa 0.322
+  mutual NN, thr 3.0                           n   94372 wells  324 | agree 0.655 chance 0.604 kappa 0.127 | unweighted kappa 0.275
+  mutual NN, thr 1000000000.0                  n  104150 wells  326 | agree 0.645 chance 0.599 kappa 0.114 | unweighted kappa 0.261
+(d) S3all d<=1.0 (analyst-like): targets 7469 (w 1483.9) | wAUC model 0.9689 conv 0.7756 | logistic CV model 0.9680 -> +conv 0.9679 (coef conv -0.04) | model-wrong chains 609: majority conv = truth 0.331
+      strata: [0,0.2) n4773 p0.05 AUCconv 0.463 | [0.2,0.5) n577 p0.34 AUCconv 0.522 | [0.5,0.8) n331 p0.69 AUCconv 0.499 | [0.8,0.98) n711 p0.95 AUCconv 0.542 | [0.98,1.01) n1077 p0.99 AUCconv 0.467
+(d) mutual & d<=1.0: targets 5974 (w 1327.4) | wAUC model 0.9645 conv 0.7931 | logistic CV model 0.9629 -> +conv 0.9631 (coef conv +0.19) | model-wrong chains 466: majority conv = truth 0.318
+      strata: [0,0.2) n3631 p0.05 AUCconv 0.494 | [0.2,0.5) n444 p0.34 AUCconv 0.548 | [0.5,0.8) n260 p0.71 AUCconv 0.582 | [0.8,0.98) n612 p0.95 AUCconv 0.576 | [0.98,1.01) n1027 p0.98 AUCconv 0.494
+(d) mutual & d<=0.5: targets 4130 (w 1012.3) | wAUC model 0.9675 conv 0.8086 | logistic CV model 0.9663 -> +conv 0.9661 (coef conv +0.26) | model-wrong chains 322: majority conv = truth 0.256
+      strata: [0,0.2) n2332 p0.06 AUCconv 0.524 | [0.2,0.5) n315 p0.35 AUCconv 0.498 | [0.5,0.8) n188 p0.71 AUCconv 0.692 | [0.8,0.98) n453 p0.98 AUCconv 0.499 | [0.98,1.01) n842 p0.99 AUCconv 0.444
+(d) twins(cmin>=0.5) & mutual & d<=1.0: targets 3489 (w 807.9) | wAUC model 0.9660 conv 0.8439 | logistic CV model 0.9642 -> +conv 0.9637 (coef conv +0.36) | model-wrong chains 259: majority conv = truth 0.298
+      strata: [0,0.2) n2020 p0.06 AUCconv 0.492 | [0.2,0.5) n262 p0.34 AUCconv 0.457 | [0.5,0.8) n124 p0.75 AUCconv 0.737 | [0.8,0.98) n354 p0.97 AUCconv 0.531 | [0.98,1.01) n729 p0.99 AUCconv 0.340
+done 3s

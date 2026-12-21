@@ -1,0 +1,1 @@
+X1_30                                    mean 0.9333 rew 0.9234 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.966 || plain +0.995 +- 0.156 pt | rew +0.943 +- 0.128 pt | better 235 worse 24 | n 415 | per window: pairs 4.1594 missed 0.2424 spurious 0.2302 | raw 13.95 MB/well | 109s

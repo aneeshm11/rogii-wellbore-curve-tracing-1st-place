@@ -1,0 +1,3 @@
+sample_submission ids 1000 (unique 1000) | wells with candidates 1000
+base frame vs uploaded submission 15: byte-identical 40/40 | 32s
+[infl_sw_K2_d16_xm16_aw_auto] wells 1000 | errors 0 [] | curves max 25 | vertices/well mean 993222 max 4354520 (limit 5,000,000) | raw 16.17 GB | zip 0.992 GB | md5 3f4ed982e2a2cba1e7ca9b69ae2e25da | 702s

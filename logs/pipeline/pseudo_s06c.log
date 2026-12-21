@@ -1,0 +1,13 @@
+415 wells -> 414 with pseudo-annotation | errors 0 | clean windows 15771/16161 | curves/well 9.0 | by mode {'rgb': 328, 'bw': 31, 'rgba': 30, 'pal': 25} | 8s
+1000 wells -> 995 with pseudo-annotation | errors 0 | clean windows 38053/39259 | curves/well 9.4 | by mode {'rgb': 565, 'bw': 192, 'pal': 183, 'rgba': 51, 'gray': 4} | 17s
+wells with pseudo-annotation 414 of 415 | scored windows 14647 | clean share 0.979
+clean windows: n 14339 | window score 0.9244 | pairs/annotated 0.9490 | missed/annotated 0.0510 | spurious/emitted 0.0327 | mean F of pairs 0.9632
+other windows: n 308 | window score 0.4507 | pairs/annotated 0.6449 | missed/annotated 0.3551 | spurious/emitted 0.1224 | mean F of pairs 0.9040
+      windows  wells   score  missed  spur    n_g
+mode                                             
+bw        660     31  0.8990     178    98   2111
+pal       486     25  0.9059     153    64   1794
+rgb     12631    328  0.9253    3282  2047  66708
+rgba      562     30  0.9492      66   106   1540
+clean share by mode: {'bw': 0.973, 'pal': 0.964, 'rgb': 0.979, 'rgba': 0.993}
+pseudo set /workspace/rogii/work/pseudo/s06_carve: 1409 wells | by source {'test': 995, 'b12_oof': 414} | clean_frac >= 0.5: 1391 {'rgb': 881, 'bw': 220, 'pal': 206, 'rgba': 80, 'gray': 4}

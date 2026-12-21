@@ -1,0 +1,5 @@
+/workspace/rogii/repro/final_s92/code/final/rk_feat.py:56: RuntimeWarning: Mean of empty slice
+  rel = np.minimum(dc / np.maximum(1.0, (hi - lo))[None], 20.0); dm = np.nan_to_num(np.nanmean(rel[:, e], 0), nan=20.0); dx = np.nan_to_num(np.nanmax(rel[:, e], 0), nan=20.0)
+/workspace/rogii/repro/final_s92/code/final/rk_feat.py:56: RuntimeWarning: All-NaN slice encountered
+  rel = np.minimum(dc / np.maximum(1.0, (hi - lo))[None], 20.0); dm = np.nan_to_num(np.nanmean(rel[:, e], 0), nan=20.0); dx = np.nan_to_num(np.nanmax(rel[:, e], 0), nan=20.0)
+shard 2/3: 333 wells | rows 14777774 | errors 0 | 202s

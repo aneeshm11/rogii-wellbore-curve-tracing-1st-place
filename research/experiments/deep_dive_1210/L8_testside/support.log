@@ -1,0 +1,13 @@
+      n_b12  n_test  b12_LOO_d5_med  test_d5_med  test_out_of_support  pred_loss_pts_out
+mode                                                                                    
+bw       31     196           1.539        1.438                0.133              0.594
+rgb     329     569           1.284        1.242                0.046              0.848
+rgba     30      51           1.177        2.900                0.059              0.066
+pal      25     184           1.891        2.540                0.163              0.591
+kNN (10 same-mode b12 neighbours) estimate: test mean 0.9166 | b12 LOO kNN mean 0.9300 (actual 0.9193); kNN R2 on b12 0.079
+        n     knn    pred
+m                        
+bw    196  0.9141  0.8903
+pal   184  0.8575  0.8652
+rgb   569  0.9330  0.9173
+rgba   51  0.9562  0.9308

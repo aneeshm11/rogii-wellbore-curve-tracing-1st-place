@@ -1,0 +1,2 @@
+[seam_oracle tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/geo/seam_cuts_oracle.parquet", "cut_min": 0.5} | mean 0.9160 | reweighted 0.9038 | bw:0.892 pal:0.854 rgb:0.919 rgba:0.957 | 38s
+[seam_p90 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/geo/seam_cuts_p.parquet", "cut_min": 0.9} | mean 0.9155 | reweighted 0.9034 | bw:0.892 pal:0.854 rgb:0.919 rgba:0.957 | 37s

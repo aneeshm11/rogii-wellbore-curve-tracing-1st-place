@@ -1,0 +1,1 @@
+CW4_10                                   mean 0.9329 rew 0.9230 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.964 || plain +0.950 +- 0.162 pt | rew +0.902 +- 0.131 pt | better 219 worse 29 | n 415 | per window: pairs 4.1593 missed 0.2425 spurious 0.2260 | raw 10.03 MB/well | 88s

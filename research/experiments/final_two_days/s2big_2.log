@@ -1,0 +1,2 @@
+loaded 8 type weights {'rgb': 0.71, 'rgba': 0.62, 'bw': 3.12, 'pal': 3.85, 'gray': 1.51}
+type weights                     all (0.1561, 0.9766) | test mix (0.1607, 0.9768) | bw (0.1654, 0.9775) pal (0.1746, 0.9766) rgb (0.1562, 0.9763) rgba (0.1339, 0.978) | 249s

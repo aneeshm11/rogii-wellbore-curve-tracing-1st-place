@@ -1,0 +1,10 @@
+test: 638 wells with gaps, 590 with accepted joins, 35710 accepted; the top 10 wells hold 0.24: [('64167d9a', 1123, 1128), ('06f5b631', 1105, 1106), ('e4873501', 935, 986), ('ab4864ca', 932, 947), ('b0733cbc', 926, 927), ('6b99aca7', 907, 950), ('2f2a4f71', 813, 893), ('8de1802c', 761, 761), ('a25e7957', 632, 714), ('9577176b', 554, 693)]
+  window with most joins 64167d9a 100800 30
+  window with most joins 06f5b631 166400 35
+  window with most joins e4873501 25600 28
+  window with most joins ab4864ca 36800 23
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/workspace/env/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 494, in load
+    raise ValueError("Cannot load file containing pickled data "
+ValueError: Cannot load file containing pickled data when allow_pickle=False

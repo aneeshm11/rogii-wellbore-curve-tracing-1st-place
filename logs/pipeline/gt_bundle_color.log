@@ -1,0 +1,7 @@
+errors 0 | bundle pairs with >= 60 rows apart: 4926 in 110 wells | 3s
+colour distance between the two strands (max channel difference of mean ink colour, 0..1): quantiles 10/25/50/75/90 = [0.268 0.422 0.586 0.738 0.848]
+colour spread inside a strand (mean channel std): median 0.287
+  pairs with colour distance > 0.1: 0.989
+  pairs with colour distance > 0.2: 0.944
+  pairs with colour distance > 0.3: 0.870
+per well: share of its bundle pairs that are colour-distinct (> 0.2): quantiles 10/25/50/75/90 = [0.9  0.93 0.98 1.   1.  ] | wells where >= 80 % of the pairs are colour-distinct: 106 of 110

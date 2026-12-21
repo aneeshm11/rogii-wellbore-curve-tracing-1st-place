@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "GADD5_j256",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.5,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 27,
+ "vertices_mean": 672115.231,
+ "vertices_max": 2415713,
+ "raw_bytes": 8757675235,
+ "zip_bytes": 653002862,
+ "md5": "76eb7a8637716b1508b8073ea94c2e9c",
+ "base_identity": "8/8"
+}

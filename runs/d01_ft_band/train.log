@@ -1,0 +1,73 @@
+11:14:42 === d01_ft_band start | cores [17, 19, 21, 22, 30, 33, 34, 38, 40, 44] | process
+11:14:42 preflight {'avail_gb': 702.4, 'load1': 32.9, 'ncpu': 176, 'gpu': 3, 'gpu_used_gb': 1.7, 'gpu_total_gb': 79.6} OK
+11:14:42 dropped 23 training wells with annotation/ink agreement < 0.5
+11:14:42 train wells 5475 | val wells 415
+11:14:44 init from /workspace/rogii/work/runs/a01r_s1024/final.pt: _IncompatibleKeys(missing_keys=['zone_head.0.0.weight', 'zone_head.0.1.weight', 'zone_head.0.1.bias', 'zone_head.1.weight', 'zone_head.1.bias', 'end_head.0.0.weight', 'end_head.0.1.weight', 'end_head.0.1.bias', 'end_head.1.weight', 'end_head.1.bias'], unexpected_keys=[])
+11:14:44 params 60.4 M
+11:14:53 OOM at step 0 (batch (16, 1024, 1024, 3), K 6); skipped [1]
+11:14:58 OOM at step 1 (batch (13, 1024, 1280, 3), K 7); skipped [2]
+11:15:03 OOM at step 2 (batch (8, 1024, 2048, 3), K 8); skipped [3]
+11:15:09 OOM at step 3 (batch (11, 1024, 1472, 3), K 11); skipped [4]
+11:15:14 OOM at step 4 (batch (10, 1024, 1728, 3), K 11); skipped [5]
+11:15:15 OOM at step 5 (batch (8, 1024, 2048, 3), K 10); skipped [6]
+11:15:16 OOM at step 6 (batch (10, 1024, 1728, 3), K 11); skipped [7]
+11:15:17 OOM at step 7 (batch (13, 1024, 1280, 3), K 7); skipped [8]
+11:15:18 OOM at step 8 (batch (10, 1024, 1728, 3), K 12); skipped [9]
+11:15:23 OOM at step 9 (batch (19, 1024, 896, 3), K 9); skipped [10]
+11:15:24 OOM at step 10 (batch (10, 1024, 1728, 3), K 11); skipped [11]
+11:15:25 OOM at step 11 (batch (8, 1024, 2048, 3), K 8); skipped [12]
+11:15:26 OOM at step 12 (batch (10, 1024, 1728, 3), K 10); skipped [13]
+11:15:27 OOM at step 13 (batch (10, 1024, 1728, 3), K 11); skipped [14]
+11:15:27 OOM at step 14 (batch (10, 1024, 1728, 3), K 11); skipped [15]
+11:15:28 OOM at step 15 (batch (16, 1024, 1024, 3), K 6); skipped [16]
+11:15:29 OOM at step 16 (batch (8, 1024, 2048, 3), K 9); skipped [17]
+11:15:30 OOM at step 17 (batch (8, 1024, 2048, 3), K 11); skipped [18]
+11:15:31 OOM at step 18 (batch (10, 1024, 1728, 3), K 11); skipped [19]
+11:15:32 OOM at step 19 (batch (10, 1024, 1728, 3), K 11); skipped [20]
+11:15:37 OOM at step 20 (batch (15, 1024, 1152, 3), K 2); skipped [21]
+11:15:38 OOM at step 21 (batch (10, 1024, 1728, 3), K 10); skipped [22]
+11:15:39 OOM at step 22 (batch (8, 1024, 2048, 3), K 6); skipped [23]
+11:15:40 OOM at step 23 (batch (8, 1024, 2048, 3), K 10); skipped [24]
+11:15:40 OOM at step 24 (batch (8, 1024, 2048, 3), K 8); skipped [25]
+11:15:41 OOM at step 25 (batch (10, 1024, 1728, 3), K 11); skipped [26]
+11:15:42 OOM at step 26 (batch (16, 1024, 1024, 3), K 9); skipped [27]
+11:15:43 OOM at step 27 (batch (10, 1024, 1728, 3), K 10); skipped [28]
+11:15:44 OOM at step 28 (batch (15, 1024, 1152, 3), K 2); skipped [29]
+11:15:45 OOM at step 29 (batch (10, 1024, 1728, 3), K 11); skipped [30]
+11:15:46 OOM at step 30 (batch (10, 1024, 1728, 3), K 11); skipped [31]
+11:15:47 OOM at step 31 (batch (10, 1024, 1728, 3), K 22); skipped [32]
+11:15:48 OOM at step 32 (batch (10, 1024, 1728, 3), K 10); skipped [33]
+11:15:48 OOM at step 33 (batch (8, 1024, 2048, 3), K 9); skipped [34]
+11:15:49 OOM at step 34 (batch (16, 1024, 1024, 3), K 9); skipped [35]
+11:15:50 OOM at step 35 (batch (10, 1024, 1728, 3), K 22); skipped [36]
+11:15:51 OOM at step 36 (batch (10, 1024, 1728, 3), K 11); skipped [37]
+11:15:52 OOM at step 37 (batch (10, 1024, 1728, 3), K 16); skipped [38]
+11:15:53 OOM at step 38 (batch (11, 1024, 1472, 3), K 6); skipped [39]
+11:15:54 OOM at step 39 (batch (8, 1024, 2048, 3), K 4); skipped [40]
+11:15:55 OOM at step 40 (batch (13, 1024, 1280, 3), K 9); skipped [41]
+11:15:55 OOM at step 41 (batch (10, 1024, 1728, 3), K 12); skipped [42]
+11:15:56 OOM at step 42 (batch (10, 1024, 1728, 3), K 21); skipped [43]
+11:15:58 OOM at step 43 (batch (10, 1024, 1728, 3), K 11); skipped [44]
+11:15:59 OOM at step 44 (batch (10, 1024, 1728, 3), K 11); skipped [45]
+11:16:00 OOM at step 45 (batch (10, 1024, 1728, 3), K 11); skipped [46]
+11:16:00 OOM at step 46 (batch (10, 1024, 1728, 3), K 11); skipped [47]
+11:16:01 OOM at step 47 (batch (10, 1024, 1728, 3), K 11); skipped [48]
+11:16:02 OOM at step 48 (batch (10, 1024, 1728, 3), K 11); skipped [49]
+11:16:02 OOM at step 49 (batch (10, 1024, 1728, 3), K 11); skipped [50]
+11:16:03 OOM at step 50 (batch (10, 1024, 1728, 3), K 10); skipped [51]
+11:16:03 EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/rogii/work/runs/d01_ft_band/src/xlib_d01_ft_band/train.py", line 189, in main
+    l, st = loss_mod.set_loss(out["outs"], out["sem"], gt, nk, zm, cfg["w_cls"], cfg["w_bce"], cfg["w_dice"], cfg["w_noobj"], cfg["w_sem"], w_row=cfg["w_row"], w_mult=cfg["w_mult"], dup_iou=cfg["dup_iou"], w_qual=cfg["w_qual"], aux_pool=cfg["aux_pool"], dup_f=cfg["dup_f"], band=cfg["band"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/runs/d01_ft_band/src/xlib_d01_ft_band/loss.py", line 237, in set_loss
+    lm, st = _layer(z3, cls[b].float(), mlog[b].float(), qlog[b].float(), g, zm2, mult_t, w, tol, last, band=band)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/runs/d01_ft_band/src/xlib_d01_ft_band/loss.py", line 112, in _layer
+    bce_c, dice_c = pair_costs(z, t, zm) if band <= 0 else pair_costs(z, t, zm, zmax=zmax, td=td)
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/runs/d01_ft_band/src/xlib_d01_ft_band/loss.py", line 37, in pair_costs
+    pos_term = (F.softplus(-zmax) @ t.T) / (npos[None] + eps)
+                ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 82.00 MiB. GPU 0 has a total capacity of 79.11 GiB of which 60.94 MiB is free. Including non-PyTorch memory, this process has 79.04 GiB memory in use. Of the allocated memory 77.98 GiB is allocated by PyTorch, and 133.31 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+

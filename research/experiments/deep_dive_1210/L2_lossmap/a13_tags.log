@@ -1,0 +1,41 @@
+tag share: b12 0.166 | test 0.195
+
+b12: mean s by mode x fam2 x tag (n)
+             size         mean       
+tag             0     1      0      1
+mode fam2                            
+bw   fam     19.0   2.0  0.943  0.964
+     unfam    8.0   2.0  0.885  0.479
+pal  fam     10.0   2.0  0.921  0.705
+     unfam   11.0   2.0  0.846  0.782
+rgb  fam    232.0  52.0  0.942  0.882
+     unfam   37.0   8.0  0.860  0.913
+rgba fam     24.0   1.0  0.973  0.866
+     unfam    5.0   NaN  0.905    NaN
+
+test counts by mode x fam2 x tag
+tag           0   1
+mode fam2          
+bw   fam     89  18
+     unfam   69  16
+gray unfam    1   3
+pal  fam     73  10
+     unfam   89  12
+rgb  fam    370  95
+     unfam   72  32
+rgba fam     37   6
+     unfam    5   3
+
+within (mode x fam2) cell, tagged - untagged: -0.0592 +- 0.0182 (all wells)
+within cell, tagged - untagged, zero wells excluded: -0.0259 +- 0.0132
+   mode   fam2  test  tag_test  tag_b12  n_b12
+0    bw    fam   107     0.168    0.095     21
+1    bw  unfam    85     0.188    0.200     10
+2  gray  unfam     4     0.750      NaN      0
+3   pal    fam    83     0.120    0.167     12
+4   pal  unfam   101     0.119    0.154     13
+5   rgb    fam   465     0.204    0.183    284
+6   rgb  unfam   104     0.308    0.178     45
+7  rgba    fam    43     0.140    0.040     25
+8  rgba  unfam     8     0.375    0.000      5
+implied additional test shift from tag composition (within-cell effect x share difference): -0.178 pts

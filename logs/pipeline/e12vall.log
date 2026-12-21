@@ -1,0 +1,19 @@
+415 wells, 139229 candidates, counted by the metric 113221, paired share 0.633, 197s
+done 197s
+candidates 113103 | paired share 0.633 | AUC prob 0.9609 -> stage2 0.9764 | logloss prob 0.2711 -> 0.1845
+top features by gain: prob:0.533, ens_pmax:0.158, trk_in_topK:0.031, n_parts:0.025, ens_p0:0.022, ens_pmin:0.021, trk_width:0.017, ch_mean:0.015, jitter:0.014, rank:0.013, n_dup_any:0.011, trk_Kstd:0.011, Wimg:0.009, trk_rank:0.008
+[prob tau=0.4] mean 0.8770 | reweighted 0.8675 | bw:0.863 pal:0.824 rgb:0.877 rgba:0.934
+[prob tau=0.5] mean 0.8786 | reweighted 0.8688 | bw:0.865 pal:0.823 rgb:0.879 rgba:0.932
+[prob tau=0.6] mean 0.8808 | reweighted 0.8711 | bw:0.867 pal:0.826 rgb:0.882 rgba:0.932
+[s2 tau=0.3] mean 0.8896 | reweighted 0.8773 | bw:0.866 pal:0.826 rgb:0.892 rgba:0.945
+[s2 tau=0.35] mean 0.8900 | reweighted 0.8777 | bw:0.866 pal:0.827 rgb:0.892 rgba:0.945
+[s2 tau=0.4] mean 0.8891 | reweighted 0.8768 | bw:0.866 pal:0.825 rgb:0.891 rgba:0.943
+[s2 tau=0.45] mean 0.8888 | reweighted 0.8763 | bw:0.867 pal:0.822 rgb:0.891 rgba:0.941
+[s2 tau=0.5] mean 0.8872 | reweighted 0.8747 | bw:0.866 pal:0.820 rgb:0.890 rgba:0.940
+[s2 tau=0.6] mean 0.8836 | reweighted 0.8714 | bw:0.862 pal:0.819 rgb:0.886 rgba:0.935
+paired per-well gain of stage 2 (('s2', 0.35) vs ('prob', 0.6)): +0.0092 +- 0.0017 (wells improved 162, worse 79)
+done 263s
+415 wells from /workspace/rogii/work/runs/a01r_s1024/pred_e12vall
+[tau=0.5] mean 0.8787 | reweighted 0.8688 | bw:0.864(31) pal:0.823(25) rgb:0.879(329) rgba:0.932(30) | 35s
+[tau=0.6] mean 0.8808 | reweighted 0.8710 | bw:0.866(31) pal:0.826(25) rgb:0.882(329) rgba:0.932(30) | 32s
+[tau=0.7] mean 0.8819 | reweighted 0.8714 | bw:0.867(31) pal:0.822(25) rgb:0.883(329) rgba:0.932(30) | 29s

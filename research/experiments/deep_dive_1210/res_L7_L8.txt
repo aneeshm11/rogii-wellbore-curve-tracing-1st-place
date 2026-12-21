@@ -1,0 +1,307 @@
+====================================================================================================
+LENS L7 — external knowledge (web): what is public about the competition, state of the art for curve tracing and row-anchor methods, methods for learning annotator conventions and transductive consistency, and the line between allowed and not allowed methods. Checked with 5 light CPU measurements on the shared held-out (b12) and test tables.
+SUMMARY: Short answer: the web holds nothing about how the top teams work, and no published method predicts which curves an annotator chose. I tested both transductive ideas from the literature with the official metric and both fail. I found no breakthrough I can support with measurements.
+
+1. **Public material (checked 2026-12-10).** There are no public notebooks. The forum has 4 threads; the only new one is a rules question about AI coding tools, with no visible reply. The host's statements are unchanged: wrap-around jumps are joined, and annotation mistakes are "part of the challenge". The only public repositories for this competition score 0.80 or less.
+2. **Rules.** External data and models are allowed (Rules B6). Hand-labelling the test set is forbidden (C4b). AGENTS.md says no labels from anywhere but a model, self-training on test images is allowed, and systematic leaderboard probing is not.
+3. **Transductive ideas, refuted on held-out wells (official metric, paired, 415 wells):**
+   - Re-estimating each well's (or each track's) share of annotated curves from its own scores (Saerens EM label-shift correction): -0.05 ± 0.05 pt at a 25 % blend, -1.55 pt in full. Worse at every strength.
+   - Smoothing each score towards look-alike curves in other wells of the same scan family (collective inference, LAME-style): -0.003 ± 0.024 pt. Even though this test could only be biased upwards, the look-alike signal alone has AUC 0.73 against 0.97 for the score itself.
+   - Together with the team's earlier "family prior from true annotations = 0", consistency across wells is closed as a route for keep/drop.
+4. **Validation blind spot.** 42 % of test wells belong to (mode, width) families with at most 2 held-out wells. They carry 49 % of the test's expected keep/drop errors, estimated from the calibrated scores without labels. Held-out wells cannot measure that half of the risk, and the second stage (fitted on held-out wells only) has no family-specific data there.
+5. **Leaderboard noise.** Between two independent pipelines the public-gap standard error is about 0.4 pt. Picking the best of 66 submissions inflates a public score by about 0.1-0.25 pt. The leader's +0.55 pt is therefore probably 0.2-0.5 pt real, about 0.85 probability that they are truly ahead. Second place's +0.26 pt is within noise.
+6. **Was the leader's jump probing?** The leader gained +0.78 pt in at most 6 submissions within about a day, then stopped submitting. Probing one curve decision moves the public score by only about +0.0002 to +0.0005, so the jump cannot be probing. A model change is the likely cause.
+7. **State of the art.**
+   - Lane detection (numbers read from the CLRNet paper, CULane F1@75): per-instance row-wise heads score 61-63 (CondLaneNet, CLRNet) against 40-53 for segmentation. Plain row classification (UFLD) is no better than segmentation, at 40. At our 4 px tolerance this matters only through identity and leak in bundles.
+   - ECG Kaggle winners: high resolution, 6-10 model ensembles across backbone families, and exact training labels. The team's own test of an independent member (ConvNeXt-B, 36k steps) added nothing to the fusion.
+   - The newest chart method (ChartZero, 2026) still swaps identities at acute crossings and merges tight clusters, the same failures as our bundles.
+
+Overall: keep/drop sits at a wall of annotator "need" that no published method or transductive trick crosses. The levers with measured support are adaptation to the test families that held-out wells do not contain, and data-side ideas never run at full scale (synthetic bundles, self-supervised pretraining on the scans, a row-wise head trained from scratch). I expect each to give about 0.1-0.3 pt; none is a breakthrough.
+- L7-F1 | high | measured | pts 0
+   CLAIM: Nothing public explains the top teams' methods: no public notebooks, 4 forum threads with no technical hints, and the only public repositories score at most 0.80.
+   EVIDENCE: MEASURED by web fetch, 2026-12-10.
+- Kaggle Code tab: 'No notebooks found' (https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing/code).
+- Discussion list (https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing/discussion): threads 760111, 760908 and 761102 (already known) plus a new 'Rules clarification: AI coding tools and prize eligibility' with no visible reply.
+- Host reply in 760111 (https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing/discussion/760111): 'jumping lines are intended'; annotation mistakes such as fb4c2baf 'are part of the challenge'.
+- GitHub: Aeterna-Data-AI-ML-Research/ROGII-Wellbore-curves-recognition reports 0.7978 public (a window router between a ConvNeXt U-Net and a 'Curve2Former'; its dead-ends page records small-screen gains that reversed on confirmation). Aayush99000/Wellbore-curves-recognition is a U-Net with embeddings and learned linking and reports no score. holys519/rogii-2-wellbore-curve-tracing returns 404.
+- Searches on blogs, Zenn, Qiita, Habr and Reddit found nothing about this competition. The prior-competition digest (/workspace/rogii/research/prior_rogii_competition.md) is still current.
+- L7-F2 | high | measured | pts 0
+   CLAIM: Refuted: transductive label-shift correction per well or per track (re-estimating each well's share of annotated curves from its own scores, Saerens et al. 2002) lowers the official score at every strength.
+   EVIDENCE: MEASURED on the held-out wells, official metric through dec_eval, paired with rib_pair.
+- Score table: /workspace/scratch/diag/L7_external/m2_em_table.py.
+- Baseline f reproduces 0.9193 / 0.9080.
+- Per well, blend 0.25: -0.052 ± 0.045 pt plain, -0.067 ± 0.039 reweighted (22 wells better, 50 worse).
+- Per well, blend 0.5: 0.9167 / 0.9054.
+- Per well, blend 1.0: 0.9038 / 0.8952 (-1.55 / -1.28 pt).
+- Per (well, track), blend 0.25: -0.079 ± 0.059 plain, -0.127 ± 0.089 reweighted.
+- The harm grows with the blend, so the well-level prior is already used by the second stage's well-level features and EM only over-sharpens it.
+- References: Saerens 2002 via Alexandari et al. https://arxiv.org/abs/1901.06852; BBSE https://arxiv.org/abs/1802.03916.
+- L7-F3 | high | measured | pts 0
+   CLAIM: Refuted: smoothing scores across wells (collective inference, LAME-style test-set consistency) carries no usable signal. Each score was blended with those of look-alike candidates in other wells of the same scan family (same x position, ink colour, stroke width and wiggle).
+   EVIDENCE: MEASURED, /workspace/scratch/diag/L7_external/m4_xwell_table.py.
+- 87 % of rows have look-alikes; 358 of 415 wells.
+- AUC on counted rows: own score 0.9715; look-alikes' mean score 0.7308; 0.75/0.25 blend 0.9630.
+- Unfamiliar wells: 0.9386 / 0.6852 / 0.9263.
+- Official metric at blend 0.15: -0.003 ± 0.024 pt plain, -0.001 ± 0.021 reweighted (25 wells better, 43 worse).
+- The test can only be biased upwards: another well's out-of-fold score may come from a fold that saw this well's labels. A null result is therefore conclusive.
+- This adds to the team's family prior from true annotations (0.98077 vs 0.98076 AUC).
+- Methods: LAME https://arxiv.org/abs/2201.05718; TENT https://arxiv.org/abs/2006.10726.
+- L7-F4 | medium | measured | pts -0.3
+   CLAIM: Validation blind spot: about half of the test's keep/drop risk sits in scan families that the held-out wells, and therefore the second stage, do not contain.
+   EVIDENCE: MEASURED, scripts m1_prior_shift.py, m5_expected_errors.py and m5c_family_cover.py.
+- The fused score f is calibrated per stratum on held-out wells: mean f against paired rate within about 2 pts (exception: rgba familiar 0.84 vs 0.78). It is over-confident at the top: bin 0.95-1.0 has mean 0.995 but 0.982 paired, so realised wrong decisions are 5,122 against 3,676 expected.
+- Share of candidates in the uncertain band (0.2 ≤ f < 0.6), test vs held-out: bw unfamiliar 0.122 vs 0.060; palette familiar 0.119 vs 0.060.
+- Expected wrong decisions per window, estimated without labels: test 0.433; held-out 0.393 plain, 0.382 reweighted by mode, 0.404 reweighted by mode and familiarity, so the test runs about 7 % above.
+- By family: palette 869 px is 1.03 on 28 test wells (3 held-out wells); palette 909 / 1010 / 949 / 889 px are 0.72-1.04.
+- 422 test wells (42.2 %) are in (mode, width) families with at most 2 held-out wells; they hold 48.6 % of the test's expected error mass.
+- Of the 249 with no held-out well, 88.8 % also have fewer than 20 training wells.
+- So extra second-stage data from cross-fitted training-well outputs could reach only about 125 test wells. ESTIMATED +0.04 pt, using the team's leave-family-out recovery of +0.29 pt per affected well.
+- L7-F5 | medium | measured | pts 0.35
+   CLAIM: Public-board noise: the leader's +0.55 pt lead is probably 0.2-0.5 pt real; second place is within noise.
+   EVIDENCE: MEASURED, /workspace/scratch/diag/L7_external/m3_lb_noise.py (held-out wells resampled to the test mode mix).
+- Spread of the public gap between two of our pipelines: 0.10 pt (sub 15 vs d10 single), 0.18-0.20 pt (vs older models), 0.29 pt (vs the early lc_a01).
+- The research log gives 0.40 pt for an independent ConvNeXt-B pipeline, the best proxy for two different teams.
+- One pipeline's public (300) minus private (700) mean has SD 1.11 pt; this is common to all teams.
+- Picking the best of K submissions with equal true scores inflates the public score by +0.10-0.47 pt (paired noise 0.05-0.2 pt, K = 10-60).
+- ESTIMATED: the leader is ahead with probability about 0.85; second place (+0.26 pt) about 0.6-0.7. Ranks 1-10 span 0.84 pt, about 2 standard errors, so reordering on the private board is likely.
+- Our board ≈ reweighted - 0.1 pt, so our local-to-board offset is calibrated.
+- L7-F6 | medium | measured | pts 0
+   CLAIM: The leader's recent jump is not explained by leaderboard probing; the whole board is still rising through ordinary model progress.
+   EVIDENCE: MEASURED, m0_lb_history.py over stored snapshots (no names printed).
+- Leader: 0.9033 (56 submissions, 12-07) → 0.9047 (60, 12-08 08:33) → 0.9125 (66, last submission 12-09 02:59, none since).
+- Second: 0.9020 → 0.9096, a gradual climb over 6 days.
+- Rank 7: 0.8809 → 0.9051 in 14 submissions. Rank 9: 0.8873 → 0.9042. Rank 4: 0.9033 → 0.9068.
+- 15 teams are now at 0.90 or above.
+- Probing arithmetic (ESTIMATED): fixing one whole-curve decision in one window takes it from about 0.814 to 0.95 (3 annotated curves plus 1 spurious). That is +0.05 to +0.136 on the well, or +0.00017 to +0.00045 on the public mean.
+- +0.0078 would need roughly 17-45 correct flips found blind on public wells; at most 6 submissions cannot do that, and probing transfers nothing to the private board.
+- L7-F7 | high | measured | pts 0.1
+   CLAIM: Lane-detection literature: per-instance row-wise heads are the most precise at strict thresholds, but plain row classification is not better than segmentation. At a 4 px tolerance, the benefit for us is limited to identity and leak in bundles.
+   EVIDENCE: MEASURED from the CLRNet paper's CULane table (https://arxiv.org/abs/2203.10350; extracted PDF at /workspace/scratch/diag/L7_external/dl/clrnet/clrnet.txt). mF1 / F1@50 / F1@75:
+- SCNN (segmentation): 38.84 / 71.60 / 39.84
+- RESA-R50 (segmentation): 47.86 / 75.30 / 53.39
+- UFLD-R18 (row-anchor classification): 38.94 / 68.40 / 40.01
+- LaneAF-DLA34: 50.42 / 77.41 / 56.79
+- LaneATT-R122: 51.48 / 77.02 / 57.50
+- CondLaneNet-R101 (per-instance row-wise location, offset and present flag): 54.83 / 79.48 / 61.23
+- CLRNet-DLA34 (anchor refinement + Line-IoU loss): 55.64 / 80.47 / 62.78
+
+The team's oracle shows a 3 px shift is free under the metric, so localisation is nearly saturated here. The tracing loss is identity swaps, noisy spikes and trace extents. Lane2Seq (https://arxiv.org/abs/2402.17172) and Sparse Laneformer add no strict-threshold advantage relevant here.
+- L7-F8 | medium | estimated | pts 0.1
+   CLAIM: ECG-digitisation Kaggle winners: resolution, exact training labels and many-model ensembles across backbone families gave their gains. In-house, the diversity part is already closed.
+   EVIDENCE: Writeups read through a page reader.
+- 1st place (https://www.kaggle.com/competitions/physionet-ecg-image-digitization/writeups/1st-place-solution): direct regression at 5056x1280 or 2528x1280; 10 models from 7 backbone families; test-time augmentation by gamma, crop and resize +0.07 dB; physics constraints +0.06 dB; high- vs low-resolution remapping on one image 23.83 vs 21.27 dB; synthetic blank images against spurious outputs.
+- 2nd place (https://www.kaggle.com/competitions/physionet-ecg-image-digitization/writeups/2nd-place-solution): at most 2 labelled pixels per column with sub-pixel split, weighted-average decoding; 6-model ensemble 23.37 public vs best single 23.10. Largest single gain: replacing the training labels with the original public source signals, 21.67 → 22.49 dB.
+- 5th place: 512 → 1024 px input was its largest gain (https://github.com/dangnh0611/kaggle_ecg_digitization).
+- In-house counter-evidence from the research log, around line 1560: an independent ConvNeXt-B at 36k steps (single 0.8982, close to the lineage's 0.896) fused at 4:1 gave 0.9109 / 0.8996 against 0.9108 / 0.8994. Diversity of the same kind is closed here.
+- L7-F9 | high | estimated | pts 0
+   CLAIM: No published method solves our two hard sub-problems: identity through tight bundles, and predicting which curves an annotator chose.
+   EVIDENCE: - ChartZero 2026 (https://arxiv.org/abs/2605.05820) is the newest line-chart model: a pixel-embedding U-Net with a 'Global Orthogonal Instance' loss, trained on 100k synthetic charts. IoU 0.82 vs LineFormer 0.68, SAM 3 only 0.28. Its own failure analysis: local instance swaps at acute crossings in 4.2 % of charts and merges or phantom curves in tight clusters in 3.9 %, the same classes as our bundle loss. A pixel embedding also cannot represent coincident curves.
+- Well-log digitisation 2025 (SPE ADIP 2025, https://onepetro.org/SPEADIP/proceedings-abstract/25ADIP/25ADIP/793321; EAGE 2025, NRMSE 0.167, https://www.earthdoc.org/content/papers/10.3997/2214-4609.202539054) reads the log header with VLMs. Headers are removed here. VeerNet (https://arxiv.org/abs/2210.05597) uses fixed curve slots.
+- Annotator modelling (Geva et al. 2019, https://arxiv.org/abs/1908.07898): models fail to generalise to held-out annotators, and only labelled examples from that annotator help. This matches the team's finding that 40 % of keep/drop mistakes are confident, and F2/F3 here.
+- L7-F10 | medium | estimated | pts 0
+   CLAIM: Line between allowed and not allowed methods: 0.9125 is reachable with allowed methods; the not allowed routes either do not reach the private board or do not crack the selection wall.
+   EVIDENCE: Rules (https://www.kaggle.com/competitions/rogii-2-wellbore-curve-tracing/rules): B6 'use of External Data and models is acceptable unless specifically prohibited'; C4b 'may not use ... hand labeling or human prediction of the validation dataset or test data records'. AGENTS.md adds: no labels from anywhere but a model; self-training on test images allowed; no systematic leaderboard probing.
+
+not allowed routes (ESTIMATED):
+- Leaderboard probing: public wells only, zero transfer to private, too slow to explain the leader (F6).
+- Hand-labelling the test set: could fix tracing (+2.70) and coverage (+2.58) less the unregistered part (1.1-1.3), but not the annotator's per-well need, which a human cannot see either. Ceiling about 0.95; nothing on the board looks like that.
+- Taking labels from public LAS files of the same wells: implausible, because headers and company names were removed, and it still would not reveal the chosen curves.
+
+Allowed: the team's own oracle ladder shows more than 5 pt of reducible tracing and coverage loss, so a +0.2-0.5 pt real lead is reachable.
+Q1: The task framing is right.
+- Host and data page: annotation incomplete on purpose, zone-only scoring, wrap-around jumps joined, annotation mistakes part of the challenge, test split by groups of related scans.
+- Nothing public adds a hidden component. No published method predicts which curves an annotator chose; the annotator-bias literature (Geva 2019) says such conventions do not transfer to new annotators without their labels.
+- Measured here: per-well prior re-estimation (F2) and cross-well consistency (F3) both fail.
+- What matters for a stronger submission: first-stage tracing and coverage, and adaptation to the test families that held-out wells do not contain (F4), not cleverer keep/drop post-processing.
+Q2: Mostly not redundant: post-processing and second-stage ideas are now saturated, and F2/F3 add two more measured closures.
+- Failure modes reported for agent-run Kaggle work (https://andlukyane.com/blog/rogii-geosteering-kaggle): rejecting ideas on unrepresentative smoke tests, and preferring more seeds of the same model.
+- Several structural ideas here were judged only on 4,000-step fine-tunes of a converged parent: mask-piloted queries c06_mp (-0.0014 ± 0.0013), and the c06/c07/c08 arms.
+- Never run at full scale: synthetic data with exact curve identities, self-supervised pretraining on the scans, a dedicated row-wise x-distribution head trained from scratch.
+- The closures of independent members, the larger backbone and family priors were done properly and stand.
+Q4: Our offset is well calibrated: board ≈ reweighted - 0.1 pt.
+- Measured (F5): public-gap standard error between independent pipelines is about 0.4 pt; best-of-66 selection inflates a public score by about 0.1-0.25 pt; one pipeline's public-vs-private level differs by SD 1.1 pt, common to all teams.
+- The leader's +0.55 pt is probably 0.2-0.5 pt real (P about 0.85); second place's +0.26 pt is within noise.
+- Ranks 1-10 span 0.84 pt, about 2 standard errors, so expect reordering, though much milder than the old ROGII shake-up (52 public wells there; public top 3 finished 20th-28th).
+- Choose finals on held-out wells, not on board differences under 0.3 pt.
+Q5: Measured (F4): 42 % of test wells are in (mode, width) families with at most 2 held-out wells, and they carry 49 % of the test's expected keep/drop errors.
+- In bw-unfamiliar and palette-familiar wells the test has twice the uncertain-score share of the held-out wells.
+- Even after reweighting by mode and familiarity, held-out wells understate the test's expected keep/drop errors by about 7 %.
+- Palette 869/909/1010/949/889 px families are the worst (about 0.7-1.0 expected wrong decisions per window, against 0.39 on held-out wells).
+- The score is over-confident at the top (0.995 → 0.982 paired). That is where the 'confident mistakes' come from; it does not move the 0.35 threshold.
+- No leak route is plausible: headers and company names were removed.
+Q6: The model is at the frontier.
+- Query masks plus a row-wise loss is the formulation the best lane detectors use. Measured CULane F1@75: CondLaneNet/CLRNet 61-63 against 40-53 for segmentation and row classification (F7).
+- ECG winners show resolution and exact labels matter most (F8).
+- The newest chart method (ChartZero 2026) still fails at acute crossings and tight clusters (F9).
+- No external method solves bundle identity or annotator selection, so the gap to the leader is unlikely to be a choice of paradigm.
+Q7: Untried at full scale; ESTIMATED about 0.1-0.3 pt each, none a breakthrough:
+- (a) Self-training aimed at the test families that held-out wells do not cover. Use an online EMA teacher with masked-image consistency (DAFormer/MIC: +2.3 mIoU over DAFormer, https://arxiv.org/abs/2212.01322) instead of offline rounds; the board already credited offline rounds with +0.27 and +0.32.
+- (b) Synthetic bundle renders with exact identities for the bundle specialist. This was the most repeated win in old ROGII, ECG and ChartZero; bundle tracing is worth about 0.3 pt, of which about 0.2 is already captured.
+- (c) Self-supervised (MAE-style) pretraining on the scans; ECG 4th place did this.
+- (d) A per-query row-wise x-distribution head with soft-argmax decoding (CondLaneNet; ECG 2nd place's sub-pixel column labels).
+
+Refuted here: per-well label-shift EM and cross-well consistency (F2, F3).
+Q8: The external winners spent compute on 6-10-model ensembles across backbone families (ECG) and folds × seeds (old ROGII). In-house, more members of the same lineage saturate, and an independent ConvNeXt-B added 0.0001 in fusion.
+
+GPU hours are better spent on:
+1. Test-family adaptation (self-training whose effect only the board can read, since held-out wells lack those families; F4).
+2. One full-scale test of a data-side idea (synthetic bundles or self-supervised pretraining), not more seeds.
+Q9: Allowed reach: the team's oracle ladder shows more than 5 pt of reducible tracing and coverage loss, so the leader's 0.9125 is reachable without breaking rules (F10).
+
+not allowed routes:
+- Hand-labelling the test set: capped near 0.95, because a human cannot know which curves the annotator needed in that well.
+- Probing: buys public points only and cannot explain the leader's one-day +0.78 pt step (F6).
+- Copying labels from public LAS files: implausible.
+
+The annotator's choice (keep/drop) is a wall for every method, allowed or not.
+Q10: From this lens the bleeding is in test families with little or no held-out data: palette 869/909/1010/949/889 px and bw-unfamiliar wells. They hold about half of the expected keep/drop error mass (F4), and the second stage has no family-specific examples for them. Only test-time adaptation, or more labelled-like data for those families, can reach them; set-level score tricks cannot (F2, F3).
+BT: {"idea": "Aim the next self-training round at the 422 test wells whose (mode, width) family has at most 2 held-out wells. Oversample their pseudo-labelled windows, especially palette 869/909/1010/949/889 px and bw-unfamiliar wells, and use an online EMA teacher with masked-image consistency (DAFormer/MIC style) instead of one more offline round. This is the team's parked 'hard wells in self-training' plan, made more targeted.", "evidence": "- MEASURED (F4): these wells hold 48.6 % of the test's expected keep/drop errors; the uncertain-score share is twice that of held-out wells in bw-unfamiliar and palette-familiar strata; 89 % of the wells with no held-out family well also have fewer than 20 training wells, so self-training is the only route to them.\n- From the research log: offline self-training rounds gave +0.27 and +0.32 on the board, and held-out wells under-called the second round by 0.18 pt.\n- Literature: MIC adds +2.3 mIoU over DAFormer in unsupervised domain adaptation (https://arxiv.org/abs/2212.01322); Noisy Student (https://arxiv.org/abs/1911.04252).", "test": "Held-out wells cannot measure it; they lack these families. Either build a pseudo-test by holding whole (mode, width) families out of first-stage training and adapting on their images, or read it on the board against submission 15 with a paired-file comparison. Adopt only if the board gain exceeds about 0.2 pt.", "allowed": true, "cost": "About 10-15 GPU-hours (3 members retrained or continued, dumps, f
+====================================================================================================
+LENS L8: the test set seen through our own predictions (no labels). Per-well statistics from submission 15's fused and member scores for 415 b12 wells and 1,000 test wells; a cross-validated per-well score model fitted on b12 and applied to test; estimates of the full-test mean; loss by family, familiarity and mode; agreement between our submission files; test-side failure flags; board noise.
+SUMMARY: Seven estimators built from our own outputs put submission 15's full-test (1,000-well) mean at about 0.902 (range 0.896-0.908). That is 0.3-1.1 pt below the public 0.9070. Mode-only reweighting (0.9080) is the most optimistic of the seven. The gap is within 1-1.5 SE of the public-subset sampling noise (0.7 pt), so it is not an error, but the private score of our file should be expected about 0.5 pt lower. Because every team shares the hard wells, that is a level shift, not a rank shift.
+
+About half of the predicted test loss (9.7 pt by regression, about 10.2 pt doubly robust) sits where b12 hardly looks:
+- Scanned logs: 38% of test wells, 4.6-5.3 pt.
+- Scanned wells from unfamiliar families: 190 test wells against 23 in b12, 2.7-3.4 pt.
+- 249 test wells belong to families with no b12 well; they carry 3.7 pt.
+
+Within the same mode x familiarity cell, test scanned wells look harder than b12's, and 13-16% of bw/pal test wells fall outside b12's support. Our own confidence cannot see the deficit of scanned wells. Fitted on rgb wells, the predictor puts bw/pal at 0.914-0.926 while they actually score 0.882. Kept precision is 0.95-0.96 in every group, so the deficit lies in coverage, tracing and zero-score wells, not in keep/drop calibration. b12 therefore cannot validate any lever aimed at a third of the test loss.
+
+Our submission files disagree exactly where the predicted loss is. The disagreement scales with predicted loss, with palette families 2-3x over-represented. Each new file re-rolls about 200 hard wells.
+
+Two hypotheses are refuted:
+- Kept counts compared with the family's typical annotated count: annotators' counts are multimodal within a family (correlation with the true count 0.03).
+- Duplicated-layout scans as a failure family.
+
+Real but small failures:
+- Annotation-regime ambiguity in rgb_1650: about 0.2-0.3 pt hidden.
+- 3 near-empty rgb test wells: at most 0.15 pt.
+
+The leader's +0.55 pt is about 1.4 SD of the public/private reshuffle between independent pipelines, and differential selection (best of 66 against best of 16) adds at most about 0.1 pt. Hand-labelling only the worst 5% of test wells would be worth 1.3-3.5 pt. Neither proves nor disproves compliance, but the lead is explainable without breaking rules.
+
+No GPU was used and nothing was written outside /workspace/scratch/diag/L8_testside/.
+- L8-1 | medium | measured | pts -0.5
+   CLAIM: Estimated full-test mean of submission 15 is about 0.902 (0.896-0.908 across seven estimators), 0.3-1.1 pt below the public 0.9070. Mode-only reweighting (0.9080) is the most optimistic estimator.
+   EVIDENCE: MEASURED, estimates of the 1,000-well mean:
+- b12 mode-reweighted: 0.9080.
+- b12 reweighted to the test mix of mode x familiarity cells: 0.9025 / 0.9038 / 0.9039 (cellrew.py).
+- Per-well regression fitted on b12, applied to test (predict_wells.py; bootstrap SD of the b12 fit 0.7-1.0 pt): ridge 0.8981 / 0.8998, LightGBM 0.9082 / 0.9064, 4-model ensemble 0.9031, mode x familiarity only 0.9041.
+- Robust ridge variants: 0.8982-0.9017 (robust_pred.py).
+- Stratified doubly robust (regression plus b12 out-of-fold residual per cell): 0.8956-0.8999, SE 0.8-1.2 pt (dr_cells.py).
+- Board noise (dr_cells.py): public-subset SE around the full-test mean 0.68-0.73 pt; SD(public - private) 0.98-1.04 pt.
+- Same check on the d10 single file: board minus cell estimate +0.14 to +0.28; for submission 15: +0.31 to +0.45.
+- The board-minus-reweighted rule (-0.001) was calibrated on the same 300 public wells for every file, so it cannot detect public-subset luck.
+- L8-2 | medium | measured | pts 2
+   CLAIM: About half of the predicted test loss sits in cells that b12 barely samples: scanned logs and unfamiliar families. A quarter of test wells come from families with no b12 well at all.
+   EVIDENCE: MEASURED (family_test.py, dr_cells.py). Predicted test loss is 9.69 pt by regression; the doubly robust estimate is about 10.2 pt.
+- By mode: rgb 4.70, pal 2.48, bw 2.08, rgba 0.35, gray 0.07. Scanned wells (bw/pal/gray) are 38% of test against 13.5% of b12 and carry 4.63 pt (doubly robust 5.3).
+- Unfamiliar families (fewer than 20 training wells with the same width and mode): 302 wells, 4.29 pt. Familiarity 0: 76 wells, predicted 0.830 (b12 equivalent 0.809, 20 wells).
+- Scanned-unfamiliar cell: 190 test wells against 23 in b12; 2.7 pt (doubly robust 3.4 pt = 34% of the loss).
+- rgb familiar: 465 wells, 3.25 pt.
+- 249 test wells (25%) are in families with no b12 well; they carry 3.69 pt (38%).
+- Top families by predicted loss (pt, b12 wells in brackets): rgb_1700 1.34 (139), rgb_1650 0.48 (39), pal_869 0.44 (3), pal_1010 0.39 (0), rgb_1275 0.34 (17), pal_909 0.31 (9), bw_2064 0.30 (1).
+- The predicted-worst 200 wells carry 46% of the predicted loss; 57% of them are unfamiliar and 64% scanned.
+- L8-3 | medium | measured | pts -0.4
+   CLAIM: Within the same mode x familiarity cell, test scanned wells look harder than b12's, and 13-16% of bw/pal test wells lie outside b12's support. Mode x familiarity reweighting therefore still understates test difficulty in the scanned cells, while rgb test wells look like b12 rgb wells.
+   EVIDENCE: MEASURED, unlabelled per-well statistics, test vs b12 (famresid.py):
+- bw unfamiliar: expected keep/drop errors per window 0.61 vs 0.41; clean-window share 0.66 vs 0.75; count instability 0.56 vs 0.34.
+- pal familiar: expected errors 0.90 vs 0.40; clean share 0.51 vs 0.79; uncertain share 0.121 vs 0.045.
+- pal unfamiliar: count instability 0.60 vs 0.29.
+- rgb unfamiliar is more confident on test (clean share 0.69 vs 0.56).
+
+Support (support.py): the 5th same-mode b12 neighbour lies beyond the b12 95th percentile for 13.3% of bw, 16.3% of pal, 4.6% of rgb and 5.9% of rgba test wells (5% expected); these wells carry 2.1 pt of predicted loss. A domain classifier separates b12 from test with AUC 0.651 (predict_wells.py). 44% of test bw wells are unfamiliar against 32% of b12 bw.
+- L8-4 | high | measured | pts -0.5
+   CLAIM: Our own confidence cannot see the deficit of scanned wells and only partly sees the deficit of unfamiliar ones. Keep/drop calibration is about equal across groups, so the missing loss is in coverage, tracing and zero-score wells, which no confidence statistic, pseudo-label clean share or agreement measure can reveal.
+   EVIDENCE: MEASURED, extrapolation on b12 (predict_wells.py):
+- Fit on rgb/rgba, predict bw/pal: predicted 0.914-0.926, actual 0.882 (rgb/rgba mean 0.925). This captures about 0-25% of the scanned deficit.
+- Fit on familiar, predict unfamiliar: predicted 0.888-0.910, actual 0.857 (about 40-60% captured).
+- Fit on clean wells, predict unclean: predicted 0.896-0.947, actual 0.874.
+- Out-of-fold residual (actual minus predicted): bw unfamiliar -5.9 pt (SE 9.0), pal unfamiliar -4.9 (SE 6.9) (dr_cells.py).
+
+Candidate-level calibration (calib_mode.py):
+- Kept precision: rgb/a familiar 0.960 (mean f 0.971), rgb/a unfamiliar 0.905 (0.924), scan familiar 0.954 (0.961), scan unfamiliar 0.951 (0.962).
+- Dropped candidates that were annotated: 10.2%, 3.8%, 9.7%, 13.8%.
+- Pair F: 0.973 / 0.969 / 0.957 / 0.969.
+
+The per-well score predictor reaches out-of-fold R2 of only 0.12-0.20 (Spearman 0.56-0.60); mode only scores R2 -0.01, mode plus familiarity 0.01. On b12 the actual worst 10% of wells hold 49% of the loss, and the predicted-worst 10% capture 27%.
+- L8-5 | high | measured | pts 0
+   CLAIM: Our submission files disagree exactly where the predicted loss is, in proportion to it and with no extra concentration; palette families are over-represented 2-3x. Recent submissions are re-rolls of about 200 hard wells, and board differences of 0.05 between them are noise.
+   EVIDENCE: MEASURED (family_test.py on geo/agree_14_15 and agree_11_12; board_noise.py).
+- Spearman correlation of per-well disagreement with predicted loss: 0.50 for both pairs; with expected errors per window 0.66.
+- The worst predicted decile holds 33% (14-15) and 35% (11-12) of all disagreement.
+- The 15 families with the largest predicted loss hold 50.0% / 50.8% of the disagreement and 50.4% of the predicted loss.
+- Palette families (each 2.7-2.8% of wells): pal_869 6.2% / 7.7% of disagreement, pal_909 5.4% / 7.2%, pal_1010 4.1% / 3.5%.
+- Public-board SD for near-identical files (colour-transplant A/B, bagged second stage): 0.03-0.07 pt public vs full test, 0.04-0.10 pt public vs private.
+- L8-6 | high | measured | pts 0
+   CLAIM: REFUTED: kept counts per window compared with the family's typical annotated count do not detect failures. Duplicated-layout scans are not a failing family either.
+   EVIDENCE: MEASURED. Annotated curves per scored window, approximated from ann/curves.parquet, match b12's exact counts (correlation 0.996; family_counts.py).
+- On 379 b12 wells, corr(log(kept / family training count), log(kept / true count)) = 0.028.
+- b12 score is flat across the family-ratio bins: 0.937 / 0.948 / 0.919 / 0.911 / 0.922.
+- Annotators' counts are multimodal within a family: rgb_1650 training wells trace 1-7+ curves per window; rgb_1700 traces 1-2 or 10-11 (fam_errors.py).
+- The true count mismatch is real: 19% of b12 wells have kept/true outside [1/1.5, 1.5] and score 0.868 vs 0.931. Family priors cannot detect it.
+- Duplicated-layout detector (copies.py): b12 wells with copy share >= 0.3 score 0.923 vs 0.919; the annotator usually traces both copies.
+- L8-7 | medium | measured | pts -0.25
+   CLAIM: Systematic failure in rgb_1650 (73 test wells): when the annotator traces 3-5 of the template's 6 curves, we keep about 4.7 per window. About 0.2-0.3 pt of test loss is hidden from our confidence there. This is part of the known 'annotator's choice' block.
+   EVIDENCE: MEASURED (fam_errors.py, famresid.py). The 39 b12 rgb_1650 wells score 0.887 (median 0.975) against an out-of-fold prediction of 0.929, a residual of -4.2 +- 2.5 pt.
+- 3-curve wells: 6 wells, kept 4.75 per window, score 0.823. Example wells f2c15f2a, f39b0dc2, fa39ea6c and fe437dcb have kept precision 0.62-0.65 and recall 1.0.
+- 5-curve wells: 0.688.
+- 6-curve wells: kept 6.02, score 0.963.
+- On test, 42 of 73 rgb_1650 wells keep 3.5-5.5 curves per window, the ambiguous band (b12: 24 of 39).
+- Implied hidden loss: 73 wells x 4.2 pt / 1000 = 0.31 +- 0.18 pt.
+- L8-8 | medium | measured | pts 0.1
+   CLAIM: Near-empty test wells: 3 rgb wells in near-unseen families pass almost nothing in 83-100% of their windows; only the fill rule keeps them alive. Empty windows are 3x more frequent on test than on b12.
+   EVIDENCE: MEASURED (flags.py, view.py).
+- Before fill, 2.9% of test wells (29) have at least one window with nothing kept, against 1.4% of b12 wells, which score 0.645 against 0.923.
+- df57fb8a (rgb 1170, no training well), 14afc824 (1132, 1 training well) and 563c8dc2 (1134, 2 training wells) are empty in 100% / 86% / 83% of windows. The fill rule emits one curve per window (59 / 25 / 20 windows); predicted scores are 0.37-0.38.
+- The 14afc824 scan is the same log printed twice side by side (view_14afc824.png, raw_14afc824.png); df57fb8a shows two tracks with near-identical curves, all dropped.
+- The fill rule acts in 17 test wells (143 windows).
+- Upper bound: 3 wells x about 0.5 / 1000, i.e. at most 0.15 pt.
+- L8-9 | medium | measured | pts 0
+   CLAIM: The leaders' public lead is within public/private reshuffle noise plus a small selection effect. not allowed hand-labelling of even a few test wells would buy far more than the observed lead, so the lead is explainable without breaking rules; it is not proof either way.
+   EVIDENCE: MEASURED: per-well score differences between pairs of our b12 pipelines (board_noise.py).
+- Independent trainings (ConvNeXt-S vs ConvNeXt-B; submission-15 pipeline vs e01): SD per well 0.052-0.060, so the SD of the public-minus-private shift of the score DIFFERENCE is 0.36-0.41 pt.
+- One-step variants (a self-training step or a new 24k cycle): 0.21-0.26 pt.
+- Near-identical files: 0.04-0.10 pt.
+- The leader's +0.55 pt is about 1.4 SD.
+- E[max of N iid normals]: 2.35 for N=66 against 1.77 for N=16. With 0.15-0.18 pt of public noise per variant, best-of-66 adds at most about 0.10 pt more than our best-of-16.
+
+MEASURED on b12 (inline check): the worst 5% of wells hold 34.5% of the loss; our predicted-worst 5% capture 13.2%. ESTIMATED: hand-labelling the predicted-worst 50 test wells is worth about 1.3 pt and the actual worst 5% about 3.5 pt.
+
+Leaderboard snapshot: 0.9125 (66 submissions), 0.9096 (65), then a pack from 0.9029 to 0.9070.
+- L8-10 | high | measured | pts 0
+   CLAIM: Member scores are about 6% more alike on test than on b12 at the same fused score (b12 member scores come from out-of-fold models fitted on different 80% subsets). Test-side member-disagreement statistics are therefore not exactly comparable with b12's; the effect on our conclusions is small.
+   EVIDENCE: MEASURED (member_spread.py): at equal fused score, the test-weighted std of p0..p4 is 0.0432 on test against 0.0460 on b12; for rgb the test/b12 ratio is 0.89-0.98 across score bins. The domain-classifier coefficient for kept-candidate member std is -0.41 (lower on test). Dropping that feature moves the predicted test mean by 0.0001 (robust_pred.py).
+Q4: From the test side the offset is calibrated within noise, but it leans optimistic.
+
+The rule 'board = reweighted - 0.001' was fitted on the same 300 public wells for every file, so public-subset luck shared by all our files is invisible to it.
+
+Our own outputs on the 1,000 test wells put submission 15's full-test mean at about 0.902 (0.896-0.908 across seven estimators; the robust ones 0.8985-0.904). The public 0.9070 is 0.3-1.1 pt above that, within 1-1.5 SE of public-subset noise (0.7 pt). Expect our private score to be about 0.5 pt lower (roughly 0.897-0.904).
+
+Why mode-only reweighting (0.9080) is too optimistic: 44% of test bw wells are unfamiliar against 32% in b12, and test scanned wells look harder than b12's even within the same mode x familiarity cell.
+
+The positive offset grew from the d10 file (+0.14 to +0.28 against cell reweighting) to the fusion (+0.31 to +0.45): the fusion gained more on the public 300 than b12 predicts.
+
+For ranking, the SD of the public-to-private shift of a score difference between two independent pipelines is 0.36-0.41 pt. The leader's +0.55 is about 1.4 SD and the second team's +0.26 under 1 SD, so private ranks among the top three are genuinely uncertain. Near-identical files differ by only 0.04-0.10 pt SD, so board readings of 0.0003-0.0005 between our last files carry no information.
+Q5: Blind spots, test side:
+(1) b12 under-samples exactly where the test loss is. Scanned logs are 38% of test against 13.5% of b12. The scanned-unfamiliar cell has 190 test wells against 23 in b12 and carries 2.7-3.4 pt, about a third of the test loss. 249 test wells (25%) come from families with no b12 well (3.7 pt) and 76 from families with no training well (1.3 pt). b12's standard error for the scanned-unfamiliar cell mean is 7-9 pt, so no scanned-specific lever can be validated on it.
+(2) Within cells the test scanned wells are harder than b12's. For bw unfamiliar, expected errors per window are 0.61 vs 0.41; for pal familiar, clean share is 0.51 vs 0.79. 13-16% of bw/pal test wells are outside b12's support.
+(3) Our self-assessment is biased upward there. A predictor fitted on rgb wells puts bw/pal at 0.914-0.926 while they actually score 0.882. Kept precision is 0.95-0.96 in every group, so the deficit is coverage, tracing and zero wells, which no confidence-based tool (clean share, pseudo-label confidence, agreement between files) can see.
+(4) Member-disagreement statistics are not exactly comparable between b12 (out-of-fold, fold noise) and test (final fits): spread is 6% lower on test; small effect.
+(5) Refuted assumption: the 'expected count per window' of a (width, mode) family does not predict the annotated count of a given well (correlation 0.03). Annotators' counts are multimodal within families, which is why the rgb_1650 regime errors cannot be anticipated from fa
+Q10: Test-side bleed map: predicted loss is about 9.7 pt by regression and about 10.2 pt doubly robust.
+- Scanned logs (380 wells): 4.6-5.3 pt. The scanned-unfamiliar part (190 wells) alone is 2.7-3.4 pt.
+- Unfamiliar families overall (302 wells): 4.3 pt.
+- rgb familiar (465 wells): 3.2 pt.
+- Concentration: on b12 the worst 10% of wells hold 49% of the loss. On test the predicted-worst 10% hold 28% of the predicted loss, and our predictor finds about half of the truly worst wells.
+- Largest families: rgb_1700 1.34 pt (annotation-regime variance, well covered by b12); rgb_1650 0.48 pt plus about 0.3 pt hidden (we keep about 4.7 curves per window when the annotator traced 3-5); pal_869 0.44; pal_1010 0.39 (no b12 well); rgb_1275 0.34; pal_909 0.31; bw_2064 0.30 (1 b12 well).
+- Small, concrete items: 3 near-empty rgb wells (at most 0.15 pt).
+
+Pool sizes: bringing scanned-unfamiliar wells to the familiar-scanned level is worth about 1.6 pt; bringing them to the rgb-familiar level about 2.1 pt.
+
+The substantial gains are in first-stage coverage and tracing on scanned or unfamiliar layouts, and in the annotator's-choice block. Neither can be measured on b12. That makes a test-like validation set for scanned logs the prerequisite for any careful attack there.
+Q2: From the test side: yes, the recent submission experiments are redundant as board experiments. Files 11 vs 12 and 14 vs 15 differ in 0.5-0.7% agreement, concentrated in the same roughly 200 low-confidence wells, mostly palette and unfamiliar ones; disagreement correlates with predicted loss at Spearman 0.50. Their expected public-board separation (0.04-0.10 pt SD) is below the board's resolution, so 'one more member' files re-roll the hard wells instead of extracting new potential.
+BT: {"idea": "Build a test-like validation set for scanned logs. Train one first-stage fold model without half of the scanned (bw/pal) training FAMILIES of b01-b11, which removes only about 6% of the training wells, and use the roughly 300 held-out scanned wells, most of them unfamiliar to that model, as the ruler for every scanned-specific lever. This is an enabler, not a gain.", "evidence": "L8-2/3/4: the scanned-unfamiliar cell carries 2.7-3.4 pt (about a third) of the predicted test loss but has 23 b12 wells (out-of-fold residual SE 7-9 pt). Confidence statistics capture about 0-25% of the scanned deficit, so neither b12 nor test-side confidence can rank variants there.", "test": "Fold model (d10 recipe, scanned-family split by hash) -> dumps of the held-out scanned wells -> official metric per cell. First check that the cell means reproduce b12's scanned gap (about 4 pt), then use the set for B2.", "allowed": true, "cost": "About 3-4 GPU-h training + about 1 GPU-h dumps + CPU tables", "est_gain_pts": 0}
+BT: {"idea": "Improve first-stage coverage and tracing on scanned or unfamiliar layouts, e.g. a scanned-log specialist member or mode-targeted fine-tuning with hard-well pseudo-labels, measured on the scanned validation set (first candidate) rather than b12.", "evidence": "L8-2/4: about half of the test loss is in scanned or unfamiliar wells, and the deficit is coverage, tracing and zero wells rather than keep/drop calibration (kept precision 0.95-0.96 in all groups). Pool: about 1.6 pt to the familiar-scanned level, about 2.1 pt to the rgb-familiar level. The leader's +0.55 pt is about 25-35% of this pool.", "test": "Paired per-well comparison on the scanned validation set; then fusion on b12 for no regression on rgb; then the board.", "allowed": true, "cost": "About 4-10 GPU-h per variant", "est_gain_pts": 0.4}
+BT: {"idea": "Hard-well self-training for all main members (the parked plan): carve pseudo-labels from the current fusion so that low-confidence test wells enter training.", "evidence": "L8-2/5: the predicted-worst 200 test wells hold 46% of the predicted loss (57% unfamiliar, 64% scanned), and our files' disagreement concentrates there (worst decile holds 33-35%). Earlier board evidence: the g31 swap gave +0.05 at one sixth of the fusion weight. b12 is blind to this lever (see L8-4).", "test": "Board only, or the scanned validation set from the first candidate; per-cell reading.", "allowed": true, "cost": "About 10-12 GPU-h", "est_gain_pts": 0.15}
+BT: {"idea": "Rescue near-empty wells: in wells where nothing passes the threshold in most windows, emit the well's count-consistent top candidates per window (track structure) instead of one curve per window.", "evidence": "L8-8: 3 test wells empty in 83-100% of windows, predicted 0.37-0.38; empty windows are 3x more frequent on test than on b12.", "test": "Only 5 b12 wells (51 windows) have empty windows, so it is not measurable on b12; bound it by its size (at most 0.15 pt).", "allowed": true, "cost": "CPU only, hours", "est_gain_pts": 0.1}
+BT: {"idea": "NOT ALLOWED REFERENCE ONLY, NOT TO BE DONE: hand-labelling or hand-correcting the worst test wells. Listed only to mark the allowed/not allowed line.", "evidence": "L8-9: on b12 the worst 5% of wells hold 34.5% of the loss, and our predicted-worst 5% capture 13.2%. Hand-labelling the predicted-worst 50 test wells would be worth about 1.3 pt and the actual worst 5% about 3.5 pt, far more than the leader's +0.55. The observed lead therefore needs no rule-breaking to explain it.", "test": "None (forbidden).", "allowed": false, "cost": "n/a", "est_gain_pts": 1.3}

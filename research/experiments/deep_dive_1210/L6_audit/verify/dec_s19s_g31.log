@@ -1,0 +1,1 @@
+[L6v_s19s_g31 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9143 | reweighted 0.9031 | bw:0.896 pal:0.853 rgb:0.917 rgba:0.957 | 51s

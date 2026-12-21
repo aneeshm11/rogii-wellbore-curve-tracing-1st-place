@@ -1,0 +1,6 @@
+fold 0 done | 12s
+fold 1 done | 25s
+fold 2 done | 36s
+fold 3 done | 48s
+fold 4 done | 60s
+written ['s20s_d10r53b']

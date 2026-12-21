@@ -1,0 +1,6 @@
+fee92755 rgb | annotated curve-windows: 7 | queries with a usable mask per window: 15.0 | best F per annotated curve: median 0.15, share >= 0.5: 0.00 | class score of that best query: median 0.001, max 0.022
+f8987ec5 pal | annotated curve-windows: 5 | queries with a usable mask per window: 25.0 | best F per annotated curve: median 0.99, share >= 0.5: 1.00 | class score of that best query: median 0.009, max 0.027
+fc78d0f2 bw | annotated curve-windows: 7 | queries with a usable mask per window: 29.0 | best F per annotated curve: median 0.18, share >= 0.5: 0.00 | class score of that best query: median 0.997, max 0.999
+f4227278 rgb | annotated curve-windows: 6 | queries with a usable mask per window: 15.2 | best F per annotated curve: median 1.00, share >= 0.5: 1.00 | class score of that best query: median 0.005, max 0.008
+f4c416cc rgb | annotated curve-windows: 7 | queries with a usable mask per window: 24.1 | best F per annotated curve: median 1.00, share >= 0.5: 1.00 | class score of that best query: median 0.004, max 0.007
+188s

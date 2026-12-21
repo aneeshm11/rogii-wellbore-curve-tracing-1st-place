@@ -1,0 +1,5 @@
+09:31:02 i7_8: 7 members, weights [2,2,2,2,2,2,8], tau 0.35,0.4: d10tr53fh d10xr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t i02x 
+09:31:48 val merged: 415 wells, members 7 | candidates in 694260 -> clusters 126897 | seen by all members 84082 | errors 0 | 17s
+[first] best tau 0.4 | mean 0.9176 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.922 rgba:0.954 | unfamiliar 0.8525 familiar 0.9316 | 89s
+[fused] best tau 0.4 | mean 0.9174 | reweighted 0.9049 | bw:0.886 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8512 familiar 0.9315 | 167s
+09:34:38 FUSE i7_8 VAL FINISHED

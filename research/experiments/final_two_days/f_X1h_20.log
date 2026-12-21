@@ -1,0 +1,1 @@
+X1h_20                                   mean 0.9333 rew 0.9234 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.967 || plain +0.995 +- 0.158 pt | rew +0.942 +- 0.129 pt | better 233 worse 25 | n 415 | per window: pairs 4.1592 missed 0.2426 spurious 0.2294 | raw 13.95 MB/well | 114s

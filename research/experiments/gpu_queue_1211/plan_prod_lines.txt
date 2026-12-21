@@ -1,0 +1,9 @@
+# production retraining on the s24 hard-well labels (13k steps, lr 1e-4, min clean 0.2); add "p_scan":0.35 if hf_r1 beats hf_r0
+train d11h d11_cst 13000 {"init":"/workspace/rogii/work/runs/d11_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":51}
+dump d11h fvall,ftest
+train g31h g31_cst 13000 {"init":"/workspace/rogii/work/runs/g31_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":53}
+dump g31h fvall,ftest
+train e22h e22_cst 13000 {"init":"/workspace/rogii/work/runs/e22_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":54}
+dump e22h fvall,ftest
+train d10h d10_cst 13000 {"init":"/workspace/rogii/work/runs/d10_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":50}
+dump d10h fvall,ftest

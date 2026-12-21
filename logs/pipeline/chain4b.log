@@ -1,0 +1,12 @@
+19:15:15 c02_st finished
+host says: OK
+19:32:02 c02_st fvall dumps done
+host says: OK
+19:38:20 c02_st ftest inference FAILED
+host says: OK
+20:00:03 c03_long e16vall dumps done
+host says: OK
+20:48:53 c03_long e16test dumps done
+host says: OK
+21:34:27 c03_long fvall dumps done
+21:34:42 chain finished

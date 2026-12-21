@@ -1,0 +1,12 @@
+220 wells, 1275 annotated curves seen, 33s
+dominant ink class of annotated curves: {'black': 0.287, 'red': 0.23, 'green': 0.185, 'blue': 0.183, 'magenta': 0.03, 'cyan': 0.028, 'gray': 0.025, 'orange': 0.019, 'yellow': 0.013}
+coloured ink inside the zone: share NOT within 6 px of an annotated curve, by colour:
+   red      unexplained 0.408   (ink px 6608494)
+   orange   unexplained 0.488   (ink px 829902)
+   yellow   unexplained 0.724   (ink px 1635190)
+   green    unexplained 0.227   (ink px 9468159)
+   cyan     unexplained 0.623   (ink px 1523245)
+   blue     unexplained 0.391   (ink px 8634236)
+   magenta  unexplained 0.466   (ink px 2051380)
+per-well share of unexplained coloured ink: quantiles [0.0, 0.058, 0.219, 0.415, 0.698]
+wells with > 30% unexplained coloured ink: 0.391 | by mode: {'pal': 0.644, 'rgb': 0.216, 'rgba': 0.103}

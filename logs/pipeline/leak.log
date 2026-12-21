@@ -1,0 +1,13 @@
+emitted candidates counted by the metric: 4968 | off-curve (best F < 0.5): 399 (0.080)
+   off-curve with share of length inside the zone in [0,0.2): 0.256
+   off-curve with share of length inside the zone in [0.2,0.5): 0.098
+   off-curve with share of length inside the zone in [0.5,0.8): 0.118
+   off-curve with share of length inside the zone in [0.8,1.01): 0.529
+matched candidates: share with in-zone fraction < 0.5: 0.0103 | < 0.8: 0.032
+by mode: off-curve share that is a leak (in-zone fraction < 0.5):
+      n_off   leak
+mode              
+bw     78.0  0.205
+pal    91.0  0.418
+rgb   225.0  0.378
+rgba    5.0  0.400

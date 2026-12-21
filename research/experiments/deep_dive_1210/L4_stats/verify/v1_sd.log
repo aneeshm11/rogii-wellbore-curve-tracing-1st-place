@@ -1,0 +1,37 @@
+b12 wells 415 {'rgb': 329, 'bw': 31, 'rgba': 30, 'pal': 25}
+test mode weights renormalised over b12 modes: {'bw': 0.1928, 'pal': 0.1847, 'rgb': 0.5713, 'rgba': 0.0512}
+
+sub15: plain 0.9193 reweighted 0.9080  (brief: 0.9193 / 0.9080)
+per-well SD under test-mode mixture S = 0.1604  (analyst 0.1604)
+SE(pub-test) = S*sqrt((1-n/N)/n) = 0.775 pt (analyst 0.77)
+SE(pub-priv) = S*sqrt(1/300+1/700) = 1.107 pt (analyst 1.11)
+SE(priv-test) = S*sqrt((1-0.7)/700) = 0.332 pt (analyst 0.33)
+within-mode SD 0.1582 -> SE(pub-test) if split stratified by mode 0.764 pt (analyst 0.76)
+   bw: n 31, mean 0.8996, sd 0.1849
+   pal: n 25, mean 0.8594, sd 0.2151
+   rgb: n 329, mean 0.9222, sd 0.1337
+   rgba: n 30, mean 0.9580, sd 0.0721
+b12 SE of the reweighted level (stratified) 1.106 pt (analyst t1b 1.106)
+
+300-well public mean, resampled (superpop): SD 0.911 pt (normal approx S/sqrt(300) = 0.926); skew -0.215, excess kurt +0.049; p2.5/p97.5 z -2.07/+1.86
+
+PAIRED DIFFERENCES (pt): d_rew | per-well SD (mode mix) | SE on 300 (superpop) | b12 SE (stratified) | share of b12 variance from bw+pal
+               pair  d_rew    sd  se300  se_b12  share_bwpal
+   d10 decoder sx25 -0.039 0.141  0.008   0.008        0.624
+  keep/drop bagging  0.012 1.309  0.076   0.072        0.554
+  refit other folds  0.059 1.182  0.068   0.070        0.671
+bundle transplant F  0.201 1.023  0.059   0.067        0.775
+       d10 -> sub15  0.379 1.769  0.102   0.113        0.773
+        sub9 -> d10  0.258 3.099  0.179   0.175        0.606
+      c03 -> c04_st  0.386 3.799  0.219   0.231        0.710
+         c04 vs c05 -0.080 2.834  0.164   0.174        0.709
+         e01 vs d10  1.596 5.385  0.311   0.282        0.487
+       e01 vs sub15  1.975 5.520  0.319   0.290        0.495
+   d10 vs d11 (L6v)  0.065 2.451  0.142   0.145        0.687
+   d10 vs d12 (L6v) -0.079 2.062  0.119   0.091        0.155
+
+reweighted loss 9.20 pt; wells < 0.5: 8 (3.0 % of weight) hold 27.9 % of loss
+  worst 1: 0.74 pt = 8.0 %
+  worst 5: 2.18 pt = 23.7 %
+  worst 10: 3.08 pt = 33.5 %
+one zero well in bw / pal moves the reweighted level by {'bw': 0.622, 'pal': 0.739, 'rgb': 0.174, 'rgba': 0.171} pt (x its loss)

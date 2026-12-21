@@ -1,0 +1,51 @@
+nr,date_utc,name,heldout_plain,heldout_reweighted,public,private,raw_gb,zip_mb,csv_md5,kaggle_ref,change,reading
+1,2026-12-04 11:31,s01 raw,0.8808,0.8711,0.8718,0.8796,1.50,370,e7ba40160dc9e7cbb28d70c1a5988e58,59346001,"First model (`a01r_s1024`, 12,000 steps), first-stage scores only, threshold 0.6",Calibration point. The held-out score re-weighted to the test's scan types predicts the board to 0.001
+2,2026-12-04 11:31,s01 + stage 2,0.8900,0.8777,0.8779,0.8896,1.37,335,c5af487979348f14c6cc88a879fd01ea,59346009,"Same predictions, keep / drop decided by a LightGBM second stage","The second stage transfers: +0.6 public, +1.0 private"
+3,2026-12-04 17:50,s03,0.9026,0.8920,0.8913,0.9003,1.33,325,872ea90b48d59c296be012d766fc309f,59357601,"`c01_r3`: 29,500 steps, zone head, scale augmentation, no merging of coincident targets; better cross-window linking",Longer training is the lever of day 1
+4,2026-12-04 21:18,s04,0.9077,0.8970,0.8952,0.9055,1.33,325,4df960cfae22c62f9a1ecf1e483aa62c,59362718,Consensus merge of `c03_long`@16k and the self-trained `c02_st`,Merging only pays between equally strong models
+5,2026-12-04 22:52,s05,0.9094,0.8981,0.8957,0.9068,1.35,329,d30aa8dba5c21c11427c29aa0bc7791b,59364967,Merge of `c03_long` (final) and `c04_st` (second generation of self-training),"Small step, as announced; 8th at the end of day 1"
+6,2026-12-06 16:58,s06,0.9107,0.8994,0.8969,0.9075,2.08,473,c62bc2de1398bb62cd0c2380450cbab4,59451100,Decoder: runs two cells wide are swept too (`wide` 3),A pure geometry change transfers one to one
+7,2026-12-06 22:38,s08,-,-,0.8970,0.9069,2.11,480,7e6fb74e965ed056b0c2de19c6b4c97a,59461423,"`c04_st` replaced by `c09_all`, which also saw the held-out batch",No effect: 7.6 % more labels are not a lever; batch 12 stays held out
+8,2026-12-07 04:00,s10_reg,0.9124,0.9012,0.8983,0.9093,2.08,474,3b3fa7ab1a60b0a82cf8b285d479bfa3,59473502,Registration of the traced lines corrected (integer version),The decoder had been half a cell off since day 1
+9,2026-12-07 05:54,s11_reg_float,0.9128,0.9017,0.8990,0.9100,2.76,487,1bbe480e950312a43dd96078aebac05c,59477379,Same with one-decimal coordinates,"Whole registration fix: +0.21 public, +0.25 private"
+10,2026-12-07 17:12,s14_d10_fill,0.9159,0.9043,0.9017,0.9128,2.91,507,f7e0cac06b00cb16e63ad136a3636a27,59502746,"`d10_cst`: a single model after 15,000 steps on labelled + pseudo-labelled wells",Long self-training is the first real step in days (+0.27)
+11,2026-12-07 21:29,s16_fuse3,0.9166,0.9057,0.9049,0.9139,2.93,509,a6f7f111fefdfbbd48053e2f6f19364b,59510613,Late fusion of three long self-trained models,3rd place
+12,2026-12-08 02:06,s17_fuse5,0.9167,0.9058,0.9049,0.9143,2.93,510,0636d4699067946a4054d0bd0347f21e,59521364,Two more members,Fusion is saturated at three to five members
+13,2026-12-08 04:04,s22_fuse5rh,0.9174,0.9068,0.9053,0.9145,2.82,495,ce9043810645c456e7739494c33d5b9a,59525624,Bundles of the first member traced by a zoomed specialist (`r51_rib`),"Bundles are worth 0.3 points in total, not 1"
+14,2026-12-08 06:26,s23_fuse5t,0.9187,0.9078,0.9065,0.9152,2.82,494,3583d3d90381b210ff7805820044bb6a,59530689,"Bundles traced one ink colour at a time (`r53_ribc`), geometry transplanted into the base candidates",2nd place; the base method of everything that follows
+15,2026-12-08 08:30,s24_fuse5g,0.9193,0.9080,0.9070,0.9147,2.82,494,f22dd4b1ff2c6637d1d1708dab31e347,59535946,One member replaced by its twin trained with hard wells (`g31_cst`),Best file for four days; still used for the 1-bit scans of the final file
+16,2026-12-08 08:41,s25_fuse5g2,0.9192,0.9078,0.9067,0.9147,2.82,495,a332abf320c4cd11e586b547acf82f44,59536389,The same member at double weight,No dose response
+17,2026-12-11 10:36,s26_g_k2aw,0.9223,0.9116,error,error,16.17,992,be10c09838c440a66f53e2cc637603f1,59698553,First file that re-draws reliable sideways stretches (K 2),16.2 GB raw: the scorer ran out of memory
+18,2026-12-11 11:16,s29_g_wW15,0.9222,0.9115,0.9092,0.9177,6.22,632,3642f57834e62884f25190385cb29e44,59699845,"Byte-efficient strokes on the widest rows, K 1.5","Precision counts every submitted point: +0.2 public, +0.3 private"
+19,2026-12-11 11:46,s30_g_wW15_j256g8,0.9226,0.9121,0.9103,0.9182,6.24,633,68434480e5e25fc5568bde0266e68b93,59700793,+ joins up to 256 px and gaps up to 8 rows,Joins pay once precision is cheap
+20,2026-12-11 11:59,s31_g_K3j256,0.9234,0.9130,0.9110,0.9190,9.01,647,99cb68331692bf93489cf5a0f02dbab3,59701138,"K 3, 400-point dots",9 GB raw is accepted
+21,2026-12-11 13:00,s32_g_WAg10K38,0.9237,0.9136,0.9113,0.9182,9.06,644,fbae0d0bb2716decd3025fedbef85c77,59703226,Weight-aware strokes: more in short wells,"A well counts once, however short it is"
+22,2026-12-11 20:05,s33_g_WA37j512,0.9245,0.9142,0.9106,0.9188,8.92,641,1595028e6bb8072b417e0b463b61d067,59716802,Joins up to 512 px,"Held-out better, public worse, **private better (+0.06)**"
+23,2026-12-12 13:33,s42_tf3_permode,0.9186†,0.9060†,0.9113,0.9188,8.72,652,f8c87257fe5c1dec7591b0188ef92ccf,59755985,Three members adapted to the test images; 1-bit scans stay with `s24`,Start of the test adaptation
+24,2026-12-13 03:27,s43_tf5_pm_j512,0.9190†,0.9064†,0.9116,0.9190,8.73,653,462b0946bca4b2cdaf58282c2ccebb4f,59785920,"Five adapted members, 1-bit from `s24`, joins 512",
+25,2026-12-13 03:28,s43_tf5_pm_j256,0.9190†,0.9064†,0.9118,0.9184,8.77,654,7c574e9a5ea9cfe86dcf904f0882277c,59785985,"Same with joins 256, K 3.5",
+26,2026-12-13 03:29,s43_tf5_full_j512,0.9190†,0.9064†,0.9101,0.9182,8.71,660,6bdceb0ff879cd6093569ecf83172499,59785988,All scan types from the adapted members,"Adaptation costs 1-bit scans (public -0.15, private -0.08 against file 24)"
+27,2026-12-13 03:29,s44_tf5_full_K37,0.9190†,0.9064†,0.9102,0.9183,9.54,674,9e1a7e7ae0d6c5a320e0e30de1d60bb1,59786021,Larger stroke budget (9.5 GB),Size probe: accepted
+28,2026-12-13 03:30,s45_d11h_d10t_d12t_full,0.9186†,0.9060†,0.9101,0.9183,9.54,674,e36fa7156fbcdd5b8d0fd67b9b354e73,59786029,"Three adapted members, all scan types",
+29,2026-12-14 00:00,s50_d10u_pm_j256,0.9162†,0.9025†,0.9101,0.9179,8.95,663,ebd97da7319d36dfb224a17e7b04568d,59833876,One member with a second round of adaptation,A second round hurts
+30,2026-12-14 00:00,s46_tf5_pm_j256_K42,0.9190†,0.9064†,0.9120,0.9186,10.45,680,4b8634628235a31194c714a9c8782d76,59833933,File 25 with K 4.2,10.5 GB raw is accepted
+31,2026-12-14 00:00,s52a_1_pm_j256,0.9234,0.9140,0.9128,0.9182,8.76,653,b015ae1e2131a0a25c28dcd1779239b4,59833998,Round-1 five + a replicate of `d10t` (`d10x`),1st on the public board for four days; private shows that part of it was luck
+32,2026-12-14 00:00,s53a_1_pm_j256,0.9179†,0.9056†,0.9121,0.9181,8.77,654,9cb93ef833fa8262da264b11cbe64660,59834061,Round-1 five + `d10y` (labels of the adapted fusion),
+33,2026-12-14 00:29,s52a_3_pm_j256,0.9177†,0.9056†,0.9119,0.9184,8.75,653,5299926f481d119e6af53034a8dc070a,59836339,Round-1 five + three replicates,Member changes move the board by +-0.1 point = noise
+34,2026-12-15 00:00,s52_x5_pm_j256,0.9172†,0.9043†,0.9119,0.9177,8.73,650,f6123a503427017b230011158e2821b8,59892161,The five replicates alone (new seeds),Round 1 reproduces
+35,2026-12-15 00:00,s52a_5_pm_j256_K42,0.9179†,0.9054†,0.9123,0.9190,10.42,679,4ea4cad406fffc76b0e3700c5f08d5c9,59892183,"Ten members, K 4.2",
+36,2026-12-15 00:00,s54_z5_pm_j256,0.9150†,0.9022†,0.9090,0.9168,8.96,663,f9106ca9fa94e087484caa8f06da69f7,59892212,Adaptation aimed at unfamiliar layouts (x4),Clearly worse on all three: weak labels reinforced
+37,2026-12-15 01:24,s56_g5_pm_j256,0.9194†,0.9065†,0.9112,0.9196,8.73,652,6cb03769a4d413b22994da7c7e1b3fb7,59895742,"Half dose of adaptation (4,000 steps)","Best on held-out, low on public, **best private file of this batch**"
+38,2026-12-15 01:25,s56a_5_pm_j256_K42,0.9198†,0.9070†,0.9118,0.9187,10.43,680,139c426b6354272bf67de7ae57c20cba,59895748,"Round-1 five + the half-dose chain, K 4.2",
+39,2026-12-16 00:05,s52a1 (notebook),0.9234,0.9140,0.9128,0.9182,8.76,653,b015ae1e2131a0a25c28dcd1779239b4,59940817,File 31 rebuilt from the packaged notebook,Byte-identical: reproducibility proven
+40,2026-12-16 00:05,s52a1 without strokes (notebook),0.9187,0.9080,0.9078,0.9138,2.91,506,7e9ff059ac4815958db4bb39a2f3db69,59940831,"Same models, standard decoder","Isolates the strokes: +0.50 public, +0.44 private"
+41,2026-12-19 13:56,s52a_1_pm_j256_rf,0.9241,0.9145,0.9126,0.9191,8.78,655,44cef0610f4379216da8cb847f97b9e6,60116441,Repair of 24 scans that show the same track side by side,"Public -0.02, **private +0.09**"
+42,2026-12-19 14:16,s52a_1_pm_j256_rf5,0.9242,0.9146,0.9124,0.9191,8.78,655,cc246df3ab1e3ae4ea6ce7060307dc3a,60117524,"Same, copies kept 30 px inside their own track",
+43,2026-12-19 17:48,s52a_1_pm_j256_sc5g,0.9246,-,0.9131,0.9184,8.79,655,b4315d3f0f483d6da2434a7000450adf,60125980,Five of these scans predicted again on an image with a single copy,
+44,2026-12-19 21:22,s70_cb335,0.9261,0.9163,0.9137,0.9213,8.99,659,3564cfd6ed0667567c07a47f51887ff6,60132810,Single-copy run for all 24 scans; strokes only where 12 models agree,
+45,2026-12-19 22:04,s71b_rk,≈0.9265,≈0.9175,0.9154,0.9227,8.93,620,2ad5590bdfa7b07f774da409e96d5e3e,60133740,Rows for strokes chosen by a learned ranker,
+46,2026-12-20 00:00,s75_th,0.9288‡,0.9199‡,0.9167,0.9246,10.19,655,e805ae348b504acd74166ed6ff4b48a1,60136478,"+ learned fill, learned joins, strokes along smooth curves",3rd place
+47,2026-12-20 00:49,s80_strip,0.9306‡,0.9212‡,0.9172,0.9251,10.18,653,ea19506ea3c7731f5b3fffd73b334f11,60139467,+ track edges that touch a neighbouring annotated zone are left out,
+48,2026-12-20 02:37,s82_nostroke,0.9232,0.9113,0.9071,0.9160,2.94,512,e41fb4aa97c9f93d185fe1c6ead50951,60143532,Current method with the standard decoder,Isolates the rest of the method
+49,2026-12-20 07:25,s84_x09,0.9334,0.9234,0.9192,0.9265,14.18,696,ad4a0273a062881989902871bd3ac888,60154267,"+ split track edges, selector trained on 1,499 unseen wells, K 8.5",**1st public**
+50,2026-12-20 15:55,s96_pool,0.9338,0.9236,0.9204,0.9283,14.20,701,3c7778a49020756c45efecb9de720151,60173677,"+ one keep / drop model trained on ~4,000 labelled wells of all batches",**1st public and 1st private: final file**

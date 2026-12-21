@@ -1,0 +1,10 @@
+15:24:42 BUILD S96 DONE
+final_s96 | [fastbuild] wells 1000 | errors 0 [] | curves max 28 | vertices/well mean 1111807 max 4797270 (limit 5,000,000) | raw 14.20 GB | zip 0.701 GB | md5 94d857d77faa13d990d5c1ed224b925c | built in 127s, total 207s | 210s
+{ "file": "subs/s96_pool/submission.csv.zip", "ids_ok": true, "wells": 1000, "empty": 0, "curves_max": 28, "points_max": 4797270, "points_mean": 1111807, "raw_gb": 14.202, "zip_gb": 0.701, "csv_md5": "3c7778a49020756c45efecb9de720151", "seconds": 198 } 
+agreement mean 1.0000 | identical (> 0.9995) 1000 | below 0.98 / 0.95 / 0.9 / 0.8: [0, 0, 0, 0] | curves per well 6.37 6.37 | 375s
+          agree  na  nb
+id                     
+fc547a88    1.0   3   3
+fc6c8a8b    1.0   2   2
+fd0773e0    1.0   2   2
+15:31:00 CHECK S96 DONE

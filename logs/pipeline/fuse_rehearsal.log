@@ -1,0 +1,7 @@
+fitted on 242943 candidates of 1059 wells -> /workspace/scratch/fz/a01_tr_only.txt
+done 20s
+scored 139229 candidates of 415 wells; mean s2 0.594, share >= 0.4: 0.603
+done 3s
+415 wells | candidates 133584 -> kept 102789 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 140529 -> kept 116986 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 2 | candidates in 219775 -> clusters 126096 | seen by all members 93679 | errors 0 | 8s

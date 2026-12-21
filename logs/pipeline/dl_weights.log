@@ -1,0 +1,2 @@
+convnext_base.fb_in22k_ft_in1k_384: 87.6M params, channels [128, 256, 512, 1024], 7s
+convnext_large.fb_in22k_ft_in1k_384: 196.2M params, channels [192, 384, 768, 1536], 10s

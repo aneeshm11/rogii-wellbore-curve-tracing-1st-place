@@ -1,0 +1,1 @@
+d_tau20                                  mean 0.8958 rew 0.8956 | bw:0.891 gray:0.808 pal:0.901 rgb:0.896 rgba:0.903 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.1116 missed 0.2799 spurious 0.5425 | raw 3.40 MB/well | 101s

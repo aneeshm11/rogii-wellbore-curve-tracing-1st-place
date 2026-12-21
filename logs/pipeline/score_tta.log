@@ -1,0 +1,7 @@
+120 wells from /workspace/rogii/work/runs/a01r_s1024/pred_v6k_tta
+[tau=0.5 nms_views=0.3] mean 0.8470 | reweighted 0.8489 | bw:0.841(31) pal:0.813(25) rgb:0.858(57) rgba:0.904(7) | 13s
+[tau=0.5 nms_views=0.5] mean 0.8478 | reweighted 0.8496 | bw:0.842(31) pal:0.815(25) rgb:0.859(57) rgba:0.904(7) | 13s
+[tau=0.5 nms_views=0.7] mean 0.8465 | reweighted 0.8481 | bw:0.841(31) pal:0.814(25) rgb:0.856(57) rgba:0.906(7) | 13s
+[tau=0.6 nms_views=0.3] mean 0.8479 | reweighted 0.8494 | bw:0.844(31) pal:0.815(25) rgb:0.857(57) rgba:0.905(7) | 11s
+[tau=0.6 nms_views=0.5] mean 0.8487 | reweighted 0.8503 | bw:0.844(31) pal:0.816(25) rgb:0.858(57) rgba:0.905(7) | 12s
+[tau=0.6 nms_views=0.7] mean 0.8472 | reweighted 0.8487 | bw:0.843(31) pal:0.815(25) rgb:0.857(57) rgba:0.906(7) | 13s

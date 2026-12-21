@@ -1,0 +1,13 @@
+pair                                                                      n mean diff  sd/well SD pub-full SD pub-priv P(sign flip|true=mean)
+5-model fusion vs its best single member (d10)                          415   +0.0034   0.0169      0.0008      0.0012                  0.002
+colour-transplant A vs B (same folds)                                   415   +0.0002   0.0063      0.0003      0.0004                  0.312
+second stage single vs bagged                                           415   +0.0002   0.0141      0.0007      0.0010                  0.435
+c03 vs c04_st (one self-training step)                                  415   -0.0032   0.0377      0.0018      0.0026                  0.111
+c03 vs c10 (24k more steps, other seed)                                 415   -0.0011   0.0308      0.0015      0.0021                  0.295
+submission-15 pipeline vs early lineage single c03                      415   +0.0109   0.0382      0.0018      0.0026                  0.000
+submission-15 pipeline vs independent ConvNeXt-B single (e01)           415   +0.0195   0.0601      0.0029      0.0041                  0.000
+c03 (ConvNeXt-S) vs e01 (ConvNeXt-B), independent trainings             415   +0.0087   0.0518      0.0025      0.0036                  0.008
+E[max of  5 iid N(0,1)] = 1.16
+E[max of 16 iid N(0,1)] = 1.77
+E[max of 30 iid N(0,1)] = 2.04
+E[max of 66 iid N(0,1)] = 2.35

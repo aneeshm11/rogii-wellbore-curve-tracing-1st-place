@@ -1,0 +1,32 @@
+refs n>=1 thr 0.75 | model-wrong chains   523 chains w   50.19 | matched refs carrying the TRUE label 0.419 | majority = truth 0.379 | median refs 12
+refs n>=1 thr 0.75 | model-right chains  5962 chains w 1277.59 | matched refs carrying the TRUE label 0.723 | majority = truth 0.827 | median refs 10
+        kept, not annotated    216 chains w  30.70 | matched refs carrying the TRUE label 0.445
+        dropped, annotated     307 chains w  19.49 | matched refs carrying the TRUE label 0.379
+refs n>=1 thr 1.00 | model-wrong chains   604 chains w   62.83 | matched refs carrying the TRUE label 0.413 | majority = truth 0.343 | median refs 15
+refs n>=1 thr 1.00 | model-right chains  6865 chains w 1421.07 | matched refs carrying the TRUE label 0.698 | majority = truth 0.807 | median refs 15
+        kept, not annotated    254 chains w  40.23 | matched refs carrying the TRUE label 0.443
+        dropped, annotated     350 chains w  22.60 | matched refs carrying the TRUE label 0.359
+refs n>=1 thr 1.50 | model-wrong chains   704 chains w   83.75 | matched refs carrying the TRUE label 0.406 | majority = truth 0.317 | median refs 16
+refs n>=1 thr 1.50 | model-right chains  7940 chains w 1621.14 | matched refs carrying the TRUE label 0.656 | majority = truth 0.775 | median refs 23
+        kept, not annotated    296 chains w  54.22 | matched refs carrying the TRUE label 0.444
+        dropped, annotated     408 chains w  29.53 | matched refs carrying the TRUE label 0.337
+refs n>=1 thr 2.00 | model-wrong chains   782 chains w   93.55 | matched refs carrying the TRUE label 0.428 | majority = truth 0.350 | median refs 19
+refs n>=1 thr 2.00 | model-right chains  8495 chains w 1705.46 | matched refs carrying the TRUE label 0.633 | majority = truth 0.761 | median refs 38
+        kept, not annotated    321 chains w  59.65 | matched refs carrying the TRUE label 0.465
+        dropped, annotated     461 chains w  33.90 | matched refs carrying the TRUE label 0.364
+refs n>=3 thr 0.75 | model-wrong chains   442 chains w   44.69 | matched refs carrying the TRUE label 0.366 | majority = truth 0.326 | median refs 8
+refs n>=3 thr 0.75 | model-right chains  5024 chains w 1205.45 | matched refs carrying the TRUE label 0.813 | majority = truth 0.872 | median refs 8
+        kept, not annotated    187 chains w  27.89 | matched refs carrying the TRUE label 0.234
+        dropped, annotated     255 chains w  16.79 | matched refs carrying the TRUE label 0.583
+refs n>=3 thr 1.00 | model-wrong chains   533 chains w   56.26 | matched refs carrying the TRUE label 0.349 | majority = truth 0.319 | median refs 9
+refs n>=3 thr 1.00 | model-right chains  6126 chains w 1354.23 | matched refs carrying the TRUE label 0.792 | majority = truth 0.855 | median refs 11
+        kept, not annotated    228 chains w  37.22 | matched refs carrying the TRUE label 0.225
+        dropped, annotated     305 chains w  19.04 | matched refs carrying the TRUE label 0.591
+refs n>=3 thr 1.50 | model-wrong chains   665 chains w   80.03 | matched refs carrying the TRUE label 0.384 | majority = truth 0.367 | median refs 9
+refs n>=3 thr 1.50 | model-right chains  7463 chains w 1564.52 | matched refs carrying the TRUE label 0.759 | majority = truth 0.834 | median refs 20
+        kept, not annotated    286 chains w  52.33 | matched refs carrying the TRUE label 0.273
+        dropped, annotated     379 chains w  27.70 | matched refs carrying the TRUE label 0.595
+refs n>=3 thr 2.00 | model-wrong chains   747 chains w   89.40 | matched refs carrying the TRUE label 0.375 | majority = truth 0.325 | median refs 13
+refs n>=3 thr 2.00 | model-right chains  8127 chains w 1660.37 | matched refs carrying the TRUE label 0.740 | majority = truth 0.825 | median refs 31
+        kept, not annotated    308 chains w  56.42 | matched refs carrying the TRUE label 0.252
+        dropped, annotated     439 chains w  32.98 | matched refs carrying the TRUE label 0.584

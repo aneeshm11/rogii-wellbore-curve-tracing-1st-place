@@ -1,0 +1,30 @@
+{
+ "spec": {
+  "tag": "wW_K3_D400a16_j256g8",
+  "kind": "infl",
+  "rows": "sweep",
+  "K": 3,
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 25,
+ "vertices_mean": 682783.549,
+ "vertices_max": 4266249,
+ "raw_bytes": 9005357551,
+ "zip_bytes": 646850215,
+ "md5": "0cbc204b81b595c9f52e209f9c7bafc6",
+ "base_identity": "40/40"
+}

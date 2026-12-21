@@ -1,0 +1,12 @@
+12-20 13:54:15 x03: 13:54:12 === done at step 9000, 8496s, peak rss 9.4 GB
+568 test-like, 332 ordinary
+/workspace/rogii/work/runs/x03_s303/pred_fx0.py
+/workspace/rogii/work/runs/x03_s303/pred_fx1.py
+/workspace/rogii/work/runs/x03_s303/pred_fx2.py
+12-20 13:54:34 submitted x03 fx0
+12-20 13:54:49 submitted x03 fx1
+12-20 14:10:02 X03 DUMPS DONE
+12-20 14:10:17 submitted x03 fx2
+12-20 14:25:33 x03 ordinary wells done
+12-20 14:34:34 package training check: 7 ok, 0 failed
+12-20 14:34:34 started i03_s202

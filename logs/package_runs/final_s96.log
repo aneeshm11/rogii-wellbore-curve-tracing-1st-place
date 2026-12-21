@@ -1,0 +1,13 @@
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s96/code | /workspace/scratch/repro_run/final_s96/work
+inputs ok
+models: /workspace/rogii/repro/artifacts_s92/models | bundle strands: /workspace/rogii/repro/artifacts_s92/bundle
+cell 11: FX, DUP = TMP / "fx", TMP / "dup"
+FE = dict(SUB_NDIGITS=1, FAM_SET="all", MIN_PROB=0, RF_REP2=0.7)
+cell 11 setting: BASE_ENV.update(RF_REP2="0.7", RF_EXACT=str(DUP / "rep_exact_test.json"))
+cell 11 setting: sys.path[:0] = [str(CODE / "final"), str(CODE)]
+cell 11 setting: os.environ.update(RG_WORK=str(WORK), RG_TMP=str(TMP), RG_DATA=str(DATA), RG_CODE=str(CODE), RF_REP2="0.7", RF_EXACT=str(DUP / "rep_exact_test.json"))
+cell 12: TE = dict(FE, G1_PRED=F24_VAL, G1_TABLE=F24_VAL / "fused.parquet", G1_COL="f", BT_PRED=F24, BT_TABLE=F24 / "fusedf.parquet", BT_COL="f", BT_ALT_MODES="rgb,rgba,pal,gray", BT_ALT_PRED=F52,
+          BT_ALT_TABLE=F52 / "fusedf.parquet", BT_ALT_COL="f", ALT_SKIP=DUP / "wells_test_all.txt")
+cell 13: SPLIT_CUT, WX, WIDE = 0.2, 1, False
+final_s96 | [fastbuild] wells 1000 | errors 0 [] | curves max 28 | vertices/well mean 1111807 max 4797270 (limit 5,000,000) | raw 14.20 GB | zip 0.701 GB | md5 94d857d77faa13d990d5c1ed224b925c | built in 127s, total 207s | 210s
+===== build cell done in 210s

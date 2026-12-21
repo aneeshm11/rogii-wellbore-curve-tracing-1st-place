@@ -1,0 +1,1 @@
+d_wide4                                  mean 0.8956 rew 0.8965 | bw:0.893 gray:0.763 pal:0.905 rgb:0.895 rgba:0.901 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0575 missed 0.3341 spurious 0.4286 | raw 2.10 MB/well | 84s

@@ -1,0 +1,1 @@
+NSb                                      mean 0.9215 rew 0.9100 | bw:0.899 pal:0.863 rgb:0.925 rgba:0.961 || plain -0.187 +- 0.116 pt | rew -0.392 +- 0.101 pt | better 54 worse 211 | n 415 | per window: pairs 4.1529 missed 0.2489 spurious 0.2444 | raw 2.98 MB/well | 25s

@@ -1,0 +1,20 @@
+120 wells, members 2 | candidates in 72757 -> clusters 45555 | seen by all members 27202 | errors 0 | 3s
+120 wells from /workspace/scratch/merge/a12k_r3v4k
+[tau=0.4 use_mult=False] mean 0.8631 | reweighted 0.8642 | bw:0.864(31) pal:0.827(25) rgb:0.871(57) rgba:0.928(7) | 12s
+[tau=0.5 use_mult=False] mean 0.8674 | reweighted 0.8690 | bw:0.868(31) pal:0.825(25) rgb:0.878(57) rgba:0.928(7) | 9s
+[tau=0.6 use_mult=False] mean 0.8679 | reweighted 0.8698 | bw:0.867(31) pal:0.824(25) rgb:0.880(57) rgba:0.929(7) | 9s
+120 wells, 44868 candidates, counted by the metric 36037, paired share 0.481, 100s
+done 100s
+candidates 35900 | paired share 0.481 | AUC prob 0.9785 -> stage2 0.9837 | logloss prob 0.2043 -> 0.1548
+top features by gain: ens_p2:0.388, prob:0.198, trk_in_topK:0.088, ens_pmin:0.072, ens_p3:0.061, ens_p1:0.033, trk_width:0.011, trk_rank:0.008, trk_Kstd:0.008, rank:0.007, ch_mean:0.006, c_r:0.005, n_dup_hi:0.005, maxF_hi:0.005
+[prob tau=0.4] mean 0.8631 | reweighted 0.8642 | bw:0.864 pal:0.827 rgb:0.871 rgba:0.928
+[prob tau=0.5] mean 0.8674 | reweighted 0.8690 | bw:0.868 pal:0.825 rgb:0.878 rgba:0.928
+[prob tau=0.6] mean 0.8679 | reweighted 0.8698 | bw:0.867 pal:0.824 rgb:0.880 rgba:0.929
+[s2 tau=0.3] mean 0.8687 | reweighted 0.8705 | bw:0.866 pal:0.829 rgb:0.880 rgba:0.926
+[s2 tau=0.35] mean 0.8691 | reweighted 0.8708 | bw:0.868 pal:0.827 rgb:0.881 rgba:0.926
+[s2 tau=0.4] mean 0.8681 | reweighted 0.8696 | bw:0.868 pal:0.828 rgb:0.878 rgba:0.929
+[s2 tau=0.45] mean 0.8675 | reweighted 0.8688 | bw:0.869 pal:0.827 rgb:0.877 rgba:0.933
+[s2 tau=0.5] mean 0.8672 | reweighted 0.8684 | bw:0.868 pal:0.828 rgb:0.876 rgba:0.935
+[s2 tau=0.6] mean 0.8632 | reweighted 0.8641 | bw:0.867 pal:0.823 rgb:0.870 rgba:0.932
+paired per-well gain of stage 2 (('s2', 0.35) vs ('prob', 0.6)): +0.0012 +- 0.0030 (wells improved 47, worse 23)
+done 104s

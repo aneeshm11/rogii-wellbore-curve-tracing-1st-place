@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/g1/decomp2.py", line 19, in <module>
+    import variants_g1 as V
+  File "/workspace/scratch/g1/variants_g1.py", line 16, in <module>
+    KM = L.load_scores(os.environ["G1_TABLE"], os.environ.get("G1_COL", "f")) if os.environ.get("G1_TABLE") else L.load_scores()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/diag/L1_metric/l1lib.py", line 51, in load_scores
+    t = pd.read_parquet(path, columns=["id", "ya", "k", col])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 667, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 267, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 140, in _get_path_or_handle
+    handles = get_handle(
+              ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/fs/s50_d10u/mval/d/fused.parquet'
+[tax] wells 415 windows 14650 | 176s
+counts: pairs 70403 | missed 2892 | spurious 2998 | m_none 1403 | m_frag 71 | m_conf 1086 | m_near 332 | s_dup 660 | s_frag 76 | s_off 2262
+plain pt: S 91.654 | L_m_none 2.052 | L_m_frag 0.073 | L_m_conf 0.623 | L_m_near 0.342 | L_s_dup 0.344 | L_s_frag 0.078 | L_s_off 2.512 | d_mergefrag 0.000 | d_mergedup 0.300
+rew   pt: S 90.301 | L_m_none 2.555 | L_m_frag 0.055 | L_m_conf 0.812 | L_m_near 0.490 | L_s_dup 0.320 | L_s_frag 0.059 | L_s_off 2.647 | d_mergefrag 0.000 | d_mergedup 0.271
+  bw    n  31: S 88.49 | L_m_none 1.75 | L_m_frag 0.01 | L_m_conf 0.34 | L_m_near 1.48 | L_s_dup 0.26 | L_s_frag 0.01 | L_s_off 3.45 | d_mergefrag 0.00 | d_mergedup 0.18
+  pal   n  25: S 85.21 | L_m_none 5.90 | L_m_frag 0.02 | L_m_conf 2.23 | L_m_near 0.27 | L_s_dup 0.26 | L_s_frag 0.02 | L_s_off 2.54 | d_mergefrag 0.00 | d_mergedup 0.22
+  rgb   n 329: S 92.07 | L_m_none 1.88 | L_m_frag 0.09 | L_m_conf 0.58 | L_m_near 0.26 | L_s_dup 0.36 | L_s_frag 0.10 | L_s_off 2.51 | d_mergefrag 0.00 | d_mergedup 0.32
+  rgba  n  30: S 95.77 | L_m_none 1.00 | L_m_frag 0.01 | L_m_conf 0.01 | L_m_near 0.12 | L_s_dup 0.31 | L_s_frag 0.01 | L_s_off 1.55 | d_mergefrag 0.00 | d_mergedup 0.29

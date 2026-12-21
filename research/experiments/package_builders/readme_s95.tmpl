@@ -1,0 +1,50 @@
+# rogii_{name}: reproduces the final submission of 20 December, public score {pub_main}
+
+| File | What it is | Public score |
+|---|---|---|
+| `OUT/{name}/submission.csv.zip` | traced curves with extra strokes on the most reliable rows | {pub_main} |
+
+The strokes and the split track edges (step 5) are the metric-aware elements: the metric counts points with multiplicity and ignores runs shorter than 50 px, and this file makes use of both. The stroke-free file of the same day (`s82`, public score 0.9071) is rebuilt by the folder `final_s90`.
+
+**Method, in the order of the notebook**
+
+1. **Tracing models.** Six test-adapted models (d10t, d10x, d11h, d12t, g31t, e22t) trace colour, palette and gray scans; five earlier models (d10_cst, d11_cst, d12_cst, g31_cst, e22_cst) trace the 1-bit scans.
+2. **Keep / drop decision.** Whether a traced candidate was annotated is decided by gradient-boosted trees on 98 features. Every model has its own LightGBM classifier fitted on the 415 labelled wells of part b12, the only part that no production model was trained on. These 415 wells are too few: on other batches such classifiers lose 0.5 points. Therefore {n_sib} further tracing models of one recipe ({sib}) were trained without some of the labelled batches, and ONE pooled XGBoost classifier (`code/final/pool.py`) learns from their candidates on {n_wells} of those unseen wells and from the candidates of all models on b12. Wells whose annotation does not lie on the ink of the scan (found by `code/final/inkall.py`) are left out. The final score of a candidate is the average, in log-odds, of {share} pooled and {rest} own classifier. The candidates of the models are then fused; curves with a score of at least 0.35 are kept.
+3. **Scans that show the same track twice** (27 test scans). Two detectors find them: one compares the whole width of the scan with itself, the other looks for two neighbouring blocks that are exact copies, also beside other tracks. The second one also measures where the first copy begins. The six models run again on a version of the scan in which only the first copy is visible, a gate compares the result with the run on the full scan, and the kept curves are written into every copy.
+4. **Tables for the learned decisions**, computed for the 415 labelled wells (with the annotation as target) and for the test wells. Inputs are the paths of 12 models (the 11 above and the independent model i02_s201), the per-row confidence of d10t, and the ink along the path.
+5. **Learned decisions**, all LightGBM models that are cross-validated by well:
+   - which stretches that another model traced are added to a curve,
+   - which sideways jumps of more than 256 px are joined across the track (the organiser confirmed that curves which leave a track and re-enter on the other side count as one curve),
+   - where a curve runs along the edge of its track and probably belongs to a track that was not annotated{x09_line}: there the curve is split into pieces whose part beyond the border stays shorter than 50 px,
+   - which rows are reliable enough to carry strokes, separately for rows with sideways movement and for smooth curves.
+6. **Writing the file.** Strokes: 8.4 times the length of the curve (scaled with the square root of 29 windows / windows of the well), on the best 18 % of the rows with sideways movement; smooth curves get them along the line on the best 12 % of their 24-row cells. The CSV has 14.2 GB, the zip 0.7 GB.
+
+**Run**
+
+Open `rogii_{name}.ipynb` and run all cells. Paths come from environment variables; the defaults are Kaggle paths.
+
+| Variable | Content |
+|---|---|
+| `RG_DATA` | competition files (`metric.py`, `sample_submission.csv`, `train_curves_b*.csv`, image folders). Without it, the notebook joins the public Kaggle datasets `asimandia/rogii-wellbore-test` and `asimandia/rogii-wellbore-train`. |
+| `RG_CODE` | this folder's `code/` |
+| `RG_ART` | the artifacts: `models/`, `dumps/`, `bundle/`, `pseudo/`{extra_dir} |
+| `RG_PREP` | image store and annotation tables (`store/`, `ann/`, `eda/out/e06_agree.parquet`), or set `RUN_PREP = True` to build them from the competition data |
+| `RG_WORK`, `RG_TMP`, `RG_OUT` | working, temporary and output folders |
+
+Switches in the first cell:
+
+- `RUN_PREP`: builds the annotation tables and the image store from the competition files (CPU, a few hours).
+- `RUN_DUMPS`: runs all tracing models from `ART/models` on the labelled and the test wells, including the confidence run of d10t, the single-track copies{x09_dump} (one 80 GB GPU, 35 to 50 minutes per model and side).
+- `RUN_TRAIN`: retrains all models from `ART/models/a01r_init_r3.pt` (GPU-days). Each model uses the library version it was trained with (`code/libv/v_*`) and its original configuration and seed (`code/configs/lineage.json`).{train_check}
+
+**Verification**
+
+With all switches off, the notebook rebuilds every table, every learned decision and the file on CPU in about {hours} hours on 8 to 27 cores (10 per process). Checksums of the CSV inside each zip:
+
+| File | md5 | Result of the rebuild |
+|---|---|---|
+| `{name}` | `{md5_main}` | {res_main} |
+
+**Environment**
+
+Python 3.12.13, `requirements.txt`; CUDA 12.8 on an H100 80 GB for the GPU stages.

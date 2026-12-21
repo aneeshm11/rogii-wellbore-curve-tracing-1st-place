@@ -1,0 +1,10 @@
+small-family wells with refs by mode: {'pal': 121, 'bw': 89, 'rgb': 16, 'rgba': 6, 'gray': 3} | families 55
+bw 89 Lall -0.101 +- 0.152 L3 -0.097 +- 0.145 Pall -0.216 +- 0.186
+pal 121 Lall +0.031 +- 0.148 L3 +0.015 +- 0.089 Pall +0.168 +- 0.147
+rgb 16 Lall +1.141 +- 0.788 L3 +0.730 +- 0.569 Pall +1.375 +- 1.180
+rgba 6 Lall -0.099 +- 0.521 L3 +0.455 +- 0.472 Pall +0.644 +- 0.590
+gray 3 Lall -0.239 +- 0.970 L3 +0.065 +- 0.394 Pall -0.549 +- 0.938
+Lall small-fam mean +0.050, 95% upper +0.268 pt per well
+L3 small-fam mean +0.033, 95% upper +0.195 pt per well
+Pall small-fam mean +0.107, 95% upper +0.368 pt per well
+Lall: 1700_rgb wells 220 -0.240 +- 0.059 | other large families 497 -0.093 +- 0.055

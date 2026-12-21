@@ -1,0 +1,5 @@
+20:16:51 s61_bw3: 6 members, weights [2,1,1,1,1,3], tau 0.35: d10r53fh s15s_d11 s15s_d12 s19s_g31 s17s_e22 s60s_i02 
+20:17:20 val merged: 415 wells, members 6 | candidates in 592444 -> clusters 122641 | seen by all members 84867 | errors 0 | 13s
+[first] best tau 0.35 | mean 0.9184 | reweighted 0.9065 | bw:0.895 pal:0.857 rgb:0.922 rgba:0.958 | unfamiliar 0.8552 familiar 0.9319 | 35s
+[fused] best tau 0.35 | mean 0.9178 | reweighted 0.9068 | bw:0.896 pal:0.862 rgb:0.920 rgba:0.959 | unfamiliar 0.8533 familiar 0.9316 | 65s
+20:18:28 FUSE s61_bw3 VAL FINISHED

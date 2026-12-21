@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+cd /workspace/rogii/work && LOG=/workspace/scratch/dup/ext_e22t.log bash cpu.sh 8 runs/e22t/pred_fext.py

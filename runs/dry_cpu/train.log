@@ -1,0 +1,10 @@
+09:46:56 === dry_cpu start | cores [16, 24, 28, 36, 37, 42] | process
+09:46:56 preflight {'avail_gb': 715.5, 'load1': 14.7, 'ncpu': 176} OK
+09:46:56 dropped 23 training wells with annotation/ink agreement < 0.5
+09:46:56 train wells 5475 | val wells 415
+09:46:56 params 9.9 M
+09:47:07 step 2/6 loss 97.827 cls 1.633 bce 6.896 dice 0.982 row 4.398 mult 1.904 sem 5.299 zone 0.693 end 3.877 good 0.00 F 0.000 gn 318.4 lr 1.50e-04 | 0.3 img/s data 0.01 | gpu 0.0G rss 3.2G
+09:47:17 step 4/6 loss 70.889 cls 1.227 bce 4.202 dice 0.959 row 3.402 mult 0.637 sem 4.635 zone 0.618 end 1.264 good 0.00 F 0.000 gn 154.7 lr 1.28e-04 | 0.4 img/s data 0.01 | gpu 0.0G rss 3.3G
+09:47:25 step 6/6 loss 70.246 cls 1.108 bce 4.181 dice 0.944 row 3.490 mult 0.465 sem 4.270 zone 0.650 end 1.431 good 0.00 F 0.009 gn 114.8 lr 2.32e-05 | 0.4 img/s data 0.00 | gpu 0.0G rss 3.5G
+09:47:29 VAL step 6 loss 24.354 cls 1.235 bce 4.416 dice 0.944 row 3.561 mult 0.348 sem 4.198 good 0.000 F 0.003 mult_ok 1.000 zone_iou 0.766
+09:47:29 === done at step 6, 33s, peak rss 4.1 GB

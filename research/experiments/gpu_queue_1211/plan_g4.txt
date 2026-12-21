@@ -1,0 +1,2 @@
+train hf_r0 i01_s77 30000 {"seed":101,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet"}
+end

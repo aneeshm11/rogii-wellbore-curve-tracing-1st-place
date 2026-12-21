@@ -1,0 +1,4 @@
+[seam_clean_x tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "cut_file": "/workspace/scratch/seams_true_clean.parquet"} | mean 0.9115 | reweighted 0.9002 | bw:0.892 pal:0.852 rgb:0.914 rgba:0.955 | 34s
+[seam_clean_full tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "cut_file": "/workspace/scratch/seams_true_clean.parquet", "cut_x": false} | mean 0.9115 | reweighted 0.9003 | bw:0.892 pal:0.852 rgb:0.914 rgba:0.955 | 35s
+[seam_all_x tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "cut_file": "/workspace/scratch/seams_true.parquet"} | mean 0.9127 | reweighted 0.9031 | bw:0.892 pal:0.865 rgb:0.914 rgba:0.955 | 36s
+[seam_all_full tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "cut_file": "/workspace/scratch/seams_true.parquet", "cut_x": false} | mean 0.9125 | reweighted 0.9028 | bw:0.891 pal:0.865 rgb:0.914 rgba:0.955 | 37s

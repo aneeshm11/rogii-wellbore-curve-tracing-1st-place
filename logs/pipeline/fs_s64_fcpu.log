@@ -1,0 +1,32 @@
+7 wells | candidates 548 -> kept 541 (score s2 >= 0.02) | errors 0 | 0s
+7 wells | candidates 578 -> kept 549 (score s2 >= 0.02) | errors 0 | 0s
+7 wells | candidates 588 -> kept 555 (score s2 >= 0.02) | errors 0 | 0s
+7 wells | candidates 691 -> kept 536 (score s2 >= 0.02) | errors 0 | 0s
+7 wells | candidates 565 -> kept 562 (score s2 >= 0.02) | errors 0 | 0s
+7 wells | candidates 568 -> kept 553 (score s2 >= 0.02) | errors 0 | 0s
+7 wells, members 6 | candidates in 3296 -> clusters 614 | seen by all members 512 | errors 0 | 0s
+fused table written: /workspace/scratch/fs/s64_fcpu/mtest/d/fused.parquet | rule fused | 614 clusters of 7 wells | mean 0.788 | share >= 0.4: 0.853
+/workspace/scratch/fs/s64_fcpu/mtest/d/fusedf.parquet: 0 windows filled of 372 (0 wells) | wells with a kept candidate 7 -> 7 of 7 | lifted scores: median nan
+{'mis': 1000} | empty wells: 1000 | curves/well mean 0.0 max 0 | pts/well mean 0 max 0
+          id   status
+0   003bf3a0  missing
+1   006edb3a  missing
+2   00da89e8  missing
+3   010427c0  missing
+4   0122b4c7  missing
+5   0176a9bf  missing
+6   01acbc73  missing
+7   01b2e7a1  missing
+8   01d088c8  missing
+9   020290f9  missing
+10  0216d33d  missing
+11  0310cffd  missing
+12  033ddecf  missing
+13  0376f354  missing
+14  037731d8  missing
+15  03e73814  missing
+16  042d1fc2  missing
+17  045b736e  missing
+18  04b7d549  missing
+19  04c06ec7  missing
+/workspace/rogii/subs/s64_fcpu/submission.csv.zip: 0.0 MB, 1000 wells, col f tau 0.35 {}, 0s

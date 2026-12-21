@@ -1,0 +1,10 @@
+  unfamiliar & has b12 refs          n  19 | s_lfo - s2 = -0.282 +- 0.237 pt | wells moved >0.2pt 5
+  unfamiliar & no b12 refs           n  54 | s_lfo - s2 = -0.270 +- 0.195 pt | wells moved >0.2pt 21
+  familiar   & has b12 refs          n 339 | s_lfo - s2 = -0.016 +- 0.072 pt | wells moved >0.2pt 97
+  familiar   & no b12 refs           n   3 | s_lfo - s2 = +0.000 +- 0.000 pt | wells moved >0.2pt 0
+  zero training wells (all)          n  20 | s_lfo - s2 = -0.484 +- 0.459 pt | wells moved >0.2pt 9
+  zero training wells & has b12 refs n   2 | s_lfo - s2 = -1.333 +- 1.710 pt | wells moved >0.2pt 2
+well folds: wells per fold [83, 83, 83, 83, 83] | labelled rows per fold [18509, 18510, 18508, 18509, 18509] | training share per fold [np.float64(0.8), np.float64(0.8), np.float64(0.8), np.float64(0.8), np.float64(0.8)]
+family folds: wells per fold [139, 39, 79, 82, 76] | labelled rows per fold [54537, 9520, 9497, 9496, 9495] | training share per fold [np.float64(0.411), np.float64(0.897), np.float64(0.897), np.float64(0.897), np.float64(0.897)]
+   1700_rgb wells all in fold [0]
+   no-refs wells by family fold: fold 2: n 19 -0.252 | fold 3: n 16 -0.036 | fold 4: n 22 -0.418

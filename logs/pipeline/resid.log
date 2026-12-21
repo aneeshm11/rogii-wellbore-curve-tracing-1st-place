@@ -1,0 +1,9 @@
+== predicted points -> annotation
+   steep (vertical)    :  21566824 points | within 4 px 0.9469 | 4-6 px 0.0163 | 6-8 px 0.0066 | farther 0.0302 | mean offset of the matched (dx +0.38, dy -0.06) | of the 3-4 px ring (dx +1.21, dy -0.28) | of the 4-6 px ring (dx +0.99, dy -0.18)
+   diagonal            :   7384124 points | within 4 px 0.9554 | 4-6 px 0.0226 | 6-8 px 0.0064 | farther 0.0156 | mean offset of the matched (dx +0.30, dy -0.09) | of the 3-4 px ring (dx +1.23, dy -0.25) | of the 4-6 px ring (dx +1.32, dy -0.15)
+   sweep (horizontal)  : 118222373 points | within 4 px 0.9689 | 4-6 px 0.0145 | 6-8 px 0.0043 | farther 0.0122 | mean offset of the matched (dx +0.10, dy -0.18) | of the 3-4 px ring (dx +0.50, dy -0.76) | of the 4-6 px ring (dx +0.64, dy -0.73)
+== annotated points -> prediction
+   steep (vertical)    :  19706280 points | within 4 px 0.9767 | 4-6 px 0.0067 | 6-8 px 0.0041 | farther 0.0125 | mean offset of the matched (dx +0.28, dy -0.01) | of the 3-4 px ring (dx +0.90, dy -0.04) | of the 4-6 px ring (dx +0.56, dy -0.03)
+   diagonal            :   4733708 points | within 4 px 0.9843 | 4-6 px 0.0048 | 6-8 px 0.0029 | farther 0.0080 | mean offset of the matched (dx +0.08, dy -0.03) | of the 3-4 px ring (dx +0.44, dy -0.20) | of the 4-6 px ring (dx +0.33, dy -0.15)
+   sweep (horizontal)  :  53412651 points | within 4 px 0.9686 | 4-6 px 0.0045 | 6-8 px 0.0030 | farther 0.0239 | mean offset of the matched (dx +0.01, dy -0.06) | of the 3-4 px ring (dx +0.03, dy -0.43) | of the 4-6 px ring (dx -0.04, dy -0.22)
+55s

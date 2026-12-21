@@ -1,0 +1,2 @@
+option 1: rows 3723513 | AUC 0.7735 | hit share above quantile 0.00:0.9563 0.50:0.9849 0.75:0.9954 0.90:0.9985 | 85s
+option 1: held-out rows predicted | 156s

@@ -1,0 +1,17 @@
+{
+ "xlib_a01r_s1024": "1f16916d",
+ "xlib_a01r_s1024_q2k": "38258a80",
+ "xlib_a01r_s1024_q2kb": "38258a80",
+ "xlib_a01r_s1024_v4k": "ea8192cc",
+ "xlib_a01r_s1024_v4kb": "4efa55e3",
+ "xlib_a01r_s1024_v6k": "9b0f35b6",
+ "xlib_a01r_s1024_v6k_tta": "c71a018b",
+ "xlib_a01r_s1024_ttest": "9b16b942",
+ "xlib_a01r_s1024_e12val": "1a4ced4a",
+ "xlib_a01r_s1024_prof": "1a4ced4a",
+ "xlib_a01r_s1024_e12testR": "1a4ced4a",
+ "xlib_a01r_s1024_e12test": "8b123756",
+ "xlib_a01r_s1024_e12vall": "8b123756",
+ "xlib_a01r_s1024_fv120": "3becd87e",
+ "xlib_a01r_s1024_e12tr": "3becd87e"
+}

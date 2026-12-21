@@ -1,0 +1,3 @@
+d11|/workspace/rogii/work/runs/merged/s15s_d11/val|/workspace/rogii/work/runs/merged/s15s_d11/val/cands_s2.parquet|s2|0
+d10|/workspace/rogii/work/runs/merged/s13s_d10/val|/workspace/rogii/work/runs/merged/s13s_d10/val/cands_s2.parquet|s2|0
+d12|/workspace/rogii/work/runs/merged/s15s_d12/val|/workspace/rogii/work/runs/merged/s15s_d12/val/cands_s2.parquet|s2|0

@@ -1,0 +1,4 @@
+[base] regions 3958 in 147 wells | kept candidates 28314 | annotated strands 28697 | pairs 27436 (0.956 of strands, 0.969 of kept)
+pairs: mean F 0.9185 | precision 0.9109 | recall 0.9315
+unmatched PREDICTED rows (0.0891 of predicted): beyond the annotation's ends 0.0056 | inside a gap of the annotation 0.0208 | annotation present but > 4 px away 0.0627
+unmatched ANNOTATED rows (0.0685 of annotated): beyond the prediction's ends 0.0002 | inside a gap of the prediction 0.0042 | prediction present but > 4 px away 0.0641

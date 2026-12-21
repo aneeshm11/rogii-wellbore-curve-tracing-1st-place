@@ -1,0 +1,8 @@
+errors 4 ["ValueError('operands could not be broadcast together with shapes (1,502) (6,800) ')", "ValueError('operands could not be broadcast together with shapes (1,407) (5,800) ')"]
+[ec_a] 56 ribbon crops in 56 wells, 412 annotated strands | min prob 0.5 | 0s
+candidates from                              cands/crop strands paired mean F of pairs best-F per strand
+production dump (full window), centre +0.5          7.6          0.964          0.9178            0.9105
+production dump, centre +1.0 (old reading)          7.6          0.964          0.9188            0.9120
+specialist, zoomed crop                             7.0          0.898          0.9410            0.9187
+paired per crop, sum F of pairs / strands: production 0.8708 | specialist 0.8277 | difference -0.0431 +- 0.0187 | crops better 17, worse 23
+specialist run width 3.77 px

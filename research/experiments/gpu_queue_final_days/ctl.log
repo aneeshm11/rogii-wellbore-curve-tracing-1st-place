@@ -1,0 +1,6 @@
+12:10:44 fusion s62_c1 (held-out, plain decode): [fused] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.888 pal:0.861 rgb:0.921 rgba:0.958 | unfamiliar 0.8544 familiar 0.9310 | 73s
+12:10:49 fusion s62_c3 (held-out, plain decode): [fused] best tau 0.35 | mean 0.9176 | reweighted 0.9050 | bw:0.887 pal:0.859 rgb:0.921 rgba:0.959 | unfamiliar 0.8536 familiar 0.9313 | 73s
+12:10:49 reference six-member fusion:        [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9057 | bw:0.888 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8558 familiar 0.9310 | 79s
+12:12:41 STROKE FRAME s62_c1: PM_s62_c1                                mean 0.9231 rew 0.9135 | bw:0.910 pal:0.868 rgb:0.925 rgba:0.961 | raw 9.20 MB/well -> test ~8.5 GB | vertice
+12:14:34 STROKE FRAME s62_c3: PM_s62_c3                                mean 0.9233 rew 0.9134 | bw:0.910 pal:0.866 rgb:0.925 rgba:0.961 | raw 9.20 MB/well -> test ~8.5 GB | vertice
+12:14:34 CTL DONE

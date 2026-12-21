@@ -1,0 +1,1 @@
+pseudo set /workspace/rogii/work/pseudo/yd_plushard: 2328 wells | by source {'test': 996, 'hf': 920, 'val': 412} | clean_frac >= 0.5: 2269 {'rgb': 1298, 'pal': 343, 'bw': 329, 'rgba': 288, 'gray': 11}

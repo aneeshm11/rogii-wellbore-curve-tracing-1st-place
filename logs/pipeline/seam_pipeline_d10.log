@@ -1,0 +1,9 @@
+22:09:03 events: 377 wells, 49451 gap events inside kept candidates | 119s label: no seam 23753 (of them: one object with its own gap 3400 , strand ambiguity 6357 ) | seam (object above ends, object below starts) 909 in 133 wells | unmatched side 24789 
+22:10:35 classifier: events 49451 | labelled 24662 | seams 909 | AUC 0.9898 | average precision 0.942   p >= 0.9: flagged 734 | seams among them 728 (precision 0.99, recall 0.80) | flagged among the events without a matched side: 449 
+22:10:42 cut dump: 415 wells | candidates 112760 -> 115600 | splits 2840 in 132 wells | cuts used 1183 | errors 0 | 4s
+22:10:49 val merged: 415 wells, members 1 | candidates in 115600 -> clusters 115600 | seen by all members 115600 | errors 0 | 5s
+22:12:03 val table: 415 wells (dump files 415), 113796 candidates, counted by the metric 94375, paired share 0.762, 1s
+22:19:03 held-out CV: BEST s2 tau 0.35: mean 0.9169 reweighted 0.9060 | raw tau 0.6: mean 0.9116 reweighted 0.9003
+[s2 tau=0.35] mean 0.9169 | reweighted 0.9060 | bw:0.898 pal:0.858 rgb:0.920 rgba:0.956
+22:19:03 PIPE chk1_d10c VAL FINISHED
+22:19:03 SEAM VAL d10_cst DONE

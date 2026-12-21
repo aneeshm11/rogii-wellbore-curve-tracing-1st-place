@@ -1,0 +1,6 @@
+waitrun hf_bp 13000
+dump hf_bp fvall,fhf
+train hf_dash hf_r0 13000 {"init":"/workspace/rogii/work/runs/hf_r0/final.pt","lr":0.0001,"warmup":300,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet","pseudo":"/workspace/rogii/work/pseudo/yd_plushard","pseudo_min_clean":0.2,"seed":111,"p_dash":0.15}
+dump hf_dash fvall,fhf
+train hf_sth hf_r0 13000 {"init":"/workspace/rogii/work/runs/hf_r0/final.pt","lr":0.0001,"warmup":300,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet","pseudo":"/workspace/rogii/work/pseudo/yd_plushard","pseudo_min_clean":0.2,"seed":111}
+dump hf_sth fvall,fhf

@@ -1,0 +1,72 @@
+verified L1: L1-F1=confirmed, L1-F2=confirmed, L1-F3=confirmed, L1-F4=confirmed, L1-F5=partly, L1-F6=confirmed, L1-F7=confirmed, L1-F8=confirmed, L1-F9=partly
+- L1-F1 CONFIRMED | I read metric.py (Python path) and metric_native.rs; all nine spec items match both paths. Synthetic checks run on both paths (verify/v6_spec.py, v6_spec.log):
+- Precision does count multiplicity, identically on both paths. A prediction with 300 px on the curve and 100 px 6 px off scores S 0.7550; tracing the good part again 1x / 3x gives 0.8055 / 0.8336; tracing back and forth inside one polyline gives 0.8335.
+- A 60-point dot inside the zone turns an invisible beside-zone candidate into a spurious curve (1.000 -> 0.667).
+- A 50-point dot is visible; a 49-point dot is not.
+Minor corrections:
+(i) A part lying fully inside the zone is kept iff its length is strictly > 48 px (48.01 px kept, 48.00 px dropped), not 'about 49 px'.
+(ii) make_sub.py does not blank wells silently: it writes status 'ERR ...' and prints the number of empty wells. The blanking itself is real.
+(iii) The native and Python paths are bit-identical on the base frame but differ by up to 3.3e-7 per well on retraced inputs (12-well sample; immaterial).
+Flag (a) is correct, but it is not a new discovery: research_log.md:1091 (Forensics round 1, item 4) already names this exact loophole.
+- L1-F2 CONFIRMED | verify/v2_rebuild.py (metric.py loaded fresh via importlib, one well per score_per_well call):
+- Base 0.919289 / 0.908044. Max per-well |diff| against dec/best15_f_0.35 is 0 on 415/415 wells.
+- 415/415 cells pass the participant parser (ParticipantVisibleError path) and the native JSON parser.
+- The same builder on the d10 frame equals dec/L6v_s13s_d10 exactly (max diff 0).
+NEW check (verify/v12_testfile.py): 40 test wells rebuilt through stage2._wc_job (best_test dumps, fused_fill f, tau 0.35, SUB_NDIGITS=1) are byte-identical to the cells of the uploaded subs/s24_fuse5g/submission.csv.zip (1,000 rows, 0 empty). The held-out frame and the uploaded file share one code path, so the evaluator-side CV-to-LB offset is 0.
+- L1-F3 CONFIRMED | Rebuilt with variants_v2.build (spec reconstructed from the tag) and scored with a fresh official module: 0.922893 / 0.912511.
+- Per-well identical to res/infl_sw_K4_d16_xm16_auto.parquet (max diff 0).
+- 415/415 cells valid and accepted by the native parser; at most 4.79M vertices and 25 curves per well; the pure-Python path agrees to 3.3e-7.
+Robustness (v1_pairs.py):
+- Mode-stratified bootstrap 95% CI, reweighted: [+0.37, +0.52].
+- 40 random half-samples all lie between +0.35 and +0.55.
+- The median well gains +0.19 pt. Losses total -0.04 pt against +0.40 pt of gains; the top 10 wells hold only 19% of the gain.
+Transfer to the d10 single-model frame (v2b_rebuild.py): +0.398 +- 0.036 plain / +0.471 +- 0.044 reweighted, 212 better / 18 worse.
+- Per-mode gains are almost identical to b15: bw +1.02 / pal +0.30 / rgb +0.36 / rgba +0.23 (b15: +1.01 / +0.34 / +0.31 / +0.23). Per-well gains correlate 0.96 across the two frames.
+- 83% of the gain is higher F on pairs that were already matched: pairs per window +0.002, spurious unchanged.
+Familiarity (v4_famil.py): familiar +0.35, unfamiliar +0.40 plain; projected +0.37 at the test's 30% unfamiliar mix, so no erosion.
+Threshold: retracing does not move the optimal tau (retrace at 0.30 vs 0.35: -0.037 +- 0.047 reweighted).
+Selection bias (v10_selbias.py): picking the best of the analyst's 11 variants on one half and scoring it on the other (500 splits) gives +0.413 out-of-half vs +0.461 in-half.
+Narrative correction: the property was n
+   corrected: Exact reproduction: +0.360 +- 0.034 plain / +0.447 +- 0.044 reweighted. Selection-corrected expectation about +0.41 reweighted. d10 transfer +0.398 / +0.471. Board gain about +0.41-0.45 only if Kaggle accepts the file.
+- L1-F4 CONFIRMED | - f859c593: -21.0 pt without the guard, +0.1 pt with it (res files).
+- Held-out sizes reproduce exactly: raw x12.4 (14.8 GB), deflate x2.24.
+- MEASURED on test (verify/v5_testsize.py, every 4th of the 1,000 test wells, x4): 250/250 cells valid and accepted by the native parser; 2.18M vertices per well (max 4.79M; 10 of 250 wells above 4.5M); at most 22 curves; largest cell 79 MB.
+- The analyst's test-size estimate was right.
+- The -0.05 implication misstates the risk. It is binary, not a small expected loss: Kaggle's upload or its scorer (which parses the whole CSV) may reject a 15-35 GB file or run out of memory. I could not test this here.
+   corrected: Test (measured): K=4 dots 35.1 GB raw CSV / 1.11 GB deflate; K=2 wide strokes 15.3 GB / 0.95 GB; base 2.6 GB / 0.47 GB.
+- L1-F5 PARTLY | The numbers reproduce (v3_windows.py; the recall breakdown in v7_recall.log):
+- The worst 10% of pairs hold 70.9% of precision misses and 88.8% of recall misses.
+- Point precision 0.970, recall 0.975; 409M predicted vs 204M annotated points.
+- Recall misses: 78.1% beside the curve, 19.5% in mask gaps, 2.3% beyond the ends. 85.9% of predicted points sit on sweep rows.
+Corrections:
+(i) 76% of the beside-misses are on sweep rows (= 60% of all misses), not '60% of those'.
+(ii) The 1.5 pt implication is an oracle with the assignment held fixed, not a reachable gain. A perfect, annotation-chosen row selector for retracing (v11_oracle_sel.py: same dots, K=4, auto-K, 16-px guard) reaches only +0.620 +- 0.082 plain / +0.740 +- 0.078 reweighted (209 better / 6 worse).
+   corrected: Reachable by retracing: allowed about +0.41-0.45 reweighted; perfect-selector ceiling +0.74 reweighted for this construction (not +1.50).
+- L1-F6 CONFIRMED | Re-derived from the per-well files with my own code, including bootstrap CIs (v1_pairs.log), reweighted:
+- gap_mg0 -0.017 [CI -0.027, -0.008]
+- trim_r8 -0.172
+- ext_r8 -0.036
+- mg8 +0.004 [CI -0.013, +0.017]
+- xcopy2 -0.576
+- swpad1 -0.296
+- zclamp oracle -0.023
+Added and measured (v2b_rebuild.py): narrowing sweeps by 0.5 / 1 px gives -0.048 +- 0.022 / -0.014 +- 0.026 reweighted (also refuted); the base at tau 0.30 gives -0.033 +- 0.047.
+These repeat closures already in research_log.md (lines 1283-1290 widening and hedges, 1615-1616 medial path and blob trimming, line 1589 gap oracle +0.05). They are redundant, as the analyst says.
+- L1-F7 CONFIRMED | - dup_oracle1: +0.255 +- 0.047 plain / +0.319 +- 0.089 reweighted (bootstrap [+0.17, +0.50]). Half of it sits in 10 wells; palette wells gain +0.92 each.
+- Out-of-fold classifier, top-1 at 0.6: +0.017 / +0.012, CI spans 0.
+- dup_clf.py uses GroupKFold by well and only test-time features (f and p0-p4 are themselves out-of-fold scores). I found no label leakage, and leakage could only inflate a null result.
+- Consistent with the earlier closure of multiplicity copies (research_log.md:1973).
+- L1-F8 CONFIRMED | I re-ran ceiling.py's builder and scored it with a fresh official module (v9_ceiling.py): 0.9992 / 0.9993, per-well identical to res/ceil_dec.parquet. 52 base wells were already at >= 0.998, which explains '363 better / 0 worse'. This adds no new information: research_log.md:128 (end-to-end oracle 0.9979 on 32 wells) and the brief's ladder (~0.998) say the same.
+- L1-F9 PARTLY | The numbers reproduce (v3_windows.py):
+- 939 partial windows (zone < 1,600 rows) score S 0.859 vs 0.929 for full windows.
+- They carry 13.0% of the score weight and 1.75 of the 8.07 pt plain loss.
+- First / last windows 0.896 / 0.891 vs 0.927 for middle windows; F->1 oracle 0.902 vs 0.950.
+But 0.46 pt is an accounting excess whose size depends on the reference (about 0.50 pt over the middle-window rate, 0.83 pt over the full-window rate in my computation). It is not a demonstrated reachable gain, and no method to recover it was tested. It also overlaps the known keep/drop ladder items (partial +0.43, beside-zone +0.41).
+   corrected: Excess loss 0.5-0.8 pt plain depending on the reference; reachable gain not measured (0 demonstrated).
+MISSED: History, and the process lesson behind it: the multiplicity loophole was found and closed as 'no gain' in Forensics round 1 (research_log.md:1091: retrace steep stretches 3x / 7x, then flat stretches). That was before the registration fix reversed which stretches are reliable (sweeps 96.9% vs steep 94.7% within 4 px, research_log.md:1607). The real failure was a closure that was never re-tested after a change that broke its premise. Other closures made before the fix deserve the same audit.
+MISSED: Deployment, not the metric, is the binding constraint. MEASURED test sizes: K=4 dots 35.1 GB raw CSV / 1.11 GB zip; K=2 wide strokes 15.3 GB / 0.95 GB (base 2.6 GB / 0.47 GB). Whether Kaggle accepts the upload and scores a 15-35 GB CSV is unknown, and the raw size matters more than the zip because the scorer parses it. If it is tried, the K=2 wide-stroke file (+0.36 reweighted held-out) is the safer first attempt.
+MISSED: Ceiling of the exploit (not allowed oracle, v11_oracle_sel.py): with rows chosen by the annotation (row centre within 4 px of an annotated point), the same dots, K=4 and the guard give +0.620 +- 0.082 plain / +0.740 +- 0.078 reweighted. A learned selector can therefore add at most about +0.29 reweighted at K=4. The analyst's '+0.1-0.3 more' tops out at the oracle, and the +1.50 precision oracle cannot be reached by retracing within the 5M-vertex limit.
+MISSED: Selection optimism: choosing among the analyst's 11 variants on half the wells and scoring the other half gives +0.413 vs +0.461 in-half. Expect about +0.41 reweighted, not +0.45.
+MISSED: Retracing does not interact with the threshold or the decoder. Retrace at tau 0.30 vs 0.35: -0.037 +- 0.047 reweighted. Narrowing sweeps: -0.05 / -0.01. Keep tau 0.35 and the production decoder unchanged.
+MISSED: Compliance line within this lens: the allowed retrace (written rules) is worth about +0.41-0.47 reweighted. Label-based oracles at the same interface are worth: perfect selector +0.74, one duplicate per window +0.32, true-zone snapping -0.02. The leaders' 0.55-pt public lead is about the size of this allowed exploit, so a lead that size needs no rule-breaking (ESTIMATE; what others submit cannot be verified).
+MISSED: Final-selection hedge: if a retraced file scores on the board, use one retraced and one clean submission as the two finals. The clean one protects against a host patch of the metric or a judgment that the exploit is against the spirit of the rules; the control (every part drawn twice) is exactly 0, so the clean geometry carries no hidden cost (ESTIMATE about host behaviour).

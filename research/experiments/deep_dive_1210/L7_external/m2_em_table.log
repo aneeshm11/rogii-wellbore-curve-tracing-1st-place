@@ -1,0 +1,9 @@
+global mean f (all rows) 0.7120 ; counted rows 0.7601 ; paired rate counted 0.7591
+w EM prior quantiles [0.242 0.633 0.809 0.949 1.   ]
+wt EM prior quantiles [0.    0.622 0.909 1.    1.   ]
+em_w_1.0     decisions changed   3517 rows (0.0304); among counted 2140
+em_w_0.5     decisions changed   1669 rows (0.0144); among counted 903
+em_w_0.25    decisions changed    865 rows (0.0075); among counted 484
+em_wt_1.0    decisions changed   4594 rows (0.0397); among counted 2554
+em_wt_0.5    decisions changed   2433 rows (0.0210); among counted 1184
+em_wt_0.25   decisions changed   1303 rows (0.0112); among counted 607

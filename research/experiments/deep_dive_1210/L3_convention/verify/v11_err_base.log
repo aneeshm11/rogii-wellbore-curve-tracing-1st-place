@@ -1,0 +1,3 @@
+targets 6659: annotated share of matched refs, all targets 0.812 | targets with y=1 0.854 | y=0 0.610
+  kept & y=1 (right) 0.858 | kept & y=0 (wrongly kept) 0.775 | dropped & y=0 (right) 0.580 | dropped & y=1 (wrongly dropped) 0.591
+  annotated share of ALL substantial labelled reference chains (n>=3) in these families: 0.858

@@ -1,0 +1,7 @@
+fold 0 AUC 0.8841
+  importance: f:0.37 plen:0.14 fam:0.12 xr:0.09 zfrac:0.08 qual:0.08 n_kept:0.06 m_pal:0.01
+fold 1 AUC 0.7406
+fold 2 AUC 0.8594
+fold 3 AUC 0.8779
+fold 4 AUC 0.8621
+OOF AUC 0.8478 | 64-256: AUC 0.845, true among p>=0.5 0.681 (n 227493) | 256-512: AUC 0.778, true among p>=0.5 0.460 (n 4058) | 512-99999: AUC 0.830, true among p>=0.5 0.368 (n 95) | 29s

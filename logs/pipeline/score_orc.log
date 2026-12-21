@@ -1,0 +1,10 @@
+48 wells from /workspace/scratch/oracle_dump_f0.98
+[wide=4.0] mean 0.9940 | reweighted 0.9960 | bw:1.000(2) pal:1.000(1) rgb:0.993(41) rgba:0.999(4) | 5s
+[wide=8.0] mean 0.9973 | reweighted 0.9982 | bw:1.000(2) pal:1.000(1) rgb:0.997(41) rgba:0.999(4) | 4s
+[wide=12.0] mean 0.9985 | reweighted 0.9989 | bw:1.000(2) pal:1.000(1) rgb:0.998(41) rgba:0.998(4) | 4s
+[wide=16.0] mean 0.9980 | reweighted 0.9986 | bw:1.000(2) pal:0.999(1) rgb:0.998(41) rgba:0.996(4) | 4s
+48 wells from /workspace/scratch/oracle_dump_fNone
+[wide=4.0] mean 0.9997 | reweighted 0.9998 | bw:1.000(2) pal:1.000(1) rgb:1.000(41) rgba:1.000(4) | 4s
+[wide=8.0] mean 0.9998 | reweighted 0.9999 | bw:1.000(2) pal:1.000(1) rgb:1.000(41) rgba:1.000(4) | 4s
+[wide=12.0] mean 0.9995 | reweighted 0.9996 | bw:1.000(2) pal:1.000(1) rgb:1.000(41) rgba:0.999(4) | 4s
+[wide=16.0] mean 0.9988 | reweighted 0.9991 | bw:1.000(2) pal:0.999(1) rgb:0.999(41) rgba:0.996(4) | 3s

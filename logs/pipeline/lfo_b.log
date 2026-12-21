@@ -1,0 +1,2 @@
+[lfo_noid tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9106 | reweighted 0.8989 | bw:0.893 pal:0.846 rgb:0.913 rgba:0.956 | 43s
+[lfo_noid_reg tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9103 | reweighted 0.8979 | bw:0.894 pal:0.839 rgb:0.913 rgba:0.958 | 47s

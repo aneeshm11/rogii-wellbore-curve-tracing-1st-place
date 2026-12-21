@@ -1,0 +1,5 @@
+CN50                                     mean 0.9331 rew 0.9231 | bw:0.916 pal:0.880 rgb:0.936 rgba:0.967 || plain +0.975 +- 0.159 pt | rew +0.915 +- 0.132 pt | better 219 worse 32 | n 415 | per window: pairs 4.1583 missed 0.2435 spurious 0.2301 | raw 11.76 MB/well | 116s
+CN50bad                                  mean 0.9319 rew 0.9215 | bw:0.914 pal:0.876 rgb:0.935 rgba:0.967 || plain +0.857 +- 0.160 pt | rew +0.756 +- 0.135 pt | better 202 worse 36 | n 415 | per window: pairs 4.1521 missed 0.2497 spurious 0.2363 | raw 16.00 MB/well | 118s
+CN50w                                    mean 0.9335 rew 0.9237 | bw:0.917 pal:0.880 rgb:0.936 rgba:0.967 || plain +1.014 +- 0.159 pt | rew +0.972 +- 0.132 pt | better 231 worse 27 | n 415 | per window: pairs 4.1582 missed 0.2436 spurious 0.2302 | raw 14.60 MB/well | 145s
+CN34w                                    mean 0.9335 rew 0.9235 | bw:0.916 pal:0.880 rgb:0.936 rgba:0.967 || plain +1.010 +- 0.159 pt | rew +0.953 +- 0.133 pt | better 228 worse 29 | n 415 | per window: pairs 4.1588 missed 0.2430 spurious 0.2296 | raw 13.46 MB/well | 156s
+09:53:28 CONQ DONE

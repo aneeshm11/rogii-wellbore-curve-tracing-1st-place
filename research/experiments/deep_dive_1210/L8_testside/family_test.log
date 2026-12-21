@@ -1,0 +1,193 @@
+/workspace/scratch/diag/L8_testside/family_test.py:22: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  g1 = pt.groupby("fbin").agg(n_test=("pred", "size"), pred=("pred", "mean"), lo=("pred_lo", "mean"), hi=("pred_hi", "mean"))
+/workspace/scratch/diag/L8_testside/family_test.py:23: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  g1["loss_pts"] = pt.groupby("fbin").pred.apply(lambda s: (1 - s).sum() / 10.0)
+/workspace/scratch/diag/L8_testside/family_test.py:24: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  g2 = sv.groupby("fbin").agg(n_b12=("s", "size"), b12_actual=("s", "mean"), b12_oofpred=("pred_oof", "mean"))
+ensemble OOF on b12: R2 0.182 spearman 0.597
+TEST predicted mean: ensemble 0.9031 | per model ridge_small 0.8981 ridge_all 0.8998 lgb_small 0.9082 lgb_all 0.9064 | mode x fam only 0.9041
+
+by familiarity (training wells with the same width and mode):
+       n_test    pred      lo      hi  loss_pts  n_b12  b12_actual  b12_oofpred
+fbin                                                                           
+0          76  0.8302  0.7754  0.8774    1.2907     20      0.8093       0.8428
+1-4       108  0.8537  0.8097  0.8949    1.5796     29      0.8825       0.8680
+5-19      118  0.8796  0.8474  0.9113    1.4212     24      0.8651       0.8884
+20-99     278  0.9082  0.8853  0.9321    2.5524     94      0.9366       0.9285
+100+      420  0.9323  0.9121  0.9482    2.8427    248      0.9311       0.9312
+
+by mode:
+      n_test    pred      lo      hi  loss_pts  n_b12  b12_actual  b12_oofpred
+mode                                                                          
+bw       192  0.8917  0.8679  0.9173    2.0798   31.0      0.8996       0.9107
+gray       4  0.8256  0.7724  0.8659    0.0698    NaN         NaN          NaN
+pal      184  0.8652  0.8311  0.8999    2.4805   25.0      0.8594       0.8889
+rgb      569  0.9173  0.8901  0.9399    4.7036  329.0      0.9222       0.9196
+rgba      51  0.9308  0.9108  0.9468    0.3531   30.0      0.9580       0.9515
+
+by mode x unfamiliar (<20):
+          n_test    pred  loss_pts  n_b12  b12_actual  b12_oofpred
+mode unf                                                          
+bw   0       107  0.9287    0.7634   21.0      0.9453       0.9338
+     1        85  0.8451    1.3164   10.0      0.8036       0.8622
+gray 1         4  0.8256    0.0698    NaN         NaN          NaN
+pal  0        83  0.8628    1.1388   12.0      0.8849       0.8932
+     1       101  0.8672    1.3417   13.0      0.8358       0.8848
+rgb  0       465  0.9301    3.2481  284.0      0.9306       0.9294
+     1       104  0.8601    1.4555   45.0      0.8692       0.8578
+rgba 0        43  0.9431    0.2448   25.0      0.9685       0.9569
+     1         8  0.8647    0.1082    5.0      0.9054       0.9242
+
+197 test families; predicted loss total 9.69 pt; families with a b12 well: 58 holding 751 test wells and 6.00 pt; families with >= 5 b12 wells: 502 test wells, 3.49 pt
+test wells in families WITHOUT any b12 well: 249 (3.69 pt of predicted loss); without any training well: 76 (1.29 pt)
+
+top 30 families by predicted loss mass:
+           n_test   pred  pred_lo  pred_hi  n_train  loss_pts  n_b12  b12_actual  b12_oofpred  clean    unc  exp_err_pw  kin_pw  cand_pw  empty  cnt_dev  cum_share
+fam_key                                                                                                                                                            
+rgb_1700      212  0.937    0.917    0.953     2040     1.335    139       0.935        0.931  0.828  0.037       0.266   5.833    7.814  0.000    0.212      0.138
+rgb_1650       73  0.935    0.919    0.947      480     0.477     39       0.887        0.929  0.810  0.032       0.330   4.842    6.620  0.001    0.234      0.187
+pal_869        28  0.844    0.798    0.888       29     0.437      3       0.784        0.949  0.406  0.153       1.027   3.109    9.013  0.000    0.796      0.232
+pal_1010       28  0.860    0.834    0.891       37     0.392      0         NaN          NaN  0.552  0.090       0.881   5.002    9.602  0.000    0.835      0.273
+rgb_1275       38  0.909    0.880    0.931      208     0.344     17       0.947        0.908  0.712  0.054       0.425   3.455    7.859  0.000    0.272      0.308
+pal_909        27  0.885    0.858    0.916       32     0.310      9       0.918        0.874  0.579  0.119       0.797   4.310    7.712  0.000    0.798      0.340
+bw_2064        43  0.931    0.917    0.950       58     0.296      1       0.957        0.963  0.903  0.027       0.155   2.755    3.430  0.003    0.285      0.371
+pal_949        10  0.819    0.781    0.861       11     0.181      0         NaN          NaN  0.585  0.105       1.040   4.228    9.500  0.000    1.104      0.389
+bw_1816        12  0.854    0.816    0.892       11     0.175      0         NaN          NaN  0.725  0.071       0.492   3.800    6.280  0.004    0.394      0.407
+rgb_850        20  0.916    0.888    0.938      200     0.168     21       0.908        0.927  0.628  0.085       0.446   3.254    6.305  0.001    0.331      0.425
+bw_1888        19  0.915    0.893    0.933       54     0.161      4       0.857        0.885  0.927  0.026       0.152   3.317    4.295  0.000    0.148      0.441
+rgb_1696       13  0.878    0.850    0.899      110     0.159      5       0.962        0.897  0.671  0.064       0.866   7.598   10.742  0.000    1.372      0.458
+bw_1960        31  0.949    0.938    0.968       43     0.157     13       0.966        0.944  0.967  0.013       0.053   2.277    2.596  0.000    0.125      0.474
+bw_1856        14  0.893    0.866    0.919       24     0.150      3       0.970        0.947  0.857  0.026       0.252   2.698    4.692  0.000    0.242      0.489
+rgb_825        11  0.871    0.838    0.901       41     0.142      6       0.916        0.899  0.605  0.124       0.553   2.957    5.718  0.000    0.507      0.504
+pal_889        11  0.875    0.844    0.905        9     0.137      0         NaN          NaN  0.721  0.061       0.718   4.148    8.053  0.000    0.204      0.518
+pal_929         9  0.856    0.825    0.891        6     0.130      1       0.916        0.883  0.857  0.037       0.440   3.905    6.245  0.000    0.602      0.532
+rgba_1700      16  0.935    0.919    0.950      104     0.104      2       0.876        0.937  0.642  0.039       0.424   9.192   11.452  0.002    0.225      0.542
+rgb_1701       19  0.947    0.929    0.962      119     0.101      6       0.974        0.958  0.818  0.052       0.214   3.343    4.983  0.001    0.205      0.553
+rgb_1725       18  0.946    0.927    0.959      111     0.098     10       0.980        0.951  0.863  0.042       0.223   4.793    6.214  0.001    0.488      0.563
+bw_1792         5  0.818    0.786    0.852       14     0.091      2       0.777        0.874  0.660  0.084       0.941   3.600    7.321  0.000    0.467      0.572
+pal_960         7  0.872    0.843    0.899        7     0.090      2       0.413        0.852  0.595  0.056       0.544   5.080    7.966  0.000    0.486      0.582
+bw_1752         5  0.835    0.812    0.863        4     0.083      0         NaN          NaN  0.385  0.135       0.964   4.724    7.908  0.000    0.424      0.590
+rgb_2138        2  0.593    0.368    0.794        4     0.081      1       0.611        0.787  0.026  0.246       2.004   2.483   12.116  0.067    0.856      0.598
+pal_939         4  0.816    0.771    0.844        1     0.074      0         NaN          NaN  0.636  0.054       0.676   5.675   10.859  0.000    0.505      0.606
+rgb_1237       11  0.935    0.920    0.949       38     0.072      2       0.927        0.916  0.772  0.038       0.247   3.747    5.400  0.000    0.227      0.613
+rgb_1188        8  0.911    0.896    0.929       73     0.071      6       0.938        0.894  0.748  0.066       0.465   4.240    6.265  0.000    0.797      0.621
+rgb_512         1  0.334    0.000    0.674        0     0.067      0         NaN          NaN  0.000  0.057       1.840   1.000   35.000  0.000    0.000      0.628
+bw_1760         6  0.890    0.865    0.923       11     0.066      1       0.969        0.772  0.821  0.053       0.241   3.751    4.904  0.000    0.294      0.635
+rgb_1170        1  0.367    0.000    0.775        0     0.063      0         NaN          NaN  0.882  0.044       0.167   0.000    2.671  1.000    0.000      0.641
+worst-predicted 50 test wells hold 16.7% of the predicted loss; they are 70% unfamiliar, 58% scanned (bw/pal/gray)
+worst-predicted 100 test wells hold 27.9% of the predicted loss; they are 64% unfamiliar, 63% scanned (bw/pal/gray)
+worst-predicted 200 test wells hold 45.6% of the predicted loss; they are 57% unfamiliar, 64% scanned (bw/pal/gray)
+worst-predicted 300 test wells hold 58.8% of the predicted loss; they are 52% unfamiliar, 60% scanned (bw/pal/gray)
+
+b12: kept-in-zone per window / annotators' count. True ratio: median 1.000, |log| > log 1.5 in 19.0% of wells (score 0.868 vs 0.931); family-expected ratio (families with >= 3 training wells, 379 wells): median 0.945, corr(log r_fam, log r_true) 0.028
+  r_fam in [0, 0.67): b12 138 wells score 0.937 (true ratio median 1.00) | test 302 wells, predicted 0.928
+  r_fam in [0.67, 0.85): b12 33 wells score 0.948 (true ratio median 1.00) | test 92 wells, predicted 0.913
+  r_fam in [0.85, 1.15): b12 62 wells score 0.919 (true ratio median 1.00) | test 178 wells, predicted 0.917
+  r_fam in [1.15, 1.5): b12 61 wells score 0.911 (true ratio median 1.00) | test 119 wells, predicted 0.918
+  r_fam in [1.5, 99): b12 85 wells score 0.922 (true ratio median 1.00) | test 175 wells, predicted 0.879
+  test wells without a usable family count (< 3 training wells): 134
+
+test families (>= 4 test wells) whose kept count per window is far from the training annotators' count (median ratio < 0.8 or > 1.25):
+            n  r_med  kin_pw  ann_fam  ntr   pred  n_b12  b12_actual
+fam_key                                                             
+bw_1792     5  0.362   3.600    5.584   14  0.818      2       0.777
+pal_888     8  0.450   2.829    4.537    3  0.922      1       0.941
+bw_1888    19  0.473   3.317    4.353   54  0.915      4       0.857
+pal_869    28  0.516   3.109    3.828   29  0.844      3       0.784
+pal_858     5  0.519   2.400    3.856    7  0.874      1       0.975
+rgb_825    11  0.521   2.957    3.841   41  0.871      6       0.916
+pal_860     4  0.544   2.388    3.675    9  0.922      0         NaN
+rgb_1725   18  0.552   4.793    5.264  111  0.946     10       0.980
+rgb_850    20  0.556   3.254    4.301  200  0.916     21       0.908
+rgb_1701   19  0.566   3.343    3.532  119  0.947      6       0.974
+pal_868     5  0.577   2.916    3.541   17  0.935      2       0.877
+bw_1856    14  0.599   2.698    3.529   24  0.893      3       0.970
+pal_960     7  0.632   5.080    6.333    7  0.872      2       0.413
+pal_879     5  0.642   2.879    4.349   12  0.882      2       0.946
+rgb_1275   38  0.665   3.455    3.008  208  0.909     17       0.947
+bw_1760     6  0.686   3.751    5.525   11  0.890      1       0.969
+rgb_1651    7  0.686   3.056    4.440    6  0.916      0         NaN
+pal_889    11  0.711   4.148    5.287    9  0.875      0         NaN
+rgb_1237   11  0.718   3.747    4.176   38  0.935      2       0.927
+bw_1752     5  0.742   4.724    6.815    4  0.835      0         NaN
+rgb_1836    6  1.260   1.992    1.587   74  0.929      3       0.663
+rgb_2550    4  1.351   7.400    5.977   53  0.891      4       0.958
+pal_949    10  1.353   4.228    3.194   11  0.819      0         NaN
+rgba_1700  16  1.362   9.192    7.434  104  0.935      2       0.876
+pal_1010   28  1.394   5.002    4.060   37  0.860      0         NaN
+rgb_816     6  1.469   4.671    2.383   22  0.898      1       0.945
+bw_2272     4  1.474   3.626    2.087    4  0.891      0         NaN
+rgb_818     6  1.931   3.569    1.882   30  0.902      2       0.983
+
+same families on b12 (actual):
+            n  r_med  rt_med      s
+fam_key                            
+bw_1760     1  0.724   4.000  0.969
+bw_1792     2  0.711   1.659  0.777
+bw_1856     3  0.602   1.000  0.970
+bw_1888     4  1.038   0.955  0.857
+pal_858     1  0.539   1.013  0.975
+pal_868     2  0.960   0.887  0.877
+pal_869     3  0.523   1.000  0.784
+pal_879     2  0.731   0.883  0.946
+pal_888     1  1.727   0.931  0.941
+pal_960     2  0.651   0.983  0.413
+rgb_1237    2  1.211   0.965  0.927
+rgb_1275   17  0.669   1.000  0.947
+rgb_1701    6  0.589   1.000  0.974
+rgb_1725   10  0.446   0.885  0.980
+rgb_1836    3  1.260   1.958  0.663
+rgb_2550    4  0.549   1.193  0.958
+rgb_816     1  0.899   0.714  0.945
+rgb_818     2  0.808   1.066  0.983
+rgb_825     6  0.521   1.000  0.916
+rgb_850    21  0.539   1.000  0.908
+rgba_1700   2  1.426   2.207  0.876
+
+agree_14_15: mean disagreement 0.0052 | spearman(disagreement, predicted loss) 0.503 | spearman(disagreement, exp_err_pw) 0.660 | wells identical 0.59
+  by decile of predicted score (0 = worst):
+dec               0         1         2         3         4         5         6         7         8         9
+n          100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000
+pred         0.7298    0.8286    0.8718    0.9005    0.9195    0.9341    0.9452    0.9544    0.9658    0.9816
+dis          0.0173    0.0097    0.0068    0.0053    0.0030    0.0034    0.0012    0.0025    0.0015    0.0014
+dis_share    0.3317    0.1869    0.1311    0.1008    0.0580    0.0651    0.0223    0.0479    0.0290    0.0272
+  families holding the most disagreement:
+            n     dis    pred  dis_mass  loss_pts  n_b12  n_train
+fam_key                                                          
+rgb_1700  212  0.0035  0.9371    0.1412    1.3345    139     2040
+pal_869    28  0.0114  0.8441    0.0615    0.4366      3       29
+pal_909    27  0.0104  0.8852    0.0541    0.3099      9       32
+pal_1010   28  0.0076  0.8599    0.0410    0.3923      0       37
+rgb_1650   73  0.0026  0.9347    0.0364    0.4770     39      480
+rgb_1275   38  0.0049  0.9094    0.0356    0.3441     17      208
+rgb_825    11  0.0164  0.8710    0.0346    0.1418      6       41
+rgb_1701   19  0.0069  0.9469    0.0252    0.1010      6      119
+pal_949    10  0.0129  0.8190    0.0248    0.1810      0       11
+rgb_2138    2  0.0542  0.5931    0.0208    0.0814      1        4
+rgb_1170    1  0.1019  0.3675    0.0196    0.0633      0        0
+pal_889    11  0.0089  0.8751    0.0189    0.1374      0        9
+  share of the disagreement in the 15 families with the largest predicted loss: 50.0% (they hold 579 wells, 50.4% of predicted loss)
+
+agree_11_12: mean disagreement 0.0072 | spearman(disagreement, predicted loss) 0.504 | spearman(disagreement, exp_err_pw) 0.664 | wells identical 0.56
+  by decile of predicted score (0 = worst):
+dec               0         1         2         3         4         5         6         7         8         9
+n          100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000  100.0000
+pred         0.7298    0.8286    0.8718    0.9005    0.9195    0.9341    0.9452    0.9544    0.9658    0.9816
+dis          0.0256    0.0128    0.0069    0.0060    0.0041    0.0042    0.0022    0.0057    0.0023    0.0026
+dis_share    0.3540    0.1767    0.0955    0.0837    0.0563    0.0575    0.0302    0.0786    0.0323    0.0353
+  families holding the most disagreement:
+            n     dis    pred  dis_mass  loss_pts  n_b12  n_train
+fam_key                                                          
+rgb_1700  212  0.0040  0.9371    0.1183    1.3345    139     2040
+pal_869    28  0.0199  0.8441    0.0770    0.4366      3       29
+pal_909    27  0.0194  0.8852    0.0724    0.3099      9       32
+rgb_1275   38  0.0104  0.9094    0.0547    0.3441     17      208
+pal_1010   28  0.0090  0.8599    0.0350    0.3923      0       37
+rgb_1134    1  0.2169  0.3807    0.0300    0.0619      0        2
+rgb_2138    2  0.1033  0.5931    0.0286    0.0814      1        4
+rgb_825    11  0.0156  0.8710    0.0238    0.1418      6       41
+pal_949    10  0.0169  0.8190    0.0233    0.1810      0       11
+rgb_1650   73  0.0023  0.9347    0.0233    0.4770     39      480
+rgb_850    20  0.0077  0.9162    0.0212    0.1676     21      200
+rgb_1701   19  0.0080  0.9469    0.0211    0.1010      6      119
+  share of the disagreement in the 15 families with the largest predicted loss: 50.8% (they hold 579 wells, 50.4% of predicted loss)

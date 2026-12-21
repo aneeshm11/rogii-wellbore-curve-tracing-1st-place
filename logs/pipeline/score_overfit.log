@@ -1,0 +1,5 @@
+6 wells from /workspace/rogii/work/runs/overfit_cpu/pred_train6
+[tau=0.3 wide=4.0] mean 0.8914 | reweighted 0.8786 | pal:0.987(2) rgb:0.843(4) | 1s
+[tau=0.3 wide=8.0] mean 0.8867 | reweighted 0.8735 | pal:0.986(2) rgb:0.837(4) | 1s
+[tau=0.5 wide=4.0] mean 0.8992 | reweighted 0.8874 | pal:0.987(2) rgb:0.855(4) | 1s
+[tau=0.5 wide=8.0] mean 0.8936 | reweighted 0.8812 | pal:0.986(2) rgb:0.847(4) | 1s

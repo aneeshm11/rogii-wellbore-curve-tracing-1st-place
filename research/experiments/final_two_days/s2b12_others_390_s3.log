@@ -1,0 +1,7 @@
+b12 others_390_s3  training wells   390 | AUC 0.9751 logloss 0.1594 (wells equal) | 12s fast
+b12 others_390_s3  training wells   390 | score {'t35': 0.9074, 't40': 0.9076} (415 wells) | 114s
+Exception ignored in: <function Pool.__del__ at 0x15280cce8180>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

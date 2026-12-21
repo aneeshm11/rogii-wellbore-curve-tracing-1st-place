@@ -1,0 +1,33 @@
+         mode    fam  cell_n      s  tw_loss     cause                                                                    documented_root_cause
+id                                                                                                                                             
+fc78d0f2   bw    1-4       4  0.000    0.982  coverage                 GT misregistered: annotation = GR curve shifted down 26 px (irreducible)
+f8987ec5  pal   5-19       8  0.000    0.712   dropped  annotator chose a faint near-straight line (F 0.99 candidate exists, score 0.009-0.027)
+f372c9fd  pal  20-99      12  0.466    0.369  coverage                      one curve annotated as 39 overlapping sections (chopped annotation)
+f7d05600   bw   5-19       3  0.634    0.342       dup     3 coincident resistivity curves, annotator traced 1 (labels printed on scan), 3 kept
+fff8a87b  rgb      0      16  0.000    0.247  coverage                           montage of 8 repeated panels, one curve annotated in one panel
+f2091ad8  rgb      0      16  0.194    0.200       off                                        mud log: only total gas of 8 gas curves annotated
+f9a358ef  pal    1-4       4  0.738    0.192       off                                                  dense palette log: unneeded curves kept
+fecd1620  pal  20-99      12  0.734    0.184   dropped                                                                             (not viewed)
+fa9f6fd6  pal   5-19       8  0.757    0.173  coverage                                      dense palette log: straight tension line not traced
+fb4c2baf  rgb   100+     237  0.000    0.166  coverage                      GT not on ink (forum example; no rigid transform fits; irreducible)
+fee92755  rgb  20-99      47  0.000    0.153  coverage                         GT on a 180-deg rotated, differently cropped image (irreducible)
+f90b24d9   bw  20-99      21  0.706    0.150  coverage                                                                             (not viewed)
+fab67445  rgb   100+     237  0.114    0.147  coverage                  GT page-wise drift (seamless frame, 5 px/page; irreducible in practice)
+ff8cf893  pal   5-19       8  0.826    0.124   dropped                        dense palette log: third coincident strand missing / blocky curve
+fb5d9590   bw    1-4       4  0.881    0.117   tracing                                                                             (not viewed)
+f27898ec  pal    1-4       4  0.853    0.107  coverage                                                                             (not viewed)
+f1bc2c1e   bw      0       3  0.839    0.098   tracing                                                                             (not viewed)
+fb4dcedd  pal  20-99      12  0.871    0.090   tracing                                                                             (not viewed)
+fd6f3233  rgb      0      16  0.659    0.084   dropped                                                                             (not viewed)
+f86f7b26  pal   5-19       8  0.892    0.077   dropped                                                                             (not viewed)
+fe08bedf  rgb    1-4      18  0.611    0.076   dropped                                                                             (not viewed)
+f539204f   bw   5-19       3  0.921    0.074  coverage                                                                             (not viewed)
+fa95e801  rgb   100+     237  0.570    0.071     xleak                                                                             (not viewed)
+fe209fdf  rgb   5-19      11  0.758    0.070   tracing                                                                             (not viewed)
+f13b90d0  pal  20-99      12  0.901    0.069   tracing                                                                             (not viewed)
+f2b36553   bw  20-99      21  0.881    0.061  coverage                                                                             (not viewed)
+fd9c6e57  rgb   100+     237  0.636    0.060  coverage                                                                             (not viewed)
+f878882d  pal   5-19       8  0.916    0.060  coverage                                                                             (not viewed)
+f525e090  rgb      0      16  0.762    0.059     xleak                                                                             (not viewed)
+fd4272b1   bw  20-99      21  0.885    0.058   tracing                                                                             (not viewed)
+top-30 test pts 5.37; irreducible among them 1.45; documented freak (non-irreducible) 2.36

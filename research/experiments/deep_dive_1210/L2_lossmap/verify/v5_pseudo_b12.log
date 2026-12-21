@@ -1,0 +1,8 @@
+  model       pseudo  min_clean  b12_in  test_in  s_b12_in  s_b12_out  unfam_in  unfam_out
+d10_cst  s11_h06_l02        0.5     320      764    0.9366     0.8609        47         26
+d11_cst  s13_h06_l02        0.5     349      822    0.9307     0.8588        53         20
+d12_cst  s13_h06_l02        0.5     349      822    0.9307     0.8588        53         20
+e22_cst  s14_h06_l02        0.5     329      798    0.9304     0.8767        51         22
+g31_cst    s14_carve        0.2     415      991    0.9193        NaN        73          0
+ c04_st s04m_h06_l02        0.5     312      753    0.9393     0.8586        48         25
+terminate called without an active exception

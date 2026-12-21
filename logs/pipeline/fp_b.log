@@ -1,0 +1,1 @@
+[lfo_fp tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9110 | reweighted 0.9002 | bw:0.896 pal:0.850 rgb:0.913 rgba:0.956 | 38s

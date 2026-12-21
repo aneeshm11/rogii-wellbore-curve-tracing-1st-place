@@ -1,0 +1,8 @@
+ordinary queries see the pilots? max |mask logit difference| with / without pilots: 0.0 | pilot outputs: 6 (2, 5, 128, 160)
+finite: True True | grad on pilot embedding: True | grad on ordinary queries: True
+/workspace/scratch/tmp_scripts/smoke_mp.py:31: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  opt.step(); hist.append((float(l), float(lmp)))
+set loss  : [159.14, 138.15, 122.87, 112.54, 99.76]
+pilot loss: [127.35, 104.33, 89.02, 92.86, 83.67]
+all-padded pilots finite: True | mp loss: 0.0

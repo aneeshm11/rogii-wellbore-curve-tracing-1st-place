@@ -1,0 +1,13 @@
+415 wells | candidates 112760 -> kept 97689 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 133584 -> kept 102789 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 2 | candidates in 200478 -> clusters 107640 | seen by all members 92838 | errors 0 | 6s
+415 wells, 107640 clusters, members 2; seen by: m0 0.91, m1 0.95 | all 0.86
+[first] best tau 0.35 | mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9292 | 44s
+[fused] best tau 0.35 | mean 0.9159 | reweighted 0.9042 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | unfamiliar 0.8533 familiar 0.9293 | 83s
+1000 wells | candidates 267617 -> kept 225896 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 321693 -> kept 237652 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells, members 2 | candidates in 463548 -> clusters 249333 | seen by all members 214215 | errors 0 | 14s
+fused table written: /workspace/scratch/fs/dry_fz/mtest/d/fused.parquet | rule fused | 249333 clusters of 1000 wells | mean 0.741 | share >= 0.4: 0.755
+/workspace/scratch/fs/dry_fz/mtest/d/fusedf.parquet: 133 windows filled of 39237 (15 wells) | wells with a kept candidate 998 -> 1000 of 1000 | lifted scores: median 0.134
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 24 | pts/well mean 181517 max 1134781
+/workspace/rogii/subs/dry_fz/submission.csv.zip: 507.9 MB, 1000 wells, col f tau 0.35 {}, 252s

@@ -1,0 +1,3 @@
+held-out wells 8: out-of-sample model fitted on 91914 candidates of 407 wells
+scored 3114 candidates of 35 wells | mean s2 0.659 | share >= 0.35: 0.723
+/workspace/scratch/repro_run/final_s95c/work/runs/merged/s28s_e22t_fmask/test: 3114 candidates scored, share >= 0.35 0.780

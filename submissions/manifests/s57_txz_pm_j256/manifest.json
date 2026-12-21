@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "s57_txz_K35",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.5,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 27,
+ "vertices_mean": 672344.873,
+ "vertices_max": 2186888,
+ "raw_bytes": 8760254413,
+ "zip_bytes": 652881887,
+ "md5": "d1bc89b1ce3157cc112ce2c0b0b2b573",
+ "base_identity": "8/8"
+}

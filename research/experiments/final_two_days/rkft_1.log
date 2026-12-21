@@ -1,0 +1,5 @@
+/workspace/scratch/fx/rk_feat.py:57: RuntimeWarning: Mean of empty slice
+  rel = np.minimum(dc / np.maximum(1.0, (hi - lo))[None], 20.0); dm = np.nan_to_num(np.nanmean(rel[:, e], 0), nan=20.0); dx = np.nan_to_num(np.nanmax(rel[:, e], 0), nan=20.0)
+/workspace/scratch/fx/rk_feat.py:57: RuntimeWarning: All-NaN slice encountered
+  rel = np.minimum(dc / np.maximum(1.0, (hi - lo))[None], 20.0); dm = np.nan_to_num(np.nanmean(rel[:, e], 0), nan=20.0); dx = np.nan_to_num(np.nanmax(rel[:, e], 0), nan=20.0)
+shard 1/4: 250 wells | rows 11768452 | errors 0 | 114s

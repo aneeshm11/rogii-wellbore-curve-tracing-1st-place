@@ -1,0 +1,1 @@
+{"step": 2000, "loss_cls": 0.83939, "loss_bce": 1.09607, "loss_dice": 0.40799, "loss_row": 0.61557, "loss_mult": 0.04877, "loss_qual": 0.2298, "loss_sem": 1.27102, "n_gt": 26.36667, "n_match_good": 25.1, "n_dup_targets": 0.46667, "mult_ok": 25.9, "f_sum": 23.67821, "loss": 8.07605}

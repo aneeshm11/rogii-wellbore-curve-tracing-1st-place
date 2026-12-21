@@ -1,0 +1,8 @@
+rows with look-alikes 0.869 (analyst 0.869); wells 358 (analyst 358); max |f_nb - analyst f_nb| on rows with look-alikes 9.99e-16
+(a) AUC on counted rows with look-alikes (n=85198): f 0.9715 | f_nb 0.7308 | 0.75f+0.25fnb 0.9630
+    counted labelled rows of unfamiliar wells (famn<20): 10335, with look-alikes 1277 (0.124)
+(b) grouped 5-fold stacking, all counted labelled rows (n=94941): AUC f-only 0.97348 vs f+f_nb 0.97336 | log-loss 0.16090 vs 0.16099
+    mean coefficients [logit f, logit f_nb, has, has*logit f]: [ 0.87   0.047  0.181 -0.162]
+    f-only: wrong decisions at equal kept share 5126 (raw f at 0.35: 5122)
+    f+f_nb: wrong decisions at equal kept share 5154 (raw f at 0.35: 5122)
+    unfamiliar rows with look-alikes (n=1277): AUC f-only 0.9388 vs f+f_nb 0.9397

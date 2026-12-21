@@ -1,0 +1,23 @@
+09:33:12 d11h single: 09:28:12 held-out CV: BEST s2 tau 0.35: mean 0.9177 reweighted 0.9057 | raw tau 0.6: mean 0.9137 reweighted 0.9027
+09:35:05 fusion s40_d11h (held-out): [fused] best tau 0.35 | mean 0.9191 | reweighted 0.9075 | bw:0.898 pal:0.858 rgb:0.922 rgba:0.958 | unfamiliar 0.8561 familiar 0.9325 | 83s
+09:35:05    reference s24:  [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+12:29:53 d10t single: 12:24:56 held-out CV: BEST s2 tau 0.3: mean 0.9161 reweighted 0.9045 | raw tau 0.6: mean 0.9110 reweighted 0.8997
+12:30:26 bundle dumps: val 415 wells | regions 4374, substituted 4374 in 152 wells (geometry transplanted to 27523 base candidates; unfiltered fallback in 525 regions; | test 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44834 base candid
+val: wells 415 | with substitutions 152 | rows of untouched wells 29052, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 84704, all identical to the base table | hybrid table written
+12:43:17 d10t bundle-treated single: 12:38:36 held-out CV: BEST s2 tau 0.3: mean 0.9166 reweighted 0.9045 | raw tau 0.6: mean 0.9128 reweighted 0.9010
+12:45:20 fusion s40_d11h_d10t (held-out): [fused] best tau 0.35 | mean 0.9187 | reweighted 0.9064 | bw:0.889 pal:0.861 rgb:0.922 rgba:0.956 | unfamiliar 0.8552 familiar 0.9323 | 93s
+12:45:20    reference s24:  [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+12:58:39 d12t single: 12:53:58 held-out CV: BEST s2 tau 0.35: mean 0.9127 reweighted 0.9006 | raw tau 0.5: mean 0.9116 reweighted 0.9010
+13:00:21 fusion s40_d11h_d10t_d12t (held-out): [fused] best tau 0.35 | mean 0.9186 | reweighted 0.9060 | bw:0.888 pal:0.860 rgb:0.922 rgba:0.957 | unfamiliar 0.8554 familiar 0.9321 | 71s
+13:00:21    reference s24:  [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+15:37:46 g31t single: 15:32:52 held-out CV: BEST s2 tau 0.3: mean 0.9137 reweighted 0.9008 | raw tau 0.6: mean 0.9108 reweighted 0.8976
+15:39:57 fusion s40_d11h_d10t_d12t_g31t (held-out): [fused] best tau 0.35 | mean 0.9187 | reweighted 0.9058 | bw:0.886 pal:0.860 rgb:0.923 rgba:0.958 | unfamiliar 0.8556 familiar 0.9321 | 94s
+15:39:57    reference s24:  [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+15:55:07 e22t single: 15:50:17 held-out CV: BEST s2 tau 0.3: mean 0.9131 reweighted 0.9013 | raw tau 0.6: mean 0.9117 reweighted 0.8996
+15:57:00 fusion s40_d11h_d10t_d12t_g31t_e22t (held-out): [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 77s
+15:57:00    reference s24:  [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+16:03:59 full fusion s40_tfocus: [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+16:12:02 test file: base frame vs uploaded submission 15: byte-identical 40/40 | 35s
+[TF_s40] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 736877 max 2588989 (limit 5,000,000) | raw 9.54 GB | zip 0.674 GB | md5 5ca5e42910f862b8ce17fb6d2aa7bf88 | 479s
+16:12:02 TFOCUS BUILD DONE

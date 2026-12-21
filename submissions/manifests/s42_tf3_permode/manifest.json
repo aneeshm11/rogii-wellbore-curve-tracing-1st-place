@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "TF3pm",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.45,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 512.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 27,
+ "vertices_mean": 668750.243,
+ "vertices_max": 2355598,
+ "raw_bytes": 8717541366,
+ "zip_bytes": 652432183,
+ "md5": "5b28963bd515d577bd08896ed86e038d",
+ "base_identity": "8/8"
+}

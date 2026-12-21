@@ -1,0 +1,8 @@
+events 33338 | labelled 21405 | seams 782 | AUC 0.9888 | average precision 0.931
+  p >= 0.3: flagged 773 | seams among them 686 (precision 0.89, recall 0.88) | flagged among the events without a matched side: 556
+  p >= 0.5: flagged 732 | seams among them 674 (precision 0.92, recall 0.86) | flagged among the events without a matched side: 495
+  p >= 0.7: flagged 694 | seams among them 659 (precision 0.95, recall 0.84) | flagged among the events without a matched side: 452
+  p >= 0.8: flagged 665 | seams among them 640 (precision 0.96, recall 0.82) | flagged among the events without a matched side: 410
+  p >= 0.9: flagged 629 | seams among them 614 (precision 0.98, recall 0.79) | flagged among the events without a matched side: 381
+  p >= 0.95: flagged 599 | seams among them 590 (precision 0.98, recall 0.75) | flagged among the events without a matched side: 341
+top features: {'ink_min': 0.307, 'dark_max': 0.203, 'dark_max_ctx': 0.128, 'ink_mean': 0.073, 'gap': 0.073, 'n_kept': 0.071, 'share': 0.036, 'dx': 0.028}

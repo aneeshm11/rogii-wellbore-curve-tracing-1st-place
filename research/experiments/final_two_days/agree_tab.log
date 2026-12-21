@@ -1,0 +1,41 @@
+MEMBER AGREEMENT: row-centre hit rate / rows (M), all pairs and low-precision pairs (P < 0.9):
+                         rows     hit  rows_lowP  hit_lowP
+ab                                                        
+all agree (1-3 others)   0.39  0.7462      0.155    0.5471
+all agree (>=4 others)  52.50  0.9719      4.734    0.7869
+none agree               0.04  0.5676      0.014    0.3106
+rep only at row          0.01  0.2463      0.007    0.1097
+some agree               1.45  0.8508      0.385    0.6264
+
+by number of AGREEING other members (multi-member clusters): hit rate all / low-P
+         rows     hit  rows_lowP  hit_lowP
+agr                                       
+0       48735  0.4796      21330    0.2409
+1      466878  0.8072     102503    0.4921
+2      302601  0.7878     103649    0.5715
+3      524890  0.8181     181885    0.6156
+4     2733078  0.9220     570827    0.7256
+5    50315214  0.9736    4315468    0.7915
+
+low-P pairs, production sites only: stroke hit by agreement class
+                           rows  stroke_hit
+ab                                         
+all agree (1-3 others)    36226      0.6433
+all agree (>=4 others)  1483913      0.8463
+none agree                 2543      0.3887
+rep only at row            1226      0.0662
+some agree                88496      0.6810
+
+full agreement (>=4 others) x crowding x width, low-P pairs: hit / rows(k)
+cb     alone  crowd4  near12
+wb                          
+<=3   0.6715  0.7393  0.7264
+3-6   0.8234  0.8417  0.8584
+6-12  0.8208  0.8857  0.8903
+>12   0.8136  0.8681  0.8355
+cb    alone  crowd4  near12
+wb                         
+<=3   407.0  1696.0   117.0
+3-6   340.0  1556.0    40.0
+6-12  151.0   193.0     7.0
+>12   164.0    57.0     6.0

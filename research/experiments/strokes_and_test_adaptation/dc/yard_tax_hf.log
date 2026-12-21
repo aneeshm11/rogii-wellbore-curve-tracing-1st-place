@@ -1,0 +1,14 @@
+  bw    scanned=True  n 112: S 81.18 | L_m_none 5.92 | L_m_frag 0.12 | L_m_conf 1.68 | L_m_near 0.48 | L_s_dup 0.78 | L_s_frag 0.16 | L_s_off 5.20 | d_mergefrag 0.00 | d_mergedup 0.68
+  gray  scanned=True  n   7: S 74.18 | L_m_none 2.04 | L_m_frag 0.00 | L_m_conf 1.16 | L_m_near 4.84 | L_s_dup 0.44 | L_s_frag 0.00 | L_s_off 9.95 | d_mergefrag 0.00 | d_mergedup 0.38
+  pal   scanned=True  n 142: S 85.97 | L_m_none 3.79 | L_m_frag 0.03 | L_m_conf 1.90 | L_m_near 0.38 | L_s_dup 1.15 | L_s_frag 0.06 | L_s_off 4.26 | d_mergefrag 0.00 | d_mergedup 0.96
+  rgb   scanned=False n 453: S 86.77 | L_m_none 3.89 | L_m_frag 0.15 | L_m_conf 0.55 | L_m_near 1.13 | L_s_dup 0.40 | L_s_frag 0.18 | L_s_off 4.42 | d_mergefrag 0.02 | d_mergedup 0.36
+  rgba  scanned=False n 211: S 96.01 | L_m_none 0.83 | L_m_frag 0.01 | L_m_conf 0.11 | L_m_near 0.16 | L_s_dup 0.06 | L_s_frag 0.01 | L_s_off 1.35 | d_mergefrag 0.00 | d_mergedup 0.05
+[ytax] wells 925 windows 24212 | 177s
+counts: pairs 68840 | missed 9000 | spurious 8101 | m_none 5455 | m_frag 173 | m_conf 2290 | m_near 1082 | s_dup 1370 | s_frag 198 | s_off 6533
+plain pt: S 87.983 | L_m_none 3.408 | L_m_frag 0.095 | L_m_conf 0.796 | L_m_near 0.746 | L_s_dup 0.482 | L_s_frag 0.120 | L_s_off 3.828 | d_mergefrag 0.010 | d_mergedup 0.418
+rew   pt: S 85.971 | L_m_none 4.098 | L_m_frag 0.114 | L_m_conf 0.993 | L_m_near 0.836 | L_s_dup 0.593 | L_s_frag 0.145 | L_s_off 4.402 | d_mergefrag 0.012 | d_mergedup 0.513
+  bw    n 112: S 81.18 | L_m_none 5.92 | L_m_frag 0.12 | L_m_conf 1.68 | L_m_near 0.48 | L_s_dup 0.78 | L_s_frag 0.16 | L_s_off 5.20 | d_mergefrag 0.00 | d_mergedup 0.68
+  gray  n   7: S 74.18 | L_m_none 2.04 | L_m_frag 0.00 | L_m_conf 1.16 | L_m_near 4.84 | L_s_dup 0.44 | L_s_frag 0.00 | L_s_off 9.95 | d_mergefrag 0.00 | d_mergedup 0.38
+  pal   n 142: S 85.97 | L_m_none 3.79 | L_m_frag 0.03 | L_m_conf 1.90 | L_m_near 0.38 | L_s_dup 1.15 | L_s_frag 0.06 | L_s_off 4.26 | d_mergefrag 0.00 | d_mergedup 0.96
+  rgb   n 453: S 86.77 | L_m_none 3.89 | L_m_frag 0.15 | L_m_conf 0.55 | L_m_near 1.13 | L_s_dup 0.40 | L_s_frag 0.18 | L_s_off 4.42 | d_mergefrag 0.02 | d_mergedup 0.36
+  rgba  n 211: S 96.01 | L_m_none 0.83 | L_m_frag 0.01 | L_m_conf 0.11 | L_m_near 0.16 | L_s_dup 0.06 | L_s_frag 0.01 | L_s_off 1.35 | d_mergefrag 0.00 | d_mergedup 0.05

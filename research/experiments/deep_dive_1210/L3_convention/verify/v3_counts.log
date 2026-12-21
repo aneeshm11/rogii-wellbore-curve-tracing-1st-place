@@ -1,0 +1,13 @@
+train wells (b01-b11) 5498 | b12 415 | test 1000
+b12 families with >= 3 wells: 22 (326 wells); unfamiliar among them: ['1190_rgb']
+b12 wells with >= 1 other b12 well of the family: 358, of them unfamiliar: 19
+b12 unfamiliar share 0.176
+test wells without a b12 family member: 249, of them unfamiliar: 221
+test unfamiliar share 0.302
+test unfamiliar families with >= 3 test wells: 24 (135 wells)
+  train-family size 0-0: b12 wells 20 best15 0.809 | test share 7.6 %
+  train-family size 1-4: b12 wells 29 best15 0.882 | test share 10.8 %
+  train-family size 5-19: b12 wells 24 best15 0.865 | test share 11.8 %
+  train-family size 20-99: b12 wells 94 best15 0.937 | test share 27.8 %
+  train-family size 100-1000000000: b12 wells 248 best15 0.931 | test share 42.0 %
+unfamiliar test wells with >= 1 other test well of the family: 187 / 302

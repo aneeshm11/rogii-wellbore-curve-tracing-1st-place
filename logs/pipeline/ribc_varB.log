@@ -1,0 +1,13 @@
+05:28:29 val dump: 415 wells | regions 4374, substituted 4374 in 152 wells (unfiltered fallback in 458 regions; unfiltered strands added beside colour strands 9612) | base candidates removed 41092, specialist strands added 67999 | candidates 112760 -> 139667 | 12s
+05:36:44 pipeline: 05:36:44 held-out CV: BEST s2 tau 0.3: mean 0.9162 reweighted 0.9051 | raw tau 0.6: mean 0.9102 reweighted 0.8995 [s2 tau=0.35] mean 0.9161 | reweighted 0.9047 | bw:0.898 pal:0.854 rgb:0.919 rgba:0.952 
+--- fitted on the substituted table (sB) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9160 | plain +0.010 +- 0.091 pt | reweighted +0.049 +- 0.089 pt | better 82 worse 79
+reweighted levels: a 0.9043 b 0.9047
+wells with substituted regions     n  152 | a 0.8935 b 0.8953 | plain +0.177 +- 0.219 pt | reweighted +0.293 +- 0.245 pt | better 69 worse 55
+wells without (refit noise only)   n  263 | a 0.9288 b 0.9279 | plain -0.086 +- 0.068 pt | reweighted -0.072 +- 0.051 pt | better 13 worse 24
+contribution to the total: substituted wells plain +0.065 pt, reweighted +0.097 pt | other wells plain -0.054 pt, reweighted -0.048 pt
+  substituted, rgb                 n  135 | a 0.8960 b 0.8978 | plain +0.175 +- 0.233 pt | reweighted +0.175 +- 0.232 pt | better 62 worse 48
+  substituted, rgba                n    5 | a 0.9066 b 0.8951 | plain -1.143 +- 1.534 pt | reweighted -1.143 +- 1.372 pt | better 2 worse 3
+  substituted, pal                 n   12 | a 0.8602 b 0.8676 | plain +0.743 +- 0.678 pt | reweighted +0.743 +- 0.649 pt | better 5 worse 4
+--- base models applied to the substituted candidates (sA) against the base (s0)
+05:38:43 VARIANT r53b DONE

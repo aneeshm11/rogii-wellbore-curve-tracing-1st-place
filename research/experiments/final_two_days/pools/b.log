@@ -1,0 +1,10 @@
+fold 0: 1834230 rows | 6s
+fitted | 167s
+fold 0 done | 169s
+fold 1: 1758243 rows | 5s
+fitted | 156s
+fold 1 done | 160s
+fold 2: 1912157 rows | 8s
+fitted | 181s
+fold 2 done | 183s
+fold 3: 1811274 rows | 8s

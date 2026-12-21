@@ -1,0 +1,8 @@
+415 wells, 21989 gaps closed (oracle >= 0.5), 4s
+[br_oracle tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9112 | reweighted 0.9000 | bw:0.892 pal:0.851 rgb:0.913 rgba:0.956 | 33s
+415 wells, 21958 gaps closed (p >= 0.5), 4s
+[br_p50 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9107 | reweighted 0.8994 | bw:0.891 pal:0.850 rgb:0.913 rgba:0.956 | 29s
+415 wells, 19671 gaps closed (p >= 0.6), 5s
+[br_p60 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9107 | reweighted 0.8994 | bw:0.891 pal:0.850 rgb:0.913 rgba:0.956 | 33s
+415 wells, 15917 gaps closed (p >= 0.75), 5s
+[br_p75 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9107 | reweighted 0.8994 | bw:0.892 pal:0.850 rgb:0.913 rgba:0.956 | 31s

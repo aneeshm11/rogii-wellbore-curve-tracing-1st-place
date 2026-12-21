@@ -1,0 +1,6 @@
+12:08:01 d10u single: 12:03:05 held-out CV: BEST s2 tau 0.3: mean 0.9122 reweighted 0.8981 | raw tau 0.6: mean 0.9091 reweighted 0.8964
+val: wells 415 | with substitutions 152 | rows of untouched wells 29777, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 85351, all identical to the base table | hybrid table written
+12:22:31 d10u bundle-treated single: 12:17:38 held-out CV: BEST s2 tau 0.4: mean 0.9151 reweighted 0.9009 | raw tau 0.6: mean 0.9109 reweighted 0.8984
+12:24:28 fusion s50_d10u (held-out): [fused] best tau 0.35 | mean 0.9162 | reweighted 0.9025 | bw:0.885 pal:0.851 rgb:0.920 rgba:0.957 | unfamiliar 0.8517 familiar 0.9300 | 84s
+12:24:28    round-1 s40_tfocus:   [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s

@@ -1,0 +1,3 @@
+[mult_tau=2.0] mean 0.9128 | reweighted 0.9017 | bw:0.896 pal:0.850 rgb:0.915 rgba:0.956 | 41s
+[mult_tau=0.5] mean 0.9120 | reweighted 0.9011 | bw:0.896 pal:0.850 rgb:0.914 rgba:0.956 | 77s
+[mult_tau=0.8] mean 0.9128 | reweighted 0.9017 | bw:0.896 pal:0.850 rgb:0.915 rgba:0.956 | 113s

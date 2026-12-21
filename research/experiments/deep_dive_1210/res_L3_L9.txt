@@ -1,0 +1,258 @@
+====================================================================================================
+LENS L9 — representational and architectural limits of the first stage (CurveFormer), measured on the 415 held-out b12 wells against the official metric
+SUMMARY: No first-stage change I measured (representation, mask stride, number of queries, context, wide scans) loses more than 0.1 pt. The remaining loss sits in annotator conventions and in a long tail of wells, not in the architecture.
+
+(1) Representation ceiling. The annotation itself, rasterised exactly like the training targets (hw 1, vdil 0, stride 2; bit-identical to lib/targets.rasterize on 480k row ends), written as a dump and decoded by the production decoder, scores 0.99925 plain / 0.99931 reweighted. That is a loss of only 0.075 / 0.069 pt. Where it goes:
+- 0.033 pt are short stubs that survive the 50-px rule on the prediction side but are dropped on the annotation side.
+- 0.043 pt is pair F, 84 % of it on annotated curves split into more than 20 parts.
+- Stride 1 gains only +0.03.
+- A row-anchor representation is lossless only at stride 1 (0.99968). At stride 2 it scores 0.99088, and decoding by interval centre (an expectation head) scores 0.98393, so the sweeps carry 1.2-1.5 pt.
+
+(2) Capacity is not binding:
+- At most 26 annotated curves per window, none above 30 or 48. Capping at 48 gives an identical score.
+- d10 uses 40 or more queries in 0.49 % of windows.
+- 93 % of curves are taller than the 1,664-row view, yet pairing rises with distance from the curve start (0.869 in its first window, 0.969 deep), so longer context is refuted.
+
+(3) Coincident annotated curves are 7.5 % of curve-windows, almost all rgb. 79 % of groups are fully covered and 342 coincident pairs get one prediction instead of two. A perfect copy oracle is worth +0.13 pt reweighted.
+
+(4) Extents, the largest first-stage-adjacent block:
+- Annotations start at the top of their zone rectangle (median 2.7 px below it) but end staggered (median 52 px above the bottom; the rectangle reaches a median 34 px below the deepest annotation).
+- Of kept pairs, 14.9 % run past the annotation and 13.6 % stop short.
+- Oracle stakes (reweighted): within pairs +0.86, windows beyond curve ends +0.34, stop-short windows +0.48; total +1.68.
+- None of this is visible on the scan. 99.5 % of over-run points lie on ink, and 98.4 % of annotated null gaps have ink across them. The gaps start sharply at 40 rows (median 55), a sign of annotator or tool behaviour. Skipping straight stretches is the only visible correlate (gaps sit on a long-running vertical line in 44 % of cases vs 20 % on annotated stretches). Used as a rule it loses 0.36 to 4.0 pt.
+
+(5) Coverage. Annotated curve-windows that no candidate reaches cost +2.12 pt reweighted. Of that, +1.00 is on ink outside the 7 wells scoring below 0.3, and half of it is 27 curves that are never traced.
+
+Side findings:
+- tools/oracle_ladder.py decodes without the sx/sy registration, so its base reads 0.1 pt low. My corrected copy reproduces the official per-well scores exactly.
+- Single bw and palette wells move the reweighted b12 score by 0.62 / 0.74 pt each.
+
+Ranking for question 5: an extent head targets the largest block (+1.68 oracle) but realistically gives ≤ +0.2. Coverage fixes ≤ +0.3, a palette/1-bit specialist ≤ +0.3, and a row anchor, stride 1, more queries, longer context or a bigger backbone each about 0.
+
+No GPU time should go to first-stage representation or capacity changes.
+- L9-1 | high | measured | pts 0.07
+   CLAIM: The first-stage representation is essentially lossless: perfect stride-2 candidates decoded by the production decoder score 0.99925 plain / 0.99931 reweighted, i.e. 0.075 / 0.069 pt below 1.0.
+   EVIDENCE: MEASURED. build_perfect.py builds the annotation of all 415 b12 wells into dump format: per window, curve_rows, then the target rasteriser (hw 1, vdil 0, stride 2), then first/last positive cell. chk_raster.py: 0 differences vs lib.targets.rasterize over 480k row ends, at most one run per mask row. Scored with tools/dec_eval.py (SUB_NDIGITS=1); per-well results in /workspace/scratch/dec/L9_perf_s2h1_0.35.parquet. 8 wells below 0.99; the top 10 wells hold 61 % of the loss. Attribution (win_stats.py on the perfect dump, then why_perfect_all.py): 0.033 pt are stubs that survive the 50-px rule on the prediction side (37 windows), 0.043 pt are pairs with F < 1. Of those pairs, 84 % of the deficit is on annotated curves split into more than 20 parts, and 721 of 818 imperfect pairs are precision-limited: the per-row representation and the 2-row gap bridging join annotated parts. Variants that change nothing (all within 0.0002): no simplification 0.99923; no registration shift 0.99925; sy 0 0.99925; max_gap 0 0.99926; cap of 48 candidates per window 0.99925 (identical); dropping targets with < 12 zone cells 0.99925.
+- L9-2 | high | measured | pts 0.04
+   CLAIM: Stride-1 masks gain +0.03 pt of ceiling. A row-anchor representation is only marginally better at stride 1 (+0.04) and clearly worse at stride 2 (-0.84 plain / -0.68 reweighted). Decoding the current targets by interval centre, as an expectation head would, loses 1.2-1.5 pt: the horizontal sweeps carry that much score.
+   EVIDENCE: MEASURED. Masks, stride 1, hw 1: 0.99956 / 0.99965 (no simplification 0.99948 / 0.99958). anchor_ceiling.py (official metric, one decimal): x(y) of the annotated polyline at every row, cut at windows: 0.99968 / 0.99969 (uncut 0.99977 / 0.99983). The same at every 2nd row: 0.99088 / 0.99251 (104 wells below 0.99). Interval centre, stride 1: 0.99538 / 0.99629. Stride-2 masks decoded centre-only (DEC wide=1e9): 0.98393 / 0.98709 (132 wells below 0.99; rgba 0.956). hw 0 rasterisation is degenerate (0.886 / 0.892): rows whose interval holds no pixel centre vanish, so the ±1 px half-width is necessary.
+- L9-3 | high | measured | pts 0
+   CLAIM: Query capacity is not binding: at most 26 annotated curves fall in any window (p99 12) against 48 queries. No window has more than 30, and the model uses 40 or more queries in 0.49 % of windows.
+   EVIDENCE: MEASURED. Perfect-candidate table (all annotated curves touching a dump window, including outside the zone): 14,664 windows, mean 5.03, max 26; above 20: 44 windows; above 30: 0; above 48: 0. Scored annotated curves per window (win_stats.py on submission 15): mean 5.00, p99 12, max 26 (bw max 15, pal 16, rgb 26). query_use.py on the d10 b12 dump (16,161 windows), prob >= 0.05: mean 6.98, p99 31, 30 or more in 1.18 %, 40 or more in 0.49 %, all 48 in 2 windows. At prob >= 0.2 the maximum is 37. Cap-48 ceiling identical to uncapped.
+- L9-4 | high | measured | pts 0
+   CLAIM: Longer context is refuted. 93 % of annotated curves are taller than the 1,664-row view, but pairing gets better, not worse, the farther a window is from the curve's start. The deficit sits in the windows where a curve starts or ends, which is an extent problem, not a context problem.
+   EVIDENCE: MEASURED (ctx_check.py, analyse_win.py, submission 15). Vertical extent of the 3,120 annotated curves: median 15,583 rows; 93.2 % exceed 1,664 rows. Paired rate by window index from the curve's first annotated row: 0: 0.869, 1: 0.934, 2-4: 0.945, 5-9: 0.957, 10-24: 0.969, 25+: 0.969. Restricted to pass-through windows at least 2 windows from both ends: 2-4: 0.955 vs 25+: 0.973. Curve-windows where the curve passes through (91.8 %) are paired 0.968 with pair F 0.974; where it ends: 0.863 / 0.934; where it starts: 0.870 / 0.936. Consistent with the earlier logged results (432 context rows: 0; half-resolution long view: 0).
+- L9-5 | high | measured | pts 0.13
+   CLAIM: Coincident annotated curves (each within 4 px of the other for at least 95 % of its length) are 7.5 % of annotated curve-windows. The pipeline covers 79 % of these groups fully; the rest are worth at most +0.13 pt reweighted.
+   EVIDENCE: MEASURED (win_stats.py, analyse_win.py; best_val dump + table col f; base reproduces the official per-well scores to 2e-8). 5,511 of 73,295 curve-windows, 11.1 % of windows, 81 wells; 5,457 rgb, 40 pal, 14 rgba, 0 bw. Of the 1,759 coincident pairs, 1,375 get two predictions, 342 one and 42 none. Across all 2,258 groups: 1,792 fully paired, 342 with exactly one prediction, 79 partially, 45 none. 531 members are missing; 452 of them have a kept candidate at F >= 0.5 that their partner took. Members paired 90.4 % vs 96.4 % for other curve-windows; pair F 0.962 vs 0.972. Oracle (copy of the partner's prediction for every unpaired member): +0.112 plain / +0.134 reweighted, 33 wells. The opposite error, kept duplicates on one annotated curve, is 629 candidates (0.86 % of kept).
+- L9-6 | high | measured | pts 1.68
+   CLAIM: Trace extents are the largest first-stage-adjacent block: perfect extents are worth +1.59 plain / +1.68 reweighted (oracle). Annotations start at the top of their zone rectangle but end staggered, and the rectangle reaches below the deepest annotation.
+   EVIDENCE: MEASURED (analyse_win.py, ends_detail.py, ext_split.py, oracle_ladder_reg.py; submission 15). Annotated curve start below the rectangle top: median 2.7 px (77.4 % within 10 px). End above the rectangle bottom: median 52 px (26.9 % within 10 px, 47.4 % at 50-1,600 px). The rectangle bottom is below the deepest annotation of its rectangle by a median 34 px (p90 242). Of 70,348 kept pairs, 14.9 % run beyond the annotated rows (0.83 % of predicted length) and 13.6 % stop short (0.63 %). In windows where the curve ends, 16.3 % of predictions run more than 50 px past the end (p90 536 px); where it starts, 21.6 % start more than 50 px early. Oracle stakes (plain / reweighted):
+- within pairs: +0.81 / +0.86 (over-run trimmed +0.59 / +0.64, under-run filled +0.22 / +0.22; interior windows +0.55 / +0.51, end windows +0.16 / +0.22, start windows +0.10 / +0.13);
+- kept windows entirely beyond the annotated extent (277): +0.27 / +0.34;
+- dropped windows of curves paired elsewhere: +0.51 / +0.48.
+Interior over-run is 4.4 % of predicted points on curves annotated in more than 20 parts vs 0.01 % on single-part curves. Trimming over-run on those fragmented curves alone is worth +0.34 / +0.32. The corrected ladder's length split: beyond the annotated rows 0.83 %, beside 2.20 %, annotated rows without prediction 0.47 %, annotation beside 2.00 %.
+- L9-7 | high | measured | pts -0.36
+   CLAIM: The extent errors are not visible on the scan: where the annotation pauses or stops, the ink continues. The one visible correlate found, straight vertical stretches, loses badly when applied as a cutting rule. An extent head could only learn annotator habits.
+   EVIDENCE: MEASURED.
+- ext_ink.py, 12,755 kept pairs with more than 1 % over- or under-run: 99.5 % of the 3.38M over-run points lie on ink (75 % inside the annotated extent, i.e. pauses; 25 % beyond its ends); 89.5 % of under-run points lie on ink.
+- gap_ink.py, 32,502 null gaps of 702 curves with more than 5 parts: 98.4 % of gaps have ink across them (mean ink 0.94-0.96); on curves with more than 20 parts, 25 % of parts are shorter than 50 px and so unscored.
+- seg_gap_dist.py: gap lengths have a cliff at 40 rows (286 gaps at 35-40 rows vs 3,914 at 40-45; median 55), while segments of 40 rows or more still exist inside parts (122k). This looks like annotator or tool behaviour, not image content.
+- grid_check.py: gaps sit on a vertical ink line persisting over ±400 rows in 44 % of cases vs 20 % for points on annotated stretches.
+- cut_straight.py (removes straight mask-row runs from kept candidates; no labels used): every variant loses. L 50 rows: -4.05 pt reweighted (12 wells better, 297 worse); L 250 rows TOL 0.5: -0.36 (18 better, 73 worse).
+Caveat: that test's base used window_curves' default use_mult=True (0.9172 / 0.9066 instead of 0.9193 / 0.9080); all deltas are relative to that base.
+- Viewed: viz_gap_f0380104.png shows a thick curve annotated only on its wiggles, not on its straight stretches.
+- L9-8 | high | measured | pts 1
+   CLAIM: Coverage (annotated curve-windows that no candidate of the 5-model fusion reaches) is worth +2.12 pt reweighted as an oracle. Only +1.00 of it is on visible ink outside the 7 wells scoring below 0.3, and half of that is 27 curves the model never traces.
+   EVIDENCE: MEASURED (coverage.py, ink_uncovered.py, coverage_ink.py). 968 of 73,295 curve-windows (1.32 %) are uncovered: bw 4.3 %, pal 3.1 %, rgb 1.2 %, rgba 1.9 %. A perfect pair for each: +1.66 plain / +2.12 reweighted, with the top 5 wells holding 47 %. By mode (reweighted): bw +0.60 (top 5 wells hold 91 %), pal +0.63 (94 %), rgb +0.84, rgba +0.04. Ink support: uncovered 0.81 mean (15.8 % below 0.5) vs covered 0.99 (0 % below 0.5). Splits (reweighted):
+- annotation on ink (>= 0.9): +1.35;
+- the same outside the 7 wells below 0.3: +1.00 (550 curve-windows, 89 wells, 221 curves), of which +0.48 where a candidate reaches F 0.2-0.5 and +0.56 where nothing reaches 0.2;
+- off ink: +0.23.
+Of those 550: 48.9 % have less than 400 px of the curve in the window (vs 1.7 % overall) and 32.4 % are at a curve start or end; 27 curves with 5 or more uncovered windows hold 280 of them; 22 curves are uncovered in every window. bw and pal are over-represented about 4x.
+- L9-9 | high | measured | pts 0.1
+   CLAIM: tools/oracle_ladder.py decodes candidates without the sx/sy registration shift, so its base reads about 0.1 pt below the official score and its geometry block is slightly overstated. A corrected copy reproduces the official per-well scores and gives the loss budget of submission 15.
+   EVIDENCE: MEASURED. stage2.decode omits the (sx -0.5, sy +0.4) shift that infer.window_curves applies. The logged d10 ladder base was 0.9150 / 0.9032 vs official 0.9159 / 0.9043. With the shift added, win_stats.py matches best15_f_0.35.parquet per well to 2e-8, and oracle_ladder_reg.py gives a base of 0.9193 / 0.9080 (official). Submission 15 loss budget (gain from repairing one block; plain / reweighted):
+- perfect keep/drop: +3.55 / +3.84 (dropped +1.22 / +1.62, off +1.01 / +0.98, partial +0.39 / +0.43, beside zone +0.50 / +0.41, duplicates +0.24 / +0.25);
+- perfect tracing: +2.24 / +2.49;
+- both: +6.12 / +6.66;
+- plus coverage: 0.9990 / 0.9984.
+By mode, keep/drop / tracing / coverage on top of both, in pt of the mode mean: bw +2.31 / +3.37 / +4.11, pal +6.84 / +2.87 / +3.30, rgb +3.55 / +2.18 / +1.62.
+- L9-10 | medium | measured | pts 0.4
+   CLAIM: The b12 'palette and 1-bit deficits' are driven largely by single wells: one palette well weighs 0.74 pt and one 1-bit well 0.62 pt of the reweighted score. Without the wells below 0.5, palette is 0.914 and 1-bit 0.930 against rgb 0.936, so a specialist model has a small ceiling that b12 cannot even resolve.
+   EVIDENCE: MEASURED (best15_f_0.35.parquet with the mode of each well). Weight of one well in the reweighted score: rgb 0.174 pt, rgba 0.171, bw 0.622, pal 0.739. Mode means: bw 0.8996 (31 wells, fc78d0f2 at 0.0, annotation shifted 26 px), pal 0.8594 (25 wells; f8987ec5 at 0.0, a faint straight line taken for a grid line; f372c9fd at 0.466), rgb 0.9222. Excluding wells below 0.5: bw 0.9295, pal 0.9138, rgb 0.9355. Training has 285 bw / 243 pal wells against 192 / 184 in test. ESTIMATED ceiling for a specialist that brought palette to rgb level outside broken wells: 0.184 × 2.2 ≈ +0.4 pt reweighted. The logged 1-bit rendering arm (c08_scbw) was 0 at pipeline level.
+- L9-11 | medium | measured | pts 0
+   CLAIM: Scans wider than the widest training crop (2,048 px) show no deficit to the right of 2,048 px. The test set has only about 35 wells wider than 2,100 px; its 43 wells at 2,064 px are a familiar 1-bit template.
+   EVIDENCE: MEASURED (wide_check.py; 15 b12 wells wider than 2,100 px). Curve-windows right of 2,048 px (224 in 4 wells) vs left (2,020 in 13 wells): paired 0.915 vs 0.911, covered 0.933 vs 0.967, pair F 0.957 vs 0.961; small n. Test wells wider than 2,048 px: 78 (61 bw, 43 of them at 2,064 px; 48 have 20 or more training wells of the same width and mode).
+- L9-12 | medium | estimated | pts 0.3
+   CLAIM: Ranking of the first-stage options for question 5: only an annotation-extent head and coverage work address losses large enough to matter, and both are expected to yield little because their losses are not visible on the scan. The other options are measured at about zero or negative.
+   EVIDENCE: ESTIMATED from L9-1 to L9-11 (reweighted pt).
+- Row-anchor head: representation 0 to +0.04 at stride 1, -0.7 at stride 2; the remaining tracing loss is lateral identity (2.2 % of length beside the annotation) and extents, neither of which is representational. Estimate 0. Deciding test: none needed; if tried, a stride-1 soft-argmax auxiliary head on d10 (3k steps) with a paired per-well comparison of pair F outside bundles.
+- Stride-1 masks: +0.03 of ceiling, plus about 0.1 from earlier jitter tests. Estimate ≤ +0.05; not worth 4x mask memory.
+- Longer context: refuted (L9-4).
+- More queries: 0 (L9-3).
+- Larger backbone: no capacity symptom; earlier ConvNeXt-B was worse. Estimate 0 ± 0.2. Deciding test: does the bigger model's raw dump cover the 27 never-traced curves of L9-8?
+- Palette/1-bit specialist: ≤ +0.4 ceiling, realistic +0.1 to +0.3; b12 cannot measure it (SE about 2-3 pt on 25 palette wells). Deciding test: fold cross-validation on the 285 bw + 243 palette training wells, paired per well.
+- Annotation-extent head: largest block (+1.68 oracle), but 99.5 % of over-run is on ink and the earlier end head lost score. Realistic ≤ +0.2. Deciding test: fold cross-validation of a chain-level extent / end classifier, since +0.34 of the block (beyond-end windows) and +0.48 (stop-short windows) are chain-level keep/drop, not mask geometry.
+Q1: The core of the task is not tracing. A perfect model under our representation would score 0.9993 (stride-1 row anchors 0.9997), so tracing ink is solved representationally. What decides the score is reproducing annotator conventions:
+- which curves were taken (keep/drop oracle +3.84 pt reweighted);
+- where a trace starts, stops and pauses (+1.68 oracle; 99.5 % of over-run lies on ink, null gaps start sharply at 40 rows, and ends are staggered while the zone reaches about 34 px below them);
+- a long tail of wells: coverage +2.12, of which only +1.00 is on visible ink outside the 7 broken wells.
+The moving parts that matter are chain- and well-level decisions, not the masks.
+Q2: Yes, for the first stage. Further work on mask resolution, query count, context length, backbone size or a row-anchor head is redundant by measurement: stride 1 +0.03 of ceiling, anchors +0.04, queries 0 (max 26 curves per window), context refuted, wide scans 0. Each would spend GPU-hours on a block smaller than the resolution of b12. Coincident-curve copies are also capped at +0.13 (oracle).
+Q3: The first stage is saturated with respect to its representation (0.075 pt from perfect). The losses it still owns are:
+- coverage on ink: +1.00 oracle, half of it 27 never-traced curves;
+- within-pair extents: +0.86 oracle.
+Both are concentrated, and the extents are invisible on the scan, so the pipeline is under-optimised in decisions and conventions, not in architecture.
+Q5: Hidden issues found:
+(a) tools/oracle_ladder.py skips the sx/sy registration (base 0.1 pt low, geometry block overstated). A corrected copy is oracle_ladder_reg.py.
+(b) infer.window_curves defaults to use_mult=True. Any tool calling it directly emits multiplicity copies and loses about 0.2 pt (0.9172 vs 0.9193). Production goes through stage2.well_curves, which uses use_mult=False, so the submissions are not affected.
+(c) Zone rectangles reach a median 34 px (p90 242 px) below the deepest annotation, and curve ends are staggered, so traces that follow the ink to its end are penalised inside the zone.
+(d) 98.4 % of annotated null gaps are inked; gaps start sharply at 40 rows, which points to an annotator or tool habit.
+(e) The reweighted b12 score swings 0.62-0.74 pt per bw or palette well. The palette deficit is mostly f8987ec5 (0.0) and f372c9fd (0.466).
+No leakage was found in my lens.
+Q6: The representation was the right choice. Per-row intervals at stride 2 with ±1 px half-width and swept wide rows reach 0.99925. Alternatives are equal or worse: stride-2 anchors 0.99088, centre / expectation decoding 0.98393, hw 0 rasterisation 0.886. Mask2Former with 48 queries has ample capacity. Mathematically, the remaining loss is not about where the ink is. It is about what the annotator chose, which the image does not determine.
+Q7: Within my lens, one direction was never modelled explicitly: annotator conventions for extents.
+- Staggered curve ends.
+- Pauses on straight stretches: 44 % of gaps sit on a long-running vertical line vs 20 % of annotated stretches.
+- The 40-row gap cliff.
+The obvious image rule (cut straight stretches) is measured negative (-0.36 to -4.0 pt). What remains is a chain-level learned rule, at most about +0.2 realistic. Nothing else in the architecture space is missing.
+Q8: For the first stage, more GPU time on capacity or representation retrains (stride 1, bigger backbone, more queries, taller windows, anchor head) is not supported by any measurement. GPU-hours would be better spent on members or self-training that change decisions or coverage on specific curve types, judged by fold cross-validation rather than b12, given the per-well noise in bw and palette.
+Q9: Representation ceiling: 0.99925 plain / 0.99931 reweighted with stride-2 masks and the production decoder, 0.99968 with stride-1 anchors. With today's candidates, perfect keep/drop + tracing + coverage reaches 0.9990 / 0.9984 (corrected ladder). Practical ceiling for anyone: about 0.985-0.99, because the 7 broken or misregistered wells and off-ink annotation alone account for about +1.1 pt of coverage.
+Working back from the 0.9125 leader (+0.45 reweighted-equivalent over us), the gap is smaller than any one of: keep/drop +3.84, extents +1.68, coverage on ink +1.00. It does not require architecture changes.
+Q10: Bleeding, in my lens, ranked by oracle (reweighted):
+1. Extents +1.68: within pairs +0.86, beyond-end windows +0.34, stop-short windows +0.48. Invisible on the scan, so expect ≤ +0.2.
+2. Coverage +2.12, of which on ink outside the broken wells +1.00: half 27 never-traced curves, half short pieces at curve ends.
+3. Coincident copies +0.13.
+4. Representation +0.07.
+The compliance line from this lens: nothing representational forces anyone below 0.99. The leaders' 0.55 pt lead fits inside these allowed blocks (and the keep/drop block), so my measurements need no rule-breaking to explain it.
+BT: {"idea": "Target the 27 never-traced annotated curves and the short pieces at curve starts and ends (coverage on visible ink), for example by mining windows that contain such curve types in training.", "evidence": "Coverage on ink outside the 7 wells below 0.3 is worth +1.00 pt reweighted as an oracle: 550 curve-windows in 89 wells. 27 curves hold 280 of them; 48.9 % are pieces shorter than 400 px. bw and palette are over-represented about 4x. Earlier logged result: an independent ConvNeXt-B covered 15 % of uncovered curve-windows.", "test": "View the 27 curves (viz_gap.py-style crops) and check whether any member's raw masks contain them at a lower mask threshold (thr_extra). If they are absent, fine-tune with those curve types upweighted and judge by fold cross-validation on training wells, paired per well, not on b12.", "allowed": true, "est_gain_pts": 0.2, "cost": "About 1 CPU-hour to diagnose; 3-4 GPU-hours if a fine-tune is warranted"}
+BT: {"idea": "Chain-level extent model in the second stage: predict per chain where the annotation ends or pauses, from chain position, staggered-end and straight-stretch statistics, instead of a per-pixel end head.", "evidence": "The extent oracle is +1.68 pt reweighted: beyond-end windows +0.34 and stop-short windows +0.48 are chain-level keep/drop decisions; within pairs +0.86. 99.5 % of over-run lies on ink, so the image cannot decide it. The only visible correlate (straight vertical stretches, 44 % of gaps vs 20 %) is negative as a hard rule (-0.36 to -4.0 pt).", "test": "Fold-CV (geo/seam_ctrl.py folds) of an extra chain-end / pause feature set in the second stage, paired per well against the production table; adopt only if at least 3 SE positive.", "allowed": true, "est_gain_pts": 0.15, "cost": "CPU only, 2-4 hours"}
+====================================================================================================
+LENS L3 — family annotation conventions; allowed vs not allowed keep/drop decision quality
+SUMMARY: The hypothesis is refuted. Annotators do not follow a family convention strong enough to fix keep/drop decisions, and neither labelled wells of the family nor allowed cross-well voting improves the decision stage.
+
+**1. Do matched curves agree?** I matched every curve chain to its nearest chain in the other wells of the same family (W x mode, and also adding the TIFF fingerprint), using position, colour and stroke signatures. Annotation status agrees only weakly:
+- Held-out b12, 22 families with at least 3 wells (326 wells): Cohen's kappa 0.07 (position only) to 0.20-0.26 (full signature).
+- 1,059 training-well dumps (59 families, 896 wells): kappa 0.27-0.33; small families (fewer than 20 training wells) 0.22-0.42.
+
+**2. Does it add anything beyond the model?** No.
+- The family explains 12-21 % of the between-well variance in how many curves get annotated, and about 0 % of the model's surplus of kept curves (ICC -0.01 / +0.03).
+- The model's wrongly kept curves are curve types that are traced in about 77 % of the family's other wells: the annotator of that well deviated.
+- Inside bands of the model's own score, the family-label convention has AUC 0.42-0.53 for the true label. On rows the model gets wrong it equals the truth only 36-37 % of the time, worse than a coin.
+
+**3. Controlled keep/drop refits.** These use the d10 table, the fixed seam_ctrl folds (my harness reproduces production s2 exactly), the official metric, and paired tests on 415 wells.
+- not allowed k-shot labels from k other family wells: k=1 +0.08 ± 0.05 pt, k=3 +0.03 ± 0.04, all others +0.05 ± 0.07 (reweighted).
+- Allowed voting on clean second-stage scores of the same matched chains: +0.03 / -0.01 / +0.05 pt; voting on first-stage scores: +0.04.
+- Wells that actually have these features move -0.03 to +0.01 pt. The 57 wells without features move just as much (+0.03 to +0.15), so the small positive totals are refit noise.
+- A second experiment with folds grouped by family (the second stage never sees the target's family, which is the regime of the 249 test wells without a b12 family member) is also null: -0.06 to +0.02 pt. Removing the family from second-stage training itself costs only 0.05 ± 0.06 pt overall: 0.27 ± 0.16 per unfamiliar well, 0.02 per familiar well.
+
+**4. Gap decomposition.** Perfect keep/drop on counted labelled rows is worth +3.56 ± 0.57 pt (reweighted).
+- Family labels close about 0 of it; allowed voting closes the same, about 0.
+- Even a perfect oracle choosing when to trust the convention reaches only +0.2 to +0.7 pt (depending on match threshold), and voting reaches the same (+0.2 to +0.7). This bound is loose: a coin under the same oracle would fix more errors.
+- The remainder, about 3.5 pt, is the annotator's per-well need.
+
+**Compliance line and the leaders.** For keep/drop, hand-labelling test wells buys nothing that allowed transduction does not, and both are about 0. Restoring family knowledge for family-absent unfamiliar test wells is worth at most about +0.06 pt (estimate), and adding the family's training-well dumps to the second stage achieves the same compliantly. The leaders' lead of 0.5+ pt is therefore not explained by family-convention transduction, nor by labelling test wells for decisions. If any team used test labels, it would pay only through first-stage training on unfamiliar templates, which I did not measure.
+
+**Caveat.** The b12 well-fold CV is almost entirely familiar families: only 19 of the 358 wells that have a family partner are unfamiliar, so the unfamiliar k-shot effect stays unresolved at ±0.12-0.28 pt per well.
+
+**Compute note.** Default OpenMP spin-waiting made LightGBM at least 6x slower on the loaded machine; setting `OMP_WAIT_POLICY=PASSIVE` fixed it with identical predictions.
+
+No breakthrough candidates: nothing I measured supports one in this lens.
+- L3-F1 | high | measured | pts 0
+   CLAIM: H refuted: within a scan family, matched curves share annotation status only weakly (kappa 0.07-0.33, never substantial), on b12 and on 1,059 training wells.
+   EVIDENCE: MEASURED. Nearest-neighbour chain matching across all ordered well pairs of families with >= 3 wells, chain label = paired in >= 50 % of labelled windows. Fixed a-priori scales: x 0.02 W, colour 0.15, stroke etc.
+- b12 fused table (22 families, 326 wells): kappa 0.070 position only (thr 1.0, agreement 0.520 vs chance 0.484); 0.175 + colour; 0.195 full signature (0.707 vs 0.637, 25 % coverage); 0.255 at thr 0.5 (11 % coverage).
+- TIFF-fingerprint families: the same (0.195).
+- Per family (full signature, thr 1.0): 1700 rgb 0.19 (131 wells), 1650 rgb 0.18, 850 rgb 0.14, 1960 bw 0.05, 909 pal 0.20, 1725 rgb 0.23.
+- Chain-level logistic CV by well: model alone wAUC 0.9680 -> + convention 0.9679.
+- 1,059 in-sample training-well dumps (59 families, 896 wells): kappa 0.326 / 0.294 / 0.274 at thr 0.5 / 1.0 / 1.5. Small families (< 20 training wells; 31 families, 187 wells) 0.42 / 0.30 / 0.25; bw+pal 0.48 / 0.37 / 0.31.
+Scripts: l3_agree.py (agree_fused.log, agree_trw.log), l3_agree_bins.py (agree_bins_trw.log).
+- L3-F2 | high | measured | pts 0
+   CLAIM: The family explains only 12-21 % of how many curves a well gets annotated, and about 0 % of the model's surplus of kept curves.
+   EVIDENCE: MEASURED, fused b12, chains with >= 3 labelled windows, families with >= 3 wells (318 wells).
+- ICC(1) of the annotated count: 0.18 (W x mode) / 0.21 (+ fingerprint).
+- ICC of the annotated share: 0.13 / 0.12.
+- ICC of the model surplus (kept minus annotated): -0.010 / +0.033.
+- Within-family spread is large: 1700 rgb 9.7 ± 8.5 annotated curves per well; 1650 rgb 6.1 ± 4.4; 1725 rgb 10.2 ± 8.9.
+Script: l3_icc.py -> l3_icc.log.
+- L3-F3 | high | measured | pts 0
+   CLAIM: The pipeline's residual whole-curve mistakes are per-well annotator deviations, not convention violations: the same curve type in the family's other wells usually sides with the model.
+   EVIDENCE: MEASURED, fused pipeline, references = labelled chains with >= 3 windows, full signature, thr 1.0.
+- 533 model-wrong chains (56 well-windows): matched chains in other family wells carry the TRUE label 34.9 % of the time, against 79.2 % for 6,126 model-right chains.
+- Wrongly kept (228 chains): 22.5 %, i.e. the type is traced in about 77 % of the other wells.
+- Wrongly dropped (305 chains): 59.1 %.
+- Contrast: the raw first-stage class head on training wells has 56 % of its wrong chains fixable by the family majority, so the second stage has already absorbed the convention-consistent errors.
+Script: l3_errors.py -> l3_errors.log; agree_trw.log.
+- L3-F4 | high | measured | pts 0
+   CLAIM: The family convention carries no information about the label beyond the model's own score, and on the model's errors it is worse than a coin.
+   EVIDENCE: MEASURED, d10 labelled rows (92,545), five strata of s2.
+- AUC of the family-label convention for the label inside strata: 0.532 / 0.477 / 0.510 / 0.477 / 0.416 (thr 1.5); 0.47-0.52 at thr 3.0.
+- Allowed vote: 0.47-0.58.
+- The model's own s2 inside the same strata: 0.55-0.76.
+- On wrong rows with a convention (3,708 / 4,162): convention = truth 0.357 / 0.373; vote = truth 0.331 / 0.343; a fair coin would be 0.500.
+Script: l3_strat.py -> l3_strat.log.
+- L3-F5 | high | measured | pts 0.05
+   CLAIM: not allowed k-shot simulation (labels of k other family wells as keep/drop features) gives zero on the official metric.
+   EVIDENCE: MEASURED. Production LightGBM refitted per fold on stage2.FEATS + 5 features (traced share of matched chains where the reference annotator worked; coverage; best match; distance; number of references).
+- Fixed seam_ctrl folds on the d10 table; the baseline refit reproduces production s2 with max diff 0.0 (0.9159 / 0.9043).
+- Training rows never use test-fold references.
+- Paired over 415 wells, plain / reweighted: k=1 +0.020 ± 0.030 / +0.080 ± 0.052 pt; k=3 -0.005 ± 0.032 / +0.032 ± 0.038; k=all +0.000 ± 0.052 / +0.051 ± 0.067.
+- Wells with features (358): -0.016 to +0.013 pt plain. Control wells without features (57): +0.03 to +0.11, i.e. refit noise.
+- Row AUC 0.9719-0.9728 vs 0.9721; gain share of the new features <= 0.5 %.
+Scripts: l3_kshot.py, l3_eval.py, rib_pair.py, l3_split.py; logs kshot_k15.log, eval_k15.log, split_k15.log; per-well scores /workspace/scratch/dec/L3_k15_*.
+- L3-F6 | high | measured | pts 0.04
+   CLAIM: Allowed analogue (cross-well consistency voting with model scores, no labels) gives the same zero as the labels.
+   EVIDENCE: MEASURED. Same protocol and same reference sets as L3-F5. The reference's second-stage score comes from a refit excluding both the target's and the reference's folds (10 pairwise-excluded fits + production s2 for the same fold), so no held-out label enters.
+- Paired plain / reweighted: V1 -0.016 ± 0.038 / +0.026 ± 0.066; V3 -0.006 ± 0.029 / -0.008 ± 0.027; Vall -0.002 ± 0.038 / +0.047 ± 0.057.
+- Voting on first-stage prob (Pall): +0.006 ± 0.031 / +0.037 ± 0.045.
+The fused f of best_val_table was NOT used for voting: its members' OOF scores come from other fold assignments and see the target's labels.
+- L3-F7 | medium | measured | pts 0.06
+   CLAIM: Family-absent regime (second stage never sees the family): labels or votes of the family wells still add nothing, and the second stage's family knowledge is worth only about 0.05 pt overall (0.27 pt per unfamiliar well).
+   EVIDENCE: MEASURED. Separate controlled experiment with folds grouped by W x mode, all variants on the same assignment.
+- Baseline: 0.9153 / 0.9037.
+- Paired reweighted: L3 +0.021 ± 0.032; Lall -0.055 ± 0.043; Vall -0.019 ± 0.033; Pall +0.017 ± 0.031.
+- Family-absent penalty (vs well-fold s2): -0.061 ± 0.065 plain / -0.053 ± 0.055 reweighted overall; unfamiliar (73 wells) -0.273 ± 0.156 pt; familiar (342) -0.016 ± 0.071; zero-training-well (20) -0.48 ± 0.46.
+- ESTIMATED test effect of restoring family presence (by hand labels or by adding the family's training-well dumps): about 0.22 x 0.27 = +0.06 pt.
+Scripts: l3_kshot_lfo.py, kshot_lfo.log, eval_lfo.log, split_lfo.log.
+- L3-F8 | high | measured | pts 3.56
+   CLAIM: Decision gap decomposition: perfect keep/drop +3.56 pt reweighted; closed by family labels about 0, by allowed voting about 0. Even an oracle-gated convention reaches only 0.2-0.7 pt, and labels and votes carry identical information.
+   EVIDENCE: MEASURED, official metric, d10, paired vs s2 over 415 wells.
+- Perfect decisions on counted labelled rows: +3.244 ± 0.345 plain / +3.559 ± 0.568 reweighted.
+- Oracle gate (fix a wrong row only where the convention gives the truth), label convention at match thresholds 0.75 / 1.5 / 3.0: +0.261 / +0.509 / +0.727 plain; +0.228 / +0.421 / +0.704 reweighted.
+- Same gate with the allowed vote: +0.219 / +0.516 / +0.659 plain; +0.196 / +0.470 / +0.679 reweighted.
+- Following the convention blindly: -8.75 / -7.67.
+- Caveat: the gate is a loose bound. The convention fixes 17-31 % of the 4,943 wrong rows, whereas a coin under the same gate would fix 50 %.
+Script: l3_oracle.py; eval_k15.log, eval_x.log.
+- L3-F9 | high | measured | pts 0
+   CLAIM: Validation blind spot: the b12 well-fold CV cannot test family transfer on unfamiliar templates, which make up 30 % of the test set.
+   EVIDENCE: MEASURED counts.
+- Only 1 of 22 b12 families with >= 3 wells is unfamiliar (< 20 training wells): 1190 rgb, 3 wells.
+- Only 19 of the 358 b12 wells that have another b12 well of their family are unfamiliar.
+- 249 test wells have no b12 family member, 221 of them also unfamiliar.
+- Test unfamiliar families with >= 3 test wells: 24 (135 wells).
+- Best15 by training-family size: 0 / 1-4 / 5-19 / 20-99 / 100+ wells score 0.809 / 0.883 / 0.865 / 0.937 / 0.931 on b12, holding 7.6 / 10.8 / 11.8 / 27.8 / 42.0 % of test wells.
+Covered here only by the 1,059 training-well dumps (F1) and the leave-family-out design (F7). The unfamiliar k-shot effect stays unresolved: lfo_L3 +0.32 ± 0.28 pt on 19 wells.
+- L3-F10 | medium | measured | pts 0
+   CLAIM: Cross-well features built from OOF second-stage scores leak labels in principle, but the measured inflation here is nil.
+   EVIDENCE: MEASURED. A deliberately leaky vote (production OOF s2 of references in other folds, whose models were fitted with the target's labels): -0.041 ± 0.083 plain / +0.033 ± 0.082 reweighted (Xall, kshot_x.log, eval_x.log).
+The same leak path exists in best_val_table's f, whose member second stages used different GroupKFold assignments: any cross-well or transductive feature from it needs pairwise-excluded refits. It does not matter here only because the feature carries no information.
+- L3-F11 | medium | measured | pts 0
+   CLAIM: Compute: on the loaded shared machine, LightGBM refits with default OpenMP spin-waiting run at least 6x slower; OMP_WAIT_POLICY=PASSIVE fixes it with identical results.
+   EVIDENCE: MEASURED. A 5-fit production refit with defaults had not finished after more than 12 min (load about 100; threads doubled up on cores 68/69) and was killed. With OMP_WAIT_POLICY=PASSIVE: 126 s, about 25 s per fit, predictions identical to production s2 (max diff 0.0). See kshot_base.log.
+Q1: One core idea was mis-modelled. Which curves get traced is a per-well choice, not a family convention.
+- Matched curves of the same family agree with kappa 0.07-0.26 (b12) and 0.27-0.33 (training wells).
+- The family explains 12-21 % of how many curves a well gets annotated and about 0 % of the model's surplus of kept curves.
+- Wrongly kept curves are types traced in about 77 % of the family's other wells.
+- The second stage already absorbs whatever convention exists: the convention's AUC is about 0.5 inside score strata.
+The moving component left in keep/drop is per-well need, which no template or family information supplies.
+Q2: Yes, for the family/template line. This lens ran 11 controlled keep/drop variants (k-shot labels with k = 1 / 3 / all, clean second-stage votes, first-stage votes, leave-family-out versions, a leaky vote). All land within ±0.08 pt, at most 1.5 SE, and wells with the features move less than control wells without them. Together with the earlier closures (template retrieval, fingerprints, familiarity inputs, copying related annotations), more family-based keep/drop work is redundant.
+Q3: The keep/drop stage is saturated with respect to family information. Fitting it without the target's family costs only 0.05 ± 0.06 pt overall (-0.27 ± 0.16 per unfamiliar well, -0.02 per familiar well), and neither family labels nor votes add anything. Its remaining gap (+3.56 pt perfect-decision oracle on d10) needs per-well evidence, not family evidence.
+Q4: From this lens: the b12 CV is a familiar-family CV. Only 19 of the 358 b12 wells with a family partner are unfamiliar, while 249 test wells have no b12 family member. The second stage's family-absent penalty is too small to cause a material CV-to-LB offset: about -0.06 pt on the test mix (estimate from the measured -0.27 pt per unfamiliar well). The unfamiliar deficit (0.81-0.88 vs 0.93 per well) sits in the first stage and in per-well choices.
+Q5: (a) Blind spot: b12 cannot test family transfer on unfamiliar templates; it has one unfamiliar family with at least 3 wells. I covered this with the 1,059 training-well dumps and a family-grouped CV.
+(b) Leakage path: cross-well features from OOF second-stage scores, including best_val_table's f, see the target's labels. The measured inflation here is nil (-0.04 ± 0.08 pt) only because the feature is uninformative.
+(c) Misleading bound: oracle-gated statements such as 'X would fix N errors' are loose. A coin under the same gate fixes 50 % of wrong rows; the family convention fixes 17-31 %.
+Q6: For keep/drop, a family or template prior is the wrong first principle. The quantity needed is P(this annotator needs this curve in this well). Family priors carry no information beyond the per-candidate score (AUC 0.42-0.53 inside strata). This holds across three signatures, five match thresholds and fingerprint-defined families.
+Q7: Nothing promising was missed in this lens. The evidence points away from conventions, k-shot transfer and transductive voting for keep/drop.
+Q8: Compute note: export OMP_WAIT_POLICY=PASSIVE for CPU LightGBM jobs on the shared machine. Under load the default spin-waiting was at least 6x slower (a 5-fold refit did not finish in 12 min, versus 126 s), with identical predictions.
+Q9: The keep/drop ceiling on d10 is +3.24 ± 0.35 plain / +3.56 ± 0.57 reweighted. Family labels or allowed votes reach about 0 of it in practice. Even with an oracle gate (a loose bound) they reach 0.2-0.7 pt depending on matching coverage, with labels and votes equal (+0.42 vs +0.47 at thr 1.5). The rest, about 3.5 pt, is per-well need and cannot be reconstructed from family data.
+Q10: Keep/drop bleeds about 3.5 pt through per-well choices. Wrongly kept curves are types usually traced in the family; wrongly dropped curves are types traced in about 59 % of the family's other wells. Family knowledge fixes neither. Substantial gains must come from per-well signals or from the geometry (+2.7) and coverage (+2.6) blocks of the oracle ladder, not from conventions.

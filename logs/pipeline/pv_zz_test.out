@@ -1,0 +1,11 @@
+== zz_test | threshold 0.35 | end cut ''
+[prob tau=0.6] mean 0.6132 | reweighted 0.5930 | bw:0.964 pal:0.351 rgb:0.511 rgba:0.993
+BEST s2 tau 0.35: mean 0.6307 reweighted 0.5970 | raw tau 0.6: mean 0.6132 reweighted 0.5930
+[tau_end=None] mean 0.6307 | reweighted 0.5970 | bw:0.964 pal:0.418 rgb:0.496 rgba:0.993
+[tau_end=0.3] mean 0.6307 | reweighted 0.5970 | bw:0.964 pal:0.418 rgb:0.496 rgba:0.993 | vs no cut +0.0000 +- 0.0000 (wells better 0, worse 0)
+[tau_end=0.5] mean 0.6307 | reweighted 0.5970 | bw:0.964 pal:0.418 rgb:0.496 rgba:0.993 | vs no cut +0.0000 +- 0.0000 (wells better 0, worse 0)
+[tau_end=0.7] mean 0.6307 | reweighted 0.5970 | bw:0.964 pal:0.418 rgb:0.496 rgba:0.993 | vs no cut +0.0000 +- 0.0000 (wells better 0, worse 0)
+fitted on 320 candidates of 6 wells -> /workspace/rogii/subs/zz_test/stage2.txt
+scored 372 candidates of 6 wells; mean s2 0.275, share >= 0.4: 0.272
+/workspace/rogii/subs/zz_test/s2/submission.csv.zip: 0.0 MB, 1000 wells, col s2 tau 0.35 {}, 0s
+PIPELINE zz_test FINISHED 17:45:58

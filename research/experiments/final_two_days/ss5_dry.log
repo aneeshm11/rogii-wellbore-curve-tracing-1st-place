@@ -1,0 +1,14 @@
+extra training strips 49786, saved curves among them 215
+64488 strips; saved curves 215, worth 0.266 pt
+  all strips                         strips  64488 | -2.829 pt | without the 2 best wells -2.909 | wells better 13 worse 396
+  strips under 3 % of the path       strips  26177 | -0.187 pt | without the 2 best wells -0.230 | wells better 19 worse 361
+  selector, p >= 0.15                strips   3731 | +0.209 pt | without the 2 best wells +0.108 | wells better 31 worse 69
+  selector, p >= 0.2                 strips   3060 | +0.219 pt | without the 2 best wells +0.117 | wells better 29 worse 55
+  selector, p >= 0.25                strips   2563 | +0.225 pt | without the 2 best wells +0.124 | wells better 27 worse 47
+  selector, p >= 0.3                 strips   2185 | +0.230 pt | without the 2 best wells +0.129 | wells better 26 worse 40
+  selector, p >= 0.4                 strips   1564 | +0.227 pt | without the 2 best wells +0.127 | wells better 23 worse 22
+  selector, p >= 0.5                 strips   1176 | +0.223 pt | without the 2 best wells +0.122 | wells better 20 worse 13
+  selector, p >= 0.7                 strips    673 | +0.199 pt | without the 2 best wells +0.104 | wells better 19 worse 2
+  main inputs: {'pile': 0.163, 'f': 0.126, 'room': 0.109, 'dark': 0.098, 'thick': 0.068, 'dz': 0.066, 'e': 0.053, 'd_bey': 0.05, 'f_bey': 0.034, 'xrel': 0.026, 'pile_own': 0.025, 'z_bey': 0.02}
+  p >= 0.3: +0.230 +- 0.091 pt; largest wells [('f859c593', 0.067), ('f39b0dc2', 0.034), ('f2c15f2a', 0.034), ('fe437dcb', 0.031), ('feba2a60', 0.013), ('f05006c6', 0.012), ('f525e090', 0.012), ('fd0c5c9c', 0.006)]
+  p >= 0.5: +0.223 +- 0.090 pt; largest wells [('f859c593', 0.067), ('f39b0dc2', 0.034), ('f2c15f2a', 0.034), ('fe437dcb', 0.031), ('f05006c6', 0.012), ('f525e090', 0.012), ('feba2a60', 0.011), ('fcc01064', 0.006)]

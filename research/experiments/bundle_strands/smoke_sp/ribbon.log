@@ -1,0 +1,5 @@
+02:25:48 === ribbon (batched) start | 45 crops | zoom 3 | cores [21, 42, 43, 44, 47, 50, 52, 53]
+02:25:48 preflight skipped (CPU smoke run) OK
+02:25:50 model from /workspace/scratch/bundle/r51_s1000.pt step 1000 | zone head True | end head True
+02:25:50 45 crops to do in 12 batches | per bucket {288: 16, 480: 24, 672: 3, 864: 1, 1056: 1}
+02:28:35 === done 45 crops in 164s

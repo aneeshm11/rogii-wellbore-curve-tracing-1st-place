@@ -1,0 +1,4 @@
+aw4_K4                                   mean 0.9228 rew 0.9123 | bw:0.909 pal:0.863 rgb:0.925 rgba:0.960 || plain +0.353 +- 0.033 pt | rew +0.426 +- 0.040 pt | better 203 worse 16 | vertices/well mean 1587773 max 4752740 | 266s
+aw8_K4                                   mean 0.9228 rew 0.9123 | bw:0.909 pal:0.862 rgb:0.925 rgba:0.960 || plain +0.350 +- 0.033 pt | rew +0.421 +- 0.040 pt | better 201 worse 16 | vertices/well mean 1530611 max 4747462 | 263s
+aw16_K4                                  mean 0.9228 rew 0.9123 | bw:0.909 pal:0.862 rgb:0.925 rgba:0.960 || plain +0.350 +- 0.032 pt | rew +0.421 +- 0.040 pt | better 201 worse 16 | vertices/well mean 1515287 max 4747409 | 260s
+aw8_K8                                   mean 0.9230 rew 0.9126 | bw:0.909 pal:0.863 rgb:0.925 rgba:0.960 || plain +0.371 +- 0.035 pt | rew +0.454 +- 0.043 pt | better 205 worse 16 | vertices/well mean 2132932 max 4747462 | 357s

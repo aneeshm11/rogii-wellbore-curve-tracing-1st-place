@@ -1,0 +1,25 @@
+384 wells, 9538 groups | 7s
+
+annotated curves in the tight group (rows) against distinct ink colours (ncol6, columns):
+ncol6     1     2    3    4    5   6   7
+kc                                      
+1      5657  1694  578  378  120  54  10
+2         8   200  121   80   24   2   0
+3         1    17   34   39    3   5   0
+4         1     1    7   42    9   1   0
+5         0     0    5   52   14   2   0
+6         0     2    6  329   20  19   3
+  colours == curves: 0.624 | within 1: 0.829 | for groups of >= 2 curves: exact 0.282, colours >= curves 0.556 | for single curves: one colour 0.666
+
+annotated curves in the tight group (rows) against distinct ink colours (ncol12, columns):
+ncol12     1     2    3    4   5
+kc                              
+1       6559  1419  350  149  14
+2         20   290   96   28   1
+3          5    33   32   28   1
+4          2     3   17   36   3
+5          3    12   20   33   5
+6          4     6   45  316   8
+  colours == curves: 0.726 | within 1: 0.899 | for groups of >= 2 curves: exact 0.347, colours >= curves 0.497 | for single curves: one colour 0.772
+
+correlation of the colour count with the number of annotated curves:  0.514

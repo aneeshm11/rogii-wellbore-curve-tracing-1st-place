@@ -1,0 +1,10 @@
+415 wells, members 3 | candidates in 359531 -> clusters 144728 | seen by all members 98694 | errors 0 | 12s
+1000 wells, members 3 | candidates in 858149 -> clusters 355711 | seen by all members 228038 | errors 0 | 25s
+== s06m3_c03_c02_c04 | threshold 0.3 | end cut ''
+[prob tau=0.6] mean 0.9038 | reweighted 0.8922 | bw:0.888 pal:0.837 rgb:0.906 rgba:0.954
+BEST s2 tau 0.3: mean 0.9053 reweighted 0.8941 | raw tau 0.5: mean 0.9042 reweighted 0.8930
+fitted on 114492 candidates of 415 wells -> /workspace/rogii/subs/s06m3_c03_c02_c04/stage2.txt
+scored 344930 candidates of 1000 wells; mean s2 0.538, share >= 0.4: 0.546
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.6 max 24 | pts/well mean 112673 max 1019198
+/workspace/rogii/subs/s06m3_c03_c02_c04/s2/submission.csv.zip: 332.5 MB, 1000 wells, col s2 tau 0.3 {}, 148s
+PIPELINE s06m3_c03_c02_c04 FINISHED 22:52:57

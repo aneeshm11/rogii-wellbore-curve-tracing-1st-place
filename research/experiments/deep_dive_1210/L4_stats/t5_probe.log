@@ -1,0 +1,29 @@
+true (b12, test-mode weighted) score per threshold: {0.15: np.float64(90.38), 0.2: np.float64(90.66), 0.25: np.float64(90.74), 0.3: np.float64(90.77), 0.35: np.float64(90.8), 0.4: np.float64(90.73), 0.45: np.float64(90.65), 0.5: np.float64(90.54), 0.55: np.float64(90.48), 0.6: np.float64(90.46)}
+true per mode best threshold: {'bw': 0.3, 'pal': 0.35, 'rgb': 0.3, 'rgba': 0.35}  oracle per-mode gain (pt): 0.011
+weights: ['w00001', 'w00010', 'w00100', 'w01000', 'w01111', 'w10000', 'w10011', 'w11000', 'w11111', 'w21111', 'w21112', 'w21121', 'w21211', 'w22111', 'w31111']
+true per weighting: {'w00001': np.float64(90.44), 'w00010': np.float64(90.46), 'w00100': np.float64(90.46), 'w01000': np.float64(90.53), 'w01111': np.float64(90.7), 'w10000': np.float64(90.65), 'w10011': np.float64(90.73), 'w11000': np.float64(90.67), 'w11111': np.float64(90.76), 'w21111': np.float64(90.8), 'w21112': np.float64(90.77), 'w21121': np.float64(90.78), 'w21211': np.float64(90.79), 'w22111': np.float64(90.74), 'w31111': np.float64(90.81)}
+true per mode best weighting: {'bw': 'w00010', 'pal': 'w21211', 'rgb': 'w31111', 'rgba': 'w22111'}  oracle per-mode gain (pt): 0.039
+          knob  per_mode  submissions  public_gain_pt  public_gain_p90  true_private_gain_pt  P_private_worse  inflation_pt
+    thresholds     False            9           0.011            0.039                -0.022            0.391         0.033
+    thresholds      True           36           0.044            0.083                -0.020            0.533         0.064
+member weights     False           14           0.025            0.053                -0.014            0.436         0.039
+member weights      True           56           0.076            0.119                -0.008            0.441         0.084
+
+D) group-swap probing (not allowed): A = submission 15; B = another pipeline; public 300 / private 700 drawn from b12 with test mix
+                           B  true_B_minus_A_pt  sd_well_pt  groups_eq_submissions  public_gain_pt  private_gain_pt  P_private_worse
+                  d10 single             -0.379       1.769                      6           0.005           -0.015            0.217
+                  d10 single             -0.379       1.769                     16           0.026           -0.035            0.750
+                  d10 single             -0.379       1.769                     32           0.048           -0.041            0.909
+                  d10 single             -0.379       1.769                     64           0.069           -0.037            0.934
+                   sub9 pair             -0.636       2.967                      6           0.006           -0.023            0.191
+                   sub9 pair             -0.636       2.967                     16           0.036           -0.069            0.820
+                   sub9 pair             -0.636       2.967                     32           0.078           -0.089            0.966
+                   sub9 pair             -0.636       2.967                     64           0.124           -0.088            0.978
+                      c01_r3             -1.504       3.882                      6           0.000           -0.001            0.003
+                      c01_r3             -1.504       3.882                     16           0.006           -0.031            0.289
+                      c01_r3             -1.504       3.882                     32           0.031           -0.091            0.848
+                      c01_r3             -1.504       3.882                     64           0.080           -0.136            0.987
+e01 ConvNeXt-B (independent)             -1.975       5.520                      6           0.000           -0.000            0.001
+e01 ConvNeXt-B (independent)             -1.975       5.520                     16           0.005           -0.030            0.211
+e01 ConvNeXt-B (independent)             -1.975       5.520                     32           0.024           -0.088            0.764
+e01 ConvNeXt-B (independent)             -1.975       5.520                     64           0.067           -0.152            0.975

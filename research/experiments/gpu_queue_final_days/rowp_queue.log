@@ -1,0 +1,8 @@
+12-19 21:24:52 submitted d10t rvall
+12-19 21:25:07 submitted d10t rtest
+12-19 22:17:39 d10t: val 21:55:57 === done 16161 windows in 1863s (oom retries 0) | test 22:17:38 === done 39259 windows in 3148s (oom retries 0)
+12-19 22:17:39 submitted d12t rvall
+12-19 22:17:54 submitted d12t rtest
+12-19 23:28:11 d12t: val 22:48:02 === done 16161 windows in 1820s (oom retries 0) | test 23:28:05 === done 39259 windows in 4207s (oom retries 0)
+12-19 23:28:11 submitted d11h rvall
+12-19 23:28:26 submitted d11h rtest

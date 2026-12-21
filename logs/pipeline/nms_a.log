@@ -1,0 +1,126 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 509, in _wc_job
+    return wid, mt.curves_to_json(well_curves(pred, wid, g, col, tau, **kw))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 482, in well_curves
+    km = {(int(r.ya), int(r.k)): float(getattr(r, col)) for r in g.itertuples()} if g is not None else {}
+                                       ^^^^^^^^^^^^^^^
+AttributeError: 'Pandas' object has no attribute 'nms_0.6_1'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/rogii/work/tools/dec_eval.py", line 18, in <module>
+    mean, pw = stage2.score_with(pred, d, col, tau, sol, pool=pool)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 516, in score_with
+    rows = pool.map(_wc_job, jobs, chunksize=4) if pool is not None else [_wc_job(j) for j in jobs]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+AttributeError: 'Pandas' object has no attribute 'nms_0.6_1'
+Exception ignored in: <function Pool.__del__ at 0x14704ee51260>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 509, in _wc_job
+    return wid, mt.curves_to_json(well_curves(pred, wid, g, col, tau, **kw))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 482, in well_curves
+    km = {(int(r.ya), int(r.k)): float(getattr(r, col)) for r in g.itertuples()} if g is not None else {}
+                                       ^^^^^^^^^^^^^^^
+AttributeError: 'Pandas' object has no attribute 'nms_0.75_1'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/rogii/work/tools/dec_eval.py", line 18, in <module>
+    mean, pw = stage2.score_with(pred, d, col, tau, sol, pool=pool)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 516, in score_with
+    rows = pool.map(_wc_job, jobs, chunksize=4) if pool is not None else [_wc_job(j) for j in jobs]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+AttributeError: 'Pandas' object has no attribute 'nms_0.75_1'
+Exception ignored in: <function Pool.__del__ at 0x152c9bc49260>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 509, in _wc_job
+    return wid, mt.curves_to_json(well_curves(pred, wid, g, col, tau, **kw))
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 482, in well_curves
+    km = {(int(r.ya), int(r.k)): float(getattr(r, col)) for r in g.itertuples()} if g is not None else {}
+                                       ^^^^^^^^^^^^^^^
+AttributeError: 'Pandas' object has no attribute 'nms_0.9_1'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/rogii/work/tools/dec_eval.py", line 18, in <module>
+    mean, pw = stage2.score_with(pred, d, col, tau, sol, pool=pool)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 516, in score_with
+    rows = pool.map(_wc_job, jobs, chunksize=4) if pool is not None else [_wc_job(j) for j in jobs]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+AttributeError: 'Pandas' object has no attribute 'nms_0.9_1'
+Exception ignored in: <function Pool.__del__ at 0x14e04ac55260>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

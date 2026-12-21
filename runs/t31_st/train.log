@@ -1,0 +1,36 @@
+16:44:07 --- launch
+16:44:07 === t31_st start | cores [20, 24, 25, 28, 29, 30, 31, 32, 33, 34] | process
+16:44:07 preflight {'avail_gb': 824.6, 'load1': 25.0, 'ncpu': 176, 'gpu': 1, 'gpu_used_gb': 2.3, 'gpu_total_gb': 79.6} OK
+16:44:08 dropped 23 training wells with annotation/ink agreement < 0.5
+16:44:08 pseudo-annotated wells added: 1089 ({'rgb': 699, 'bw': 184, 'pal': 143, 'rgba': 61, 'gray': 2})
+16:44:08 train wells 6564 | val wells 415
+16:44:11 init from /workspace/rogii/work/runs/c03_long/final.pt: <All keys matched successfully>
+16:44:11 params 60.4 M
+16:45:26 step 50/2400 loss 29.737 cls 0.235 bce 0.670 dice 0.266 row 0.266 mult 0.000 sem 0.938 zone 0.395 end 0.190 mp 0.00 good 0.99 F 0.972 gn 190.3 lr 2.00e-05 | 6.7 img/s data 0.03 | gpu 68.4G rss 77.6G
+16:46:10 step 100/2400 loss 31.500 cls 0.230 bce 0.709 dice 0.289 row 0.319 mult 0.000 sem 0.965 zone 0.403 end 0.293 mp 0.00 good 0.99 F 0.973 gn 159.8 lr 4.00e-05 | 8.3 img/s data 0.02 | gpu 68.4G rss 77.7G
+16:46:59 step 150/2400 loss 31.823 cls 0.309 bce 0.698 dice 0.282 row 0.308 mult 0.000 sem 0.892 zone 0.372 end 0.203 mp 0.00 good 1.00 F 0.970 gn 119.2 lr 6.00e-05 | 8.8 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:47:43 step 200/2400 loss 30.098 cls 0.282 bce 0.652 dice 0.268 row 0.272 mult 0.000 sem 1.009 zone 0.350 end 0.241 mp 0.00 good 0.99 F 0.975 gn 139.6 lr 5.99e-05 | 9.4 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:48:27 step 250/2400 loss 30.359 cls 0.291 bce 0.661 dice 0.266 row 0.277 mult 0.000 sem 0.882 zone 0.343 end 0.169 mp 0.00 good 1.00 F 0.974 gn 214.0 lr 5.97e-05 | 9.8 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:49:11 step 300/2400 loss 30.720 cls 0.284 bce 0.676 dice 0.270 row 0.273 mult 0.000 sem 0.884 zone 0.369 end 0.243 mp 0.00 good 0.99 F 0.970 gn 163.8 lr 5.94e-05 | 10.0 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:49:59 step 350/2400 loss 32.917 cls 0.314 bce 0.733 dice 0.291 row 0.327 mult 0.000 sem 0.916 zone 0.372 end 0.206 mp 0.00 good 0.99 F 0.964 gn 266.2 lr 5.89e-05 | 10.0 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:50:43 step 400/2400 loss 32.436 cls 0.307 bce 0.707 dice 0.287 row 0.311 mult 0.000 sem 1.041 zone 0.354 end 0.232 mp 0.00 good 0.99 F 0.971 gn 190.1 lr 5.82e-05 | 10.1 img/s data 0.01 | gpu 68.4G rss 77.8G
+16:51:31 step 450/2400 loss 32.009 cls 0.307 bce 0.691 dice 0.278 row 0.314 mult 0.000 sem 0.922 zone 0.356 end 0.309 mp 0.00 good 0.99 F 0.969 gn 141.4 lr 5.74e-05 | 10.1 img/s data 0.01 | gpu 68.4G rss 77.9G
+16:52:15 step 500/2400 loss 30.341 cls 0.267 bce 0.668 dice 0.269 row 0.260 mult 0.000 sem 0.901 zone 0.349 end 0.286 mp 0.00 good 0.99 F 0.976 gn 193.2 lr 5.65e-05 | 10.2 img/s data 0.01 | gpu 68.4G rss 77.9G
+16:53:00 step 550/2400 loss 32.623 cls 0.289 bce 0.721 dice 0.286 row 0.323 mult 0.000 sem 0.928 zone 0.366 end 0.232 mp 0.00 good 0.99 F 0.966 gn 119.6 lr 5.55e-05 | 10.2 img/s data 0.01 | gpu 68.4G rss 77.9G
+16:53:49 step 600/2400 loss 32.262 cls 0.278 bce 0.713 dice 0.289 row 0.325 mult 0.000 sem 0.937 zone 0.348 end 0.280 mp 0.00 good 0.99 F 0.964 gn 188.7 lr 5.44e-05 | 10.2 img/s data 0.01 | gpu 68.4G rss 77.9G
+16:54:34 step 650/2400 loss 35.181 cls 0.340 bce 0.774 dice 0.303 row 0.385 mult 0.000 sem 1.216 zone 0.353 end 0.277 mp 0.00 good 0.97 F 0.951 gn 196.6 lr 5.31e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:55:21 step 700/2400 loss 31.139 cls 0.299 bce 0.682 dice 0.278 row 0.282 mult 0.000 sem 0.915 zone 0.348 end 0.221 mp 0.00 good 0.99 F 0.971 gn 199.4 lr 5.17e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:56:06 step 750/2400 loss 33.812 cls 0.252 bce 0.769 dice 0.306 row 0.349 mult 0.000 sem 0.952 zone 0.369 end 0.270 mp 0.00 good 0.99 F 0.960 gn 187.1 lr 5.02e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:56:51 step 800/2400 loss 31.933 cls 0.277 bce 0.705 dice 0.286 row 0.326 mult 0.000 sem 0.975 zone 0.330 end 0.245 mp 0.00 good 0.99 F 0.969 gn 128.2 lr 4.86e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:57:41 step 850/2400 loss 30.826 cls 0.292 bce 0.685 dice 0.273 row 0.291 mult 0.000 sem 0.883 zone 0.345 end 0.195 mp 0.00 good 0.99 F 0.970 gn 175.3 lr 4.69e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:58:27 step 900/2400 loss 30.706 cls 0.263 bce 0.673 dice 0.273 row 0.283 mult 0.000 sem 0.905 zone 0.342 end 0.311 mp 0.00 good 0.99 F 0.970 gn 125.3 lr 4.52e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+16:59:14 step 950/2400 loss 32.661 cls 0.316 bce 0.712 dice 0.288 row 0.319 mult 0.000 sem 0.927 zone 0.335 end 0.263 mp 0.00 good 0.99 F 0.972 gn 160.5 lr 4.34e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:00:01 step 1000/2400 loss 31.780 cls 0.310 bce 0.693 dice 0.280 row 0.293 mult 0.000 sem 0.953 zone 0.372 end 0.288 mp 0.00 good 0.99 F 0.970 gn 125.1 lr 4.15e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 77.9G
+17:00:47 step 1050/2400 loss 31.790 cls 0.310 bce 0.681 dice 0.280 row 0.296 mult 0.000 sem 1.180 zone 0.336 end 0.262 mp 0.00 good 1.00 F 0.976 gn 177.7 lr 3.95e-05 | 10.3 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:01:33 step 1100/2400 loss 32.471 cls 0.258 bce 0.729 dice 0.291 row 0.313 mult 0.000 sem 0.945 zone 0.378 end 0.352 mp 0.00 good 0.99 F 0.967 gn 215.2 lr 3.75e-05 | 10.2 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:02:17 step 1150/2400 loss 30.642 cls 0.300 bce 0.664 dice 0.270 row 0.281 mult 0.000 sem 0.870 zone 0.345 end 0.260 mp 0.00 good 0.99 F 0.971 gn 178.9 lr 3.55e-05 | 10.3 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:03:01 step 1200/2400 loss 35.081 cls 0.397 bce 0.753 dice 0.296 row 0.356 mult 0.000 sem 0.939 zone 0.346 end 0.267 mp 0.00 good 0.99 F 0.959 gn 117.3 lr 3.34e-05 | 10.3 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:03:47 step 1250/2400 loss 32.167 cls 0.329 bce 0.691 dice 0.275 row 0.304 mult 0.000 sem 0.885 zone 0.318 end 0.306 mp 0.00 good 0.99 F 0.965 gn 272.3 lr 3.14e-05 | 10.4 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:04:31 step 1300/2400 loss 30.848 cls 0.250 bce 0.685 dice 0.279 row 0.304 mult 0.000 sem 0.968 zone 0.346 end 0.202 mp 0.00 good 1.00 F 0.972 gn 176.2 lr 2.93e-05 | 10.4 img/s data 0.00 | gpu 68.4G rss 78.0G
+17:04:59 STOP: stop file
+17:05:02 === done at step 1333, 1251s, peak rss 78.0 GB

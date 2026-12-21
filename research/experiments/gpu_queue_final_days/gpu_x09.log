@@ -1,0 +1,8 @@
+12-20 00:21:14 i03 paused: 00:21:14 === done at step 6084, 2547s, peak rss 182.6 GB
+12-20 00:21:19 submitted x09_s301
+12-20 04:31:44 x09_s301: 04:31:39 === done at step 16000, 15017s, peak rss 182.5 GB
+/workspace/rogii/work/runs/x09_s301/pred_fx0.py
+/workspace/rogii/work/runs/x09_s301/pred_fx1.py
+12-20 04:32:26 dumps submitted from ema_016000.pt
+12-20 05:33:27 dumps done: 05:33:22 === done 30662 windows in 3695s (oom retries 0) | 05:32:36 === done 31423 windows in 3628s (oom retries 0)
+12-20 05:33:27 started x06_s302

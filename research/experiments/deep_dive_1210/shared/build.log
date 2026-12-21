@@ -1,0 +1,8 @@
+15:01:40 val: 415 dump links
+15:01:43 test: 1000 dump links
+15:01:48 fused tables: fused table written: /workspace/scratch/diag/shared/best_val/fused.parquet | rule fused | 115823 clusters of 415 wells | mean 0.712 | share >=
+15:03:19 val table: done 1s
+15:04:14 test table: done 3s
+val labelled table (115823, 116) | f >= 0.35: 84328
+test table (269743, 117) | f >= 0.35: 190506
+15:04:18 SHARED DONE

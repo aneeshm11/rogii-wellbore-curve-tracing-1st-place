@@ -1,0 +1,5 @@
+c01_r3 | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 534 of 534
+c11_st | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+d11_cst | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+e22t | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+r53_ribc | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541

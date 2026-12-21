@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "WA_g10_K38",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.8,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 25,
+ "vertices_mean": 699883.465,
+ "vertices_max": 2504579,
+ "raw_bytes": 9063796735,
+ "zip_bytes": 643793268,
+ "md5": "1e116b3c94858c107e548c7962fa712f",
+ "base_identity": "40/40"
+}

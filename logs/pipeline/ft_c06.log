@@ -1,0 +1,6 @@
+host says: OK
+20:48:10 c06_mp training launched on GPU 0 (from c03_long, 4000 steps)
+21:46:12 c06_mp finished (0 OOM skips)
+host says: OK
+22:02:14 c06_mp fvall: 415 wells dumped
+22:02:14 FT_ARM c06_mp FINISHED

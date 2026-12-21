@@ -1,0 +1,13 @@
+{'ya': ('int', None, None), 'yb': ('int', None, None), 'prob': ('ndarray', (2,), dtype('float32')), 'msc': ('ndarray', (2,), dtype('float32')), 'mult': ('ndarray', (2, 8), dtype('float32')), 'qual': ('ndarray', (2,), dtype('float32')), 'zfrac': ('ndarray', (2,), dtype('float32')), 'src': ('ndarray', (2,), dtype('int8')), 'lo': ('ndarray', (2, 800), dtype('int16')), 'hi': ('ndarray', (2, 800), dtype('int16')), 'endr': ('ndarray', (2, 800), dtype('uint8')), 'gi': ('ndarray', (2,), dtype('int64')), 'ens_p': ('ndarray', (2, 6), dtype('float32')), 'ens_f': ('ndarray', (2,), dtype('float32')), 'zcol': ('ndarray', (112,), dtype('float32')), 'plo': ('ndarray', (2, 32), dtype('int16')), 'phi': ('ndarray', (2, 32), dtype('int16')), 'mult_raw': ('ndarray', (2, 8), dtype('float32'))}
+[379 378 378 375 372 370 364 360 360 359 359 359] [380 380 380 379 377 375 373 368 363 362 362 363] [236 233 216 180]
+(w, tau=0.35, stride=2, wide=3.0, max_gap=2, min_len=50.0, min_rows=6, simplify=0.75, max_jump=64.0, sx=-0.5, sy=0.4, keep_rows=None, sweep_pad=0.0, band_rows=None)
+def windows_of(wid, km):
+    """The dump windows of a well with the fused score in 'prob' (as stage2.well_curves does)."""
+    ws = infer.load_dump(f"{PRED_OF.get(wid, PRED)}/{wid}.npz")
+    out = []
+    for w in ws:
+        p = np.array([km.get((w["ya"], k), 0.0) for k in range(len(w["prob"]))], np.float32)
+        w2 = dict(w); w2["mult_raw"] = w["mult"]; w2["prob"] = p
+        out.append(w2)
+    return out
+

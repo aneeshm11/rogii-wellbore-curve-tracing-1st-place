@@ -1,0 +1,6 @@
+host says: OK
+18:48:37 c07_sc training launched on GPU 1 (from c03_long, 4000 steps)
+19:51:40 c07_sc finished (0 OOM skips)
+host says: OK
+20:07:50 c07_sc fvall: 415 wells dumped
+20:07:50 FT_ARM c07_sc FINISHED

@@ -1,0 +1,19 @@
+b12 counted candidates: share paired (= right to keep) by fused-score bin and group:
+                      n                                paired                                     f                            
+grp           rgb/a_fam rgb/a_unf scan_fam scan_unf rgb/a_fam rgb/a_unf scan_fam scan_unf rgb/a_fam rgb/a_unf scan_fam scan_unf
+fb                                                                                                                             
+(-0.001, 0.2]     14571      4385      566      408     0.078     0.031    0.064    0.123     0.045     0.032    0.041    0.046
+(0.2, 0.35]        1405       178       63       40     0.355     0.208    0.397    0.300     0.271     0.273    0.267    0.272
+(0.35, 0.5]        1002       121       36       11     0.540     0.446    0.639    0.636     0.425     0.424    0.431    0.430
+(0.5, 0.8]         2165       433      128       60     0.681     0.603    0.734    0.783     0.667     0.676    0.672    0.681
+(0.8, 0.95]        3484       654      288      136     0.857     0.898    0.969    0.956     0.893     0.896    0.902    0.900
+(0.95, 0.99]       6934       983      536      345     0.943     0.945    0.953    0.922     0.978     0.975    0.978    0.975
+(0.99, 1.0]       51700      1841     1728      740     0.989     0.986    0.975    0.982     0.998     0.998    0.997    0.998
+
+kept candidates: mean fused score vs share right (over-confidence), pair F; dropped: share that was annotated:
+           n_kept  mean_f  paired  pairF  overconf  dropped_paired  n_dropped
+grp                                                                          
+rgb/a_fam   65285   0.971   0.960  0.973     0.011           0.102      15976
+rgb/a_unf    4032   0.924   0.905  0.969     0.019           0.038       4563
+scan_fam     2716   0.961   0.954  0.957     0.007           0.097        629
+scan_unf     1292   0.962   0.951  0.969     0.011           0.138        448

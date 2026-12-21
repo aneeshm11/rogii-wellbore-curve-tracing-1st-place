@@ -1,0 +1,24 @@
+refs n>=1 thr 0.5 | fam_tr < 20  | families  26 wells  143 pairs    3519 | agreement 0.736 chance 0.548 kappa 0.416
+refs n>=1 thr 0.5 | fam_tr >= 20 | families  25 wells  571 pairs   99125 | agreement 0.819 chance 0.734 kappa 0.317
+refs n>=1 thr 0.5 | bw+pal       | families  31 wells  390 pairs   16728 | agreement 0.864 chance 0.736 kappa 0.484
+refs n>=1 thr 0.5 | rgb+rgba     | families  19 wells  322 pairs   85783 | agreement 0.806 chance 0.726 kappa 0.291
+refs n>=1 thr 1.0 | fam_tr < 20  | families  29 wells  173 pairs   14909 | agreement 0.651 chance 0.504 kappa 0.296
+refs n>=1 thr 1.0 | fam_tr >= 20 | families  28 wells  675 pairs  476054 | agreement 0.727 chance 0.615 kappa 0.291
+refs n>=1 thr 1.0 | bw+pal       | families  33 wells  440 pairs   80124 | agreement 0.749 chance 0.605 kappa 0.365
+refs n>=1 thr 1.0 | rgb+rgba     | families  23 wells  405 pairs  410645 | agreement 0.719 chance 0.611 kappa 0.278
+refs n>=1 thr 1.5 | fam_tr < 20  | families  31 wells  184 pairs   26579 | agreement 0.622 chance 0.497 kappa 0.250
+refs n>=1 thr 1.5 | fam_tr >= 20 | families  28 wells  699 pairs  772656 | agreement 0.687 chance 0.570 kappa 0.272
+refs n>=1 thr 1.5 | bw+pal       | families  35 wells  452 pairs  149024 | agreement 0.696 chance 0.559 kappa 0.310
+refs n>=1 thr 1.5 | rgb+rgba     | families  23 wells  428 pairs  649851 | agreement 0.682 chance 0.568 kappa 0.264
+refs n>=3 thr 0.5 | fam_tr < 20  | families  25 wells  130 pairs    2101 | agreement 0.782 chance 0.629 kappa 0.414
+refs n>=3 thr 0.5 | fam_tr >= 20 | families  25 wells  557 pairs   67754 | agreement 0.838 chance 0.766 kappa 0.308
+refs n>=3 thr 0.5 | bw+pal       | families  30 wells  371 pairs   10674 | agreement 0.917 chance 0.848 kappa 0.451
+refs n>=3 thr 0.5 | rgb+rgba     | families  19 wells  314 pairs   59085 | agreement 0.821 chance 0.746 kappa 0.293
+refs n>=3 thr 1.0 | fam_tr < 20  | families  29 wells  172 pairs    9638 | agreement 0.686 chance 0.560 kappa 0.285
+refs n>=3 thr 1.0 | fam_tr >= 20 | families  28 wells  673 pairs  367323 | agreement 0.762 chance 0.657 kappa 0.305
+refs n>=3 thr 1.0 | bw+pal       | families  33 wells  438 pairs   51822 | agreement 0.815 chance 0.734 kappa 0.303
+refs n>=3 thr 1.0 | rgb+rgba     | families  23 wells  404 pairs  324978 | agreement 0.749 chance 0.641 kappa 0.302
+refs n>=3 thr 1.5 | fam_tr < 20  | families  31 wells  184 pairs   19281 | agreement 0.644 chance 0.540 kappa 0.225
+refs n>=3 thr 1.5 | fam_tr >= 20 | families  28 wells  695 pairs  651387 | agreement 0.731 chance 0.620 kappa 0.293
+refs n>=3 thr 1.5 | bw+pal       | families  35 wells  452 pairs  106337 | agreement 0.752 chance 0.675 kappa 0.237
+refs n>=3 thr 1.5 | rgb+rgba     | families  23 wells  424 pairs  564055 | agreement 0.723 chance 0.604 kappa 0.300

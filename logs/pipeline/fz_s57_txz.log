@@ -1,0 +1,5 @@
+22:23:52 s57_txz: 15 members, weights [2,1,1,1,1,2,1,1,1,1,2,1,1,1,1], tau 0.35: d10tr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t d10xr53fh s52s_d11x s52s_d12x s52s_g31x s52s_e22x d10zr53fh s54s_d11z s54s_d12z s54s_g31z s54s_e22z 
+22:24:58 val merged: 415 wells, members 15 | candidates in 1471289 -> clusters 136980 | seen by all members 81442 | errors 0 | 27s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 39s
+[fused] best tau 0.35 | mean 0.9172 | reweighted 0.9044 | bw:0.886 pal:0.858 rgb:0.921 rgba:0.958 | unfamiliar 0.8537 familiar 0.9307 | 73s
+22:26:14 FUSE s57_txz VAL FINISHED

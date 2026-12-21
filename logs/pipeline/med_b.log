@@ -1,0 +1,3 @@
+[med_b tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "group": 3, "mode": "medial", "theta": 0.25} | mean 0.9085 | reweighted 0.8975 | bw:0.891 pal:0.848 rgb:0.911 rgba:0.950 | 104s
+[med_b tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "group": 6, "mode": "medial"} | mean 0.8998 | reweighted 0.8899 | bw:0.886 pal:0.844 rgb:0.902 rgba:0.934 | 98s
+[med_b tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "group": 1, "mode": "medial"} | mean 0.9120 | reweighted 0.9006 | bw:0.893 pal:0.850 rgb:0.915 rgba:0.956 | 170s

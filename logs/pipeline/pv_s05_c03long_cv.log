@@ -1,0 +1,20 @@
+candidates 101780 | paired share 0.706 | AUC prob 0.9683 -> stage2 0.9775 | logloss prob 0.2143 -> 0.1735
+top features by gain: prob:0.528, ens_pmax:0.105, p_next:0.033, p_prev:0.020, trk_in_topK:0.017, cl_jit:0.011, wl_nconf:0.011, cl_med:0.010, trk_width:0.009, zw_mean:0.009, ens_p2:0.008, wl_lowq:0.008, rank:0.008, trk_rank:0.007
+[prob tau=0.4] mean 0.8976 | reweighted 0.8876 | bw:0.890 pal:0.834 rgb:0.898 rgba:0.951
+[prob tau=0.5] mean 0.8989 | reweighted 0.8883 | bw:0.889 pal:0.834 rgb:0.900 rgba:0.952
+[prob tau=0.6] mean 0.8988 | reweighted 0.8880 | bw:0.889 pal:0.833 rgb:0.900 rgba:0.948
+[s2 tau=0.3] mean 0.9050 | reweighted 0.8932 | bw:0.891 pal:0.835 rgb:0.907 rgba:0.955
+[s2 tau=0.35] mean 0.9051 | reweighted 0.8932 | bw:0.890 pal:0.836 rgb:0.907 rgba:0.953
+[s2 tau=0.4] mean 0.9047 | reweighted 0.8930 | bw:0.890 pal:0.836 rgb:0.907 rgba:0.952
+[s2 tau=0.45] mean 0.9048 | reweighted 0.8929 | bw:0.888 pal:0.838 rgb:0.907 rgba:0.952
+[s2 tau=0.5] mean 0.9037 | reweighted 0.8917 | bw:0.886 pal:0.837 rgb:0.906 rgba:0.949
+[s2 tau=0.6] mean 0.9025 | reweighted 0.8907 | bw:0.885 pal:0.836 rgb:0.905 rgba:0.949
+paired per-well gain of stage 2 (('s2', 0.35) vs ('prob', 0.5)): +0.0062 +- 0.0014 (wells improved 169, worse 60)
+BEST s2 tau 0.35: mean 0.9051 reweighted 0.8932 | raw tau 0.5: mean 0.8989 reweighted 0.8883
+done 268s
+[tau_end=None] mean 0.9051 | reweighted 0.8932 | bw:0.890 pal:0.836 rgb:0.907 rgba:0.953
+[tau_end=0.5] mean 0.8999 | reweighted 0.8875 | bw:0.887 pal:0.826 rgb:0.902 rgba:0.947 | vs no cut -0.0052 +- 0.0008 (wells better 38, worse 136)
+[tau_end=0.7] mean 0.9031 | reweighted 0.8910 | bw:0.889 pal:0.832 rgb:0.905 rgba:0.953 | vs no cut -0.0020 +- 0.0006 (wells better 43, worse 87)
+[tau_end=0.85] mean 0.9042 | reweighted 0.8920 | bw:0.889 pal:0.833 rgb:0.907 rgba:0.953 | vs no cut -0.0009 +- 0.0005 (wells better 45, worse 54)
+[tau_end=0.95] mean 0.9052 | reweighted 0.8932 | bw:0.890 pal:0.836 rgb:0.908 rgba:0.952 | vs no cut +0.0001 +- 0.0003 (wells better 47, worse 25)
+done 124s

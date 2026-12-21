@@ -1,0 +1,20 @@
+wells 415 | missed curve-windows 2997 | 160s
+            n     pt
+cls                 
+dropped  1928  1.419
+near      108  0.083
+none      961  1.492
+dropped by score of the best candidate:
+                 n     pt
+sb                       
+(-0.01, 0.05]  591  0.586
+(0.05, 0.1]    241  0.186
+(0.1, 0.2]     332  0.183
+(0.2, 0.35]    325  0.267
+(0.35, 1.01]   439  0.197
+cls   dropped   near   none
+mode                       
+bw      0.043  0.007  0.181
+pal     0.335  0.003  0.190
+rgb     1.014  0.072  1.073
+rgba    0.027  0.001  0.049

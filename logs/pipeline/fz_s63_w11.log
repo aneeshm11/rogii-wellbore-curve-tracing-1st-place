@@ -1,0 +1,5 @@
+13:04:38 s63_w11: 11 members, weights [2,2,2,2,2,2,2,1,1,1,1], tau 0.35: d10tr53fh d10xr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t s20s_d10r53f s15s_d11 s15s_d12 s19s_g31 s17s_e22 
+13:05:30 val merged: 415 wells, members 11 | candidates in 1078055 -> clusters 128707 | seen by all members 82436 | errors 0 | 19s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 39s
+[fused] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.888 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8546 familiar 0.9309 | 74s
+13:06:46 FUSE s63_w11 VAL FINISHED

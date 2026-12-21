@@ -1,0 +1,1 @@
+[trim_oa tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.8895 | reweighted 0.8751 | bw:0.876 pal:0.801 rgb:0.892 rgba:0.950 | 44s

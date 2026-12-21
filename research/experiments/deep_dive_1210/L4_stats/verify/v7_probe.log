@@ -1,0 +1,8 @@
+(1) pw w21111_t0.35 vs dec best15_f: max |diff| 0.00e+00, rew 0.9080 vs 0.9080
+(2) thresholds: current 90.804, best global 90.804 (+0.000 pt), best per mode 90.815 (+0.011 pt); spread of global settings 90.38-90.80
+(2) weightings: current 90.804, best global 90.814 (+0.010 pt), best per mode 90.843 (+0.039 pt); spread of global settings 90.44-90.81
+(3) per-mode thresholds tuned on public (36 subs): public gain +0.043 pt, true/private gain -0.020 pt
+(3) per-mode weightings tuned on public (56 subs): public gain +0.076 pt, true/private gain -0.007 pt
+(4) group swap, equal-quality independent B, 6 submissions: public gain +0.318 pt (p90 +0.588), private -0.000 pt
+(4) group swap, equal-quality independent B, 16 submissions: public gain +0.492 pt (p90 +0.767), private -0.000 pt
+(4) group swap, equal-quality independent B, 64 submissions: public gain +0.805 pt (p90 +1.081), private +0.001 pt

@@ -1,0 +1,24 @@
+mode mapping agreement with data.wells_table on 5913 wells: 1.0000
+parts: {'b01': 500, 'b02': 500, 'b03': 500, 'b04': 500, 'b05': 500, 'b06': 500, 'b07': 500, 'b08': 499, 'b09': 500, 'b10': 499, 'b11': 500, 'b12': 415, 'test': 1000}
+
+(1) test wells by b12 family coverage:
+        n  unf_train  share
+cov                        
+0     249      0.888  0.249
+1-2   173      0.439  0.173
+3-9   178      0.028  0.178
+>=10  400      0.000  0.400
+
+(2) share of test expected error in families with <= 2 b12 wells: row-sum weighting (analyst) 0.486 | equal-well weighting (metric) 0.534 | share of wells 0.422
+    windows per well: poorly covered 31.8 vs others 44.7
+    same for families with 0 b12 wells: row-sum 0.341 | equal-well 0.384 | wells 0.249
+
+(3) b12, per well (n=415): proxy epw (all rows, no labels) vs realised loss 1-s: Spearman 0.550 Pearson 0.343 | proxy vs realised wrong decisions per counted window: Spearman 0.650
+    OLS loss = 0.0933 * epw + 0.0440
+    b12 reweighted loss: realised 0.0920, proxy-predicted 0.0796 | test predicted loss 0.0844 -> test score 0.9156 vs b12 reweighted score 0.9080 (diff +0.76 pt)
+    with mode fixed effects: slope 0.0933 | test predicted score 0.9033 (gray wells excluded: 4)
+
+(4) b12 per-well score by mode x familiarity (n): bw_fam 0.945 (21), bw_unf 0.804 (10), pal_fam 0.885 (12), pal_unf 0.836 (13), rgb_fam 0.931 (284), rgb_unf 0.869 (45), rgba_fam 0.968 (25), rgba_unf 0.905 (5)
+    test cells missing in b12: gray_unf 0.004
+    b12 reweighted to test mode x familiarity: 0.9029 | mode only: 0.9080 | board 0.9070
+    familiar / unfamiliar b12 mean: 0.9326 / 0.8567 ; test unfamiliar share 0.302 vs b12 0.176

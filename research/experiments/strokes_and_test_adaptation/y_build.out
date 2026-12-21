@@ -1,0 +1,9 @@
+18:27:45 d10y single: 18:23:20 held-out CV: BEST s2 tau 0.3: mean 0.9162 reweighted 0.9027 | raw tau 0.5: mean 0.9111 reweighted 0.9001
+val: wells 415 | with substitutions 152 | rows of untouched wells 30127, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 86612, all identical to the base table | hybrid table written
+18:40:42 d10y bundle-treated single: 18:36:04 held-out CV: BEST s2 tau 0.35: mean 0.9175 reweighted 0.9032 | raw tau 0.6: mean 0.9137 reweighted 0.9017
+18:40:42    d10t bundle-treated:      12:38:36 held-out CV: BEST s2 tau 0.3: mean 0.9166 reweighted 0.9045 | raw tau 0.6: mean 0.9128 reweighted 0.9010
+18:42:23 swap s53w_1 ( d10y for their twins, held-out): [fused] best tau 0.35 | mean 0.9181 | reweighted 0.9046 | bw:0.885 pal:0.856 rgb:0.922 rgba:0.958 | unfamiliar 0.8543 familiar 0.9317 | 71s
+18:44:03 add s53a_1 (round-1 five + d10y, held-out): [fused] best tau 0.35 | mean 0.9179 | reweighted 0.9056 | bw:0.887 pal:0.862 rgb:0.921 rgba:0.958 | unfamiliar 0.8556 familiar 0.9312 | 67s
+18:44:03    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+18:55:09 file s53a_1_pm_j256: [YADD1_j256] wells 1000 | errors 0 [] | curves max 25 | vertices/well mean 672980 max 2384776 (limit 5,000,000) | raw 8.77 GB | zip 0.654 GB | md5 34a84411a0f9b07e29604d345842809e | 361s

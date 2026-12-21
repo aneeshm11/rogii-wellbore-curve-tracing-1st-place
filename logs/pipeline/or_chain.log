@@ -1,0 +1,2 @@
+[or_part tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.75, "sy": 0.5} | mean 0.9152 | reweighted 0.9043 | bw:0.900 pal:0.853 rgb:0.917 rgba:0.958 | 36s
+[or_part2 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.75, "sy": 0.5} | mean 0.9220 | reweighted 0.9111 | bw:0.904 pal:0.862 rgb:0.925 rgba:0.960 | 41s

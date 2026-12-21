@@ -1,0 +1,35 @@
+02:22:06 waiting for hf_bp to reach step 13000
+04:27:54 hf_bp finished (0 OOM skips)
+04:28:15 hf_bp fvall dump launched on GPU 3
+04:28:42 hf_bp fhf dump launched on GPU 3
+04:55:18 hf_bp fvall: 415 wells dumped 
+05:06:38 hf_bp fhf: 925 wells dumped 
+05:06:48 waiting for 'GO' in decision_g3.txt
+05:20:49 host restarted on GPU 3 (619 MiB)
+05:20:50 hf_dash launched on GPU 3 (13000 steps from runs/hf_r0)
+08:53:55 hf_dash finished (1 OOM skips)
+08:54:16 hf_dash fvall dump launched on GPU 3
+08:54:43 hf_dash fhf dump launched on GPU 3
+09:22:49 hf_dash fvall: 415 wells dumped 
+09:33:19 hf_dash fhf: 925 wells dumped 
+09:33:40 host restarted on GPU 3 (619 MiB)
+09:33:41 d12t launched on GPU 3 (8000 steps from runs/d12_cst)
+11:35:29 d12t finished (0 OOM skips)
+11:35:49 d12t fvall dump launched on GPU 3
+11:36:16 d12t ftest dump launched on GPU 3
+12:05:32 d12t fvall: 415 wells dumped 
+12:27:42 d12t ftest: 1000 wells dumped 
+12:28:03 host restarted on GPU 3 (619 MiB)
+12:28:04 g31t launched on GPU 3 (8000 steps from runs/g31_cst)
+14:29:41 g31t finished (0 OOM skips)
+14:30:04 g31t fvall dump launched on GPU 3
+14:30:32 g31t ftest dump launched on GPU 3
+14:58:48 g31t fvall: 415 wells dumped 
+15:22:28 g31t ftest: 1000 wells dumped 
+15:22:49 host restarted on GPU 3 (621 MiB)
+15:22:50 hf_sth launched on GPU 3 (13000 steps from runs/hf_r0)
+19:05:13 hf_sth finished (1 OOM skips)
+19:05:34 hf_sth fvall dump launched on GPU 3
+19:06:01 hf_sth fhf dump launched on GPU 3
+19:33:27 hf_sth fvall: 415 wells dumped 
+19:44:57 hf_sth fhf: 925 wells dumped 

@@ -1,0 +1,2 @@
+b12 check: approx annotated curves per scored window vs exact: corr 0.996 | mean 4.470 vs 4.410 | median abs diff 0.000 | scored windows corr 1.000
+498 training families; wells per family median 1

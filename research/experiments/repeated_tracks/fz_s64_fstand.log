@@ -1,0 +1,9 @@
+14:48:20 s64_fstand: 6 members, weights [2,2,2,2,2,2], tau 0.35: s28s_d10t_fstand s52s_d10x_fstand s27s_d11h_fstand s28s_d12t_fstand s28s_g31t_fstand s28s_e22t_fstand 
+14:48:32 test merged: 31 wells, members 6 | candidates in 30040 -> clusters 9373 | seen by all members 3131 | errors 0 | 2s
+31 wells | candidates 5823 -> kept 4779 (score s2 >= 0.02) | errors 0 | 0s
+31 wells, members 6 | candidates in 30040 -> clusters 9373 | seen by all members 3131 | errors 0 | 2s
+fused table written: /workspace/scratch/fs/s64_fstand/mtest/d/fused.parquet | rule fused | 9373 clusters of 31 wells | mean 0.313 | share >= 0.4: 0.313
+/workspace/scratch/fs/s64_fstand/mtest/d/fusedf.parquet: 188 windows filled of 1349 (7 wells) | wells with a kept candidate 31 -> 31 of 31 | lifted scores: median 0.216
+{'mis': 976, 'ok': 24} | empty wells: 976 | curves/well mean 0.1 max 8 | pts/well mean 2672 max 291817
+/workspace/rogii/subs/s64_fstand/submission.csv.zip: 7.5 MB, 1000 wells, col f tau 0.35 {}, 5s
+14:48:42 FUSE s64_fstand FINISHED -> /workspace/rogii/subs/s64_fstand/submission.csv.zip

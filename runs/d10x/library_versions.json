@@ -1,0 +1,12 @@
+{
+ "xlib_d10x": "e893b6de",
+ "xlib_d10x_fvall": "e893b6de",
+ "xlib_d10x_ftest": "e893b6de",
+ "xlib_d10x_fmask": "051116d4",
+ "xlib_d10x_fcpu": "051116d4",
+ "xlib_d10x_fucpu": "3c5f01e0",
+ "xlib_d10x_fvcpu": "3c5f01e0",
+ "xlib_d10x_rvall": "e893b6de",
+ "xlib_d10x_rtest": "e893b6de",
+ "xlib_d10x_fext": "3c5f01e0"
+}

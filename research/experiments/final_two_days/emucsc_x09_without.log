@@ -1,0 +1,6 @@
+x09 without {'t35': 0.9145, 't40': 0.9146} | 1474 wells | 249s
+Exception ignored in: <function Pool.__del__ at 0x147c2e9a1080>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

@@ -1,0 +1,47 @@
+(A) b12: max |mine - analyst| per column: kept_pw 0.00e+00 clean_share 0.00e+00 exp_err_pw 0.00e+00 n_win 0.00e+00 kf_mean 0.00e+00
+(A) test(f_raw): max |mine - analyst| per column: kept_pw 0.00e+00 clean_share 0.00e+00 exp_err_pw 0.00e+00 n_win 0.00e+00 kf_mean 0.00e+00
+(A) fill rule on test: candidates with f >= 0.35 but f_raw < 0.35: 143; with f != f_raw: 143
+(B) familiarity check: analyst fam == mine on b12 True, on test True
+(B) b12 plain 0.9193 | mode-reweighted 0.9080 | test mode mix actual: {'rgb': 0.569, 'bw': 0.192, 'pal': 0.184, 'rgba': 0.051, 'gray': 0.004}
+(B) cells m    : estimate 0.9080 (bootstrap SE 0.0108); smallest b12 cell 25 wells; test wells covered 1000
+(B) cells mxu  : estimate 0.9025 (bootstrap SE 0.0124); smallest b12 cell 5 wells; test wells covered 1000
+(B) cells mxfb : estimate 0.9025 (bootstrap SE 0.0122); smallest b12 cell 1 wells; test wells covered 997
+(C) ridge_small fitted on all b12 -> TEST mean 0.8981
+(C) kfold    OOF R2 +0.176 spearman 0.600 | stratified DR (shrink 0) TEST mean 0.8948
+(C) kfold    OOF R2 +0.176 spearman 0.600 | stratified DR (shrink 10) TEST mean 0.8969
+(C) groupfam OOF R2 +0.151 spearman 0.567 | stratified DR (shrink 0) TEST mean 0.9059
+(C) groupfam OOF R2 +0.151 spearman 0.567 | stratified DR (shrink 10) TEST mean 0.9085
+(C) OOF residual (actual - predicted) by mode x familiarity, KFold vs GroupKFold(family):
+         kfold                         groupfam                        
+          size    mean     std      se     size    mean     std      se
+bw_fam      21  0.0150  0.0543  0.0118       21  0.0363  0.0592  0.0129
+bw_unf      10 -0.0499  0.2880  0.0911       10 -0.0449  0.2784  0.0880
+pal_fam     12  0.0087  0.1636  0.0472       12  0.0337  0.1652  0.0477
+pal_unf     13 -0.0213  0.2606  0.0723       13 -0.0263  0.2571  0.0713
+rgb_fam    284 -0.0009  0.1171  0.0069      284  0.0127  0.1205  0.0071
+rgb_unf     45  0.0120  0.1423  0.0212       45  0.0130  0.1382  0.0206
+rgba_fam    25  0.0070  0.0407  0.0081       25  0.0173  0.0437  0.0087
+rgba_unf     5 -0.0258  0.1263  0.0565        5 -0.0258  0.1245  0.0557
+(D) IW all 42 features (analyst)              AUC 0.651 | IW mean 0.8625 (bootstrap SE 0.0408, ESS 177) | DR 0.8779 | top-20 weights hold 20.7% of weight, their mean s 0.840 (modes {'pal': 10, 'bw': 8, 'rgb': 2})
+(D) IW minus member-spread features           AUC 0.630 | IW mean 0.8648 (bootstrap SE 0.0388, ESS 185) | DR 0.8817 | top-20 weights hold 20.0% of weight, their mean s 0.826 (modes {'pal': 12, 'bw': 6, 'rgb': 2})
+(D) IW mode + familiarity only                AUC 0.624 | IW mean 0.9047 (bootstrap SE 0.0121, ESS 277) | DR 0.8964 | top-20 weights hold 15.5% of weight, their mean s 0.838 (modes {'pal': 14, 'bw': 6})
+(D) IW mode + fam + 4 confidence stats        AUC 0.626 | IW mean 0.9039 (bootstrap SE 0.0122, ESS 273) | DR 0.8964 | top-20 weights hold 15.8% of weight, their mean s 0.824 (modes {'pal': 14, 'bw': 6})
+(D) analyst-IW: weight share by cell (b12)  vs  test share:
+          b12_share  IW_weight_share  test_share  b12_mean_s
+bw_fam        0.051            0.113       0.107       0.945
+bw_unf        0.024            0.059       0.089       0.804
+pal_fam       0.029            0.076       0.083       0.885
+pal_unf       0.031            0.092       0.101       0.836
+rgb_fam       0.684            0.467       0.465       0.931
+rgb_unf       0.108            0.146       0.104       0.869
+rgba_fam      0.060            0.038       0.043       0.968
+rgba_unf      0.012            0.010       0.008       0.905
+(E) per-well SD on test (predicted + OOF residual) 0.1628 -> SE of public-300 mean around the full mean 0.0079
+(E) mode-reweighted        0.9080: board - estimate -0.0010 = -0.1 SE
+(E) cells mxu              0.9025: board - estimate +0.0045 = +0.6 SE
+(E) ridge_small            0.8981: board - estimate +0.0089 = +1.1 SE
+(E) lgb_small              0.9082: board - estimate -0.0012 = -0.2 SE
+(E) strat DR               0.8985: board - estimate +0.0085 = +1.1 SE
+(E) IW (analyst)           0.8625: board - estimate +0.0445 = +5.7 SE
+(E) global DR (analyst)    0.8779: board - estimate +0.0291 = +3.7 SE
+(E) kNN raw                0.9166: board - estimate -0.0096 = -1.2 SE

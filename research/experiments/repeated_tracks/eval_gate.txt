@@ -1,0 +1,11 @@
+          PM_K35   RF_v4  MC_all_t30left  MG_all_t30left
+f4227278  0.9989  0.9989          0.9989          0.9989
+f4c416cc  1.0000  1.0000          0.9995          0.9995
+f70f482a  0.9830  0.9830          0.9907          0.9907
+fabefbc5  0.9877  0.9877          0.9988          0.9988
+fdaad3d4  0.8807  0.8807          0.8802          0.8802
+fe08bedf  0.6719  0.7078          0.8312          0.8312
+fff8a87b  0.0000  0.2761          0.3799          0.3261
+sum over the 7 wells: {'PM_K35': 5.522, 'RF_v4': 5.834, 'MC_all_t30left': 6.079, 'MG_all_t30left': 6.025}
+wells changed outside the flagged set: 0 | mean 0.9246 vs 0.9234
+17:36:10 EVAL GATE DONE

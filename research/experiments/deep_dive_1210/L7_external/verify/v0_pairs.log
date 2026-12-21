@@ -1,0 +1,7 @@
+n base 415 n L7 f 415 max |diff| L7_m2_f vs best15: 0.0
+base plain 0.9193 rew 0.9080
+L7_m2_em_w_0p25    plain 0.9188 rew 0.9074 | d plain -0.052 +- 0.045 | d rew -0.067 +- 0.039 | boot95 [-0.142,+0.039] | nonzero wells 125 better>0.002 22 worse 50
+L7_m2_em_w_0p5     plain 0.9167 rew 0.9054 | d plain -0.255 +- 0.087 | d rew -0.261 +- 0.112 | boot95 [-0.438,-0.089] | nonzero wells 154 better>0.002 28 worse 66
+L7_m2_em_w_1p0     plain 0.9038 rew 0.8952 | d plain -1.549 +- 0.375 | d rew -1.281 +- 0.289 | boot95 [-2.364,-0.893] | nonzero wells 214 better>0.002 41 worse 126
+L7_m2_em_wt_0p25   plain 0.9185 rew 0.9068 | d plain -0.079 +- 0.059 | d rew -0.127 +- 0.089 | boot95 [-0.196,+0.038] | nonzero wells 136 better>0.002 26 worse 52
+L7_m4_xw_15        plain 0.9193 rew 0.9080 | d plain -0.003 +- 0.024 | d rew -0.001 +- 0.021 | boot95 [-0.049,+0.044] | nonzero wells 125 better>0.002 25 worse 43

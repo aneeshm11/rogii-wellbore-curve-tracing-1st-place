@@ -1,0 +1,22 @@
+persistent jumps of kept candidates: 50239 in 288 wells | annotation has a join there: 1 (0.0%) in 1 wells | 180s
+[base    ] plain 0.9128 | reweighted 0.9017 | bw:0.896 pal:0.850 rgb:0.915 rgba:0.956
+[join_gt ] plain 0.9128 | reweighted 0.9017 | bw:0.896 pal:0.850 rgb:0.915 rgba:0.956
+[join_all] plain 0.9103 | reweighted 0.8999 | bw:0.896 pal:0.851 rgb:0.912 rgba:0.958
+join_gt - base: +0.00000 +- 0.00000 | better 0 worse 0
+join_all - base: -0.00252 +- 0.00056 | better 19 worse 92
+          mode   ev  gtjoin   base  join_gt  join_all    g
+id                                                        
+fb39fad0   rgb    3       1  0.718    0.719     0.719  0.0
+fb4691d0   rgb   10       0  0.954    0.954     0.956  0.0
+fb36aeb7   rgb   78       0  0.952    0.952     0.952  0.0
+fb286385   rgb    1       0  0.736    0.736     0.736  0.0
+fb251f74   rgb    9       0  0.991    0.991     0.992  0.0
+fb2030ac   rgb   70       0  0.920    0.920     0.920  0.0
+fb1f2789   rgb    0       0  0.995    0.995     0.995  0.0
+fb0e053f   rgb   16       0  0.977    0.977     0.977  0.0
+fb02e317   rgb  210       0  0.807    0.807     0.807  0.0
+fb02dad8    bw    0       0  0.965    0.965     0.965  0.0
+fafcfafd   rgb  190       0  0.964    0.964     0.961  0.0
+f0ff31f5  rgba    0       0  0.990    0.990     0.990  0.0
+faebf28d   rgb   35       0  0.820    0.820     0.820  0.0
+fae3ac07   rgb    0       0  0.670    0.670     0.670  0.0

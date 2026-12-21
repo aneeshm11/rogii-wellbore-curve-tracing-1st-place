@@ -1,0 +1,6 @@
+22:19:19 c7 cut dump: 415 wells | candidates 112760 -> 115958 | splits 3198 in 147 wells | cuts used 1339 | errors 0 | 4s
+22:19:27 val merged: 415 wells, members 1 | candidates in 115958 -> clusters 115958 | seen by all members 115958 | errors 0 | 5s
+22:20:51 val table: 415 wells (dump files 415), 114095 candidates, counted by the metric 94526, paired share 0.760, 1s
+22:28:58 held-out CV: BEST s2 tau 0.3: mean 0.9147 reweighted 0.9038 | raw tau 0.6: mean 0.9113 reweighted 0.8999
+[s2 tau=0.35] mean 0.9134 | reweighted 0.9026 | bw:0.894 pal:0.857 rgb:0.916 rgba:0.955
+22:28:58 PIPE chk1_d10c7 VAL FINISHED

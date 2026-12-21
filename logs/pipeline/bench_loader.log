@@ -1,0 +1,3 @@
+207 samples, steady state 126.5 samples/s, 127 MP/s, rss tree 4.5 GB
+curves per crop: mean 4.2 p50 3 p90 10 max 14 | zero-curve crops 0.005
+samples by crop shape: {(1024, 704): 4, (1024, 896): 27, (1024, 1024): 6, (1024, 1280): 12, (1024, 1728): 112, (1024, 2048): 46}

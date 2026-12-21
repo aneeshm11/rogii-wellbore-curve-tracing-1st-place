@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "TF5pm_j256K42",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 4.2,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 814424.247,
+ "vertices_max": 3011959,
+ "raw_bytes": 10445375773,
+ "zip_bytes": 680459926,
+ "md5": "6615af601c91a8da276f3211003f4a1c",
+ "base_identity": "8/8"
+}

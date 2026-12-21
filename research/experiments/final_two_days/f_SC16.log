@@ -1,0 +1,1 @@
+SC16                                     mean 0.9320 rew 0.9217 | bw:0.914 pal:0.877 rgb:0.935 rgba:0.967 || plain +0.867 +- 0.156 pt | rew +0.777 +- 0.125 pt | better 211 worse 29 | n 415 | per window: pairs 4.1603 missed 0.2415 spurious 0.2283 | raw 15.24 MB/well | 117s

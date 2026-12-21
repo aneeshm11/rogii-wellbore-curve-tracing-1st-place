@@ -1,0 +1,15 @@
+500 families with training wells | candidates with a family prior: 0.960 (>= 20 wells: 0.907) | 5s
+   fp_n        AUC alone 0.5024 | among candidates the class head scores 0.2-0.8: 0.4439
+   fp_ctr      AUC alone 0.5283 | among candidates the class head scores 0.2-0.8: 0.4924
+   fp_ctr_tot  AUC alone 0.4700 | among candidates the class head scores 0.2-0.8: 0.4034
+   fp_cov      AUC alone 0.6595 | among candidates the class head scores 0.2-0.8: 0.5508
+   fp_zone     AUC alone 0.6100 | among candidates the class head scores 0.2-0.8: 0.5690
+   fp_sdr      AUC alone 0.4617 | among candidates the class head scores 0.2-0.8: 0.4098
+   fp_cov_max  AUC alone 0.6137 | among candidates the class head scores 0.2-0.8: 0.5151
+   fp_rank     AUC alone 0.3408 | among candidates the class head scores 0.2-0.8: 0.4690
+wg_fp      AUC 0.98077 | logloss 0.16639 | 45s | top: ens_p2:0.279, prob:0.197, ens_pmin:0.108, ens_p3:0.094, ens_p1:0.037, trk_in_topK:0.018, p_next:0.016, cl_zfrac:0.009
+            gain share of the prior features: 0.0208
+lfo_fp     AUC 0.97412 | logloss 0.17960 | 113s | top: ens_p2:0.265, prob:0.192, ens_pmin:0.113, ens_p3:0.097, ens_p1:0.039, trk_in_topK:0.020, p_next:0.016, cl_med:0.014
+            gain share of the prior features: 0.0197
+wg_fp_noid AUC 0.98081 | logloss 0.16659 | 155s | top: ens_p2:0.384, prob:0.131, ens_pmin:0.094, ens_p3:0.072, ens_p1:0.035, trk_in_topK:0.017, p_next:0.017, cl_med:0.009
+            gain share of the prior features: 0.0214

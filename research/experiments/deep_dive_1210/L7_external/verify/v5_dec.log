@@ -1,0 +1,4 @@
+[L7v_em_w_0p25 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9188 | reweighted 0.9074 | bw:0.898 pal:0.858 rgb:0.922 rgba:0.957 | 39s
+n 415 415 max |mine - analyst| per well 0.0
+all wells                          n  415 | a 0.9193 b 0.9188 | plain -0.052 +- 0.045 pt | reweighted -0.067 +- 0.039 pt | better 22 worse 50
+reweighted levels: a 0.9080 b 0.9074

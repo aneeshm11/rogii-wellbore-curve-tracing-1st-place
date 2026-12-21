@@ -1,0 +1,9 @@
+20:28:11 s64_fmask: 6 members, weights [2,2,2,2,2,2], tau 0.35: s28s_d10t_fmask s52s_d10x_fmask s27s_d11h_fmask s28s_d12t_fmask s28s_g31t_fmask s28s_e22t_fmask 
+20:28:23 test merged: 31 wells, members 6 | candidates in 13711 -> clusters 2657 | seen by all members 2053 | errors 0 | 1s
+31 wells | candidates 2764 -> kept 2233 (score s2 >= 0.02) | errors 0 | 0s
+31 wells, members 6 | candidates in 13711 -> clusters 2657 | seen by all members 2053 | errors 0 | 1s
+fused table written: /workspace/scratch/fs/s64_fmask/mtest/d/fused.parquet | rule fused | 2657 clusters of 31 wells | mean 0.689 | share >= 0.4: 0.735
+/workspace/scratch/fs/s64_fmask/mtest/d/fusedf.parquet: 29 windows filled of 1349 (4 wells) | wells with a kept candidate 31 -> 31 of 31 | lifted scores: median 0.285
+{'mis': 976, 'ok': 24} | empty wells: 976 | curves/well mean 0.1 max 5 | pts/well mean 1690 max 235697
+/workspace/rogii/subs/s64_fmask/submission.csv.zip: 4.8 MB, 1000 wells, col f tau 0.35 {}, 3s
+20:28:32 FUSE s64_fmask FINISHED -> /workspace/rogii/subs/s64_fmask/submission.csv.zip

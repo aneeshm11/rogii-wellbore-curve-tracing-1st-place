@@ -1,0 +1,33 @@
+==============================================================================================================
+TOPIC 768916 | Annotation convention for curve wraparound and scale changes | by Elizaveta Krivosheya | posted 2026-12-16 19:34 | votes 0 | comments 1 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/768916
+How are curve wraparounds and scale changes handled in the ground-truth annotations? 
+ When a log curve reaches the right boundary of its track and reappears on the left, should it be represented as: 
+ 
+ A single polyline with a horizontal connecting segment; 
+ A single curve with a null gap between the segments; 
+ Two separate curves? 
+ 
+ Does the annotation convention differ when the curve wraps around using the same scale versus switching to a different scale indicated in the log header? 
+ Thank you for clarifying.
+------------------------------------------------------------
+- [2026-12-17 09:10] hengck23 (v0): curve wraparounds are not consistently annotated. (if you train a transformer model to track the curve and find that the prediction is switching between curve, this is the reason) 
+ 1) spill over 
+ 
+ 2) wrap around
+==============================================================================================================
+TOPIC 760908 | Will both datasets remain available after the competition? | by Влад Калашников | posted 2026-11-21 17:24 | votes 0 | comments 1 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/760908
+Will both datasets still be available after the competition ends, or will they be removed?
+------------------------------------------------------------
+- [2026-11-22 11:34] Pizzaboi (v0): Both datasets will stay
+==============================================================================================================
+TOPIC 761102 | Prize eligibility for under-18 participants with parental consent (Rule C.1.a) | by Adam Pípal | posted 2026-11-22 19:10 | votes 1 | comments 2 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/761102
+Hi @asimandia ,
+ Before I invest serious time into this competition, could you please clarify Section C.1.a of the Rules regarding age eligibility?
+ The rules state that entrants must be 18 or older "unless otherwise agreed to by Competition Sponsor and appropriate parental/guardian consents have been obtained by Competition Sponsor."
+ I am a high-school student under 18 based in the Czech Republic (EU). If I were to finish in the Top 8 and satisfy all code-reproducibility requirements, would ROGII allow prize eligibility with signed parental/guardian consent?
+ Thank you in advance for the clarification.
+------------------------------------------------------------
+- [2026-11-22 23:13] Pizzaboi (v1): Hi!
+Yes, as long as we receive the appropriate parental/guardian consent, your age should not be an issue for prize eligibility, provided that all other competition rules and requirements are met. 
+ Best of luck in the competition!
+- [2026-11-22 20:07] Ava_Kzzk (v0): WELLDONE on your work.

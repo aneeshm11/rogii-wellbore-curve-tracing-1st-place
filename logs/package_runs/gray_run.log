@@ -1,0 +1,55 @@
+
+===== cell 0 start 04:44:52 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/s52a1_with_strokes/code | /workspace/scratch/repro_run/gray/work
+===== cell 0 done in 0s
+
+===== cell 1 start 04:44:53 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 04:44:53 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 04:44:53 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 04:44:53 UTC
+s13s_d10: ['d10_cst'] | 483s | held-out BEST s2 tau 0.3: mean 0.9158 reweighted 0.9044 | raw tau 0.6: mean 0.9121 reweighted 0.9013
+d10r53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44768 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s20s_d10r53f: ['d10r53f_cst'] | 479s | held-out BEST s2 tau 0.3: mean 0.9175 reweighted 0.9058 | raw tau 0.5: mean 0.9140 reweighted 0.9029
+test: wells 1000 | with substitutions 365 | rows of untouched wells 87245, all identical to the base table | hybrid table written
+s15s_d11: ['d11_cst'] | 506s | held-out BEST s2 tau 0.35: mean 0.9160 reweighted 0.9049 | raw tau 0.6: mean 0.9119 reweighted 0.9006
+s15s_d12: ['d12_cst'] | 502s | held-out BEST s2 tau 0.3: mean 0.9159 reweighted 0.9039 | raw tau 0.6: mean 0.9126 reweighted 0.9011
+s19s_g31: ['g31_cst'] | 477s | held-out BEST s2 tau 0.3: mean 0.9148 reweighted 0.9045 | raw tau 0.6: mean 0.9109 reweighted 0.8996
+s17s_e22: ['e22_cst'] | 501s | held-out BEST s2 tau 0.3: mean 0.9149 reweighted 0.9035 | raw tau 0.6: mean 0.9121 reweighted 0.9000
+===== cell 4 done in 2985s
+
+===== cell 5 start 05:34:38 UTC
+s28s_d10t: ['d10t'] | 558s | held-out BEST s2 tau 0.3: mean 0.9161 reweighted 0.9045 | raw tau 0.6: mean 0.9110 reweighted 0.8997
+s52s_d10x: ['d10x'] | 561s | held-out BEST s2 tau 0.3: mean 0.9141 reweighted 0.9022 | raw tau 0.6: mean 0.9099 reweighted 0.8979
+s27s_d11h: ['d11h'] | 486s | held-out BEST s2 tau 0.35: mean 0.9177 reweighted 0.9057 | raw tau 0.6: mean 0.9137 reweighted 0.9027
+s28s_d12t: ['d12t'] | 486s | held-out BEST s2 tau 0.35: mean 0.9127 reweighted 0.9006 | raw tau 0.5: mean 0.9116 reweighted 0.9010
+s28s_g31t: ['g31t'] | 448s | held-out BEST s2 tau 0.3: mean 0.9137 reweighted 0.9008 | raw tau 0.6: mean 0.9108 reweighted 0.8976
+s28s_e22t: ['e22t'] | 453s | held-out BEST s2 tau 0.3: mean 0.9131 reweighted 0.9013 | raw tau 0.6: mean 0.9117 reweighted 0.8996
+d10tr53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44834 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s28s_d10tr53f: ['d10tr53f_cst'] | 488s | held-out BEST s2 tau 0.3: mean 0.9166 reweighted 0.9045 | raw tau 0.6: mean 0.9128 reweighted 0.9010
+test: wells 1000 | with substitutions 365 | rows of untouched wells 84704, all identical to the base table | hybrid table written
+d10xr53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 45046 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s52s_d10xr53f: ['d10xr53f_cst'] | 447s | held-out BEST s2 tau 0.3: mean 0.9155 reweighted 0.9032 | raw tau 0.6: mean 0.9115 reweighted 0.8995
+test: wells 1000 | with substitutions 365 | rows of untouched wells 86877, all identical to the base table | hybrid table written
+===== cell 5 done in 3996s
+
+===== cell 6 start 06:41:14 UTC
+s24_fuse5g: 5 members | 280s | /workspace/scratch/repro_run/gray/out/s24_fuse5g/submission.csv.zip | csv md5 f22dd4b1ff2c6637d1d1708dab31e347
+s52a_1_t: 6 members | 300s | /workspace/scratch/repro_run/gray/out/s52a_1_t/submission.csv.zip | csv md5 ed15bf176528caa07cf50d29b058d95e
+===== cell 6 done in 614s
+
+===== cell 7 start 06:51:28 UTC
+wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 672292 max 2381385 | raw 8.76 GB | zip 0.653 GB | csv md5 b015ae1e2131a0a25c28dcd1779239b4 | 460s | 464s
+===== cell 7 done in 464s
+
+===== cell 8 start 06:59:12 UTC
+/workspace/scratch/repro_run/gray/out/s52a1_with_strokes/submission.csv.zip: 0.653 GB zip | wells 1000 | curves/well max 26 | points/well max 44302 | csv md5 b015ae1e2131a0a25c28dcd1779239b4
+===== cell 8 done in 474s
+
+===== NOTEBOOK DONE in 8534s

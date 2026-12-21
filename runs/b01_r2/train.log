@@ -1,0 +1,13 @@
+07:44:16 === b01_r2 start | cores [4, 8, 14, 15, 18, 23, 25, 26, 27, 29] | process
+07:44:16 preflight {'avail_gb': 721.9, 'load1': 30.9, 'ncpu': 176, 'gpu': 4, 'gpu_used_gb': 1.9, 'gpu_total_gb': 79.6} OK
+07:44:16 dropped 23 training wells with annotation/ink agreement < 0.5
+07:44:16 train wells 5475 | val wells 415
+07:44:18 init from /workspace/rogii/work/runs/a01r_s1024/ema_002000.pt: _IncompatibleKeys(missing_keys=['zone_head.0.0.weight', 'zone_head.0.1.weight', 'zone_head.0.1.bias', 'zone_head.1.weight', 'zone_head.1.bias'], unexpected_keys=[])
+07:44:18 params 60.4 M
+07:46:28 step 50/30000 loss 45.653 cls 1.002 bce 0.989 dice 0.375 row 0.533 mult 0.245 sem 1.282 zone 0.627 good 0.97 F 0.908 gn 107.9 lr 1.25e-05 | 4.2 img/s data 0.01 | gpu 73.2G rss 35.4G
+07:47:15 step 100/30000 loss 44.821 cls 0.923 bce 1.024 dice 0.376 row 0.544 mult 0.189 sem 1.409 zone 0.540 good 0.96 F 0.907 gn 113.1 lr 2.50e-05 | 6.2 img/s data 0.01 | gpu 73.2G rss 35.3G
+07:48:03 step 150/30000 loss 44.527 cls 0.904 bce 1.024 dice 0.383 row 0.562 mult 0.180 sem 1.209 zone 0.470 good 0.97 F 0.907 gn 146.4 lr 3.75e-05 | 7.3 img/s data 0.01 | gpu 73.6G rss 35.4G
+07:48:51 step 200/30000 loss 44.390 cls 0.901 bce 1.030 dice 0.373 row 0.545 mult 0.189 sem 1.293 zone 0.449 good 0.96 F 0.908 gn 120.1 lr 5.00e-05 | 8.0 img/s data 0.01 | gpu 73.6G rss 35.4G
+07:49:38 step 250/30000 loss 44.446 cls 0.891 bce 1.021 dice 0.382 row 0.584 mult 0.204 sem 1.298 zone 0.426 good 0.97 F 0.909 gn 103.3 lr 6.25e-05 | 8.5 img/s data 0.00 | gpu 73.6G rss 35.4G
+07:50:12 STOP: stop file
+07:50:15 === done at step 286, 357s, peak rss 35.5 GB

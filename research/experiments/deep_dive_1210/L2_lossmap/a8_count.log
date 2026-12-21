@@ -1,0 +1,73 @@
+== levels (ladder path; base = tau 0.35) ==
+                  plain  mode-rew  TEST mode x fam
+tau_0.02         0.8890    0.8805           0.8734
+tau_0.05         0.9015    0.8914           0.8847
+tau_0.1          0.9099    0.8991           0.8930
+tau_0.15         0.9136    0.9028           0.8968
+tau_0.2          0.9166    0.9056           0.8998
+tau_0.25         0.9178    0.9064           0.9008
+tau_0.3          0.9184    0.9067           0.9012
+tau_0.35         0.9185    0.9070           0.9017
+tau_0.4          0.9175    0.9063           0.9011
+tau_0.45         0.9168    0.9055           0.9004
+tau_0.5          0.9162    0.9044           0.8995
+tau_0.6          0.9151    0.9036           0.8986
+tau_0.7          0.9120    0.9004           0.8953
+tau_0.8          0.9033    0.8918           0.8864
+tau_0.9          0.8836    0.8726           0.8660
+tau_0.95         0.8544    0.8417           0.8330
+tau_1.01         0.0000    0.0000           0.0000
+topk             0.9263    0.9126           0.9079
+topk_tau         0.9265    0.9129           0.9082
+best_tau_well    0.9300    0.9183           0.9134
+best_tau_window  0.9345    0.9227           0.9179
+base             0.9185    0.9070           0.9017
+selection        0.9539    0.9455           0.9425
+sel+geo          0.9803    0.9745           0.9716
+
+== gains over tau 0.35 (pts) ==
+                 plain  mode-rew  TEST mode x fam
+tau_0.25         -0.07     -0.06            -0.10
+tau_0.3          -0.01     -0.03            -0.05
+tau_0.4          -0.09     -0.07            -0.06
+tau_0.5          -0.22     -0.26            -0.23
+topk              0.79      0.56             0.62
+topk_tau          0.80      0.59             0.64
+best_tau_well     1.16      1.13             1.17
+best_tau_window   1.61      1.57             1.61
+selection         3.55      3.84             4.07
+
+== by mode x familiarity (TEST weights inside; gains in pts of the predicted test score) ==
+            wells  test_w  tau_0.35    topk  best_tau_well  best_tau_window  selection  gain_topk_testpts  gain_best_tau_well_testpts  gain_selection_testpts
+mode fam2                                                                                                                                                    
+bw   fam       21  0.1070    0.9426  0.9388         0.9444           0.9451     0.9546            -0.0399                      0.0196                  0.1285
+     unfam     10  0.0856    0.7875  0.7871         0.7955           0.7962     0.8383            -0.0040                      0.0678                  0.4341
+pal  fam       12  0.0830    0.8845  0.8809         0.8943           0.8994     0.9178            -0.0293                      0.0812                  0.2771
+     unfam     13  0.1014    0.8469  0.8546         0.8697           0.8787     0.9403             0.0773                      0.2304                  0.9460
+rgb  fam      284  0.4650    0.9296  0.9399         0.9417           0.9457     0.9594             0.4785                      0.5605                  1.3868
+     unfam     45  0.1068    0.8675  0.8803         0.8853           0.8940     0.9422             0.1369                      0.1902                  0.7978
+rgba fam       25  0.0430    0.9706  0.9662         0.9715           0.9737     0.9871            -0.0190                      0.0035                  0.0708
+     unfam      5  0.0082    0.9175  0.9362         0.9333           0.9435     0.9572             0.0153                      0.0130                  0.0325
+
+per-well best threshold (distribution over wells): {'count': 415.0, 'mean': 0.257, 'std': 0.268, 'min': 0.02, '25%': 0.02, '50%': 0.15, '75%': 0.4, 'max': 0.95}
+best_tau_name
+tau_0.02    130
+tau_0.05     25
+tau_0.1      32
+tau_0.15     25
+tau_0.2      30
+tau_0.25     19
+tau_0.3      26
+tau_0.35     15
+tau_0.4      15
+tau_0.45     12
+tau_0.5      13
+tau_0.6      25
+tau_0.7      14
+tau_0.8      16
+tau_0.9      10
+tau_0.95      8
+
+per-well best-tau gain (test pts) 1.166; top-10 wells 0.426; wells with gain > 1 pt of their own score: 96
+{'f8987ec5': 0.127, 'fd058a56': 0.049, 'f9a358ef': 0.047, 'f2bb069d': 0.037, 'fa39ea6c': 0.034, 'fde57dfc': 0.032, 'fecd1620': 0.028, 'fc78d0f2': 0.025, 'f7b7a1c6': 0.025, 'fa96019f': 0.023}
+count-oracle gain (test pts) 0.616; top-10 wells 0.403; wells where count oracle HURTS: 43 (-0.464 pts)

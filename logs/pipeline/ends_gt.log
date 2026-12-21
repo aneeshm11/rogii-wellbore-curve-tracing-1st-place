@@ -1,0 +1,12 @@
+1615 wells, 12252 annotated curve objects, 152138 events, 18s
+ends / starts of curve objects:
+kind                 end  start
+cls                            
+handover              58     38
+ink ends            2982    627
+stop (ink goes on)  3458   1226
+zone edge           3534   5716
+ends+starts inside the annotated depth range of their track: 8389 (34.2% of all object ends) in 1268 wells (78.5%)
+   by cause: {'stop (ink goes on)': 0.558, 'ink ends': 0.43, 'handover': 0.011}
+gaps between parts of one object (>= 6 rows): 134499 in 1163 wells | by cause: {'gap: ink goes on': 112027, 'gap: no ink': 22472} | median length by cause: {'gap: ink goes on': 60.0, 'gap: no ink': 32.0} | total rows by cause: {'gap: ink goes on': 26384301, 'gap: no ink': 2140079}
+   wells with >= 4 inside ends: 587 | share of all inside ends held by them: 0.87

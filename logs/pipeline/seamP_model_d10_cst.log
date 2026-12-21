@@ -1,0 +1,9 @@
+events 49451 | labelled 24662 | seams 909 | AUC 0.9898 | average precision 0.942
+  p >= 0.3: flagged 867 | seams among them 796 (precision 0.92, recall 0.88) | flagged among the events without a matched side: 736
+  p >= 0.5: flagged 826 | seams among them 780 (precision 0.94, recall 0.86) | flagged among the events without a matched side: 629
+  p >= 0.7: flagged 785 | seams among them 761 (precision 0.97, recall 0.84) | flagged among the events without a matched side: 554
+  p >= 0.8: flagged 767 | seams among them 753 (precision 0.98, recall 0.83) | flagged among the events without a matched side: 502
+  p >= 0.9: flagged 734 | seams among them 728 (precision 0.99, recall 0.80) | flagged among the events without a matched side: 449
+  p >= 0.95: flagged 710 | seams among them 707 (precision 1.00, recall 0.78) | flagged among the events without a matched side: 408
+top features: {'ink_min': 0.322, 'dark_max_ctx': 0.263, 'n_kept': 0.082, 'dark_max': 0.073, 'ink_mean': 0.058, 'gap': 0.053, 'share': 0.04, 'dx': 0.031}
+final model on 24662 events -> /workspace/scratch/geo/seamP_d10_cst.model.txt

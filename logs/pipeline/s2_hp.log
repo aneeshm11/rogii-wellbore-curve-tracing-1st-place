@@ -1,0 +1,13 @@
+held-out: 415 wells, 113103 candidates, paired 0.633, AUC of prob 0.9609 | extra: 1059 wells, 242943 candidates, paired 0.597, AUC of prob 0.9576
+[val] AUC 0.9764 | best tau 0.35 | mean 0.8900 | reweighted 0.8777 | bw:0.866 pal:0.827 rgb:0.892 rgba:0.945
+[A 900x31] AUC 0.9793 | best tau 0.45 | mean 0.8949 | reweighted 0.8825 | bw:0.869 pal:0.833 rgb:0.897 rgba:0.948
+[B 1500x63] AUC 0.9792 | best tau 0.3 | mean 0.8954 | reweighted 0.8830 | bw:0.870 pal:0.834 rgb:0.898 rgba:0.950
+[C 2000x31 lr.02] AUC 0.9793 | best tau 0.4 | mean 0.8953 | reweighted 0.8831 | bw:0.870 pal:0.835 rgb:0.897 rgba:0.950
+[D 900x31 col.5] AUC 0.9796 | best tau 0.35 | mean 0.8948 | reweighted 0.8827 | bw:0.869 pal:0.835 rgb:0.897 rgba:0.950
+[E 1500x127] AUC 0.9788 | best tau 0.3 | mean 0.8956 | reweighted 0.8830 | bw:0.869 pal:0.834 rgb:0.898 rgba:0.951
+  A 900x31 vs val: plain +0.0049 +- 0.0012 | reweighted +0.0049 | wells better 143, worse 54 | by mode bw:+0.0033 pal:+0.0062 rgb:+0.0051 rgba:+0.0033
+  B 1500x63 vs val: plain +0.0054 +- 0.0011 | reweighted +0.0054 | wells better 132, worse 61 | by mode bw:+0.0035 pal:+0.0071 rgb:+0.0055 rgba:+0.0051
+  C 2000x31 lr.02 vs val: plain +0.0053 +- 0.0011 | reweighted +0.0054 | wells better 139, worse 54 | by mode bw:+0.0036 pal:+0.0079 rgb:+0.0053 rgba:+0.0050
+  D 900x31 col.5 vs val: plain +0.0048 +- 0.0009 | reweighted +0.0050 | wells better 132, worse 57 | by mode bw:+0.0034 pal:+0.0080 rgb:+0.0046 rgba:+0.0048
+  E 1500x127 vs val: plain +0.0056 +- 0.0011 | reweighted +0.0054 | wells better 141, worse 59 | by mode bw:+0.0028 pal:+0.0071 rgb:+0.0056 rgba:+0.0065
+done 1495s

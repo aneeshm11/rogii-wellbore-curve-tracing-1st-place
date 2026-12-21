@@ -1,0 +1,4 @@
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.4 max 22 | pts/well mean 123616 max 991516
+/workspace/rogii/subs/s01_a01r_e12/raw/submission.csv.zip: 369.6 MB, 1000 wells, col prob tau 0.6 {}, 164s
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.0 max 26 | pts/well mean 113242 max 648052
+/workspace/rogii/subs/s01_a01r_e12/s2/submission.csv.zip: 335.1 MB, 1000 wells, col s2 tau 0.35 {}, 149s

@@ -1,0 +1,5 @@
+08:02:31 s52_x5: 5 members, weights [2,1,1,1,1], tau 0.35: d10xr53fh s52s_d11x s52s_d12x s52s_g31x s52s_e22x 
+08:03:01 val merged: 415 wells, members 5 | candidates in 489451 -> clusters 115282 | seen by all members 86121 | errors 0 | 11s
+[first] best tau 0.35 | mean 0.9157 | reweighted 0.9033 | bw:0.887 pal:0.856 rgb:0.919 rgba:0.957 | unfamiliar 0.8523 familiar 0.9293 | 48s
+[fused] best tau 0.35 | mean 0.9172 | reweighted 0.9043 | bw:0.886 pal:0.857 rgb:0.921 rgba:0.958 | unfamiliar 0.8515 familiar 0.9312 | 89s
+08:04:32 FUSE s52_x5 VAL FINISHED

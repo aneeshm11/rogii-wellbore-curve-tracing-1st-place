@@ -1,0 +1,2 @@
+[submission.csv.zip] read_csv 29.5s | rows 1000 | columns ['id', 'curves'] | cell chars 2.818 G (max 20.8 M) | peak during read: tree RSS 2.8 GB, PSS 2.7 GB | ru_maxrss 5.4 GB
+   score_per_well(n_jobs=8) 5.9s wall | wells 1000 scored 0 | peak during scoring: tree RSS (upper bound) 25.6 GB, PSS 3.6 GB | total wall 42.5s

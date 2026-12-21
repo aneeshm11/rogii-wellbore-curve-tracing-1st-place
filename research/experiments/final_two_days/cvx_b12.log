@@ -1,0 +1,4 @@
+held-out: 415 wells, 99692 candidates, paired 0.721, AUC of prob 0.9713 | extra: 1499 wells, 413063 candidates, paired 0.633, AUC of prob 0.9543
+[own] AUC 0.9752 | best tau 0.35 | mean 0.9063 | reweighted 0.8937 | bw:0.871 pal:0.852 rgb:0.909 rgba:0.956
+[own + new] AUC 0.9777 | best tau 0.45 | mean 0.9075 | reweighted 0.8949 | bw:0.872 pal:0.854 rgb:0.911 rgba:0.955
+[own + new x0.4] AUC 0.9776 | best tau 0.4 | mean 0.9078 | reweighted 0.8952 | bw:0.873 pal:0.854 rgb:0.911 rgba:0.955

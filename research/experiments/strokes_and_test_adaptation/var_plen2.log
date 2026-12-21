@@ -1,0 +1,2 @@
+PL_mix_K72                               mean 0.9241 rew 0.9135 | bw:0.910 pal:0.864 rgb:0.927 rgba:0.963 || plain +0.482 +- 0.051 pt | rew +0.548 +- 0.055 pt | better 222 worse 37 | raw 8.20 MB/well -> test ~7.5 GB | vertices/well mean 626571 max 2253181 | 100s
+PL_rows_K11                              mean 0.9231 rew 0.9123 | bw:0.907 pal:0.863 rgb:0.926 rgba:0.963 || plain +0.385 +- 0.056 pt | rew +0.423 +- 0.054 pt | better 211 worse 41 | raw 7.27 MB/well -> test ~6.7 GB | vertices/well mean 546961 max 2441426 | 88s

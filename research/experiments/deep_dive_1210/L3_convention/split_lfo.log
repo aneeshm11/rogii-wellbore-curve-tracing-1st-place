@@ -1,0 +1,4 @@
+lfo_L3     | has family refs: n 358 +0.040 +- 0.032 | no family refs (noise ctrl): n 57 -0.109 +- 0.083 | refs & unfamiliar: n 19 +0.316 +- 0.276 | refs & familiar: n 339 +0.024 +- 0.030 | refs & bw/pal: n 40 +0.037 +- 0.081
+lfo_Lall   | has family refs: n 358 -0.012 +- 0.038 | no family refs (noise ctrl): n 57 -0.126 +- 0.153 | refs & unfamiliar: n 19 +0.111 +- 0.170 | refs & familiar: n 339 -0.019 +- 0.039 | refs & bw/pal: n 40 -0.127 +- 0.110
+lfo_Vall   | has family refs: n 358 +0.001 +- 0.046 | no family refs (noise ctrl): n 57 -0.155 +- 0.103 | refs & unfamiliar: n 19 +0.026 +- 0.118 | refs & familiar: n 339 -0.000 +- 0.049 | refs & bw/pal: n 40 +0.034 +- 0.030
+lfo_Pall   | has family refs: n 358 +0.052 +- 0.036 | no family refs (noise ctrl): n 57 -0.087 +- 0.078 | refs & unfamiliar: n 19 +0.020 +- 0.142 | refs & familiar: n 339 +0.054 +- 0.037 | refs & bw/pal: n 40 +0.038 +- 0.057

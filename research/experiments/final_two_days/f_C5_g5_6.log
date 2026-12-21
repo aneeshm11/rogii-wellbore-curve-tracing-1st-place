@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/fastscore.py", line 53, in <module>
+    for spec in json.loads(sys.argv[1]):
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 354, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ^^^^^^^^^^^^^^^^^^^^^^
+json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 473 (char 472)
+C5_g5_6                                  mean 0.9327 rew 0.9228 | bw:0.917 pal:0.878 rgb:0.935 rgba:0.965 || plain +0.932 +- 0.157 pt | rew +0.879 +- 0.128 pt | better 226 worse 23 | n 415 | per window: pairs 4.1592 missed 0.2426 spurious 0.2314 | raw 9.86 MB/well | 95s

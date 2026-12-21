@@ -1,0 +1,30 @@
+per stratum, counted labelled rows:
+              n  wells  mean_f  paired  gap_pt
+m    fam                                      
+bw   fam   1826     21   0.855   0.853   0.199
+     unf    688     10   0.810   0.792   1.780
+pal  fam   1519     12   0.716   0.721  -0.437
+     unf   1052     13   0.680   0.709  -2.928
+rgb  fam  79724    284   0.792   0.792   0.022
+     unf   8171     45   0.439   0.428   1.043
+rgba fam   1537     25   0.840   0.781   5.929
+     unf    424      5   0.768   0.752   1.613
+
+reliability at the extremes:
+                  n      f  paired   exp_err  real_err
+b                                                     
+[0.0, 0.05)   14275  0.018   0.036   251.102     517.0
+[0.05, 0.35)   7341  0.143   0.193  1046.703    1414.0
+[0.35, 0.95)   8518  0.756   0.761  2077.350    2035.0
+[0.95, 1.01)  64807  0.995   0.982   300.905    1156.0
+expected wrong decisions 3676 vs realised 5122 (ratio 1.39)
+
+uncertain band (0.2 <= f < 0.6) share, all rows, b12 vs test:
+  bw    fam: b12 0.030 (21 wells) | test 0.043 (107 wells)
+  bw    unf: b12 0.060 (10 wells) | test 0.122 (85 wells)
+  pal   fam: b12 0.060 (12 wells) | test 0.119 (83 wells)
+  pal   unf: b12 0.058 (13 wells) | test 0.089 (101 wells)
+  rgb   fam: b12 0.048 (284 wells) | test 0.038 (465 wells)
+  rgb   unf: b12 0.070 (45 wells) | test 0.084 (104 wells)
+  rgba  fam: b12 0.037 (25 wells) | test 0.033 (43 wells)
+  rgba  unf: b12 0.029 (5 wells) | test 0.078 (8 wells)

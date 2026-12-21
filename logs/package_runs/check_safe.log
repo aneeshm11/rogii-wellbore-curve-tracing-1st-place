@@ -1,0 +1,3 @@
+merge: alt wells 808 | csv md5 7e9ff059ac4815958db4bb39a2f3db69
+wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 180887 max 1240310 | raw 2.91 GB | zip 0.506 GB | csv md5 7e9ff059ac4815958db4bb39a2f3db69 | 282s
+per-well differences between the merge and the base build: 0 []

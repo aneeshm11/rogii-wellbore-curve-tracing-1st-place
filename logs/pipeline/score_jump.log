@@ -1,0 +1,6 @@
+40 wells from /workspace/rogii/work/runs/a01r_s1024/pred_q2kb
+[max_jump=None] mean 0.7462 | reweighted 0.7531 | bw:0.804(12) pal:0.608(10) rgb:0.777(15) rgba:0.824(3) | 3s
+[max_jump=4] mean 0.7691 | reweighted 0.7735 | bw:0.818(12) pal:0.651(10) rgb:0.790(15) rgba:0.860(3) | 4s
+[max_jump=8] mean 0.7710 | reweighted 0.7761 | bw:0.819(12) pal:0.652(10) rgb:0.794(15) rgba:0.860(3) | 3s
+[max_jump=16] mean 0.7723 | reweighted 0.7777 | bw:0.820(12) pal:0.653(10) rgb:0.797(15) rgba:0.860(3) | 3s
+[max_jump=32] mean 0.7733 | reweighted 0.7788 | bw:0.821(12) pal:0.653(10) rgb:0.798(15) rgba:0.860(3) | 3s

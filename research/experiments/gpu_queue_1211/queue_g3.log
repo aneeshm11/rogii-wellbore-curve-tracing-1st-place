@@ -1,0 +1,7 @@
+16:24:59 hf_r1 resumed on GPU 3 (to 30000 steps)
+00:20:50 hf_r1 finished (0 OOM skips)
+00:21:11 hf_r1 fvall dump launched on GPU 3
+00:21:38 hf_r1 fhf dump launched on GPU 3
+00:49:24 hf_r1 fvall: 415 wells dumped 
+01:00:25 hf_r1 fhf: 925 wells dumped 
+01:00:35 hf_bp launched on GPU 3 (13000 steps from runs/hf_r0)

@@ -1,0 +1,9 @@
+upload_copy                 1 entries |    20.3 GB, frees    20.4 GB
+finished_verification      47 entries |    71.0 GB, frees    53.5 GB
+test_fusion                27 entries |    19.7 GB, frees    20.1 GB
+feature_tables             21 entries |    33.1 GB, frees    33.4 GB
+submission_zip             32 entries |    15.2 GB, frees    13.6 GB
+dropped_weights            11 entries |     8.6 GB, frees     8.7 GB
+ema_snapshot               18 entries |     6.5 GB, frees     6.6 GB
+total frees 156.3 GB
+log: /workspace/rogii/progress/deleted_1220.tsv

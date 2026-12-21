@@ -1,0 +1,9 @@
+270 versions, plain 0.9053-0.9193; true test-weighted 0.8864-0.9027
+N= 5: best public reading - its true score: mean +0.04 pts (sd 1.00; this mixes the common 300-well draw); true-score regret of picking by public 0.011 pts
+N=15: best public reading - its true score: mean +0.01 pts (sd 0.97; this mixes the common 300-well draw); true-score regret of picking by public 0.016 pts
+N=30: best public reading - its true score: mean +0.02 pts (sd 0.99; this mixes the common 300-well draw); true-score regret of picking by public 0.017 pts
+N=66: best public reading - its true score: mean +0.03 pts (sd 0.98; this mixes the common 300-well draw); true-score regret of picking by public 0.020 pts
+N= 5: selection inflation net of the common draw: +0.021 pts (sd 0.112)
+N=15: selection inflation net of the common draw: +0.026 pts (sd 0.130)
+N=30: selection inflation net of the common draw: +0.028 pts (sd 0.129)
+N=66: selection inflation net of the common draw: +0.033 pts (sd 0.132)

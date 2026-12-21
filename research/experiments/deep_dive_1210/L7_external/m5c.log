@@ -1,0 +1,4 @@
+test wells in families with 0 b12 wells :  249 (0.249); train-unfamiliar (<20 b01-11 wells): 0.888
+test wells in families with 1-2         :  173 (0.173); train-unfamiliar (<20 b01-11 wells): 0.439
+test wells in families with 3-9         :  178 (0.178); train-unfamiliar (<20 b01-11 wells): 0.028
+test wells in families with >=10        :  400 (0.400); train-unfamiliar (<20 b01-11 wells): 0.000

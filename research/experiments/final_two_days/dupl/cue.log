@@ -1,0 +1,25 @@
+K = 8 against 7, all style B: 486 wells, share of 8 0.57 | picture only: AUC 0.808
+K = 8 against 7, all style B: 486 wells, share of 8 0.57 | picture + annotated layout: AUC 0.844
+exact double (8) against 7: 322 wells, share of 8 0.34 | picture only: AUC 0.683
+exact double (8) against 7: 322 wells, share of 8 0.34 | picture + annotated layout: AUC 0.686
+kk    7.0  8.0
+rgba          
+0     161  266
+1      50    9
+kk                 7.0          8.0
+H             99125.00     94537.00
+fsize      33478252.00  31192952.00
+bpr             336.23       345.28
+rgba              0.00         0.00
+green_gap         0.01         0.01
+black_gap         0.44         0.47
+nsig              5.00         5.00
+s_x0            760.50       760.50
+s_x1           1108.50      1108.50
+ncol              5.00         5.00
+xmin              0.00         0.00
+xmax           1109.00      1109.00
+other             5.00         5.00
+nzone             6.00         6.00
+cov               1.00         1.00
+top               0.50         0.60

@@ -1,0 +1,8 @@
+resume hf_r1 30000
+dump hf_r1 fvall,fhf
+train d12h d12_cst 13000 {"init":"/workspace/rogii/work/runs/d12_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":52}
+dump d12h fvall,ftest
+train g31h g31_cst 13000 {"init":"/workspace/rogii/work/runs/g31_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":53}
+dump g31h fvall,ftest
+train e22h e22_cst 13000 {"init":"/workspace/rogii/work/runs/e22_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve","pseudo_min_clean":0.2,"seed":54}
+dump e22h fvall,ftest

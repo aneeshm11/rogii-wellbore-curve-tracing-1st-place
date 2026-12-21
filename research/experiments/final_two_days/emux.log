@@ -1,0 +1,16 @@
+loaded {('x06', 'val'): 131482, ('x06', 'new'): 533445, ('x09', 'val'): 129134, ('x09', 'new'): 512407} | 1s
+x06 own b12 model, as in production | 18s
+x06 sibling, b12 only | 35s
+x06 pooled: both on b12 + the sibling's unseen wells | 90s
+x06 own    log loss 0.1715 AUC 0.9775 | 91s
+x06 sib12  log loss 0.1731 AUC 0.9782 | 91s
+x06 sib    log loss 0.1486 AUC 0.9807 | 91s
+x06 mix75  log loss 0.1499 AUC 0.9810 | 91s
+x09 own b12 model, as in production | 110s
+x09 sibling, b12 only | 130s
+x09 pooled: both on b12 + the sibling's unseen wells | 188s
+x09 own    log loss 0.1881 AUC 0.9721 | 188s
+x09 sib12  log loss 0.1925 AUC 0.9720 | 188s
+x09 sib    log loss 0.1622 AUC 0.9758 | 188s
+x09 mix75  log loss 0.1653 AUC 0.9757 | 189s
+EMUX DONE | 189s

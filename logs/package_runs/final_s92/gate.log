@@ -1,0 +1,57 @@
+05cc6d8c P 999 copies 2 | windows 45 | kept 161 (3.58/window) | gate g of kept: quantiles 10/50/90 [0.73, 0.89, 0.95] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 1, of them g < 0.5: 0
+14afc824 P 493 copies 2 | windows 29 | kept 83 (2.86/window) | gate g of kept: quantiles 10/50/90 [0.09, 0.3, 0.99] | kept with g < 0.5: 55 | straight (x std < 3 px) kept 29, of them g < 0.5: 29
+1c0643c4 P 472 copies 2 | windows 57 | kept 57 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.92, 0.99, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+1c224a2a P 417 copies 2 | windows 13 | kept 14 (1.08/window) | gate g of kept: quantiles 10/50/90 [0.98, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+1df7d603 P 331 copies 2 | windows 103 | kept 103 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.91, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+21ad22d0 P 359 copies 2 | windows 17 | kept 17 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.98, 0.99, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+2641d40e P 436 copies 2 | windows 11 | kept 11 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.98, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+2bf9f563 P 470 copies 2 | windows 104 | kept 107 (1.03/window) | gate g of kept: quantiles 10/50/90 [0.99, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+33c7518f P 472 copies 2 | windows 87 | kept 87 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.99, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+4e50b900 P 369 copies 2 | windows 10 | kept 30 (3.00/window) | gate g of kept: quantiles 10/50/90 [0.89, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+52a6370f P 960 copies 2 | windows 8 | kept 8 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.97, 0.97, 0.98] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+543750af P 246 copies 2 | windows 19 | kept 19 (1.00/window) | gate g of kept: quantiles 10/50/90 [1.0, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+563c8dc2 P 498 copies 2 | windows 35 | kept 91 (2.60/window) | gate g of kept: quantiles 10/50/90 [0.29, 0.42, 0.98] | kept with g < 0.5: 64 | straight (x std < 3 px) kept 38, of them g < 0.5: 37
+56cbab7f P 252 copies 2 | windows 36 | kept 88 (2.44/window) | gate g of kept: quantiles 10/50/90 [0.81, 0.92, 0.95] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 14, of them g < 0.5: 0
+5c98107e P 499 copies 2 | windows 35 | kept 65 (1.86/window) | gate g of kept: quantiles 10/50/90 [0.94, 0.99, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+5f20f090 P 499 copies 4 | windows 39 | kept 78 (2.00/window) | gate g of kept: quantiles 10/50/90 [0.91, 0.97, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+5f6b877a P 512 copies 2 | windows 52 | kept 104 (2.00/window) | gate g of kept: quantiles 10/50/90 [0.98, 0.99, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+72483759 P 344 copies 2 | windows 18 | kept 55 (3.06/window) | gate g of kept: quantiles 10/50/90 [0.88, 0.96, 0.98] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+989d9497 P 341 copies 2 | windows 23 | kept 31 (1.35/window) | gate g of kept: quantiles 10/50/90 [0.97, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+c1982732 P 522 copies 2 | windows 90 | kept 90 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.99, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 1, of them g < 0.5: 0
+c6be6231 P 495 copies 2 | windows 17 | kept 31 (1.82/window) | gate g of kept: quantiles 10/50/90 [0.79, 0.94, 0.98] | kept with g < 0.5: 2 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+ca98b143 P 324 copies 2 | windows 120 | kept 124 (1.03/window) | gate g of kept: quantiles 10/50/90 [0.98, 0.99, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 1, of them g < 0.5: 0
+dceee0e1 P 732 copies 2 | windows 24 | kept 50 (2.08/window) | gate g of kept: quantiles 10/50/90 [0.95, 0.98, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+df57fb8a P 516 copies 2 | windows 76 | kept 76 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.66, 0.87, 0.97] | kept with g < 0.5: 2 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+e0582d29 P 361 copies 2 | windows 17 | kept 17 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.98, 0.99, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+e89f24ee P 499 copies 4 | windows 21 | kept 28 (1.33/window) | gate g of kept: quantiles 10/50/90 [0.89, 0.93, 0.96] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+f8d8692b P 476 copies 2 | windows 33 | kept 99 (3.00/window) | gate g of kept: quantiles 10/50/90 [0.96, 0.97, 0.98] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 5, of them g < 0.5: 0
+          windows  kept_before  kept_after
+id                                        
+05cc6d8c       45          161         161
+14afc824       29           83          32
+1c0643c4       57           57          57
+1c224a2a       13           14          14
+1df7d603      103          103         103
+21ad22d0       17           17          17
+2641d40e       11           11          11
+2bf9f563      104          107         107
+33c7518f       87           87          87
+4e50b900       10           30          30
+52a6370f        8            8           8
+543750af       19           19          19
+563c8dc2       35           91          43
+56cbab7f       36           88          88
+5c98107e       35           65          65
+5f20f090       39           78          78
+5f6b877a       52          104         104
+72483759       18           55          55
+989d9497       23           31          31
+c1982732       90           90          90
+c6be6231       17           31          31
+ca98b143      120          124         124
+dceee0e1       24           50          50
+df57fb8a       76           76          76
+e0582d29       17           17          17
+e89f24ee       21           28          28
+f8d8692b       33           99          99
+windows filled by the largest gate: 24

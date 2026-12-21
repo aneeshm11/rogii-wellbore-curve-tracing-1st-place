@@ -1,0 +1,1 @@
+e_j512                                   mean 0.9089 rew 0.9094 | bw:0.908 gray:0.838 pal:0.914 rgb:0.908 rgba:0.915 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0834 missed 0.3081 spurious 0.3997 | raw 23.24 MB/well | 342s

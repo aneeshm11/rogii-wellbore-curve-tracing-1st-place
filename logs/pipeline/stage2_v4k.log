@@ -1,0 +1,20 @@
+120 wells, 40929 candidates, counted by the metric 33146, paired share 0.516, 65s
+done 65s
+candidates 33015 | paired share 0.516 | AUC prob 0.9651 -> stage2 0.9733 | logloss prob 0.2658 -> 0.2062
+top features by gain: prob:0.593, rank:0.111, ch_mean:0.041, maxF_hi:0.021, n_parts:0.019, qual:0.018, Wimg:0.015, jitter:0.014, n_dup_hi:0.013, p_next:0.012, c_std:0.011, x_min:0.010, x_mean:0.009, maxF_any:0.007
+[prob tau=0.4] mean 0.8334 | reweighted 0.8366 | bw:0.823 pal:0.791 rgb:0.852 rgba:0.876
+[prob tau=0.5] mean 0.8379 | reweighted 0.8411 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880
+[prob tau=0.6] mean 0.8365 | reweighted 0.8400 | bw:0.828 pal:0.788 rgb:0.858 rgba:0.872
+[s2 tau=0.3] mean 0.8439 | reweighted 0.8472 | bw:0.834 pal:0.800 rgb:0.863 rgba:0.885
+[s2 tau=0.35] mean 0.8431 | reweighted 0.8463 | bw:0.834 pal:0.800 rgb:0.862 rgba:0.883
+[s2 tau=0.4] mean 0.8418 | reweighted 0.8454 | bw:0.828 pal:0.800 rgb:0.863 rgba:0.886
+[s2 tau=0.45] mean 0.8427 | reweighted 0.8464 | bw:0.827 pal:0.801 rgb:0.864 rgba:0.886
+[s2 tau=0.5] mean 0.8413 | reweighted 0.8453 | bw:0.826 pal:0.798 rgb:0.864 rgba:0.876
+[s2 tau=0.6] mean 0.8375 | reweighted 0.8416 | bw:0.822 pal:0.796 rgb:0.861 rgba:0.866
+paired per-well gain of stage 2 (('s2', 0.3) vs ('prob', 0.5)): +0.0061 +- 0.0017 (wells improved 47, worse 23)
+done 110s
+Exception ignored in: <function Pool.__del__ at 0x1502486454e0>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

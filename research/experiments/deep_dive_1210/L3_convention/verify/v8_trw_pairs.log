@@ -1,0 +1,41 @@
+  Lall    all                        n 1059 | 0.9005 -> 0.8995 | plain -0.094 +- 0.044 pt | rw -0.099 +- 0.045 | better 157 worse 221
+  Lall    has refs                   n  952 | 0.9065 -> 0.9056 | plain -0.092 +- 0.042 pt | rw -0.094 +- 0.041 | better 136 worse 191
+  Lall    no refs (control)          n  107 | 0.8466 -> 0.8454 | plain -0.116 +- 0.226 pt | rw -0.082 +- 0.254 | better 21 worse 30
+  Lall    refs & small fam (<20)     n  235 | 0.8777 -> 0.8782 | plain +0.050 +- 0.111 pt | rw +0.630 +- 0.444 | better 51 worse 47
+  Lall    refs & large fam           n  717 | 0.9160 -> 0.9146 | plain -0.138 +- 0.042 pt | rw -0.142 +- 0.048 | better 85 worse 144
+  Lall    refs & bw/pal              n  487 | 0.9008 -> 0.9000 | plain -0.083 +- 0.067 pt | rw -0.081 +- 0.070 | better 74 worse 82
+  Lall    refs & rgb/rgba            n  462 | 0.9129 -> 0.9119 | plain -0.100 +- 0.050 pt | rw -0.101 +- 0.050 | better 61 worse 107
+  Lall    refs>=3 & small fam        n  154 | 0.8756 -> 0.8758 | plain +0.022 +- 0.118 pt | rw +0.003 +- 0.116 | better 31 worse 36
+  L3      all                        n 1059 | 0.9005 -> 0.9005 | plain +0.001 +- 0.033 pt | rw +0.010 +- 0.036 | better 137 worse 159
+  L3      has refs                   n  952 | 0.9065 -> 0.9064 | plain -0.011 +- 0.028 pt | rw -0.006 +- 0.028 | better 116 worse 139
+  L3      no refs (control)          n  107 | 0.8466 -> 0.8477 | plain +0.113 +- 0.205 pt | rw +0.200 +- 0.236 | better 21 worse 20
+  L3      refs & small fam (<20)     n  235 | 0.8777 -> 0.8780 | plain +0.033 +- 0.083 pt | rw +0.423 +- 0.319 | better 45 worse 45
+  L3      refs & large fam           n  717 | 0.9160 -> 0.9157 | plain -0.026 +- 0.026 pt | rw -0.017 +- 0.028 | better 71 worse 94
+  L3      refs & bw/pal              n  487 | 0.9008 -> 0.9005 | plain -0.027 +- 0.042 pt | rw -0.022 +- 0.043 | better 62 worse 73
+  L3      refs & rgb/rgba            n  462 | 0.9129 -> 0.9130 | plain +0.005 +- 0.037 pt | rw +0.003 +- 0.037 | better 53 worse 64
+  L3      refs>=3 & small fam        n  154 | 0.8756 -> 0.8753 | plain -0.028 +- 0.090 pt | rw -0.045 +- 0.095 | better 26 worse 34
+  Pall    all                        n 1059 | 0.9005 -> 0.9002 | plain -0.030 +- 0.042 pt | rw -0.020 +- 0.044 | better 169 worse 208
+  Pall    has refs                   n  952 | 0.9065 -> 0.9062 | plain -0.033 +- 0.041 pt | rw -0.031 +- 0.042 | better 143 worse 185
+  Pall    no refs (control)          n  107 | 0.8466 -> 0.8466 | plain -0.005 +- 0.197 pt | rw +0.131 +- 0.211 | better 26 worse 23
+  Pall    refs & small fam (<20)     n  235 | 0.8777 -> 0.8787 | plain +0.107 +- 0.133 pt | rw +0.802 +- 0.658 | better 54 worse 46
+  Pall    refs & large fam           n  717 | 0.9160 -> 0.9152 | plain -0.079 +- 0.033 pt | rw -0.077 +- 0.034 | better 89 worse 139
+  Pall    refs & bw/pal              n  487 | 0.9008 -> 0.9005 | plain -0.033 +- 0.060 pt | rw -0.024 +- 0.060 | better 75 worse 85
+  Pall    refs & rgb/rgba            n  462 | 0.9129 -> 0.9126 | plain -0.030 +- 0.056 pt | rw -0.032 +- 0.057 | better 67 worse 98
+  Pall    refs>=3 & small fam        n  154 | 0.8756 -> 0.8761 | plain +0.049 +- 0.146 pt | rw -0.006 +- 0.154 | better 35 worse 34
+  orc_all all                        n 1059 | 0.9005 -> 0.9449 | plain +4.445 +- 0.264 pt | rw +4.363 +- 0.269 | better 657 worse 6
+  orc_all has refs                   n  952 | 0.9065 -> 0.9470 | plain +4.047 +- 0.265 pt | rw +3.950 +- 0.269 | better 583 worse 6
+  orc_all no refs (control)          n  107 | 0.8466 -> 0.9265 | plain +7.991 +- 1.066 pt | rw +8.385 +- 1.191 | better 74 worse 0
+  orc_all refs & small fam (<20)     n  235 | 0.8777 -> 0.9406 | plain +6.290 +- 0.665 pt | rw +6.978 +- 1.793 | better 173 worse 0
+  orc_all refs & large fam           n  717 | 0.9160 -> 0.9491 | plain +3.312 +- 0.272 pt | rw +3.451 +- 0.280 | better 410 worse 6
+  orc_all refs & bw/pal              n  487 | 0.9008 -> 0.9458 | plain +4.504 +- 0.390 pt | rw +4.545 +- 0.388 | better 317 worse 1
+  orc_all refs & rgb/rgba            n  462 | 0.9129 -> 0.9484 | plain +3.544 +- 0.359 pt | rw +3.568 +- 0.362 | better 263 worse 5
+  orc_all refs>=3 & small fam        n  154 | 0.8756 -> 0.9365 | plain +6.094 +- 0.713 pt | rw +6.235 +- 0.768 | better 120 worse 0
+  gap closed by Lall  in all                     : -0.094 of +4.445 pt = -2.1 %
+  gap closed by Lall  in refs & small fam (<20)  : +0.050 of +6.290 pt = +0.8 %
+  gap closed by Lall  in refs & bw/pal           : -0.083 of +4.504 pt = -1.8 %
+  gap closed by L3    in all                     : +0.001 of +4.445 pt = +0.0 %
+  gap closed by L3    in refs & small fam (<20)  : +0.033 of +6.290 pt = +0.5 %
+  gap closed by L3    in refs & bw/pal           : -0.027 of +4.504 pt = -0.6 %
+  gap closed by Pall  in all                     : -0.030 of +4.445 pt = -0.7 %
+  gap closed by Pall  in refs & small fam (<20)  : +0.107 of +6.290 pt = +1.7 %
+  gap closed by Pall  in refs & bw/pal           : -0.033 of +4.504 pt = -0.7 %

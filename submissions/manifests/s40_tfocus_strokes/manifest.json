@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "TF_s40",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.7,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 512.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 736877.483,
+ "vertices_max": 2588989,
+ "raw_bytes": 9543485868,
+ "zip_bytes": 674283404,
+ "md5": "5ca5e42910f862b8ce17fb6d2aa7bf88",
+ "base_identity": "40/40"
+}

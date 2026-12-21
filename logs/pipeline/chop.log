@@ -1,0 +1,36 @@
+5913 wells | 5s
+wells with >= 1 continuation joints (distinct rows): 800 (13.5%) | by mode: {'bw': 37, 'gray': 1, 'pal': 49, 'rgb': 675, 'rgba': 38} | share within mode: {'bw': 0.117, 'gray': 0.091, 'pal': 0.183, 'rgb': 0.141, 'rgba': 0.071}
+wells with >= 3 continuation joints (distinct rows): 65 (1.1%) | by mode: {'bw': 1, 'pal': 1, 'rgb': 61, 'rgba': 2} | share within mode: {'bw': 0.003, 'gray': nan, 'pal': 0.004, 'rgb': 0.013, 'rgba': 0.004}
+wells with >= 5 continuation joints (distinct rows): 18 (0.3%) | by mode: {'pal': 1, 'rgb': 16, 'rgba': 1} | share within mode: {'bw': nan, 'gray': nan, 'pal': 0.004, 'rgb': 0.003, 'rgba': 0.002}
+wells with >= 10 continuation joints (distinct rows): 5 (0.1%) | by mode: {'pal': 1, 'rgb': 4} | share within mode: {'bw': nan, 'gray': nan, 'pal': 0.004, 'rgb': 0.001, 'rgba': nan}
+
+wells with >= 3 joints: by (mode, W), top groups:
+           chopped   all  share
+mode W                         
+rgb  1700       39  2179   0.02
+     850         7   221   0.03
+     1701        3   125   0.02
+     1346        3     8   0.38
+bw   1792        1    16   0.06
+rgb  848         1    11   0.09
+     857         1     1   1.00
+     636         1     6   0.17
+pal  869         1    32   0.03
+rgb  1650        1   519   0.00
+     1275        1   225   0.00
+     1707        1    13   0.08
+     1890        1     2   0.50
+     1990        1     1   1.00
+     2361        1     2   0.50
+rgba 820         1     1   1.00
+     1700        1   106   0.01
+
+regular spacing (cv < 0.15) among wells with >= 5 joints: 0 | median spacing quantiles: [1077.0, 2836.0, 21285.0]
+b12 wells with >= 3 joints:          mode     W       H  n_obj  n_joint_rows   sp_med  sp_cv  gap_med
+id                                                                       
+f10b0232  rgb  1700  115706     19             3  81000.0    NaN      2.0
+f12944ac  rgb  1700  112162     20             3   8496.0    NaN      1.0
+f1ee2331  rgb  1700   21598     27             9   3520.0   0.63      3.5
+f3420edc  rgb  1700   90053     20             3      NaN    NaN     30.5
+f372c9fd  pal   869   40132     39            35   1032.0   0.29      8.0
+fd9c6e57  rgb  1700   28514     15             9   2236.0   0.47      6.0

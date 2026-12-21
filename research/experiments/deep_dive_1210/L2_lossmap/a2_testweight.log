@@ -1,0 +1,92 @@
+== composition: TEST vs b12 per (mode x familiarity) ==
+            test  b12  test_share  b12_share  b12_mean_s
+mode fam                                                
+bw   0        18    3       0.018     0.0072      0.9078
+     1-4      39    4       0.039     0.0096      0.6970
+     5-19     28    3       0.028     0.0072      0.8415
+     20-99   107   21       0.107     0.0506      0.9453
+     100+      0    0       0.000     0.0000         NaN
+gray 0         2    0       0.002     0.0000         NaN
+     1-4       2    0       0.002     0.0000         NaN
+     5-19      0    0       0.000     0.0000         NaN
+     20-99     0    0       0.000     0.0000         NaN
+     100+      0    0       0.000     0.0000         NaN
+pal  0        15    1       0.015     0.0024      0.9786
+     1-4      29    4       0.029     0.0096      0.8810
+     5-19     57    8       0.057     0.0193      0.7953
+     20-99    83   12       0.083     0.0289      0.8849
+     100+      0    0       0.000     0.0000         NaN
+rgb  0        38   16       0.038     0.0386      0.7802
+     1-4      34   18       0.034     0.0434      0.9141
+     5-19     32   11       0.032     0.0265      0.9251
+     20-99    72   47       0.072     0.1133      0.9380
+     100+    393  237       0.393     0.5711      0.9291
+rgba 0         3    0       0.003     0.0000         NaN
+     1-4       4    3       0.004     0.0072      0.9425
+     5-19      1    2       0.001     0.0048      0.8498
+     20-99    16   14       0.016     0.0337      0.9633
+     100+     27   11       0.027     0.0265      0.9751
+
+familiarity share  test: {'0': 0.076, '1-4': 0.108, '5-19': 0.118, '20-99': 0.278, '100+': 0.42} | b12: {'0': 0.048, '1-4': 0.07, '5-19': 0.058, '20-99': 0.227, '100+': 0.598}
+unfamiliar (<20) share: test 0.302 | b12 0.176
+
+TEST mode x fam crosstab (counts):
+fam    0  1-4  5-19  20-99  100+
+mode                            
+bw    18   39    28    107     0
+gray   2    2     0      0     0
+pal   15   29    57     83     0
+rgb   38   34    32     72   393
+rgba   3    4     1     16    27
+
+b12 mode x fam crosstab (counts):
+fam    0  1-4  5-19  20-99  100+
+mode                            
+bw     3    4     3     21     0
+pal    1    4     8     12     0
+rgb   16   18    11     47   237
+rgba   0    3     2     14    11
+
+== test-weighted budget: mode x fam (5 bins), min 1 b12 well per cell ==
+    mode    fam  test  n_b12_used             src  mean_s  test_loss_pts  share_of_test_loss
+0     bw      0    18           3            cell  0.9078         0.1660              0.0171
+1     bw    1-4    39           4            cell  0.6970         1.1819              0.1215
+2     bw   5-19    28           3            cell  0.8415         0.4439              0.0456
+3     bw  20-99   107          21            cell  0.9453         0.5857              0.0602
+4   gray      0     2          20  fam(all modes)  0.8093         0.0381              0.0039
+5   gray    1-4     2          29  fam(all modes)  0.8825         0.0235              0.0024
+6    pal      0    15           1            cell  0.9786         0.0321              0.0033
+7    pal    1-4    29           4            cell  0.8810         0.3450              0.0355
+8    pal   5-19    57           8            cell  0.7953         1.1668              0.1199
+9    pal  20-99    83          12            cell  0.8849         0.9552              0.0982
+10   rgb      0    38          16            cell  0.7802         0.8351              0.0858
+11   rgb    1-4    34          18            cell  0.9141         0.2922              0.0300
+12   rgb   5-19    32          11            cell  0.9251         0.2397              0.0246
+13   rgb  20-99    72          47            cell  0.9380         0.4461              0.0459
+14   rgb   100+   393         237            cell  0.9291         2.7867              0.2864
+15  rgba      0     3           5       mode+fam2  0.9054         0.0284              0.0029
+16  rgba    1-4     4           3            cell  0.9425         0.0230              0.0024
+17  rgba   5-19     1           2            cell  0.8498         0.0150              0.0015
+18  rgba  20-99    16          14            cell  0.9633         0.0587              0.0060
+19  rgba   100+    27          11            cell  0.9751         0.0674              0.0069
+predicted test score (mode x fam5, min_n 1): 0.9027  | sum of loss pts 9.730
+predicted test score (mode x fam5, min_n 3): 0.9006  | cells borrowing: 5
+predicted test score (mode x fam5, min_n 5): 0.9004  | cells borrowing: 10
+predicted test score (mode x fam5, min_n 10): 0.9031  | cells borrowing: 11
+
+== mode x fam2 (<20 / >=20) ==
+   mode   fam  test  n_b12_used             src  mean_s  test_loss_pts
+0    bw   <20    85          10            cell  0.8036         1.6697
+1    bw  >=20   107          21            cell  0.9453         0.5857
+2  gray   <20     4          73  fam(all modes)  0.8567         0.0573
+3   pal   <20   101          13            cell  0.8358         1.6587
+4   pal  >=20    83          12            cell  0.8849         0.9552
+5   rgb   <20   104          45            cell  0.8692         1.3606
+6   rgb  >=20   465         284            cell  0.9306         3.2284
+7  rgba   <20     8           5            cell  0.9054         0.0757
+8  rgba  >=20    43          25            cell  0.9685         0.1355
+predicted test score (mode x fam2): 0.9027
+familiarity-only reweighting (5 bins): 0.9104 | mode-only: 0.9080 | plain b12: 0.9193
+bootstrap mode x fam5: mean 0.9019 sd 0.0121 90% [0.8817, 0.9219]
+bootstrap mode x fam2: mean 0.9018 sd 0.0118 90% [0.8823, 0.9213]
+bootstrap mode only: mean 0.9071 sd 0.0103 90% [0.8899, 0.9243]

@@ -1,0 +1,9 @@
+host says: OK
+21:34:49 c04_st training launched
+22:13:20 c04_st finished
+host says: OK
+22:29:46 c04_st fvall: 415 wells
+host says: OK
+22:30:06 c04_st test dump: reverse-order job launched on GPU 4
+22:42:16 c04_st test dump complete (1000 wells)
+22:42:16 chain finished

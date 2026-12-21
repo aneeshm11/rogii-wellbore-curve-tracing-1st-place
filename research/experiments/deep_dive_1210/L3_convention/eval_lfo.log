@@ -1,0 +1,5 @@
+[L3_lfo_s_lfo tau=0.35] mean 0.9153 | reweighted 0.9037 | bw:0.895 pal:0.854 rgb:0.918 rgba:0.958 | 49s
+[L3_lfo_lfo_L3 tau=0.35] mean 0.9155 | reweighted 0.9039 | bw:0.895 pal:0.855 rgb:0.918 rgba:0.958 | 92s
+[L3_lfo_lfo_Lall tau=0.35] mean 0.9150 | reweighted 0.9032 | bw:0.894 pal:0.852 rgb:0.918 rgba:0.957 | 131s
+[L3_lfo_lfo_Vall tau=0.35] mean 0.9151 | reweighted 0.9035 | bw:0.894 pal:0.854 rgb:0.918 rgba:0.958 | 172s
+[L3_lfo_lfo_Pall tau=0.35] mean 0.9156 | reweighted 0.9039 | bw:0.894 pal:0.854 rgb:0.918 rgba:0.958 | 212s

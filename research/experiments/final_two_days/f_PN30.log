@@ -1,0 +1,52 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/fastscore.py", line 27, in one
+    wid, cur, nv = V.build(wid)
+                   ^^^^^^^^^^^^
+  File "/workspace/scratch/g1/variants_g1.py", line 537, in build
+    r = build_one(wid, scale_K(spec, f))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/g1/variants_g1.py", line 571, in build_one
+    cands = modify(wid, wi, w, cands, spec)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/alt_var.py", line 234, in modify
+    cands = modify0(wid, wi, w, cands, spec); _FLAG.clear()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/alt_var.py", line 291, in modify0
+    q = L.wc_ident({"prob": np.ones(1, np.float32), "lo": w["lo"][k][None], "hi": w["hi"][k][None], "ya": w["ya"]}, tau=0.5, max_jump=lim, **dec)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/diag/L1_metric/l1lib.py", line 46, in wc_ident
+    pp = geom.rows_to_polyline(pl, ph, y0=w["ya"] + (stride - 1) / 2, wide=wide, max_gap=max_gap, ystep=float(stride),
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/lib/geom.py", line 254, in rows_to_polyline
+    cut = cut | (dist > max_jump)
+                 ^^^^^^^^^^^^^^^
+ValueError: operands could not be broadcast together with shapes (664,) (727,) 
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/fastscore.py", line 54, in <module>
+    t0 = time.time(); s = score(spec).dropna(); s.to_frame("s").to_parquet(f"{V.RES}/{spec['tag']}.parquet"); line, _ = L.summarize(s, base, spec["tag"])
+                          ^^^^^^^^^^^
+  File "/workspace/scratch/fx/fastscore.py", line 46, in score
+    with get_context("fork").Pool(procs) as pool: r = pool.map(one, ids, chunksize=1)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ValueError: operands could not be broadcast together with shapes (664,) (727,) 

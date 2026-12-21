@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "TF5pm_j512",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "wgam": 1.0,
+  "K": 3.45,
+  "dec": {
+   "max_jump": 512.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 669421.428,
+ "vertices_max": 2375554,
+ "raw_bytes": 8725487392,
+ "zip_bytes": 652802106,
+ "md5": "1efabbecef2a61b287686750195736f2",
+ "base_identity": "8/8"
+}

@@ -1,0 +1,13 @@
+40 wells, 17459 candidates, counted by the metric 14213, paired share 0.315, 259s
+done 259s
+candidates 14171 | paired share 0.315 | AUC prob 0.9604 -> stage2 0.9816 | logloss prob 0.2770 -> 0.1528
+top features by gain: prob:0.493, rank:0.137, maxF_hi:0.080, ch_mean:0.026, jitter:0.022, x_max:0.021, n_dup_hi:0.019, n_parts:0.016, rows_frac:0.015, qual:0.015, n_dup_any:0.014, maxF_any:0.013, m2:0.012, n_p50:0.012
+[prob tau=0.4] mean 0.7703 | reweighted 0.7741 | bw:0.826 pal:0.647 rgb:0.790 rgba:0.860
+[prob tau=0.5] mean 0.7745 | reweighted 0.7804 | bw:0.822 pal:0.653 rgb:0.801 rgba:0.860
+[prob tau=0.6] mean 0.7743 | reweighted 0.7821 | bw:0.811 pal:0.655 rgb:0.806 rgba:0.865
+[s2 tau=0.3] mean 0.7969 | reweighted 0.8061 | bw:0.829 pal:0.680 rgb:0.833 rgba:0.877
+[s2 tau=0.4] mean 0.7949 | reweighted 0.8073 | bw:0.827 pal:0.662 rgb:0.841 rgba:0.877
+[s2 tau=0.5] mean 0.7958 | reweighted 0.8080 | bw:0.826 pal:0.667 rgb:0.841 rgba:0.876
+[s2 tau=0.6] mean 0.7896 | reweighted 0.8016 | bw:0.826 pal:0.655 rgb:0.835 rgba:0.865
+paired per-well gain of stage 2 (('s2', 0.3) vs ('prob', 0.5)): +0.0224 +- 0.0108 (wells improved 21, worse 7)
+done 71s

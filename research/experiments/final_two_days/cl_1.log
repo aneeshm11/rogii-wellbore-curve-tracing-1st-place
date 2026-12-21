@@ -1,0 +1,39 @@
+single-copy override: 27 wells
+22c4b87a windows 3 window 1600 candidates 5
+    f 0.999 rows 800 x 56-147 median run 7 px, wide rows (> 24 px) 0.01
+    f 0.309 rows 611 x 318-539 median run 17 px, wide rows (> 24 px) 0.31
+    f 0.283 rows 771 x 722-749 median run 3 px, wide rows (> 24 px) 0.00
+    f 0.028 rows 750 x 292-749 median run 3 px, wide rows (> 24 px) 0.11
+    f 0.028 rows 300 x 292-371 median run 17 px, wide rows (> 24 px) 0.25
+ee609edd windows 10 window 8000 candidates 3
+    f 0.928 rows 796 x 54-253 median run 47 px, wide rows (> 24 px) 0.74
+    f 0.357 rows 780 x 324-567 median run 17 px, wide rows (> 24 px) 0.34
+    f 0.006 rows 71 x 245-569 median run 49 px, wide rows (> 24 px) 0.54
+96ea00d4 windows 47 window 36800 candidates 7
+    f 0.999 rows 800 x 136-221 median run 7 px, wide rows (> 24 px) 0.00
+    f 0.489 rows 800 x 790-1401 median run 25 px, wide rows (> 24 px) 0.50
+    f 0.334 rows 770 x 739-1285 median run 25 px, wide rows (> 24 px) 0.51
+    f 0.154 rows 800 x 740-1711 median run 29 px, wide rows (> 24 px) 0.58
+    f 0.024 rows 800 x 746-1693 median run 27 px, wide rows (> 24 px) 0.53
+    f 0.010 rows 93 x 526-559 median run 3 px, wide rows (> 24 px) 0.11
+    f 0.004 rows 130 x 1433-1717 median run 16 px, wide rows (> 24 px) 0.36
+a4ef2876 windows 7 window 4800 candidates 7
+    f 0.973 rows 800 x 6-169 median run 17 px, wide rows (> 24 px) 0.34
+    f 0.946 rows 749 x 550-639 median run 5 px, wide rows (> 24 px) 0.07
+    f 0.262 rows 800 x 260-451 median run 31 px, wide rows (> 24 px) 0.61
+    f 0.138 rows 792 x 44-53 median run 3 px, wide rows (> 24 px) 0.00
+    f 0.031 rows 781 x 262-451 median run 19 px, wide rows (> 24 px) 0.44
+    f 0.028 rows 283 x 279-449 median run 11 px, wide rows (> 24 px) 0.15
+    f 0.004 rows 21 x 371-449 median run 3 px, wide rows (> 24 px) 0.10
+adbe7e7a windows 23 window 17600 candidates 5
+    f 0.999 rows 800 x 42-193 median run 9 px, wide rows (> 24 px) 0.03
+    f 0.117 rows 574 x 360-843 median run 15 px, wide rows (> 24 px) 0.29
+    f 0.065 rows 682 x 358-839 median run 21 px, wide rows (> 24 px) 0.43
+    f 0.018 rows 548 x 356-675 median run 17 px, wide rows (> 24 px) 0.33
+    f 0.004 rows 800 x 356-851 median run 53 px, wide rows (> 24 px) 0.66
+47f545e7 windows 22 window 17600 candidates 5
+    f 0.999 rows 800 x 44-185 median run 9 px, wide rows (> 24 px) 0.04
+    f 0.418 rows 764 x 360-759 median run 11 px, wide rows (> 24 px) 0.25
+    f 0.108 rows 738 x 368-828 median run 19 px, wide rows (> 24 px) 0.39
+    f 0.053 rows 700 x 358-689 median run 17 px, wide rows (> 24 px) 0.35
+    f 0.009 rows 769 x 358-689 median run 19 px, wide rows (> 24 px) 0.36

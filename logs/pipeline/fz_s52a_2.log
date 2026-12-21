@@ -1,0 +1,5 @@
+21:23:39 s52a_2: 7 members, weights [2,2,2,1,1,2,2], tau 0.35: d10tr53fh d10xr53fh s27s_d11h s28s_d12t s52s_d12x s28s_g31t s28s_e22t 
+21:24:17 val merged: 415 wells, members 7 | candidates in 685424 -> clusters 120399 | seen by all members 84124 | errors 0 | 14s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 43s
+[fused] best tau 0.35 | mean 0.9178 | reweighted 0.9055 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.958 | unfamiliar 0.8546 familiar 0.9313 | 81s
+21:25:41 FUSE s52a_2 VAL FINISHED

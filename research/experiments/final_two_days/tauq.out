@@ -1,0 +1,5 @@
+U35                                      mean 0.9334 rew 0.9235 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.967 || plain +1.005 +- 0.158 pt | rew +0.951 +- 0.129 pt | better 233 worse 26 | n 415 | per window: pairs 4.1593 missed 0.2425 spurious 0.2291 | raw 14.21 MB/well | 113s
+U30                                      mean 0.9330 rew 0.9230 | bw:0.917 pal:0.878 rgb:0.936 rgba:0.966 || plain +0.966 +- 0.161 pt | rew +0.902 +- 0.130 pt | better 225 worse 37 | n 415 | per window: pairs 4.1719 missed 0.2299 spurious 0.2502 | raw 14.43 MB/well | 121s
+U25                                      mean 0.9321 rew 0.9221 | bw:0.917 pal:0.876 rgb:0.935 rgba:0.965 || plain +0.872 +- 0.159 pt | rew +0.811 +- 0.140 pt | better 217 worse 51 | n 415 | per window: pairs 4.1876 missed 0.2142 spurious 0.2804 | raw 14.67 MB/well | 125s
+U40                                      mean 0.9333 rew 0.9228 | bw:0.917 pal:0.876 rgb:0.936 rgba:0.968 || plain +0.990 +- 0.162 pt | rew +0.888 +- 0.135 pt | better 230 worse 36 | n 415 | per window: pairs 4.1429 missed 0.2589 spurious 0.2139 | raw 14.10 MB/well | 108s
+08:49:00 TAUQ DONE

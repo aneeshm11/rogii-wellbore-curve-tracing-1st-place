@@ -1,0 +1,1 @@
+CH4_08                                   mean 0.9327 rew 0.9229 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.936 +- 0.157 pt | rew +0.893 +- 0.128 pt | better 223 worse 26 | n 415 | per window: pairs 4.1590 missed 0.2428 spurious 0.2306 | raw 10.04 MB/well | 94s

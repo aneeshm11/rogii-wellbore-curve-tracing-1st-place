@@ -1,0 +1,12 @@
+15:57:00 s40_tfocus: 5 members, weights [2,1,1,1,1], tau 0.35: d10tr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t 
+15:57:28 val merged: 415 wells, members 5 | candidates in 489140 -> clusters 115436 | seen by all members 85591 | errors 0 | 11s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 39s
+[fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+15:59:45 test merged: 1000 wells, members 5 | candidates in 1122671 -> clusters 266423 | seen by all members 194788 | errors 0 | 27s
+1000 wells | candidates 259280 -> kept 224247 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells, members 5 | candidates in 1122671 -> clusters 266423 | seen by all members 194788 | errors 0 | 27s
+fused table written: /workspace/scratch/fs/s40_tfocus/mtest/d/fused.parquet | rule fused | 266423 clusters of 1000 wells | mean 0.696 | share >= 0.4: 0.708
+/workspace/scratch/fs/s40_tfocus/mtest/d/fusedf.parquet: 182 windows filled of 39247 (18 wells) | wells with a kept candidate 999 -> 1000 of 1000 | lifted scores: median 0.206
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.4 max 26 | pts/well mean 183422 max 1345422
+/workspace/rogii/subs/s40_tfocus/submission.csv.zip: 512.4 MB, 1000 wells, col f tau 0.35 {}, 244s
+16:03:59 FUSE s40_tfocus FINISHED -> /workspace/rogii/subs/s40_tfocus/submission.csv.zip

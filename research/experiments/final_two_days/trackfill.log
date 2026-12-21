@@ -1,0 +1,8 @@
+wells 415 | base plain 0.9189 rew 0.9084 | 118s
+win_f005_m0          fills   1702 in 141 wells | plain 0.9169 (-0.203 pt, se 0.079) rew 0.9063 (-0.208) | better 15 worse 47 | best fe4cb2fe:+4.8 f36cd50e:+4.9 f4803226:+8.4 | worst f8b0e07d:-18.0 faa80882:-15.5 fd17dc3a:-7.5
+win_f02_m30          fills   2056 in 151 wells | plain 0.9158 (-0.307 pt, se 0.089) rew 0.9055 (-0.293) | better 10 worse 51 | best f36cd50e:+3.2 fae3ac07:+4.0 fe4cb2fe:+7.9 | worst f8b0e07d:-18.0 ff42a418:-16.6 faa80882:-13.3
+win_f005_m30         fills   2548 in 184 wells | plain 0.9151 (-0.383 pt, se 0.110) rew 0.9054 (-0.296) | better 14 worse 70 | best fae3ac07:+6.2 fe4cb2fe:+12.0 f8987ec5:+13.2 | worst f8b0e07d:-18.0 ff42a418:-16.6 ff7acec2:-15.1
+well_f02_m30         fills    686 in  56 wells | plain 0.9181 (-0.078 pt, se 0.045) rew 0.9077 (-0.064) | better 1 worse 10 | best f506afbe:+0.0 f505f7ee:+0.0 fae3ac07:+4.0 | worst f8b0e07d:-14.0 fc4c9cce:-10.5 ff7acec2:-5.4
+well_f005_m30        fills    859 in  73 wells | plain 0.9182 (-0.068 pt, se 0.063) rew 0.9086 (+0.018) | better 3 worse 14 | best fb39fad0:+1.1 fae3ac07:+6.2 f8987ec5:+13.2 | worst f8b0e07d:-14.0 ff7acec2:-11.8 fc4c9cce:-10.5
+well_f005_m60_1      fills    716 in  64 wells | plain 0.9187 (-0.025 pt, se 0.057) rew 0.9093 (+0.091) | better 2 worse 12 | best f4597a02:+0.0 fb39fad0:+1.1 f8987ec5:+19.7 | worst f8b0e07d:-8.0 fc4c9cce:-7.2 ff7acec2:-6.5
+well_f005_m30_pers   fills    316 in  30 wells | plain 0.9184 (-0.048 pt, se 0.040) rew 0.9080 (-0.035) | better 1 worse 3 | best f4f159ef:+0.0 f4ef50bd:+0.0 fae3ac07:+4.0 | worst f8b0e07d:-14.0 fc4c9cce:-7.2 fba2661f:-2.7

@@ -1,0 +1,5 @@
+06:52:46 === probe | physical gpu 4 used 1.1/79.6 GB | torch 2.9.1+cu128 | NVIDIA H100 80GB HBM3
+06:53:00 B=4 1024x1728 K=8: train 0.433s/it (9.2 img/s) peak alloc 28.5G reserved 29.9G | infer 0.124s (32.3 img/s) peak 7.4G
+06:53:17 B=8 1024x1728 K=8: train 0.785s/it (10.2 img/s) peak alloc 56.5G reserved 57.8G | infer 0.200s (40.0 img/s) peak 13.8G
+06:53:30 B=4 1664x1728 K=8: train 0.674s/it (5.9 img/s) peak alloc 45.6G reserved 47.4G | infer 0.200s (20.0 img/s) peak 11.4G
+06:53:30 === probe done

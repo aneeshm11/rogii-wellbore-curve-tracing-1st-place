@@ -1,0 +1,3 @@
+curves 8967, rows 566524 | hit share 0.9487 | AUC 0.7503 | mean hit share of every curve's best quarter 0.9676 | 22s
+main inputs: {'f': 0.137, 'col_sd': 0.097, 'q_smooth': 0.089, 'q_s40': 0.072, 'q_mean': 0.07, 'tort': 0.055, 'wshare': 0.044, 'w_s20': 0.039}
+done 52s

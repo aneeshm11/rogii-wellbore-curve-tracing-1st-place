@@ -1,0 +1,8 @@
+01:46:09 === ribbon start | 237 crops | zooms [1, 2, 3] | cores [9, 15, 19, 22]
+01:46:09 preflight {'avail_gb': 836.8, 'load1': 19.5, 'ncpu': 176, 'gpu': 2, 'gpu_used_gb': 41.9, 'gpu_total_gb': 79.6} OK
+01:46:13 model from /workspace/rogii/work/runs/d10_cst/final.pt step 15000
+01:48:15 50/237 crops, 122s
+01:49:25 100/237 crops, 192s
+01:50:36 150/237 crops, 263s
+01:51:46 200/237 crops, 333s
+01:52:29 === done 237 crops in 376s

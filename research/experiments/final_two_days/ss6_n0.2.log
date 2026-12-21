@@ -1,0 +1,17 @@
+extra training strips 0, saved curves among them 0
+64488 strips; saved curves 215, worth 0.266 pt
+  all strips                         strips  64488 | -0.354 pt | without the 2 best wells -0.451 | wells better 22 worse 382
+  strips under 3 % of the path       strips  26177 | +0.035 pt | without the 2 best wells -0.010 | wells better 22 worse 221
+38 inputs
+  selector, p >= 0.03                strips  12241 | +0.196 pt | without the 2 best wells +0.093 | wells better 32 worse 109
+  selector, p >= 0.05                strips   9588 | +0.206 pt | without the 2 best wells +0.103 | wells better 31 worse 86
+  selector, p >= 0.1                 strips   6746 | +0.207 pt | without the 2 best wells +0.109 | wells better 29 worse 61
+  selector, p >= 0.15                strips   5351 | +0.211 pt | without the 2 best wells +0.112 | wells better 28 worse 46
+  selector, p >= 0.2                 strips   4536 | +0.211 pt | without the 2 best wells +0.113 | wells better 27 worse 35
+  selector, p >= 0.25                strips   3951 | +0.204 pt | without the 2 best wells +0.108 | wells better 24 worse 29
+  selector, p >= 0.3                 strips   3479 | +0.191 pt | without the 2 best wells +0.099 | wells better 22 worse 26
+  selector, p >= 0.4                 strips   2710 | +0.171 pt | without the 2 best wells +0.086 | wells better 21 worse 21
+  selector, p >= 0.5                 strips   2035 | +0.121 pt | without the 2 best wells +0.061 | wells better 20 worse 17
+  main inputs: {'f': 0.191, 'dark': 0.106, 'dz': 0.087, 'pile': 0.076, 'room': 0.072, 'thick': 0.057, 'f_bey': 0.054, 'd_bey': 0.051, 'e': 0.041, 'z_bey': 0.03, 'srows': 0.027, 'xrel': 0.024}
+  p >= 0.3: +0.191 +- 0.082 pt; largest wells [('f859c593', 0.059), ('f2c15f2a', 0.033), ('f39b0dc2', 0.032), ('fe437dcb', 0.031), ('f05006c6', 0.008), ('f525e090', 0.006), ('fcc01064', 0.006), ('fa96019f', 0.005)]
+  p >= 0.5: +0.121 +- 0.051 pt; largest wells [('f2c15f2a', 0.03), ('f39b0dc2', 0.03), ('fe437dcb', 0.024), ('f859c593', 0.012), ('fa96019f', 0.005), ('fcc01064', 0.004), ('f525e090', 0.004), ('f2091ad8', 0.004)]

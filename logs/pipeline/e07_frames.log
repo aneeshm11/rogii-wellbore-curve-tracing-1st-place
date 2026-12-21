@@ -1,0 +1,15 @@
+5911 wells, 327s
+best frame by well: {'id': 5886, 'hflip': 9, 'vflip': 8, 'rot180': 8}
+  another frame fits better by > 0.1: 8 wells (0.0014) | by frame {'hflip': 4, 'rot180': 3, 'vflip': 1} | by mode {'rgb': 5, 'bw': 1, 'pal': 1, 'rgba': 1} | by part b12: 0
+  another frame fits better by > 0.2: 2 wells (0.0003) | by frame {'rot180': 1, 'hflip': 1} | by mode {'rgb': 2} | by part b12: 0
+  another frame fits better by > 0.3: 1 wells (0.0002) | by frame {'rot180': 1} | by mode {'rgb': 1} | by part b12: 0
+            id part  mode     W       H  n_curves   a_id  a_hflip  a_vflip  a_rot180 best_name
+3049  89704316  b07   rgb  1700   84118        22  0.369    0.762    0.375     0.778    rot180
+4601  cb303437  b10   rgb  1700   10181        12  0.525    0.809    0.530     0.749     hflip
+5379  eaa27040  b11   rgb  1700  109635        20  0.418    0.561    0.416     0.583    rot180
+4624  cc24f6f3  b10  rgba  1700  103842        20  0.409    0.563    0.396     0.543     hflip
+3454  9afda7c6  b07   rgb  1836   38336         1  0.643    0.635    0.488     0.780    rot180
+3594  a0973082  b08   pal  1010   65367         8  0.519    0.524    0.651     0.561     vflip
+681   1eaa1c93  b02    bw  1888   42551         8  0.279    0.409    0.315     0.207     hflip
+537   191674b2  b02   rgb   729   13822         6  0.759    0.863    0.563     0.851     hflip
+wells with identity agreement < 0.6: 36; of them another frame > 0.85: 0

@@ -1,0 +1,15 @@
+unanimous errors by type x proposal coverage (count, approx test pts, share of unanimous impact):
+                           size    sum  share
+etype      ens5                              
+FN dropped <5 proposed      830  1.189  0.319
+           all 5 proposed   227  0.067  0.018
+FP kept    all 5 proposed  2077  2.472  0.663
+
+NON-unanimous errors (some member right) by type x proposal coverage:
+                           size    sum  share
+etype      ens5                              
+FN dropped <5 proposed      547  0.363  0.259
+           all 5 proposed   327  0.211  0.151
+FP kept    <5 proposed      545  0.291  0.208
+           all 5 proposed   569  0.536  0.383
+FN fixable: max member p quantiles [0.386, 0.448, 0.555, 0.729, 0.925] | mean n members proposing 3.59

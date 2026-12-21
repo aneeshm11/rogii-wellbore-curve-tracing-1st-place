@@ -1,0 +1,19 @@
+table (316544, 110), labelled rows 242943, wells 1059, with folds 1059 | wells per fold [220, 234, 210, 210, 185] | labelled rows per fold [93842, 37273, 37276, 37277, 37275] | ch<0 rows 0 | 1s
+chains 57265 | families >= 2 wells: 87 (952 wells) | match rows 3639053 | within thr 0.235 | 24s
+[base] AUC 0.96871 logloss 0.22098 | 183s
+   [Lall] labelled rows with a k-shot rate 204286 (0.841) | AUC of kx_rate alone on them 0.7409
+   [Lall] fold 0 gain share of new features: kx_rate:0.0045 kx_cov:0.0048 kx_best:0.0018 kx_bestd:0.0032 kx_n:0.0110 (sum 0.0255)
+[Lall] AUC 0.96855 logloss 0.22133 | 200s
+   [L3] labelled rows with a k-shot rate 137514 (0.566) | AUC of kx_rate alone on them 0.6722
+   [L3] fold 0 gain share of new features: kx_rate:0.0027 kx_cov:0.0022 kx_best:0.0020 kx_bestd:0.0057 kx_n:0.0054 (sum 0.0180)
+[L3] AUC 0.96889 logloss 0.21991 | 196s
+   [Pall] labelled rows with a k-shot rate 205529 (0.846) | AUC of kx_rate alone on them 0.7597
+   [Pall] fold 0 gain share of new features: kx_rate:0.0035 kx_cov:0.0051 kx_best:0.0041 kx_bestd:0.0030 kx_n:0.0110 (sum 0.0267)
+[Pall] AUC 0.96891 logloss 0.22007 | 202s
+fits done | 807s
+[metric base] mean 0.9005 | reweighted 0.9014 | bw:0.896 gray:0.874 pal:0.898 rgb:0.903 rgba:0.924 | 972s
+[metric Lall] mean 0.8995 | reweighted 0.9004 | bw:0.895 gray:0.866 pal:0.898 rgb:0.901 rgba:0.925 | 1079s
+[metric L3] mean 0.9005 | reweighted 0.9015 | bw:0.895 gray:0.867 pal:0.899 rgb:0.903 rgba:0.926 | 1171s
+[metric Pall] mean 0.9002 | reweighted 0.9012 | bw:0.895 gray:0.861 pal:0.899 rgb:0.902 rgba:0.925 | 1258s
+[metric orc_all] mean 0.9449 | reweighted 0.9450 | bw:0.941 gray:0.924 pal:0.950 rgb:0.944 rgba:0.958 | 1342s
+done 1342s

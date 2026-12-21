@@ -1,0 +1,5 @@
+07:07:58 fusion val: [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9057 | bw:0.888 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8558 familiar 0.9310 | 79s
+07:08:02 fused table: fused table written: /workspace/scratch/fs/s52a_1/mval/d/fused.parquet | rule fused | 118065 clusters of 415 wells | mean 0.700 | share >= 0.4: 0.708
+PM_base                                  mean 0.9187 rew 0.9080 | bw:0.900 pal:0.863 rgb:0.921 rgba:0.958 | raw 2.95 MB/well -> test ~2.7 GB | vertices/well mean 184392 max 1042386 | 38s
+PM_K35                                   mean 0.9234 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.20 MB/well -> test ~8.5 GB | vertices/well mean 712989 max 2148858 | 116s
+07:10:40 PREP DONE

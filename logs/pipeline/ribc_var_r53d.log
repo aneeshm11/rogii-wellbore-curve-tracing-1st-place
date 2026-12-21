@@ -1,0 +1,16 @@
+05:40:16 val dump: 415 wells | regions 4374, substituted 3911 in 130 wells (geometry transplanted to 27580 base candidates; unfiltered fallback in 0 regions; unfiltered strands added beside colour strands 0) | base candidates removed 0, specialist strands added 594 | candidates 112760 -> 113354 | 7s
+05:47:58 pipeline: 05:47:58 held-out CV: BEST s2 tau 0.3: mean 0.9183 reweighted 0.9067 | raw tau 0.6: mean 0.9130 reweighted 0.9014 [s2 tau=0.35] mean 0.9181 | reweighted 0.9062 | bw:0.895 pal:0.856 rgb:0.921 rgba:0.957 
+--- fitted on the substituted table (sB) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9175 | plain +0.161 +- 0.048 pt | reweighted +0.105 +- 0.054 pt | better 88 worse 44
+reweighted levels: a 0.9043 b 0.9053
+wells with substituted regions     n  130 | a 0.9009 b 0.9055 | plain +0.459 +- 0.123 pt | reweighted +0.262 +- 0.159 pt | better 65 worse 27
+wells without (refit noise only)   n  285 | a 0.9227 b 0.9230 | plain +0.025 +- 0.040 pt | reweighted +0.039 +- 0.040 pt | better 23 worse 17
+contribution to the total: substituted wells plain +0.144 pt, reweighted +0.077 pt | other wells plain +0.017 pt, reweighted +0.028 pt
+  substituted, rgb                 n  114 | a 0.9040 b 0.9098 | plain +0.578 +- 0.125 pt | reweighted +0.578 +- 0.124 pt | better 60 worse 23
+  substituted, rgba                n    4 | a 0.9335 b 0.9299 | plain -0.356 +- 1.162 pt | reweighted -0.356 +- 1.006 pt | better 2 worse 1
+  substituted, pal                 n   12 | a 0.8602 b 0.8562 | plain -0.394 +- 0.408 pt | reweighted -0.394 +- 0.391 pt | better 3 worse 3
+--- base models applied to the substituted candidates (sA) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9174 | plain +0.153 +- 0.039 pt | reweighted +0.067 +- 0.044 pt | better 57 worse 20
+reweighted levels: a 0.9043 b 0.9049
+wells with substituted regions     n  130 | a 0.9009 b 0.9058 | plain +0.487 +- 0.121 pt | reweighted +0.230 +- 0.155 pt | better 57 worse 20
+05:50:12 VARIANT r53d DONE

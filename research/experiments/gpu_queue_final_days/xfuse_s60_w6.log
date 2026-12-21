@@ -1,0 +1,20 @@
+clusters 124449 | independent saw 0.821 of all, 0.987 of the kept (L >= 0.35) | only-independent 0.051 (with I >= 0.7: 218) | kept by L 84400
+  w15      kept  84255 | added vs L   274 | removed vs L   419
+  p15      kept  84463 | added vs L   274 | removed vs L   211
+  up15     kept  84674 | added vs L   274 | removed vs L     0
+  dn15     kept  84189 | added vs L     0 | removed vs L   211
+  w25      kept  84146 | added vs L   469 | removed vs L   723
+  p25      kept  84513 | added vs L   469 | removed vs L   356
+  up25     kept  84869 | added vs L   469 | removed vs L     0
+  dn25     kept  84044 | added vs L     0 | removed vs L   356
+  w35      kept  84207 | added vs L   794 | removed vs L   987
+  p35      kept  84722 | added vs L   794 | removed vs L   472
+  up35     kept  85194 | added vs L   794 | removed vs L     0
+  dn35     kept  83928 | added vs L     0 | removed vs L   472
+  w50      kept  84307 | added vs L  1343 | removed vs L  1436
+  p50      kept  85061 | added vs L  1343 | removed vs L   682
+  up50     kept  85743 | added vs L  1343 | removed vs L     0
+  dn50     kept  83718 | added vs L     0 | removed vs L   682
+  q25b50   kept  84731 | added vs L   687 | removed vs L   356
+  q35b50   kept  84940 | added vs L  1012 | removed vs L   472
+  q35b70   kept  85166 | added vs L  1238 | removed vs L   472

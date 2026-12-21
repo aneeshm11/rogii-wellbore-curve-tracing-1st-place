@@ -1,0 +1,8 @@
+chain-level features already in the model: ['ch_mean', 'ch_len', 'ch_min']
+fold 0 done | 10s
+fold 1 done | 20s
+fold 2 done | 30s
+fold 3 done | 40s
+fold 4 done | 50s
+gain share of the chain features (last fold): {'cx_pmin': 0.0022, 'cx_pmax': 0.0043, 'cx_pstd': 0.0022, 'cx_n': 0.0008, 'cx_qmin': 0.0044, 'cx_qmax': 0.0088, 'cx_pfirst': 0.0056, 'cx_plast': 0.0032, 'cx_dev': 0.0012}
+written

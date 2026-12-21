@@ -1,0 +1,19 @@
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+/workspace/scratch/fx/th_feat.py:95: RuntimeWarning: divide by zero encountered in log2
+  X = np.column_stack([np.log2(wd[e]), q[e], qr[e], np.full(len(e), q[rows].mean()), q3[e], na[e], npz[e], dm, dx, swp[e], np.log2(1 + wp[e]), np.log2(1 + wn[e]), np.minimum(run[e], 50), np.minimum(dend[e], 400),
+shard 3/4: 250 wells | rows 1231531 | errors 0 | 117s

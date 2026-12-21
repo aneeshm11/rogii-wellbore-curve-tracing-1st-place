@@ -1,0 +1,1 @@
+S_2_16                                   mean 0.9324 rew 0.9222 | bw:0.914 pal:0.878 rgb:0.935 rgba:0.965 || plain +0.906 +- 0.157 pt | rew +0.823 +- 0.127 pt | better 217 worse 28 | n 415 | per window: pairs 4.1599 missed 0.2419 spurious 0.2307 | raw 13.71 MB/well | 120s

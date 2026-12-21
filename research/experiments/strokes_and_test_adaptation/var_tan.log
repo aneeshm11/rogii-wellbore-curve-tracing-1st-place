@@ -1,0 +1,2 @@
+T_K37_t4                                 mean 0.9234 rew 0.9132 | bw:0.910 pal:0.865 rgb:0.926 rgba:0.962 || plain +0.410 +- 0.051 pt | rew +0.511 +- 0.057 pt | better 209 worse 41 | raw 10.02 MB/well -> test ~9.2 GB | vertices/well mean 783113 max 3077810 | 134s
+T_K37_t16                                mean 0.9229 rew 0.9128 | bw:0.910 pal:0.865 rgb:0.925 rgba:0.962 || plain +0.363 +- 0.054 pt | rew +0.477 +- 0.059 pt | better 203 worse 45 | raw 10.62 MB/well -> test ~9.8 GB | vertices/well mean 832640 max 3096690 | 142s

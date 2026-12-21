@@ -1,0 +1,1 @@
+CE_all                                   mean 0.9275 rew 0.9180 | bw:0.913 pal:0.875 rgb:0.930 rgba:0.965 || plain +0.414 +- 0.163 pt | rew +0.406 +- 0.133 pt | better 119 worse 145 | n 415 | per window: pairs 4.1567 missed 0.2451 spurious 0.2296 | raw 10.06 MB/well | 177s

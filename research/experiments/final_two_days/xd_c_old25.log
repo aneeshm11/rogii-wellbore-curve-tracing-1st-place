@@ -1,0 +1,1 @@
+c_old25                                  mean 0.8972 rew 0.8978 | bw:0.894 gray:0.764 pal:0.906 rgb:0.897 rgba:0.902 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0587 missed 0.3329 spurious 0.4184 | raw 3.31 MB/well | 103s

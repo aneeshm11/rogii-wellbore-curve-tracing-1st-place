@@ -1,0 +1,6 @@
+rows with look-alikes in other wells: 0.869 ; wells with any: 358 of 415
+AUC on counted rows with look-alikes: f 0.9715 | f_nb 0.7308 | 0.75f+0.25fnb 0.9630
+  fam: n 83921 AUC f 0.9719 f_nb 0.7315 blend 0.9633
+  unf: n 1277 AUC f 0.9386 f_nb 0.6852 blend 0.9263
+lam 0.15: decisions changed 734 rows, counted 525
+lam 0.3: decisions changed 2396 rows, counted 1826

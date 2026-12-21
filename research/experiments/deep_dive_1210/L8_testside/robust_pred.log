@@ -1,0 +1,6 @@
+small minus member-spread    R2 +0.180 | spearman 0.601 | MAE 0.0645 | mean pred 0.9194 vs 0.9193 | unf pred 0.8616 vs 0.8567 | fam pred 0.9317 vs 0.9326 | bw:0.906/0.900 pal:0.866/0.859 rgb:0.921/0.922 rgba:0.956/0.958
+   TEST predicted mean 0.8982 | by mode bw:0.889 gray:0.810 pal:0.849 rgb:0.914 rgba:0.938
+robust core                  R2 +0.124 | spearman 0.556 | MAE 0.0659 | mean pred 0.9193 vs 0.9193 | unf pred 0.8609 vs 0.8567 | fam pred 0.9318 vs 0.9326 | bw:0.906/0.900 pal:0.866/0.859 rgb:0.921/0.922 rgba:0.956/0.958
+   TEST predicted mean 0.9017 | by mode bw:0.889 gray:0.852 pal:0.843 rgb:0.922 rgba:0.935
+core + scan x unf            R2 +0.116 | spearman 0.556 | MAE 0.0658 | mean pred 0.9193 vs 0.9193 | unf pred 0.8592 vs 0.8567 | fam pred 0.9322 vs 0.9326 | bw:0.904/0.900 pal:0.862/0.859 rgb:0.922/0.922 rgba:0.956/0.958
+   TEST predicted mean 0.9002 | by mode bw:0.883 gray:0.826 pal:0.840 rgb:0.923 rgba:0.934

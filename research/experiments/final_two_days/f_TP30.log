@@ -1,0 +1,1 @@
+TP30                                     mean 0.9333 rew 0.9233 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.967 || plain +0.987 +- 0.157 pt | rew +0.935 +- 0.128 pt | better 229 worse 24 | n 415 | per window: pairs 4.1586 missed 0.2432 spurious 0.2297 | raw 13.97 MB/well | 119s

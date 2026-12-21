@@ -1,0 +1,6 @@
+[gap>=0 rows, offset>=0 px] mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | 38s
+[gap>=16 rows, offset>=0 px] mean 0.8607 | reweighted 0.8493 | bw:0.849 pal:0.793 rgb:0.861 rgba:0.927 | 73s
+[gap>=64 rows, offset>=0 px] mean 0.9015 | reweighted 0.8903 | bw:0.882 pal:0.841 rgb:0.904 rgba:0.950 | 109s
+[gap>=16 rows, offset>=12 px] mean 0.8952 | reweighted 0.8819 | bw:0.878 pal:0.819 rgb:0.898 rgba:0.948 | 145s
+[gap>=16 rows, offset>=24 px] mean 0.9019 | reweighted 0.8884 | bw:0.882 pal:0.826 rgb:0.905 rgba:0.951 | 182s
+[gap>=32 rows, offset>=24 px] mean 0.9083 | reweighted 0.8955 | bw:0.887 pal:0.839 rgb:0.911 rgba:0.953 | 217s

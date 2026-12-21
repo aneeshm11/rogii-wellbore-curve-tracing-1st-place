@@ -1,0 +1,1 @@
+NSd_infl                                 mean 0.9232 rew 0.9113 | bw:0.899 pal:0.863 rgb:0.927 rgba:0.961 || plain -0.014 +- 0.150 pt | rew -0.262 +- 0.123 pt | better 59 worse 208 | n 415 | per window: pairs 4.1566 missed 0.2452 spurious 0.2355 | raw 3.02 MB/well | 31s

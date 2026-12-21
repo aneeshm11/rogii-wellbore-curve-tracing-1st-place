@@ -1,0 +1,1 @@
+CB6_15                                   mean 0.9321 rew 0.9225 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.877 +- 0.144 pt | rew +0.851 +- 0.120 pt | better 227 worse 23 | n 415 | per window: pairs 4.1596 missed 0.2422 spurious 0.2364 | raw 10.02 MB/well | 80s

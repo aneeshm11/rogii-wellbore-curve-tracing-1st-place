@@ -1,0 +1,9 @@
+"""edge selector on the 1,499 new wells (out of fold): per well the value of perfect decisions, of the present ones, and what the missed strips look like"""
+import sys, os, numpy as np, pandas as pd
+X = "/workspace/scratch/fx"; src = open(f"{X}/strip_tab5.py").read(); i0 = src.index("COLS = ["); ns = {}; exec(src[i0:src.index("]", i0) + 1], ns); COL = ns["COLS"]; C_ = [COL.index(c) for c in ("range", "slen", "room")]; bad = set(open(f"{X}/misplaced.txt").read().split()); R = []
+for f in sorted(os.listdir(f"{X}/strip_tab_x09")):
+    if not f.endswith(".npz") or f[:-4] in bad: continue
+    d = np.load(f"{X}/strip_tab_x09/{f}"); Z, m = d["X"], d["m"]; k = (Z[:, C_[0]] >= 104) & (Z[:, C_[1]] >= 40) & (Z[:, C_[2]] >= 30); Z, m = Z[k], m[k]; p = np.load(f"{X}/strip_x09cv/{f[:-4]}.npy")[:, 4]; v = np.where(np.isfinite(m[:, 4]), m[:, 4], 0.) * 415 / 1499; pos = v > 0; fl = p >= .2
+    if not pos.any() and v[fl].sum() > -1e-4: continue
+    q = pos & ~fl; R.append((f[:-4], v[pos].sum(), v[fl].sum(), v[q].sum(), int(pos.sum()), int(q.sum()), float(np.median(p[q])) if q.any() else np.nan, *(float(np.median(Z[q, COL.index(c)])) if q.any() else np.nan for c in ("f", "range", "slen", "room", "z_home", "z_bey", "f_bey", "n_same", "nkept", "W", "xrel", "side", "nrow"))))
+d = pd.DataFrame(R, columns=["id", "perfect", "now", "missed", "npos", "nmiss", "p", "f", "range", "slen", "room", "z_home", "z_bey", "f_bey", "n_same", "nkept", "W", "xrel", "side", "nrow"]).sort_values("missed", ascending=False); d.to_parquet(f"{X}/edgemiss.parquet"); print("wells with something to save", int((d.perfect > 0).sum()), "| perfect", round(d.perfect.sum(), 3), "now", round(d.now.sum(), 3), "missed", round(d.missed.sum(), 3)); print(d.head(30).round(3).to_string()); print("missed value in the top 10 / 30 / 60 wells", [round(d.missed.iloc[:k].sum(), 3) for k in (10, 30, 60)])

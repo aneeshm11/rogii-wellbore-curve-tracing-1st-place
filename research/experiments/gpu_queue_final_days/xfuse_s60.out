@@ -1,0 +1,27 @@
+clusters 124449 | independent saw 0.821 of all, 0.987 of the kept (L >= 0.35) | only-independent 0.051 (with I >= 0.7: 218) | kept by L 84400
+  w15      kept  84255 | added vs L   274 | removed vs L   419
+  p15      kept  84463 | added vs L   274 | removed vs L   211
+  up15     kept  84674 | added vs L   274 | removed vs L     0
+  dn15     kept  84189 | added vs L     0 | removed vs L   211
+  w25      kept  84146 | added vs L   469 | removed vs L   723
+  p25      kept  84513 | added vs L   469 | removed vs L   356
+  up25     kept  84869 | added vs L   469 | removed vs L     0
+  dn25     kept  84044 | added vs L     0 | removed vs L   356
+  w35      kept  84207 | added vs L   794 | removed vs L   987
+  p35      kept  84722 | added vs L   794 | removed vs L   472
+  up35     kept  85194 | added vs L   794 | removed vs L     0
+  dn35     kept  83928 | added vs L     0 | removed vs L   472
+  w50      kept  84307 | added vs L  1343 | removed vs L  1436
+  p50      kept  85061 | added vs L  1343 | removed vs L   682
+  up50     kept  85743 | added vs L  1343 | removed vs L     0
+  dn50     kept  83718 | added vs L     0 | removed vs L   682
+  q25b50   kept  84731 | added vs L   687 | removed vs L   356
+  q35b50   kept  84940 | added vs L  1012 | removed vs L   472
+  q35b70   kept  85166 | added vs L  1238 | removed vs L   472
+20:29:27 RULE p25: X_s60_w6_p25                             mean 0.9233 rew 0.9139 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.962 | raw 9.22 MB/well -> test ~8.5 GB
+20:31:54 RULE p35: X_s60_w6_p35                             mean 0.9231 rew 0.9139 | bw:0.910 pal:0.871 rgb:0.925 rgba:0.962 | raw 9.25 MB/well -> test ~8.5 GB
+20:34:25 RULE p50: X_s60_w6_p50                             mean 0.9224 rew 0.9130 | bw:0.910 pal:0.868 rgb:0.924 rgba:0.962 | raw 9.29 MB/well -> test ~8.5 GB
+20:36:52 RULE q35b50: X_s60_w6_q35b50                          mean 0.9229 rew 0.9136 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.962 | raw 9.27 MB/well -> test ~8.5 GB
+20:39:06 RULE up35: X_s60_w6_up35                            mean 0.9231 rew 0.9141 | bw:0.910 pal:0.872 rgb:0.925 rgba:0.962 | raw 9.31 MB/well -> test ~8.6 GB
+20:41:07 RULE dn35: X_s60_w6_dn35                            mean 0.9233 rew 0.9137 | bw:0.910 pal:0.869 rgb:0.925 rgba:0.961 | raw 9.14 MB/well -> test ~8.4 GB
+20:41:07 XFUSE EVAL s60_w6 DONE

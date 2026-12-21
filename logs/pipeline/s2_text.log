@@ -1,0 +1,8 @@
+rows 111442 | candidates of curves near a type word 54057 | strictly attached 19640
+fold 0 done | 10s
+fold 1 done | 20s
+fold 2 done | 30s
+fold 3 done | 40s
+fold 4 done | 50s
+gain share of all text features (last fold): 0.0100 | largest: {'tx_CCL': 0.0029, 'tx_welltypes': 0.0018, 'n_words': 0.0018, 'n_types': 0.0013, 'ts_TENS': 0.0004, 'tx_GR': 0.0003, 'ts_CCL': 0.0002, 'tx_AMP': 0.0002}
+written

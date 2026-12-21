@@ -1,0 +1,1 @@
+B_0_5                                    mean 0.9329 rew 0.9228 | bw:0.916 pal:0.878 rgb:0.936 rgba:0.965 || plain +0.953 +- 0.157 pt | rew +0.883 +- 0.128 pt | better 226 worse 25 | n 415 | per window: pairs 4.1598 missed 0.2420 spurious 0.2308 | raw 11.98 MB/well | 111s

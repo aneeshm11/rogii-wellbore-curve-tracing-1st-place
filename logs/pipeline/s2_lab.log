@@ -1,0 +1,10 @@
+415 wells, 130811 candidates, labelled 107601 | cell weights: min 0.66 max 3.53 | 1s
+base           AUC 0.98076 | logloss 0.16413 | weighted logloss 0.17303 | 404s
+wt             AUC 0.98042 | logloss 0.16475 | weighted logloss 0.17465 | 609s
+wt05           AUC 0.98048 | logloss 0.16459 | weighted logloss 0.17381 | 712s
+fam            AUC 0.98077 | logloss 0.16477 | weighted logloss 0.17416 | 786s
+edge           AUC 0.98054 | logloss 0.16593 | weighted logloss 0.17490 | 830s
+edge_fam_wt05  AUC 0.98017 | logloss 0.16674 | weighted logloss 0.17620 | 893s
+bag4           AUC 0.98073 | logloss 0.16415 | weighted logloss 0.17283 | 1090s
+bag4_edge      AUC 0.98069 | logloss 0.16469 | weighted logloss 0.17363 | 1285s
+replication of the production score: corr 1.00000 | decisions that differ at 0.35: 0 of 130811

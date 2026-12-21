@@ -1,0 +1,9 @@
+b12: 41499 joins, annotated 0.456 (value-weighted 0.878), all joined +0.348 pt | unseen: 129180 joins, annotated 0.129 (0.651), all joined +0.080 pt, perfect +0.091
+b12, inputs without other models   AUC 0.813 | p>=0.2: +0.081 (0.72 joined, 0.17 true) p>=0.3: +0.079 (0.62 joined, 0.20 true) p>=0.4: +0.075 (0.54 joined, 0.23 true) p>=0.5: +0.069 (0.47 joined, 0.26 true) p>=0.6: +0.061 (0.38 joined, 0.29 true) p>=0.7: +0.049 (0.28 joined, 0.32 true) p>=0.8: +0.031 (0.17 joined, 0.36 true) p>=0.9: +0.010 (0.06 joined, 0.38 true)
+unseen wells (out of fold)         AUC 0.893 | p>=0.2: +0.073 (0.41 joined, 0.31 true) p>=0.3: +0.070 (0.36 joined, 0.34 true) p>=0.4: +0.068 (0.32 joined, 0.36 true) p>=0.5: +0.064 (0.28 joined, 0.38 true) p>=0.6: +0.059 (0.24 joined, 0.40 true) p>=0.7: +0.054 (0.20 joined, 0.43 true) p>=0.8: +0.044 (0.15 joined, 0.46 true) p>=0.9: +0.024 (0.07 joined, 0.49 true)
+both                               AUC 0.894 | p>=0.2: +0.074 (0.44 joined, 0.30 true) p>=0.3: +0.072 (0.39 joined, 0.33 true) p>=0.4: +0.069 (0.35 joined, 0.35 true) p>=0.5: +0.066 (0.31 joined, 0.37 true) p>=0.6: +0.062 (0.26 joined, 0.40 true) p>=0.7: +0.056 (0.22 joined, 0.42 true) p>=0.8: +0.045 (0.16 joined, 0.45 true) p>=0.9: +0.024 (0.07 joined, 0.49 true)
+bw value at p >= 0.4: b12 model 0.007 | both 0.006 | all joined 0.008
+pal value at p >= 0.4: b12 model 0.002 | both 0.001 | all joined 0.002
+rgb value at p >= 0.4: b12 model 0.062 | both 0.058 | all joined 0.067
+rgba value at p >= 0.4: b12 model 0.003 | both 0.003 | all joined 0.003
+difference per well (both at 0.5 - b12 model at 0.4): sum -0.01 better 65 worse 119 | without the two best -0.01

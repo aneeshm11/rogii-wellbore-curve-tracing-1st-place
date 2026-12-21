@@ -1,0 +1,10 @@
+never-proposed curve-windows 803 in 45 wells | 31s
+a low-floor candidate reaches F >= 0.5: 0.309 (dashed-like 0.088, n 137; solid 0.444)
+found ones by the candidate's class score:
+pb
+(-0.001, 0.005]    91
+(0.005, 0.01]      49
+(0.01, 0.02]       49
+(0.02, 0.05]       43
+(0.05, 0.2]        16
+best F distribution: {'count': 803.0, 'mean': 0.289, 'std': 0.396, 'min': 0.0, '25%': 0.0, '50%': 0.0, '75%': 0.625, 'max': 1.0}

@@ -1,0 +1,2 @@
+val: wells 415 | with substitutions 152 | rows of untouched wells 29052, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 84704, all identical to the base table | hybrid table written

@@ -1,0 +1,5 @@
+00:49:31 s56w_5: 5 members, weights [2,1,1,1,1], tau 0.35: d10gr53fh s56s_d11g s56s_d12g s56s_g31g s56s_e22g 
+00:49:59 val merged: 415 wells, members 5 | candidates in 489875 -> clusters 116211 | seen by all members 85725 | errors 0 | 11s
+[first] best tau 0.35 | mean 0.9176 | reweighted 0.9043 | bw:0.886 pal:0.855 rgb:0.922 rgba:0.954 | unfamiliar 0.8479 familiar 0.9324 | 40s
+[fused] best tau 0.35 | mean 0.9194 | reweighted 0.9065 | bw:0.889 pal:0.859 rgb:0.924 rgba:0.957 | unfamiliar 0.8532 familiar 0.9336 | 75s
+00:51:16 FUSE s56w_5 VAL FINISHED

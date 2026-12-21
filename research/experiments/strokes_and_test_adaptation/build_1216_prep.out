@@ -1,0 +1,3 @@
+02:12:31 file s52a_1_pm_j256_K42: [ADD1_j256K42] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 813183 max 2972638 (limit 5,000,000) | raw 10.43 GB | zip 0.680 GB | md5 5e68dbf64cb6a8b2c403bd38912eb0f8 | 388s
+02:19:37 file s52a_5_pm_j256_K50: [ADD5_j256K50] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 983021 max 3522088 (limit 5,000,000) | raw 12.44 GB | zip 0.709 GB | md5 a08863742d409528ca19e2cd0b211e32 | 422s
+02:19:37 PREP 1216 DONE

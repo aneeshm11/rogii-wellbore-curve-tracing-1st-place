@@ -1,0 +1,8 @@
+cuts 1183 + full-width seam rows 155 in 104 wells
+22:19:19 cf cut dump: 415 wells | candidates 112760 -> 116023 | splits 3263 in 133 wells | cuts used 1338 | errors 0 | 4s
+22:19:27 val merged: 415 wells, members 1 | candidates in 116023 -> clusters 116023 | seen by all members 116023 | errors 0 | 5s
+22:20:59 val table: 415 wells (dump files 415), 114169 candidates, counted by the metric 94673, paired share 0.759, 1s
+22:29:06 held-out CV: BEST s2 tau 0.3: mean 0.9168 reweighted 0.9056 | raw tau 0.6: mean 0.9113 reweighted 0.9001
+[s2 tau=0.35] mean 0.9166 | reweighted 0.9054 | bw:0.895 pal:0.859 rgb:0.919 rgba:0.957
+22:29:06 PIPE chk1_d10cf VAL FINISHED
+VARIANTS DONE

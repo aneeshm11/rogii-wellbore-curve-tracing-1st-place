@@ -1,0 +1,30 @@
+public gaps to us (pt): {'#1': np.float64(0.55), '#2': np.float64(0.26), '#4': np.float64(-0.02), '#5': np.float64(-0.09), '#6': np.float64(-0.18), '#7': np.float64(-0.19), '#8': np.float64(-0.24), '#9': np.float64(-0.28), '#10': np.float64(-0.29), '#11': np.float64(-0.37), '#12': np.float64(-0.39), '#13': np.float64(-0.41), '#14': np.float64(-0.47), '#15': np.float64(-0.58), '#16': np.float64(-0.75)}  mean of top-15 others -0.193
+
+SD_team 4.0: NULL all 14 others = us: P(best other's public gap >= 0.55) = 0.312; >= 0.26: 0.834; E[best gap] +0.454; P(#1-like team alone >= 0.55) = 0.049
+  prior flat        : leader true lead +0.419 (sd 0.254), P(true>0) 0.951, P(leader ahead on private) 0.911 | #2 lead +0.062, P(priv ahead) 0.581 || top-7 view: P(top3) 0.556 E[rank] 3.48 | top-16 view: P(top3) 0.502 P(1st) 0.055 E[rank] 4.02
+  prior N(0,0.5)    : leader true lead +0.333 (sd 0.227), P(true>0) 0.930, P(leader ahead on private) 0.876 | #2 lead +0.050, P(priv ahead) 0.569 || top-7 view: P(top3) 0.534 E[rank] 3.55 | top-16 view: P(top3) 0.461 P(1st) 0.069 E[rank] 4.33
+  prior N(0,0.3)    : leader true lead +0.244 (sd 0.194), P(true>0) 0.897, P(leader ahead on private) 0.822 | #2 lead +0.037, P(priv ahead) 0.556 || top-7 view: P(top3) 0.509 E[rank] 3.62 | top-16 view: P(top3) 0.408 P(1st) 0.083 E[rank] 4.81
+  prior N(-0.2,0.5) : leader true lead +0.292 (sd 0.227), P(true>0) 0.902, P(leader ahead on private) 0.844 | #2 lead +0.010, P(priv ahead) 0.515 || top-7 view: P(top3) 0.603 E[rank] 3.29 | top-16 view: P(top3) 0.535 P(1st) 0.094 E[rank] 3.89
+  prior N(-0.2,0.3) : leader true lead +0.161 (sd 0.194), P(true>0) 0.796, P(leader ahead on private) 0.727 | #2 lead -0.045, P(priv ahead) 0.433 || top-7 view: P(top3) 0.665 E[rank] 3.01 | top-16 view: P(top3) 0.578 P(1st) 0.160 E[rank] 3.70
+
+SD_team 5.4: NULL all 14 others = us: P(best other's public gap >= 0.55) = 0.474; >= 0.26: 0.855; E[best gap] +0.537; P(#1-like team alone >= 0.55) = 0.101
+  prior flat        : leader true lead +0.420 (sd 0.329), P(true>0) 0.899, P(leader ahead on private) 0.855 | #2 lead +0.063, P(priv ahead) 0.563 || top-7 view: P(top3) 0.516 E[rank] 3.60 | top-16 view: P(top3) 0.441 P(1st) 0.081 E[rank] 4.56
+      true gain +0.2: P(1st) 0.209 P(top3) 0.699 E[rank] 3.05
+      true gain +0.4: P(1st) 0.407 P(top3) 0.882 E[rank] 2.09
+      true gain +0.6: P(1st) 0.628 P(top3) 0.968 E[rank] 1.53
+      true gain +0.8: P(1st) 0.808 P(top3) 0.994 E[rank] 1.23
+  prior N(0,0.5)    : leader true lead +0.293 (sd 0.275), P(true>0) 0.857, P(leader ahead on private) 0.796 | #2 lead +0.044, P(priv ahead) 0.549 || top-7 view: P(top3) 0.493 E[rank] 3.68 | top-16 view: P(top3) 0.390 P(1st) 0.095 E[rank] 5.11
+      true gain +0.2: P(1st) 0.265 P(top3) 0.684 E[rank] 3.12
+      true gain +0.4: P(1st) 0.515 P(top3) 0.891 E[rank] 1.94
+      true gain +0.6: P(1st) 0.753 P(top3) 0.977 E[rank] 1.35
+      true gain +0.8: P(1st) 0.904 P(top3) 0.997 E[rank] 1.11
+  prior N(0,0.3)    : leader true lead +0.190 (sd 0.222), P(true>0) 0.805, P(leader ahead on private) 0.727 | #2 lead +0.029, P(priv ahead) 0.535 || top-7 view: P(top3) 0.474 E[rank] 3.76 | top-16 view: P(top3) 0.336 P(1st) 0.097 E[rank] 5.81
+  prior N(-0.2,0.5) : leader true lead +0.232 (sd 0.275), P(true>0) 0.801, P(leader ahead on private) 0.744 | #2 lead -0.015, P(priv ahead) 0.482 || top-7 view: P(top3) 0.579 E[rank] 3.33 | top-16 view: P(top3) 0.479 P(1st) 0.135 E[rank] 4.43
+  prior N(-0.2,0.3) : leader true lead +0.081 (sd 0.222), P(true>0) 0.643, P(leader ahead on private) 0.602 | #2 lead -0.079, P(priv ahead) 0.400 || top-7 view: P(top3) 0.647 E[rank] 3.02 | top-16 view: P(top3) 0.518 P(1st) 0.195 E[rank] 4.26
+
+SD_team 7.0: NULL all 14 others = us: P(best other's public gap >= 0.55) = 0.602; >= 0.26: 0.872; E[best gap] +0.639; P(#1-like team alone >= 0.55) = 0.158
+  prior flat        : leader true lead +0.418 (sd 0.418), P(true>0) 0.842, P(leader ahead on private) 0.798 | #2 lead +0.062, P(priv ahead) 0.550 || top-7 view: P(top3) 0.494 E[rank] 3.69 | top-16 view: P(top3) 0.398 P(1st) 0.099 E[rank] 5.10
+  prior N(0,0.5)    : leader true lead +0.246 (sd 0.321), P(true>0) 0.779, P(leader ahead on private) 0.719 | #2 lead +0.037, P(priv ahead) 0.534 || top-7 view: P(top3) 0.471 E[rank] 3.78 | top-16 view: P(top3) 0.337 P(1st) 0.103 E[rank] 5.91
+  prior N(0,0.3)    : leader true lead +0.142 (sd 0.244), P(true>0) 0.720, P(leader ahead on private) 0.649 | #2 lead +0.021, P(priv ahead) 0.522 || top-7 view: P(top3) 0.456 E[rank] 3.85 | top-16 view: P(top3) 0.286 P(1st) 0.094 E[rank] 6.68
+  prior N(-0.2,0.5) : leader true lead +0.164 (sd 0.321), P(true>0) 0.695, P(leader ahead on private) 0.650 | #2 lead -0.045, P(priv ahead) 0.458 || top-7 view: P(top3) 0.569 E[rank] 3.35 | top-16 view: P(top3) 0.435 P(1st) 0.153 E[rank] 4.99
+  prior N(-0.2,0.3) : leader true lead +0.010 (sd 0.244), P(true>0) 0.517, P(leader ahead on private) 0.511 | #2 lead -0.110, P(priv ahead) 0.384 || top-7 view: P(top3) 0.634 E[rank] 3.05 | top-16 view: P(top3) 0.465 P(1st) 0.193 E[rank] 4.87

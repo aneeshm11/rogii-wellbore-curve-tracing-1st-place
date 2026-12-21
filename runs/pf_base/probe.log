@@ -1,0 +1,4 @@
+07:50:17 === probe | physical gpu 4 used 2.1/79.6 GB | torch 2.9.1+cu128 | NVIDIA H100 80GB HBM3
+07:50:28    phases per step: forward 0.245s loss 0.223s backward+step 0.501s
+07:50:30 B=10 1024x1728 K=8: train 0.944s/it (10.6 img/s) peak alloc 70.9G reserved 72.1G | infer 0.242s (41.3 img/s) peak 17.0G
+07:50:30 === probe done

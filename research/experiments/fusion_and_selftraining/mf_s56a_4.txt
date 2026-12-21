@@ -1,0 +1,10 @@
+# name|val_dir|val_table|val_col|test_dir|test_table|test_col|weight
+d10tr53fh|/workspace/rogii/work/runs/merged/s28s_d10tr53f/val|cands_s2h.parquet|s2|/workspace/rogii/work/runs/merged/s28s_d10tr53f/test|cands_s2h.parquet|s2|2
+d10gr53fh|/workspace/rogii/work/runs/merged/s56s_d10gr53f/val|cands_s2h.parquet|s2|/workspace/rogii/work/runs/merged/s56s_d10gr53f/test|cands_s2h.parquet|s2|2
+s27s_d11h|/workspace/rogii/work/runs/merged/s27s_d11h/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s27s_d11h/test|cands_s2.parquet|s2|1
+s56s_d11g|/workspace/rogii/work/runs/merged/s56s_d11g/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s56s_d11g/test|cands_s2.parquet|s2|1
+s28s_d12t|/workspace/rogii/work/runs/merged/s28s_d12t/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s28s_d12t/test|cands_s2.parquet|s2|1
+s56s_d12g|/workspace/rogii/work/runs/merged/s56s_d12g/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s56s_d12g/test|cands_s2.parquet|s2|1
+s28s_g31t|/workspace/rogii/work/runs/merged/s28s_g31t/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s28s_g31t/test|cands_s2.parquet|s2|2
+s28s_e22t|/workspace/rogii/work/runs/merged/s28s_e22t/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s28s_e22t/test|cands_s2.parquet|s2|1
+s56s_e22g|/workspace/rogii/work/runs/merged/s56s_e22g/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s56s_e22g/test|cands_s2.parquet|s2|1

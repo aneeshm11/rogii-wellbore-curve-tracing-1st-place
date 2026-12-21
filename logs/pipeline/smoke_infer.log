@@ -1,0 +1,4 @@
+files: ['DONE', 'f874eab7.npz', 'f88c1d72.npz', 'fe209fdf.npz', 'predict.log', 'watch.jsonl'] 45s
+f874eab7 windows 1 cands [3] | gpu dump: [3] | max prob diff of first window: 0.00033485889434814453
+f88c1d72 windows 1 cands [6] | gpu dump: [6] | max prob diff of first window: 0.0010938048362731934
+fe209fdf windows 2 cands [30, 38] | gpu dump: [30, 38] | max prob diff of first window: 0.00029098987579345703

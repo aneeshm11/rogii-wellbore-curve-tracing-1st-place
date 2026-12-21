@@ -1,0 +1,1 @@
+RK3                                      mean 0.9328 rew 0.9229 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.939 +- 0.156 pt | rew +0.891 +- 0.126 pt | better 230 worse 22 | n 415 | per window: pairs 4.1592 missed 0.2426 spurious 0.2314 | raw 10.01 MB/well | 78s

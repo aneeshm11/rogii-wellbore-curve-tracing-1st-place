@@ -1,0 +1,4 @@
+# name|val_dir|val_table|val_col|test_dir|test_table|test_col|weight
+d10|/workspace/rogii/work/runs/merged/s13s_d10/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s13s_d10/test|cands_s2.parquet|s2|2
+d11|/workspace/rogii/work/runs/merged/s15s_d11/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s15s_d11/test|cands_s2.parquet|s2|1
+d12|/workspace/rogii/work/runs/merged/s15s_d12/val|cands_s2.parquet|s2|/workspace/rogii/work/runs/merged/s15s_d12/test|cands_s2.parquet|s2|1

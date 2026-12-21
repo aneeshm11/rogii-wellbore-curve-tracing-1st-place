@@ -1,0 +1,1 @@
+d_jump512                                mean 0.8959 rew 0.8966 | bw:0.894 gray:0.762 pal:0.904 rgb:0.896 rgba:0.900 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0572 missed 0.3343 spurious 0.4342 | raw 3.31 MB/well | 100s

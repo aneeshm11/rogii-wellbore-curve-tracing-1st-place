@@ -1,0 +1,1 @@
+x9k_cv12                                 mean 0.9045 rew 0.9056 | bw:0.904 gray:0.780 pal:0.913 rgb:0.904 rgba:0.911 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0675 missed 0.3240 spurious 0.4050 | raw 16.16 MB/well | 447s

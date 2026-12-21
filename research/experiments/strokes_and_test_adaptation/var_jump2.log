@@ -1,0 +1,2 @@
+WA38_j768                                mean 0.9244 rew 0.9142 | bw:0.911 pal:0.865 rgb:0.927 rgba:0.963 || plain +0.512 +- 0.053 pt | rew +0.612 +- 0.061 pt | better 231 worse 36 | raw 9.84 MB/well -> test ~9.0 GB | vertices/well mean 768543 max 3157720 | 110s
+WA38_j1000                               mean 0.9245 rew 0.9143 | bw:0.912 pal:0.865 rgb:0.927 rgba:0.963 || plain +0.520 +- 0.054 pt | rew +0.628 +- 0.063 pt | better 232 worse 36 | raw 9.91 MB/well -> test ~9.1 GB | vertices/well mean 774922 max 3933306 | 110s

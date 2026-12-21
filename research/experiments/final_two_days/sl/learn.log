@@ -1,0 +1,28 @@
+8033 straight candidates in 274 wells; counted 5464 | true 3133 | kept now 3141 of which true 2750 | dropped but true 383
+value now +1.472 pt | perfect decisions +1.944 pt | lost in wrongly kept 0.181, in wrongly dropped 0.291
+AUC of the present score 0.8946
+score and context weighted AUC 0.878
+  score and context                  p >= 0.3: -0.0518 +- 0.0368 | w/o 2 best -0.0711 | 16/24
+  score and context                  p >= 0.35: -0.0630 +- 0.0314 | w/o 2 best -0.0703 | 14/22
+  score and context                  p >= 0.4: -0.0367 +- 0.0205 | w/o 2 best -0.0412 | 14/17
+  score and context                  p >= 0.45: -0.0273 +- 0.0157 | w/o 2 best -0.0316 | 11/17
+  score and context                  p >= 0.5: -0.0311 +- 0.0186 | w/o 2 best -0.0370 | 11/18
+score and context plain AUC 0.882
+  score and context                  p >= 0.3: -0.0723 +- 0.0364 | w/o 2 best -0.0908 | 11/35
+  score and context                  p >= 0.35: -0.0783 +- 0.0358 | w/o 2 best -0.0870 | 11/27
+  score and context                  p >= 0.4: -0.0578 +- 0.0306 | w/o 2 best -0.0627 | 12/19
+  score and context                  p >= 0.45: -0.0503 +- 0.0231 | w/o 2 best -0.0544 | 10/21
+  score and context                  p >= 0.5: -0.0512 +- 0.0226 | w/o 2 best -0.0558 | 10/22
+with image features weighted AUC 0.8685
+  with image features                p >= 0.3: -0.0747 +- 0.0304 | w/o 2 best -0.0845 | 14/33
+  with image features                p >= 0.35: -0.0374 +- 0.0190 | w/o 2 best -0.0472 | 14/23
+  with image features                p >= 0.4: -0.0198 +- 0.0125 | w/o 2 best -0.0250 | 12/22
+  with image features                p >= 0.45: -0.0100 +- 0.0091 | w/o 2 best -0.0154 | 11/17
+  with image features                p >= 0.5: -0.0174 +- 0.0111 | w/o 2 best -0.0231 | 10/22
+with image features plain AUC 0.8669
+  with image features                p >= 0.3: -0.0602 +- 0.0231 | w/o 2 best -0.0731 | 8/36
+  with image features                p >= 0.35: -0.0390 +- 0.0175 | w/o 2 best -0.0482 | 11/30
+  with image features                p >= 0.4: -0.0297 +- 0.0143 | w/o 2 best -0.0322 | 9/19
+  with image features                p >= 0.45: -0.0220 +- 0.0134 | w/o 2 best -0.0260 | 12/17
+  with image features                p >= 0.5: -0.0240 +- 0.0147 | w/o 2 best -0.0314 | 13/21
+{'f': 0.4, 'same_f': 0.209, 'rank': 0.052, 'zc': 0.033, 'qual': 0.032, 'nw': 0.03, 'same_x': 0.027, 'dl': 0.023, 'n_kept': 0.018, 'W': 0.016, 'xrel': 0.015, 'b': 0.013, 'r': 0.013, 'zmax': 0.012}

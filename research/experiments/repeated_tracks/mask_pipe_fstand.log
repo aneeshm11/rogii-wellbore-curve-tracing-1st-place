@@ -1,0 +1,8 @@
+14:45:21 s28s_d10t: scored 6453 candidates of 31 wells | mean s2 0.427 | share >= 0.35: 0.440
+14:45:47 s52s_d10x: scored 6687 candidates of 31 wells | mean s2 0.415 | share >= 0.35: 0.443
+14:46:24 s27s_d11h: scored 6672 candidates of 31 wells | mean s2 0.445 | share >= 0.35: 0.469
+14:46:52 s28s_d12t: scored 6464 candidates of 31 wells | mean s2 0.462 | share >= 0.35: 0.476
+14:47:19 s28s_g31t: scored 5787 candidates of 31 wells | mean s2 0.513 | share >= 0.35: 0.537
+14:48:20 s28s_e22t: scored 6284 candidates of 31 wells | mean s2 0.510 | share >= 0.35: 0.546
+-rw-rw-r-- 1 user user 222243 Dec 19 14:48 /workspace/scratch/fs/s64_fstand/mtest/d/fusedf.parquet
+14:48:42 MASK PIPE fstand DONE

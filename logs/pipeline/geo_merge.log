@@ -1,0 +1,16 @@
+120 wells, members 2 | candidates in 72757 -> clusters 45555 | seen by all members 27202 | errors 0 | 3s
+120 wells from /workspace/scratch/merge/geo2_best
+[tau=0.5 use_mult=False] mean 0.8674 | reweighted 0.8690 | bw:0.868(31) pal:0.825(25) rgb:0.878(57) rgba:0.928(7) | 8s
+[tau=0.6 use_mult=False] mean 0.8679 | reweighted 0.8698 | bw:0.867(31) pal:0.824(25) rgb:0.880(57) rgba:0.929(7) | 7s
+120 wells, members 2 | candidates in 72757 -> clusters 45555 | seen by all members 27202 | errors 0 | 4s
+120 wells from /workspace/scratch/merge/geo2_mean
+[tau=0.5 use_mult=False] mean 0.8678 | reweighted 0.8694 | bw:0.867(31) pal:0.826(25) rgb:0.879(57) rgba:0.926(7) | 8s
+[tau=0.6 use_mult=False] mean 0.8684 | reweighted 0.8703 | bw:0.867(31) pal:0.825(25) rgb:0.881(57) rgba:0.929(7) | 7s
+120 wells, members 2 | candidates in 75627 -> clusters 47206 | seen by all members 28421 | errors 0 | 5s
+120 wells from /workspace/scratch/merge/geotta_best
+[tau=0.5 use_mult=False] mean 0.8523 | reweighted 0.8542 | bw:0.846(31) pal:0.818(25) rgb:0.864(57) rgba:0.906(7) | 9s
+[tau=0.6 use_mult=False] mean 0.8522 | reweighted 0.8543 | bw:0.846(31) pal:0.819(25) rgb:0.864(57) rgba:0.904(7) | 8s
+120 wells, members 2 | candidates in 75627 -> clusters 47206 | seen by all members 28421 | errors 0 | 5s
+120 wells from /workspace/scratch/merge/geotta_mean
+[tau=0.5 use_mult=False] mean 0.8529 | reweighted 0.8548 | bw:0.846(31) pal:0.819(25) rgb:0.864(57) rgba:0.908(7) | 8s
+[tau=0.6 use_mult=False] mean 0.8527 | reweighted 0.8548 | bw:0.846(31) pal:0.819(25) rgb:0.865(57) rgba:0.904(7) | 7s

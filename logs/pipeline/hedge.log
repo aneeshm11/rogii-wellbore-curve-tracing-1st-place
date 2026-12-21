@@ -1,0 +1,8 @@
+415 wells, 139229 candidates, counted by the metric 113221, paired share 0.633, 177s
+done 177s
+counted candidates: 113103 | lone: 12147 | lone & s2 < 0.35: 450 | of them paired: 42 | lone & s2 < 0.35 & qual >= 0.8: 403 paired: 42
+all candidates (counted or not) lone with s2 < 0.35: 1028 | qual >= 0.8: 909 | counted share: 0.439
+[base] mean 0.8900 | reweighted 0.8777 | bw:0.866 pal:0.827 rgb:0.892 rgba:0.945
+[lone q>=0.8] mean 0.8890 | reweighted 0.8777 | bw:0.866 pal:0.832 rgb:0.890 rgba:0.945 | vs base -0.0010 (wells better 4, worse 33) | emitted more: 691
+[lone q>=0.6] mean 0.8889 | reweighted 0.8775 | bw:0.866 pal:0.831 rgb:0.890 rgba:0.945 | vs base -0.0011 (wells better 4, worse 35) | emitted more: 722
+[lone far>=60 q>=0.8] mean 0.8896 | reweighted 0.8781 | bw:0.866 pal:0.832 rgb:0.891 rgba:0.945 | vs base -0.0004 (wells better 4, worse 22) | emitted more: 550

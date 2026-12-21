@@ -1,0 +1,1 @@
+val 415 wells | extra length from 64-256 px joins: mean 0.0055 quantiles 50/75/90/95/99 [0.002, 0.005, 0.012, 0.025, 0.082] | learned >= .5: mean 0.009 [0.001, 0.005, 0.025, 0.051, 0.113] | wells with > 20 % extra in total: 0.0

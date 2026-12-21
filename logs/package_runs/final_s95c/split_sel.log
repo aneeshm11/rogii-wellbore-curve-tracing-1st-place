@@ -1,0 +1,18 @@
+extra training strips 188146, saved curves among them 1417
+64968 strips; saved curves 215, worth 0.263 pt
+  all strips                         strips  64968 | -0.979 pt | without the 2 best wells -1.072 | wells better 18 worse 387
+  strips under 3 % of the path       strips  26387 | -0.024 pt | without the 2 best wells -0.068 | wells better 21 worse 291
+38 inputs
+  selector, p >= 0.03                strips  24974 | +0.014 pt | without the 2 best wells -0.086 | wells better 29 worse 260
+  selector, p >= 0.05                strips  19820 | +0.091 pt | without the 2 best wells -0.011 | wells better 31 worse 222
+  selector, p >= 0.1                 strips  14174 | +0.149 pt | without the 2 best wells +0.046 | wells better 33 worse 165
+  selector, p >= 0.15                strips  11494 | +0.174 pt | without the 2 best wells +0.072 | wells better 34 worse 139
+  selector, p >= 0.2                 strips   9795 | +0.187 pt | without the 2 best wells +0.084 | wells better 33 worse 115
+  selector, p >= 0.25                strips   8526 | +0.190 pt | without the 2 best wells +0.090 | wells better 32 worse 97
+  selector, p >= 0.3                 strips   7454 | +0.194 pt | without the 2 best wells +0.093 | wells better 29 worse 88
+  selector, p >= 0.4                 strips   5819 | +0.195 pt | without the 2 best wells +0.095 | wells better 28 worse 70
+  selector, p >= 0.5                 strips   4551 | +0.193 pt | without the 2 best wells +0.095 | wells better 27 worse 52
+  main inputs: {'f': 0.203, 'e': 0.096, 'd_bey': 0.094, 'dark': 0.072, 'dz': 0.065, 'beyond': 0.048, 'room': 0.045, 'thick': 0.044, 'srows': 0.044, 'z_bey': 0.032, 'z_strip': 0.03, 'f_bey': 0.028}
+  p >= 0.3: +0.194 +- 0.089 pt; largest wells [('f859c593', 0.067), ('f2c15f2a', 0.034), ('f39b0dc2', 0.032), ('fe437dcb', 0.031), ('f525e090', 0.01), ('f05006c6', 0.01), ('feba2a60', 0.006), ('fd0c5c9c', 0.006)]
+  p >= 0.5: +0.193 +- 0.086 pt; largest wells [('f859c593', 0.067), ('f2c15f2a', 0.031), ('fe437dcb', 0.031), ('f39b0dc2', 0.03), ('f05006c6', 0.008), ('f525e090', 0.007), ('fd0c5c9c', 0.006), ('f2091ad8', 0.005)]
+  test: 25890 of 163760 strips left out (0.158); held-out 0.151

@@ -1,0 +1,2 @@
+415 wells: 22459606 of 92714468 candidate rows erased (24.224%) with dx 10.0, 166s
+[gtmask tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9275 | reweighted 0.9157 | bw:0.908 pal:0.864 rgb:0.930 rgba:0.969 | 33s

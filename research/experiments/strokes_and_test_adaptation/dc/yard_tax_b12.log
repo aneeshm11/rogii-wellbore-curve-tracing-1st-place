@@ -1,0 +1,8 @@
+[ytax] wells 415 windows 14650 | 169s
+counts: pairs 68917 | missed 4378 | spurious 4560 | m_none 1781 | m_frag 68 | m_conf 2049 | m_near 480 | s_dup 600 | s_frag 82 | s_off 3878
+plain pt: S 89.718 | L_m_none 2.318 | L_m_frag 0.083 | L_m_conf 0.966 | L_m_near 0.469 | L_s_dup 0.336 | L_s_frag 0.100 | L_s_off 3.256 | d_mergefrag 0.003 | d_mergedup 0.284
+rew   pt: S 88.510 | L_m_none 2.737 | L_m_frag 0.123 | L_m_conf 1.229 | L_m_near 0.530 | L_s_dup 0.360 | L_s_frag 0.142 | L_s_off 3.480 | d_mergefrag 0.008 | d_mergedup 0.291
+  bw    n  31: S 86.90 | L_m_none 2.99 | L_m_frag 0.44 | L_m_conf 0.77 | L_m_near 0.97 | L_s_dup 0.41 | L_s_frag 0.44 | L_s_off 3.55 | d_mergefrag 0.00 | d_mergedup 0.28
+  pal   n  25: S 83.97 | L_m_none 4.61 | L_m_frag 0.02 | L_m_conf 3.01 | L_m_near 0.41 | L_s_dup 0.43 | L_s_frag 0.06 | L_s_off 4.54 | d_mergefrag 0.04 | d_mergedup 0.34
+  rgb   n 329: S 89.91 | L_m_none 2.18 | L_m_frag 0.06 | L_m_conf 0.90 | L_m_near 0.45 | L_s_dup 0.33 | L_s_frag 0.08 | L_s_off 3.27 | d_mergefrag 0.00 | d_mergedup 0.28
+  rgba  n  30: S 95.32 | L_m_none 1.25 | L_m_frag 0.01 | L_m_conf 0.14 | L_m_near 0.18 | L_s_dup 0.29 | L_s_frag 0.01 | L_s_off 1.71 | d_mergefrag 0.00 | d_mergedup 0.26

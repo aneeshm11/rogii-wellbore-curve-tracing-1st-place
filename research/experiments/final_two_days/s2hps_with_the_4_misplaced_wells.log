@@ -1,0 +1,6 @@
+with_the_4_misplaced_wells         {'t35': 0.9094, 't40': 0.9086, 't45': 0.908} | 1474 wells | 426s
+Exception ignored in: <function Pool.__del__ at 0x1513e9e7d120>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

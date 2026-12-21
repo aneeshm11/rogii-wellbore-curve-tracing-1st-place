@@ -1,0 +1,4 @@
+test 1000 errors 0 | excess >= .3: 65 >= .4: 37 >= .5: 27
+4e50b900 {'P': 369, 'W': 1201, 'x_off': 455, 'ncop': 2} exact match 1.0 columns left of the border match [0.08, 0.09, 0.79, 0.78]
+989d9497 {'P': 341, 'W': 1275, 'x_off': 420, 'ncop': 2} exact match 1.0 columns left of the border match [0.05, 0.05, 0.05, 0.07]
+added: 2

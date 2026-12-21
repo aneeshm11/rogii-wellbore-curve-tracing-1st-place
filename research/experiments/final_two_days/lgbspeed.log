@@ -1,0 +1,9 @@
+(48560, 51) 214
+48560 rows 1 threads 1.6 s
+48560 rows 2 threads 0.9 s
+48560 rows 4 threads 0.6 s
+48560 rows 8 threads 1.4 s
+194240 rows 1 threads 6.4 s
+194240 rows 2 threads 3.4 s
+194240 rows 4 threads 2.1 s
+194240 rows 8 threads 3.6 s

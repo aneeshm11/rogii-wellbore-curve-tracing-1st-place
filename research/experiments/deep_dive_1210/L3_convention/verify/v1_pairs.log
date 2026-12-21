@@ -1,0 +1,92 @@
+b12 wells 415 | parts of train table: ['b01', 'b02', 'b03', 'b04', 'b05', 'b06', 'b07', 'b08', 'b09', 'b10', 'b11', 'b12']
+wells with >= 1 other b12 well of the family 358 | without 57 | unfamiliar (<20 train wells) 73 | zero train wells 20
+
+== well-fold k-shot variants vs L3_k15_s2 (analyst baseline)
+k15_k15_L1         all         n 415 | plain +0.020 +- 0.030 | rw +0.080 +- 0.052 | levels 0.9159->0.9161 rw 0.9043->0.9051
+k15_k15_L1         has refs    n 358 | plain +0.013 +- 0.032 | rw +0.093 +- 0.069 | levels 0.9253->0.9254 rw 0.9111->0.9121
+k15_k15_L1         no refs     n  57 | plain +0.066 +- 0.080 | rw +0.071 +- 0.074 | levels 0.8569->0.8576 rw 0.8598->0.8605
+k15_k15_L1         refs&unfam  n  19 | plain -0.033 +- 0.096 | rw -0.112 +- 0.105 | levels 0.8548->0.8545 rw 0.8747->0.8735
+k15_k15_L1         refs&fam    n 339 | plain +0.015 +- 0.034 | rw +0.132 +- 0.098 | levels 0.9292->0.9294 rw 0.9234->0.9247
+k15_k15_L3         all         n 415 | plain -0.005 +- 0.032 | rw +0.032 +- 0.038 | levels 0.9159->0.9158 rw 0.9043->0.9046
+k15_k15_L3         has refs    n 358 | plain -0.010 +- 0.034 | rw +0.034 +- 0.045 | levels 0.9253->0.9252 rw 0.9111->0.9115
+k15_k15_L3         no refs     n  57 | plain +0.031 +- 0.096 | rw +0.039 +- 0.090 | levels 0.8569->0.8572 rw 0.8598->0.8602
+k15_k15_L3         refs&unfam  n  19 | plain +0.102 +- 0.143 | rw +0.015 +- 0.122 | levels 0.8548->0.8558 rw 0.8747->0.8748
+k15_k15_L3         refs&fam    n 339 | plain -0.017 +- 0.035 | rw +0.029 +- 0.048 | levels 0.9292->0.9290 rw 0.9234->0.9237
+k15_k15_Lall       all         n 415 | plain +0.000 +- 0.052 | rw +0.051 +- 0.067 | levels 0.9159->0.9159 rw 0.9043->0.9048
+k15_k15_Lall       has refs    n 358 | plain -0.016 +- 0.057 | rw +0.063 +- 0.088 | levels 0.9253->0.9251 rw 0.9111->0.9118
+k15_k15_Lall       no refs     n  57 | plain +0.105 +- 0.138 | rw +0.094 +- 0.119 | levels 0.8569->0.8580 rw 0.8598->0.8607
+k15_k15_Lall       refs&unfam  n  19 | plain -0.272 +- 0.187 | rw -0.268 +- 0.207 | levels 0.8548->0.8521 rw 0.8747->0.8720
+k15_k15_Lall       refs&fam    n 339 | plain -0.002 +- 0.059 | rw +0.114 +- 0.097 | levels 0.9292->0.9292 rw 0.9234->0.9245
+k15_k15_V1         all         n 415 | plain -0.016 +- 0.038 | rw +0.026 +- 0.066 | levels 0.9159->0.9157 rw 0.9043->0.9045
+k15_k15_V1         has refs    n 358 | plain -0.032 +- 0.042 | rw +0.025 +- 0.089 | levels 0.9253->0.9249 rw 0.9111->0.9114
+k15_k15_V1         no refs     n  57 | plain +0.088 +- 0.080 | rw +0.088 +- 0.074 | levels 0.8569->0.8578 rw 0.8598->0.8607
+k15_k15_V1         refs&unfam  n  19 | plain -0.447 +- 0.260 | rw -0.413 +- 0.207 | levels 0.8548->0.8504 rw 0.8747->0.8705
+k15_k15_V1         refs&fam    n 339 | plain -0.009 +- 0.042 | rw +0.126 +- 0.097 | levels 0.9292->0.9291 rw 0.9234->0.9246
+k15_k15_V3         all         n 415 | plain -0.006 +- 0.029 | rw -0.008 +- 0.027 | levels 0.9159->0.9158 rw 0.9043->0.9042
+k15_k15_V3         has refs    n 358 | plain -0.016 +- 0.028 | rw -0.024 +- 0.027 | levels 0.9253->0.9251 rw 0.9111->0.9109
+k15_k15_V3         no refs     n  57 | plain +0.061 +- 0.112 | rw +0.061 +- 0.100 | levels 0.8569->0.8575 rw 0.8598->0.8604
+k15_k15_V3         refs&unfam  n  19 | plain -0.248 +- 0.121 | rw -0.272 +- 0.132 | levels 0.8548->0.8523 rw 0.8747->0.8719
+k15_k15_V3         refs&fam    n 339 | plain -0.003 +- 0.029 | rw +0.006 +- 0.023 | levels 0.9292->0.9292 rw 0.9234->0.9234
+k15_k15_Vall       all         n 415 | plain -0.002 +- 0.038 | rw +0.047 +- 0.057 | levels 0.9159->0.9159 rw 0.9043->0.9047
+k15_k15_Vall       has refs    n 358 | plain -0.011 +- 0.037 | rw +0.064 +- 0.074 | levels 0.9253->0.9252 rw 0.9111->0.9118
+k15_k15_Vall       no refs     n  57 | plain +0.054 +- 0.144 | rw +0.046 +- 0.127 | levels 0.8569->0.8575 rw 0.8598->0.8602
+k15_k15_Vall       refs&unfam  n  19 | plain +0.022 +- 0.147 | rw -0.055 +- 0.113 | levels 0.8548->0.8551 rw 0.8747->0.8741
+k15_k15_Vall       refs&fam    n 339 | plain -0.013 +- 0.039 | rw +0.070 +- 0.076 | levels 0.9292->0.9291 rw 0.9234->0.9241
+k15_k15_Pall       all         n 415 | plain +0.006 +- 0.031 | rw +0.037 +- 0.045 | levels 0.9159->0.9159 rw 0.9043->0.9046
+k15_k15_Pall       has refs    n 358 | plain -0.017 +- 0.031 | rw +0.016 +- 0.044 | levels 0.9253->0.9251 rw 0.9111->0.9113
+k15_k15_Pall       no refs     n  57 | plain +0.153 +- 0.115 | rw +0.159 +- 0.130 | levels 0.8569->0.8585 rw 0.8598->0.8614
+k15_k15_Pall       refs&unfam  n  19 | plain -0.121 +- 0.072 | rw -0.163 +- 0.096 | levels 0.8548->0.8536 rw 0.8747->0.8730
+k15_k15_Pall       refs&fam    n 339 | plain -0.011 +- 0.033 | rw +0.037 +- 0.047 | levels 0.9292->0.9291 rw 0.9234->0.9237
+x_x_Xall           all         n 415 | plain -0.041 +- 0.083 | rw +0.033 +- 0.082 | levels 0.9159->0.9155 rw 0.9043->0.9046
+x_x_Xall           has refs    n 358 | plain -0.059 +- 0.095 | rw +0.046 +- 0.102 | levels 0.9253->0.9247 rw 0.9111->0.9116
+x_x_Xall           no refs     n  57 | plain +0.073 +- 0.103 | rw +0.072 +- 0.097 | levels 0.8569->0.8577 rw 0.8598->0.8605
+x_x_Xall           refs&unfam  n  19 | plain +0.296 +- 0.249 | rw +0.240 +- 0.214 | levels 0.8548->0.8578 rw 0.8747->0.8771
+x_x_Xall           refs&fam    n 339 | plain -0.079 +- 0.099 | rw +0.014 +- 0.102 | levels 0.9292->0.9284 rw 0.9234->0.9235
+orc15_orc_all      all         n 415 | plain +3.244 +- 0.345 | rw +3.559 +- 0.568 | levels 0.9159->0.9483 rw 0.9043->0.9398
+orc15_orc_conv     all         n 415 | plain +0.509 +- 0.070 | rw +0.421 +- 0.063 | levels 0.9159->0.9210 rw 0.9043->0.9085
+orc15_orc_vote     all         n 415 | plain +0.516 +- 0.077 | rw +0.470 +- 0.083 | levels 0.9159->0.9210 rw 0.9043->0.9090
+orc15_naive_conv   all         n 415 | plain -8.750 +- 0.946 | rw -7.670 +- 1.078 | levels 0.9159->0.8284 rw 0.9043->0.8276
+orc075_orc_conv    all         n 415 | plain +0.261 +- 0.046 | rw +0.228 +- 0.048 | levels 0.9159->0.9185 rw 0.9043->0.9065
+orc075_orc_vote    all         n 415 | plain +0.219 +- 0.044 | rw +0.196 +- 0.047 | levels 0.9159->0.9181 rw 0.9043->0.9062
+orc30_orc_conv     all         n 415 | plain +0.727 +- 0.101 | rw +0.704 +- 0.142 | levels 0.9159->0.9232 rw 0.9043->0.9113
+orc30_orc_vote     all         n 415 | plain +0.659 +- 0.096 | rw +0.679 +- 0.141 | levels 0.9159->0.9225 rw 0.9043->0.9111
+
+== leave-family-out variants vs L3_lfo_s_lfo
+lfo_lfo_L3         all         n 415 | plain +0.019 +- 0.030 | rw +0.021 +- 0.032 | levels 0.9153->0.9155 rw 0.9037->0.9039
+lfo_lfo_L3         has refs    n 358 | plain +0.040 +- 0.032 | rw +0.041 +- 0.039 | levels 0.9250->0.9254 rw 0.9106->0.9110
+lfo_lfo_L3         no refs     n  57 | plain -0.109 +- 0.083 | rw -0.097 +- 0.073 | levels 0.8544->0.8533 rw 0.8577->0.8568
+lfo_lfo_L3         refs&unfam  n  19 | plain +0.316 +- 0.276 | rw +0.327 +- 0.272 | levels 0.8520->0.8552 rw 0.8715->0.8748
+lfo_lfo_L3         refs&fam    n 339 | plain +0.024 +- 0.030 | rw -0.002 +- 0.025 | levels 0.9291->0.9293 rw 0.9234->0.9233
+lfo_lfo_Lall       all         n 415 | plain -0.028 +- 0.039 | rw -0.055 +- 0.043 | levels 0.9153->0.9150 rw 0.9037->0.9032
+lfo_lfo_Lall       has refs    n 358 | plain -0.012 +- 0.038 | rw -0.049 +- 0.051 | levels 0.9250->0.9248 rw 0.9106->0.9101
+lfo_lfo_Lall       no refs     n  57 | plain -0.126 +- 0.153 | rw -0.120 +- 0.133 | levels 0.8544->0.8531 rw 0.8577->0.8565
+lfo_lfo_Lall       refs&unfam  n  19 | plain +0.111 +- 0.170 | rw +0.190 +- 0.181 | levels 0.8520->0.8531 rw 0.8715->0.8734
+lfo_lfo_Lall       refs&fam    n 339 | plain -0.019 +- 0.039 | rw -0.071 +- 0.071 | levels 0.9291->0.9289 rw 0.9234->0.9226
+lfo_lfo_Vall       all         n 415 | plain -0.020 +- 0.042 | rw -0.019 +- 0.033 | levels 0.9153->0.9151 rw 0.9037->0.9035
+lfo_lfo_Vall       has refs    n 358 | plain +0.001 +- 0.046 | rw +0.011 +- 0.034 | levels 0.9250->0.9250 rw 0.9106->0.9107
+lfo_lfo_Vall       no refs     n  57 | plain -0.155 +- 0.103 | rw -0.150 +- 0.090 | levels 0.8544->0.8528 rw 0.8577->0.8562
+lfo_lfo_Vall       refs&unfam  n  19 | plain +0.026 +- 0.118 | rw +0.115 +- 0.127 | levels 0.8520->0.8523 rw 0.8715->0.8727
+lfo_lfo_Vall       refs&fam    n 339 | plain -0.000 +- 0.049 | rw +0.010 +- 0.035 | levels 0.9291->0.9291 rw 0.9234->0.9234
+lfo_lfo_Pall       all         n 415 | plain +0.033 +- 0.033 | rw +0.017 +- 0.031 | levels 0.9153->0.9156 rw 0.9037->0.9039
+lfo_lfo_Pall       has refs    n 358 | plain +0.052 +- 0.036 | rw +0.049 +- 0.034 | levels 0.9250->0.9255 rw 0.9106->0.9111
+lfo_lfo_Pall       no refs     n  57 | plain -0.087 +- 0.078 | rw -0.101 +- 0.074 | levels 0.8544->0.8535 rw 0.8577->0.8567
+lfo_lfo_Pall       refs&unfam  n  19 | plain +0.020 +- 0.142 | rw +0.080 +- 0.148 | levels 0.8520->0.8522 rw 0.8715->0.8723
+lfo_lfo_Pall       refs&fam    n 339 | plain +0.054 +- 0.037 | rw +0.062 +- 0.042 | levels 0.9291->0.9296 rw 0.9234->0.9240
+
+== family-absent penalty: s_lfo (family-grouped folds) vs s2 (well folds)
+  all                n 415 | plain -0.061 +- 0.065 | rw -0.053 +- 0.055 | levels 0.9159->0.9153 rw 0.9043->0.9037
+  unfamiliar (<20)   n  73 | plain -0.273 +- 0.156 | rw -0.256 +- 0.148 | levels 0.8534->0.8507 rw 0.8490->0.8465
+  familiar (>=20)    n 342 | plain -0.016 +- 0.071 | rw -0.001 +- 0.054 | levels 0.9292->0.9291 rw 0.9235->0.9235
+  zero train wells   n  20 | plain -0.484 +- 0.459 | rw -0.290 +- 0.365 | levels 0.8037->0.7988 rw 0.8396->0.8367
+  has b12 refs       n 358 | plain -0.030 +- 0.069 | rw -0.050 +- 0.060 | levels 0.9253->0.9250 rw 0.9111->0.9106
+  no b12 refs        n  57 | plain -0.256 +- 0.185 | rw -0.203 +- 0.163 | levels 0.8569->0.8544 rw 0.8598->0.8577
+
+no-refs control (57 wells): mean pairwise correlation of per-well differences across the 7 variants 0.749 | wells moved |d| > 0.2 pt in >= 1 variant: 28 | mean of the 7-variant average +0.080 +- 0.097
+largest control movers (pt):
+          k15_k15_L1  k15_k15_L3  k15_k15_Lall  k15_k15_V1  k15_k15_V3  k15_k15_Vall  k15_k15_Pall   avg
+f70f482a       -1.03       -2.61         -4.19       -1.03        0.00         -4.19          0.01 -1.86
+f8bc98e8       -1.73       -1.73         -0.14       -1.73       -3.02         -2.89         -1.43 -1.81
+fd31ca5e       -0.84       -0.84         -0.84       -0.84       -1.59         -0.84         -0.84 -0.95
+f9a358ef        1.28        1.67          0.81        1.28        1.28          1.28          3.85  1.64
+f8b0e07d        0.00        1.99          1.99        1.99        1.99          1.99          1.99  1.71
+fcc01064        2.04        2.25          4.68        1.50        3.63          3.88          3.09  3.01

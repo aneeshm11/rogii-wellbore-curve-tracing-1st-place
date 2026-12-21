@@ -1,0 +1,23 @@
+e06 columns: ['id', 'n_pts', 'agree', 'best_shift', 'best_agree', 'curves', 'part', 'mode', 'W', 'H', 'n_curves'] 5913
+labelled wells with agreement: 5913 | tagged share 0.133
+agree < 0.3:    7 wells | rate tagged 0.0038 (3/786) | untagged 0.0008 (4/5127) | ratio 4.9
+agree < 0.5:   24 wells | rate tagged 0.0140 (11/786) | untagged 0.0025 (13/5127) | ratio 5.5
+agree < 0.7:   54 wells | rate tagged 0.0318 (25/786) | untagged 0.0057 (29/5127) | ratio 5.6
+agree < 0.9:  113 wells | rate tagged 0.0458 (36/786) | untagged 0.0150 (77/5127) | ratio 3.0
+
+agree < 0.5 by mode x tag (rate, n)
+                mean  sum  size
+mode has_res                   
+bw   0        0.0000    0   284
+     1        0.0312    1    32
+gray 0        0.0000    0     6
+     1        0.0000    0     5
+pal  0        0.0000    0   247
+     1        0.0000    0    21
+rgb  0        0.0029   12  4095
+     1        0.0146   10   686
+rgba 0        0.0020    1   495
+     1        0.0000    0    42
+
+the 4 b12 'misregistered' wells: {'fc78d0f2': {'agree': 0.5406547619047619, 'has_res': 1, 'mode': 'bw'}, 'fb4c2baf': {'agree': 0.22277963582311408, 'has_res': 1, 'mode': 'rgb'}, 'fee92755': {'agree': 0.8287121212121212, 'has_res': 1, 'mode': 'rgb'}, 'fab67445': {'agree': 0.6529120316081937, 'has_res': 1, 'mode': 'rgb'}}
+tagged share: b12 0.166 | b01-b11 0.130 | test 0.195

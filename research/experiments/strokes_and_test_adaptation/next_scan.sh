@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# runs after the current byte scan: dots on the widest rows, decimal base, integer strokes
+cd /workspace/rogii/work
+until grep -q "aw_K05_nd1" /workspace/scratch/g1/var_bytes.log 2>/dev/null && [ $(grep -c "vertices/well" /workspace/scratch/g1/var_bytes.log) -ge 7 ]; do sleep 10; done
+SPECS='[{"tag":"wW_K1_D50","kind":"infl","rows":"sweep","K":1,"dend":16,"xmargin":16,"a_mode":"aw","a_max":8,"auto_K":true,"pick":"widest","dot_len":50,"stroke_nd":0},{"tag":"wW_K2_D50","kind":"infl","rows":"sweep","K":2,"dend":16,"xmargin":16,"a_mode":"aw","a_max":8,"auto_K":true,"pick":"widest","dot_len":50,"stroke_nd":0},{"tag":"wW_K1_D200","kind":"infl","rows":"sweep","K":1,"dend":16,"xmargin":16,"a_mode":"aw","a_max":8,"auto_K":true,"pick":"widest","dot_len":200,"stroke_nd":0},{"tag":"wW_K2_D200","kind":"infl","rows":"sweep","K":2,"dend":16,"xmargin":16,"a_mode":"aw","a_max":8,"auto_K":true,"pick":"widest","dot_len":200,"stroke_nd":0},{"tag":"wW_K4_D200","kind":"infl","rows":"sweep","K":4,"dend":16,"xmargin":16,"a_mode":"aw","a_max":8,"auto_K":true,"pick":"widest","dot_len":200,"stroke_nd":0}]'
+SUB_NDIGITS=1 FAM_SET=all MIN_PROB=0 LOG=/workspace/scratch/g1/var_wide.log bash cpu.sh 8 /workspace/scratch/g1/variants_g1.py "$SPECS"

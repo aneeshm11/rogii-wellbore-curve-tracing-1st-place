@@ -1,0 +1,15 @@
+          PM_K35   RF_v4  MC_norep  MC_all_t0  MC_all_t30left  MC_all_t30both annotated copy
+f4227278  0.9989  0.9989    0.9989     0.9989          0.9989          0.9989            1st
+f4c416cc  1.0000  1.0000    0.9995     0.9995          0.9995          0.9995            1st
+f70f482a  0.9830  0.9830    0.9907     0.9722          0.9907          0.9907       1st of 4
+fabefbc5  0.9877  0.9877    0.9988     0.9875          0.9988          0.9988            1st
+fdaad3d4  0.8807  0.8807    0.8802     0.8069          0.8802          0.8802            1st
+fe08bedf  0.6719  0.7078    0.0479     0.8339          0.8312          0.8312       2nd of 2
+fff8a87b  0.0000  0.2761    0.0000     0.3348          0.3799          0.3731       2nd of 8
+sum over the 7 wells: {'PM_K35': 5.522, 'RF_v4': 5.834, 'MC_norep': 4.916, 'MC_all_t0': 5.934, 'MC_all_t30left': 6.079, 'MC_all_t30both': 6.072}
+gain in held-out points (x 100 / 415): {'PM_K35': 0.0, 'RF_v4': 0.075, 'MC_norep': -0.146, 'MC_all_t0': 0.099, 'MC_all_t30left': 0.134, 'MC_all_t30both': 0.133}
+MC_norep wells changed outside the flagged set: 0 | mean 0.9219
+MC_all_t0 wells changed outside the flagged set: 0 | mean 0.9244
+MC_all_t30left wells changed outside the flagged set: 0 | mean 0.9247
+MC_all_t30both wells changed outside the flagged set: 0 | mean 0.9247
+17:15:18 EVAL FCPU DONE

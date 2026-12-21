@@ -1,0 +1,12 @@
+"""learning curve of the pooled keep / drop model in the replay: how much do further unseen wells bring?   lc.py <target x06|x09> <number of unseen wells> <seed> [ordinary first: 0|1]
+ training: both siblings on b12 (0.5) + n wells drawn from the other sibling's unseen wells, x03's 568 test-like ones and its 332 ordinary ones; score on the target's own unseen batches"""
+import sys, os, time; sys.path.insert(0, "/workspace/rogii/work"); sys.path.insert(0, "/workspace/rogii/work/tools"); sys.path.insert(0, "/workspace/scratch/fx")
+import numpy as np, pandas as pd
+import pool as P
+from lib import data
+from sklearn.metrics import roc_auc_score, log_loss
+if __name__ == "__main__":
+    m, N, sd = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]); d = {"x06": "x09", "x09": "x06"}[m]; S = P.S; t0 = time.time(); X = "/workspace/scratch/fx"; R = "/workspace/rogii/work/runs/merged"; bad = set(open(f"{X}/misplaced.txt").read().split()); w = data.wells_table().set_index("id"); L = lambda a, b: S.load_table(f"{R}/{a}/{b}"); U = [L(d, "new"), L("x03", "new"), L("x03b", "new")]; ids = np.array(sorted(set(pd.concat([u.id for u in U]).unique()) - bad)); n = min(N, len(ids)) if N > 0 else len(ids); keep = set(np.random.default_rng(sd).permutation(ids)[:n])
+    if N < 0: keep = set(U[0].id.unique()) | set(U[1].id.unique())
+    q = pd.concat([P.rows(L(m, "val"), bad, .5, .5), P.rows(L(d, "val"), bad, .5, .5)] + [P.rows(u[u.id.isin(keep)], bad, 1., .5) for u in U], ignore_index=True); t = L(m, "new"); z = P.score(P.fit(q, dict(lib="xgb", trees=800, kw=dict(eta=0.03))), t); o = t[["id", "ya", "k", "counted", "paired"]].assign(s2=P.sg(z)); os.makedirs(f"{X}/pol/lc", exist_ok=True); o.to_parquet(f"{X}/pol/lc/{m}_{N}_{sd}.parquet"); e = o[o.counted & o.paired.notna() & ~o.id.isin(bad)]; y = e.paired.astype(int).values; p = np.clip(e.s2.values, 1e-4, 1 - 1e-4); wt = (1 / e.id.map(e.groupby("id").size())).values; md = e.id.map(w["mode"]).values; mw = pd.Series(md).groupby(e.id.values).first().value_counts(normalize=True); TM = data.test_table()["mode"].value_counts(normalize=True); wm = wt * np.array([TM.get(a, 0) / mw[a] for a in md])
+    f = lambda u: f"{roc_auc_score(y, p, sample_weight=u):.5f} / {log_loss(y, p, sample_weight=u):.4f}"; print(f"{m} unseen wells {len(keep - bad) if N < 0 else n:5d} (arg {N}) seed {sd} | all {f(wt)} | test mix {f(wm)} | {time.time() - t0:.0f}s", flush=True)

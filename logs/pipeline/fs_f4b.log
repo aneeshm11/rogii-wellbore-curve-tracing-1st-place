@@ -1,0 +1,5 @@
+415 wells, 116659 clusters, members 4; seen by: m0 0.88, m1 0.86, m2 0.86, m3 0.88 | all 0.76
+[h2011] best tau 0.4 | mean 0.9136 | reweighted 0.9028 | bw:0.899 pal:0.851 rgb:0.916 rgba:0.955 | unfamiliar 0.8476 familiar 0.9277 | 71s
+[h1011] best tau 0.4 | mean 0.9138 | reweighted 0.9030 | bw:0.899 pal:0.852 rgb:0.916 rgba:0.954 | unfamiliar 0.8478 familiar 0.9278 | 135s
+[h1001] best tau 0.35 | mean 0.9126 | reweighted 0.9016 | bw:0.901 pal:0.847 rgb:0.915 rgba:0.957 | unfamiliar 0.8438 familiar 0.9273 | 197s
+[h2001] best tau 0.4 | mean 0.9128 | reweighted 0.9019 | bw:0.900 pal:0.848 rgb:0.915 rgba:0.956 | unfamiliar 0.8437 familiar 0.9276 | 259s

@@ -1,0 +1,8 @@
+18:22:26 s28s_d10t: scored 412 candidates of 5 wells | mean s2 0.487 | share >= 0.35: 0.541
+18:22:53 s52s_d10x: scored 358 candidates of 5 wells | mean s2 0.557 | share >= 0.35: 0.603
+18:23:05 s27s_d11h: scored 353 candidates of 5 wells | mean s2 0.501 | share >= 0.35: 0.552
+18:23:17 s28s_d12t: scored 301 candidates of 5 wells | mean s2 0.640 | share >= 0.35: 0.731
+18:23:29 s28s_g31t: scored 419 candidates of 5 wells | mean s2 0.496 | share >= 0.35: 0.516
+18:23:41 s28s_e22t: scored 281 candidates of 5 wells | mean s2 0.653 | share >= 0.35: 0.701
+-rw-rw-r-- 1 user user 18720 Dec 19 18:23 /workspace/scratch/fs/s64_fvcpu/mtest/d/fusedf.parquet
+18:23:57 MASK PIPE fvcpu DONE

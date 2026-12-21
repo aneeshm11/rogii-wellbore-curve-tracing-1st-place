@@ -1,0 +1,10 @@
+  points TOPIC page 0: 50 docs
+NEW TOPIC 765028 2026-12-04 20:42 | Rules clarification: AI coding tools and prize eligibility | via points
+  points TOPIC page 1: 50 docs
+  points TOPIC page 2: 50 docs
+  points TOPIC page 3: 50 docs
+  points COMMENT page 0: 50 docs
+  points COMMENT page 1: 50 docs
+  points COMMENT page 2: 50 docs
+  points COMMENT page 3: 50 docs
+DONE 1

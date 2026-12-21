@@ -1,0 +1,1 @@
+W_j7                                     mean 0.9285 rew 0.9197 | bw:0.916 pal:0.878 rgb:0.930 rgba:0.964 || plain +0.507 +- 0.086 pt | rew +0.569 +- 0.085 pt | better 217 worse 30 | n 415 | per window: pairs 4.1562 missed 0.2456 spurious 0.2610 | raw 9.84 MB/well | 74s

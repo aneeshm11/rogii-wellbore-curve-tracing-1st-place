@@ -1,0 +1,4 @@
+x09 + x06 with weight 0: [fused] best tau 0.4 | mean 0.9182 | reweighted 0.9058 | bw:0.887 pal:0.861 rgb:0.922 rgba:0.959 | unfamiliar 0.8537 familiar 0.9320 | 131s
+x09 + x06 with weight 1: [fused] best tau 0.35 | mean 0.9184 | reweighted 0.9059 | bw:0.886 pal:0.863 rgb:0.922 rgba:0.959 | unfamiliar 0.8539 familiar 0.9322 | 136s
+x09 + x06 with weight 2: [fused] best tau 0.35 | mean 0.9182 | reweighted 0.9057 | bw:0.886 pal:0.862 rgb:0.922 rgba:0.958 | unfamiliar 0.8529 familiar 0.9322 | 134s
+12:26:22 FZ8 DONE

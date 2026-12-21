@@ -1,0 +1,7 @@
+01:00:53 hf_r1 dumps present: 415 / 925
+01:11:02 pipeline hf_r1v: 01:10:12 held-out CV: BEST s2 tau 0.35: mean 0.9022 reweighted 0.8882 | raw tau 0.6: mean 0.8914 reweighted 0.8792
+01:14:15 hf_r1 on 925: [yard_hf_r1.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8913 | test-mode reweighted 0.8736 | bw:0.814(112) gray:0.684(7) pal:0.872(142) rgb:0.888(453) rgba:0.960(211) | 100s
+[hf_r1 vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_r1 0.8913 vs yard_hf_r0 0.8888 | plain +0.251 +- 0.248 pt | rew +0.377 +- 0.298 | half A +0.148 half B +0.347 | better 264 worse 226 | by mode bw:-0.19(n112) gray:-9.52(n7) pal:+0.66(n142) rgb:+0.60(n453) rgba:-0.21(n211) | scanned +0.02(n261) other +0.34
+[hf_r1 vs hf_r0] b12 (415): n 415 | yard_hf_r1_b12 0.9022 vs yard_hf_r0_b12 0.9052 | plain -0.300 +- 0.235 pt | rew -0.299 +- 0.331 | half A -0.259 half B -0.341 | better 91 worse 174 | by mode bw:+0.51(n31) pal:-1.09(n25) rgb:-0.33(n329) rgba:-0.11(n30) | scanned -0.68(n25) other -0.28
+01:14:18 hf_r1 evaluated
+01:14:18 R1 EVAL DONE

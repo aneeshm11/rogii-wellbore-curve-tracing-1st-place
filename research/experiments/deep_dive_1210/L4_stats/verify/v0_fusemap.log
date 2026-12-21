@@ -1,0 +1,110 @@
+                                   file   n  plain    rew
+                       m4_g1111.parquet 415 0.9138 0.9034
+                       m4_g2110.parquet 415 0.9136 0.9025
+                       m4_g2111.parquet 415 0.9139 0.9031
+                       m4_g2112.parquet 415 0.9136 0.9028
+                       m4_g3111.parquet 415 0.9138 0.9028
+                       m4_h1001.parquet 415 0.9126 0.9016
+                       m4_h1011.parquet 415 0.9138 0.9030
+                       m4_h2001.parquet 415 0.9128 0.9019
+                       m4_h2011.parquet 415 0.9136 0.9028
+                        m4_prod.parquet 415 0.9128 0.9017
+                     m6_k111111.parquet 415 0.9144 0.9032
+                     m6_k201110.parquet 415 0.9138 0.9029
+                     m6_k201111.parquet 415 0.9141 0.9032
+                     m6_k211100.parquet 415 0.9139 0.9031
+                     m6_k211110.parquet 415 0.9141 0.9031
+                     m6_k211111.parquet 415 0.9145 0.9036
+                        m6_prod.parquet 415 0.9128 0.9017
+                       m_34_1:1.parquet 415 0.9085 0.8973
+                       m_34_3:2.parquet 415 0.9089 0.8977
+                  m_34_c04 only.parquet 415 0.9085 0.8973
+                   m_e01e16_1:1.parquet 415 0.9067 0.8952
+                   m_e01e16_2:1.parquet 415 0.9100 0.8987
+                   m_e01e16_4:1.parquet 415 0.9107 0.8996
+               m_e01e16_r2 only.parquet 415 0.9108 0.8994
+                     m_e01f_1:1.parquet 415 0.9085 0.8969
+             m_e01f_2:1 present.parquet 415 0.9087 0.8971
+                     m_e01f_2:1.parquet 415 0.9096 0.8985
+                     m_e01f_3:1.parquet 415 0.9108 0.8992
+                     m_e01f_4:1.parquet 415 0.9109 0.8996
+                 m_e01f_r2 only.parquet 415 0.9108 0.8994
+                    m_lin_2:1:1.parquet 415 0.9097 0.8985
+                    m_lin_3:0:1.parquet 415 0.9099 0.8988
+                    m_lin_3:1:0.parquet 415 0.9101 0.8988
+                    m_lin_3:1:1.parquet 415 0.9101 0.8989
+                  m_lin_r2 only.parquet 415 0.9095 0.8982
+                 m_val_a01 only.parquet 415 0.8964 0.8845
+m_val_first_present 3:1 solo0.8.parquet 415 0.9077 0.8953
+            m_val_first_r2 only.parquet 415 0.9095 0.8982
+               m_val_first_w3:1.parquet 415 0.9097 0.8982
+                      m_val_max.parquet 415 0.9041 0.8920
+                     m_val_mean.parquet 415 0.9063 0.8940
+      m_val_present 2:1 solo0.7.parquet 415 0.9066 0.8941
+              m_val_present 2:1.parquet 415 0.9053 0.8928
+                  m_val_r2 only.parquet 415 0.9078 0.8964
+                     m_val_w2:1.parquet 415 0.9080 0.8960
+                     m_val_w3:1.parquet 415 0.9079 0.8963
+           mgeo1_geo_mean_tol15.parquet 415 0.9149 0.9034
+            mgeo3_geo_mean_tol3.parquet 415 0.9149 0.9035
+                 mr_c04_rep_c04.parquet 415 0.9149 0.9035
+                 mr_c05_rep_c05.parquet 415 0.9139 0.9021
+                 mr_c10_rep_c10.parquet 415 0.9137 0.9025
+                 mr_c11_rep_c11.parquet 415 0.9145 0.9026
+               mr_conf_rep_conf.parquet 415 0.9146 0.9034
+                        mval_A5.parquet 415 0.9143 0.9036
+                        mval_A6.parquet 415 0.9149 0.9039
+                    mval_A6both.parquet 415 0.9147 0.9039
+                     mval_A6c07.parquet 415 0.9146 0.9039
+                     mval_A6c08.parquet 415 0.9147 0.9040
+                        mval_A7.parquet 415 0.9145 0.9038
+                      mval_A7d2.parquet 415 0.9144 0.9038
+                      mval_A7d4.parquet 415 0.9145 0.9040
+                      mval_A7d7.parquet 415 0.9146 0.9041
+                        mval_A8.parquet 415 0.9145 0.9039
+                        mval_A9.parquet 415 0.9140 0.9031
+                        mval_E7.parquet 415 0.9147 0.9039
+                 mval_c05 alone.parquet 415 0.9115 0.9002
+               mval_d10_e21_e22.parquet 415 0.9173 0.9060
+              mval_d10first_all.parquet 415 0.9154 0.9048
+           mval_d10first_all211.parquet 415 0.9165 0.9055
+              mval_d10first_d10.parquet 415 0.9159 0.9043
+                   mval_d10only.parquet 415 0.9140 0.9030
+              mval_d11first_all.parquet 415 0.9156 0.9042
+           mval_d11first_all211.parquet 415 0.9159 0.9045
+              mval_d11first_d11.parquet 415 0.9160 0.9049
+           mval_d11first_d11d10.parquet 415 0.9159 0.9045
+              mval_d12first_all.parquet 415 0.9153 0.9041
+           mval_d12first_all211.parquet 415 0.9165 0.9050
+              mval_d12first_d12.parquet 415 0.9157 0.9035
+           mval_d12first_d12d10.parquet 415 0.9160 0.9042
+           mval_d12first_d12d11.parquet 415 0.9152 0.9038
+                 mval_dfirst_A7.parquet 415 0.9150 0.9038
+            mval_dfirst_d10only.parquet 415 0.9159 0.9043
+                 mval_dfirst_d2.parquet 415 0.9152 0.9039
+                 mval_dfirst_d4.parquet 415 0.9156 0.9044
+                 mval_dfirst_d7.parquet 415 0.9158 0.9045
+                  mval_e21_only.parquet 415 0.9142 0.9030
+                  mval_e22_only.parquet 415 0.9143 0.9032
+                       mval_f11.parquet 415 0.9125 0.9012
+                       mval_f21.parquet 415 0.9117 0.9005
+                       mval_f31.parquet 415 0.9114 0.9003
+                     mval_first.parquet 415 0.9184 0.9065
+                mval_five_11111.parquet 415 0.9162 0.9056
+                mval_five_21111.parquet 415 0.9167 0.9058
+                  mval_four_e21.parquet 415 0.9162 0.9052
+                  mval_four_e22.parquet 415 0.9172 0.9062
+                     mval_fused.parquet 415 0.9192 0.9078
+            mval_g31_first_geom.parquet 415 0.9157 0.9044
+                     mval_heavy.parquet 415 0.9191 0.9077
+                       mval_new.parquet 415 0.9105 0.8994
+                       mval_old.parquet 415 0.9118 0.9006
+                 mval_p+c05 1:1.parquet 415 0.9126 0.9018
+                 mval_p+c05 2:1.parquet 415 0.9133 0.9023
+           mval_p+c05+c04 2:1:1.parquet 415 0.9136 0.9025
+                      mval_p2d2.parquet 415 0.9137 0.9034
+                      mval_prod.parquet 415 0.9128 0.9017
+                       mval_s14.parquet 415 0.9187 0.9078
+                       mval_six.parquet 415 0.9182 0.9073
+                      mval_swap.parquet 415 0.9192 0.9080
+                 mval_three_211.parquet 415 0.9166 0.9057

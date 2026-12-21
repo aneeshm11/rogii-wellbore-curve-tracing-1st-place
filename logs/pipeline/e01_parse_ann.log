@@ -1,0 +1,14 @@
+b06: 500 wells, 3587 curves, 35s
+b03: 500 wells, 3522 curves, 36s
+b05: 500 wells, 3834 curves, 36s
+b01: 500 wells, 3773 curves, 37s
+b04: 500 wells, 3868 curves, 37s
+b02: 500 wells, 3909 curves, 37s
+b12: 415 wells, 3120 curves, 29s
+b10: 499 wells, 3599 curves, 34s
+b07: 500 wells, 3800 curves, 36s
+b09: 500 wells, 3866 curves, 36s
+b11: 500 wells, 3781 curves, 36s
+b08: 499 wells, 4116 curves, 37s
+wells (5913, 22) curves (44775, 31) 74s
+test (1000, 11) 74s

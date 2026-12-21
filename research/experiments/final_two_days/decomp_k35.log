@@ -1,0 +1,11 @@
+[PM_K35] wells 415 windows 14650 | 578s
+plain : S 92.338 | L_tot 7.662 | L_miss 3.023 | L_spur 2.843 | L_P 0.972 | L_R 0.824
+rew   : S 91.396 | L_tot 8.604 | L_miss 3.786 | L_spur 2.863 | L_P 1.093 | L_R 0.861
+  bw    n  31: S 91.03 | L_tot 8.97 | L_miss 3.09 | L_spur 3.62 | L_P 1.41 | L_R 0.86
+  pal   n  25: S 86.99 | L_tot 13.01 | L_miss 8.35 | L_spur 2.21 | L_P 1.39 | L_R 1.06
+  rgb   n 329: S 92.53 | L_tot 7.47 | L_miss 2.78 | L_spur 2.91 | L_P 0.97 | L_R 0.81
+  rgba  n  30: S 96.08 | L_tot 3.92 | L_miss 1.14 | L_spur 1.80 | L_P 0.24 | L_R 0.74
+pairs 70450: P mean 0.9735 (glen-weighted 0.9814) | R mean 0.9821 (glen-weighted 0.9776) | F mean 0.9761
+P quantiles: 0.05:0.854 0.1:0.926 0.25:0.984 0.5:0.999
+R quantiles: 0.05:0.897 0.1:0.956 0.25:0.994 0.5:1.000
+missed near (best F 0.2-0.5) 1453.0 / far 1269.0 | spurious 2952 | pairs 70450 | G 73295

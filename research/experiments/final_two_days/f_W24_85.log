@@ -1,0 +1,1 @@
+W24_85                                   mean 0.9333 rew 0.9234 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.965 || plain +0.995 +- 0.157 pt | rew +0.944 +- 0.128 pt | better 236 worse 21 | n 415 | per window: pairs 4.1600 missed 0.2418 spurious 0.2306 | raw 13.94 MB/well | 110s

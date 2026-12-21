@@ -1,0 +1,4 @@
+counted rows in scored windows 94941 | kept by count oracle 73105 | kept by f 73325
+f@0.3: plain 0.91921 (-0.01) | mode-rew 0.90771 | test 0.90221 (-0.05 pts) | wells hurt 66 | 41s
+f@0.4: plain 0.91834 (-0.09) | mode-rew 0.90732 | test 0.90208 (-0.06 pts) | wells hurt 57 | 77s
+topk@0.35: plain 0.92712 (+0.78) | mode-rew 0.91363 | test 0.90886 (+0.62 pts) | wells hurt 53 | 118s

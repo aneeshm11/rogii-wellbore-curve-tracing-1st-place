@@ -1,0 +1,61 @@
+07:00:32 === a02r_s1664 start | cores [14, 23, 25, 27, 29, 30, 31, 33, 35, 37] | process
+07:00:32 preflight {'avail_gb': 723.8, 'load1': 26.4, 'ncpu': 176, 'gpu': 4, 'gpu_used_gb': 1.7, 'gpu_total_gb': 79.6} OK
+07:00:32 dropped 23 training wells with annotation/ink agreement < 0.5
+07:00:32 train wells 5475 | val wells 415
+07:00:34 resumed from step 213
+07:00:35 params 60.2 M
+07:01:28 step 250/14000 loss 94.773 cls 1.408 bce 2.119 dice 0.685 row 1.506 mult 0.057 sem 2.029 good 0.69 F 0.594 gn 672.4 lr 6.25e-05 | 4.2 img/s data 0.01 | gpu 70.0G rss 27.4G
+07:02:20 step 300/14000 loss 90.397 cls 1.516 bce 1.961 dice 0.638 row 1.353 mult 0.124 sem 1.955 good 0.72 F 0.642 gn 542.0 lr 7.50e-05 | 5.3 img/s data 0.01 | gpu 70.0G rss 27.4G
+07:03:08 step 350/14000 loss 87.781 cls 1.844 bce 1.756 dice 0.599 row 1.190 mult 0.056 sem 1.727 good 0.79 F 0.702 gn 472.9 lr 8.75e-05 | 5.9 img/s data 0.01 | gpu 70.0G rss 27.4G
+07:03:54 step 400/14000 loss 84.578 cls 1.818 bce 1.669 dice 0.569 row 1.062 mult 0.065 sem 1.649 good 0.83 F 0.736 gn 436.4 lr 1.00e-04 | 6.2 img/s data 0.00 | gpu 70.0G rss 27.4G
+07:04:41 step 450/14000 loss 83.603 cls 1.913 bce 1.616 dice 0.557 row 1.041 mult 0.057 sem 1.701 good 0.86 F 0.763 gn 405.2 lr 1.13e-04 | 6.3 img/s data 0.00 | gpu 70.0G rss 27.4G
+07:05:28 step 500/14000 loss 86.662 cls 2.140 bce 1.663 dice 0.556 row 1.039 mult 0.083 sem 1.701 good 0.83 F 0.744 gn 376.2 lr 1.25e-04 | 6.4 img/s data 0.00 | gpu 70.0G rss 27.4G
+07:06:17 step 550/14000 loss 82.943 cls 1.933 bce 1.643 dice 0.548 row 0.997 mult 0.065 sem 1.624 good 0.87 F 0.772 gn 356.8 lr 1.38e-04 | 6.4 img/s data 0.00 | gpu 70.0G rss 27.4G
+07:07:08 step 600/14000 loss 75.286 cls 1.879 bce 1.385 dice 0.497 row 0.851 mult 0.070 sem 1.707 good 0.90 F 0.812 gn 310.4 lr 1.50e-04 | 6.4 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:07:55 step 650/14000 loss 80.057 cls 1.818 bce 1.614 dice 0.532 row 0.961 mult 0.071 sem 1.435 good 0.88 F 0.781 gn 343.4 lr 1.63e-04 | 6.5 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:08:41 step 700/14000 loss 77.303 cls 1.887 bce 1.459 dice 0.512 row 0.916 mult 0.055 sem 1.674 good 0.91 F 0.818 gn 289.5 lr 1.75e-04 | 6.5 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:09:28 step 750/14000 loss 81.127 cls 1.917 bce 1.629 dice 0.542 row 0.989 mult 0.071 sem 1.520 good 0.83 F 0.751 gn 279.3 lr 1.88e-04 | 6.6 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:10:15 step 800/14000 loss 75.361 cls 1.861 bce 1.417 dice 0.496 row 0.812 mult 0.086 sem 1.380 good 0.90 F 0.811 gn 258.3 lr 2.00e-04 | 6.6 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:11:01 step 850/14000 loss 69.761 cls 1.552 bce 1.405 dice 0.485 row 0.826 mult 0.064 sem 1.453 good 0.91 F 0.831 gn 260.1 lr 2.00e-04 | 6.6 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:11:48 step 900/14000 loss 73.618 cls 1.818 bce 1.413 dice 0.494 row 0.813 mult 0.083 sem 1.460 good 0.92 F 0.821 gn 231.8 lr 2.00e-04 | 6.6 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:12:34 step 950/14000 loss 71.524 cls 1.468 bce 1.476 dice 0.499 row 0.928 mult 0.098 sem 1.724 good 0.91 F 0.830 gn 217.0 lr 2.00e-04 | 6.6 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:13:21 step 1000/14000 loss 74.085 cls 1.700 bce 1.484 dice 0.506 row 0.856 mult 0.044 sem 1.427 good 0.87 F 0.791 gn 244.5 lr 2.00e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:14:10 step 1050/14000 loss 72.200 cls 1.443 bce 1.536 dice 0.501 row 0.884 mult 0.096 sem 1.430 good 0.89 F 0.819 gn 224.7 lr 2.00e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:14:57 step 1100/14000 loss 62.928 cls 1.442 bce 1.222 dice 0.440 row 0.667 mult 0.046 sem 1.324 good 0.96 F 0.878 gn 201.4 lr 2.00e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:15:43 step 1150/14000 loss 66.782 cls 1.395 bce 1.349 dice 0.469 row 0.771 mult 0.079 sem 1.455 good 0.92 F 0.834 gn 199.0 lr 2.00e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:16:30 step 1200/14000 loss 62.115 cls 1.188 bce 1.273 dice 0.456 row 0.726 mult 0.057 sem 1.299 good 0.93 F 0.853 gn 197.8 lr 2.00e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:17:16 step 1250/14000 loss 62.705 cls 1.251 bce 1.277 dice 0.460 row 0.731 mult 0.063 sem 1.280 good 0.93 F 0.853 gn 181.6 lr 1.99e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:18:03 step 1300/14000 loss 66.806 cls 1.377 bce 1.361 dice 0.472 row 0.781 mult 0.082 sem 1.417 good 0.92 F 0.836 gn 219.7 lr 1.99e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:18:49 step 1350/14000 loss 64.474 cls 1.309 bce 1.332 dice 0.457 row 0.729 mult 0.108 sem 1.376 good 0.92 F 0.841 gn 184.1 lr 1.99e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:19:36 step 1400/14000 loss 61.007 cls 1.162 bce 1.261 dice 0.450 row 0.705 mult 0.091 sem 1.266 good 0.94 F 0.862 gn 188.1 lr 1.99e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:20:22 step 1450/14000 loss 62.497 cls 1.212 bce 1.286 dice 0.462 row 0.740 mult 0.095 sem 1.339 good 0.94 F 0.857 gn 161.3 lr 1.99e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:21:09 step 1500/14000 loss 64.989 cls 1.183 bce 1.356 dice 0.469 row 0.811 mult 0.072 sem 2.210 good 0.93 F 0.849 gn 169.2 lr 1.99e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:21:58 step 1550/14000 loss 61.849 cls 1.144 bce 1.291 dice 0.458 row 0.729 mult 0.075 sem 1.383 good 0.92 F 0.845 gn 160.2 lr 1.98e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:22:45 step 1600/14000 loss 64.812 cls 1.353 bce 1.324 dice 0.460 row 0.760 mult 0.082 sem 1.352 good 0.92 F 0.835 gn 193.1 lr 1.98e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:23:31 step 1650/14000 loss 62.193 cls 1.256 bce 1.282 dice 0.449 row 0.671 mult 0.077 sem 1.274 good 0.92 F 0.852 gn 181.8 lr 1.98e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:24:18 step 1700/14000 loss 59.303 cls 1.144 bce 1.220 dice 0.432 row 0.683 mult 0.037 sem 1.502 good 0.95 F 0.873 gn 184.7 lr 1.98e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:25:05 step 1750/14000 loss 57.620 cls 1.096 bce 1.178 dice 0.430 row 0.666 mult 0.043 sem 1.233 good 0.95 F 0.873 gn 179.9 lr 1.97e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:25:52 step 1800/14000 loss 58.801 cls 1.125 bce 1.222 dice 0.434 row 0.643 mult 0.070 sem 1.242 good 0.91 F 0.852 gn 168.5 lr 1.97e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:26:39 step 1850/14000 loss 59.391 cls 1.007 bce 1.271 dice 0.456 row 0.721 mult 0.066 sem 1.295 good 0.93 F 0.851 gn 156.6 lr 1.97e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:27:25 step 1900/14000 loss 60.435 cls 1.031 bce 1.298 dice 0.451 row 0.737 mult 0.041 sem 1.426 good 0.92 F 0.849 gn 173.4 lr 1.97e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:28:12 step 1950/14000 loss 59.015 cls 1.109 bce 1.221 dice 0.431 row 0.659 mult 0.066 sem 1.304 good 0.93 F 0.851 gn 167.8 lr 1.96e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:28:58 step 2000/14000 loss 60.048 cls 1.120 bce 1.256 dice 0.449 row 0.698 mult 0.044 sem 1.496 good 0.94 F 0.864 gn 164.0 lr 1.96e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.5G
+07:29:13 VAL step 2000 loss 8.076 cls 0.839 bce 1.096 dice 0.408 row 0.616 mult 0.049 sem 1.271 good 0.952 F 0.898 mult_ok 0.982
+07:30:00 step 2050/14000 loss 56.805 cls 1.028 bce 1.180 dice 0.427 row 0.633 mult 0.054 sem 1.303 good 0.94 F 0.867 gn 152.2 lr 1.96e-04 | 6.8 img/s data 0.00 | gpu 70.0G rss 27.6G
+07:31:00 step 2100/14000 loss 57.046 cls 1.010 bce 1.173 dice 0.428 row 0.687 mult 0.044 sem 1.223 good 0.95 F 0.877 gn 152.2 lr 1.95e-04 | 6.7 img/s data 0.00 | gpu 70.0G rss 28.1G
+07:32:19 step 2150/14000 loss 55.722 cls 1.044 bce 1.144 dice 0.415 row 0.602 mult 0.068 sem 1.236 good 0.95 F 0.876 gn 137.5 lr 1.95e-04 | 6.6 img/s data 0.00 | gpu 71.1G rss 28.3G
+07:33:45 step 2200/14000 loss 55.385 cls 1.031 bce 1.117 dice 0.420 row 0.624 mult 0.062 sem 1.314 good 0.95 F 0.887 gn 137.5 lr 1.95e-04 | 6.5 img/s data 0.00 | gpu 71.1G rss 28.4G
+07:34:47 step 2250/14000 loss 55.797 cls 1.032 bce 1.134 dice 0.415 row 0.624 mult 0.093 sem 1.306 good 0.95 F 0.878 gn 151.6 lr 1.94e-04 | 6.5 img/s data 0.00 | gpu 71.1G rss 28.2G
+07:35:34 step 2300/14000 loss 57.465 cls 1.007 bce 1.186 dice 0.433 row 0.689 mult 0.039 sem 1.348 good 0.94 F 0.869 gn 150.9 lr 1.94e-04 | 6.5 img/s data 0.00 | gpu 71.1G rss 28.2G
+07:36:21 step 2350/14000 loss 56.574 cls 0.946 bce 1.199 dice 0.435 row 0.692 mult 0.044 sem 1.465 good 0.93 F 0.861 gn 145.8 lr 1.93e-04 | 6.5 img/s data 0.00 | gpu 71.1G rss 28.1G
+07:37:08 step 2400/14000 loss 55.959 cls 0.922 bce 1.166 dice 0.419 row 0.651 mult 0.064 sem 1.645 good 0.94 F 0.873 gn 162.8 lr 1.93e-04 | 6.5 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:37:54 step 2450/14000 loss 54.356 cls 1.011 bce 1.133 dice 0.405 row 0.603 mult 0.041 sem 1.269 good 0.96 F 0.895 gn 162.9 lr 1.92e-04 | 6.5 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:38:41 step 2500/14000 loss 52.731 cls 0.883 bce 1.090 dice 0.408 row 0.605 mult 0.060 sem 1.400 good 0.96 F 0.888 gn 137.4 lr 1.92e-04 | 6.5 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:39:30 step 2550/14000 loss 56.766 cls 1.021 bce 1.215 dice 0.418 row 0.633 mult 0.063 sem 1.532 good 0.93 F 0.862 gn 162.8 lr 1.92e-04 | 6.5 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:40:17 step 2600/14000 loss 53.996 cls 0.921 bce 1.145 dice 0.409 row 0.669 mult 0.022 sem 1.285 good 0.95 F 0.891 gn 137.8 lr 1.91e-04 | 6.5 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:41:04 step 2650/14000 loss 55.338 cls 0.825 bce 1.209 dice 0.430 row 0.722 mult 0.086 sem 1.278 good 0.93 F 0.863 gn 124.5 lr 1.91e-04 | 6.6 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:41:51 step 2700/14000 loss 51.502 cls 0.858 bce 1.069 dice 0.396 row 0.588 mult 0.114 sem 1.193 good 0.94 F 0.886 gn 140.7 lr 1.90e-04 | 6.6 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:42:38 step 2750/14000 loss 53.396 cls 0.951 bce 1.100 dice 0.408 row 0.579 mult 0.065 sem 1.221 good 0.95 F 0.889 gn 137.2 lr 1.90e-04 | 6.6 img/s data 0.00 | gpu 71.7G rss 28.1G
+07:43:25 step 2800/14000 loss 55.117 cls 1.037 bce 1.149 dice 0.409 row 0.596 mult 0.066 sem 1.221 good 0.93 F 0.863 gn 136.1 lr 1.89e-04 | 6.6 img/s data 0.00 | gpu 71.7G rss 28.2G
+07:44:09 STOP: stop file
+07:44:12 === done at step 2847, 2617s, peak rss 28.5 GB

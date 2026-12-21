@@ -1,0 +1,12 @@
+12-20 09:46:26 x06: 09:46:25 === done at step 16000, 15176s, peak rss 231.9 GB
+/workspace/rogii/work/runs/x09_s301/pred_fvall.py
+/workspace/rogii/work/runs/x06_s302/pred_fvall.py
+/workspace/rogii/work/runs/x06_s302/pred_fx0.py
+/workspace/rogii/work/runs/x06_s302/pred_fx1.py
+12-20 09:46:52 submitted x09_s301 fvall
+12-20 10:02:32 x09_s301 fvall: 10:02:28 === done 16161 windows in 954s (oom retries 0)
+12-20 10:02:52 submitted x06_s302 fvall
+12-20 10:03:12 submitted x06_s302 fx0
+12-20 10:32:33 x06_s302 fvall: 10:32:26 === done 16161 windows in 1792s (oom retries 0)
+12-20 10:32:53 submitted x06_s302 fx1
+12-20 11:01:34 x06_s302 fx0: 11:01:24 === done 30595 windows in 3510s (oom retries 0)

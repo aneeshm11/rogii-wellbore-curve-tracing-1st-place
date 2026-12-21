@@ -1,0 +1,10 @@
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 112949 -> kept 97653 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 125880 -> kept 104917 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 115516 -> kept 98547 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113885 -> kept 97915 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 6 | candidates in 595132 -> clusters 124769 | seen by all members 84302 | errors 0 | 13s
+415 wells, 124769 clusters, members 6; seen by: m0 0.78, m1 0.79, m2 0.78, m3 0.78, m4 0.79, m5 0.84 | all 0.68
+[first] best tau 0.35 | mean 0.9184 | reweighted 0.9065 | bw:0.895 pal:0.857 rgb:0.922 rgba:0.958 | unfamiliar 0.8552 familiar 0.9319 | 47s
+[fused] best tau 0.35 | mean 0.9191 | reweighted 0.9080 | bw:0.899 pal:0.860 rgb:0.922 rgba:0.958 | unfamiliar 0.8556 familiar 0.9327 | 88s

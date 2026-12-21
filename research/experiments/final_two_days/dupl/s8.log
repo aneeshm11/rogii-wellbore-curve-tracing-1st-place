@@ -1,0 +1,5 @@
+/workspace/scratch/fx/dupl/spread.py:21: RuntimeWarning: Mean of empty slice
+  for j, i in enumerate(np.argsort([np.nanmean(x) for x in xs])):
+/workspace/scratch/fx/dupl/spread.py:21: RuntimeWarning: Mean of empty slice
+  for j, i in enumerate(np.argsort([np.nanmean(x) for x in xs])):
+/workspace/scratch/fx/dupl/viz/s8.png (660, 2028, 3)

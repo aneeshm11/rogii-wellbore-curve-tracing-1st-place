@@ -1,0 +1,6 @@
+features mode + []: test mean prediction 0.9081 | b12 in-sample R2 0.018 | coef []
+features mode + ['unc']: test mean prediction 0.9076 | b12 in-sample R2 0.039 | coef [-0.132]
+features mode + ['dis']: test mean prediction 0.9080 | b12 in-sample R2 0.034 | coef [-0.174]
+features mode + ['unc', 'dis']: test mean prediction 0.9077 | b12 in-sample R2 0.039 | coef [-0.113, -0.034]
+
+mean unc / dis: b12 0.1575 / 0.0912 | test 0.1557 / 0.0906

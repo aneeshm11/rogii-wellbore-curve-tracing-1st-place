@@ -1,0 +1,4 @@
+option 2 share 0.125: ~41 wells | AUC 0.7890 | hit rate of the best rows 0.00:0.9737 0.50:0.9932 0.75:0.9964 0.90:0.9981 | 44s
+option 2 share 0.25: ~83 wells | AUC 0.8028 | hit rate of the best rows 0.00:0.9737 0.50:0.9932 0.75:0.9977 0.90:0.9985 | 102s
+option 2 share 0.5: ~166 wells | AUC 0.8048 | hit rate of the best rows 0.00:0.9737 0.50:0.9933 0.75:0.9973 0.90:0.9987 | 200s
+option 2 share 1.0: ~332 wells | AUC 0.8173 | hit rate of the best rows 0.00:0.9737 0.50:0.9940 0.75:0.9982 0.90:0.9990 | 367s

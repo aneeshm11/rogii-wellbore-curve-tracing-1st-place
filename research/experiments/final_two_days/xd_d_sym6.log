@@ -1,0 +1,1 @@
+d_sym6                                   mean 0.8951 rew 0.8953 | bw:0.889 gray:0.756 pal:0.905 rgb:0.895 rgba:0.901 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0601 missed 0.3314 spurious 0.4299 | raw 3.31 MB/well | 86s

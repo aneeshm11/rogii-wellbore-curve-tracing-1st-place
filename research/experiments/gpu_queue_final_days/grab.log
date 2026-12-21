@@ -1,0 +1,9 @@
+12:02:09 GPU 2 free (0 MiB) -> starting host
+gpu-host-2 up on GPU 2 (process)
+12:02:12 host rc 0
+12:02:12 submitted i02_s201 (qsub process)
+2, 74853 MiB, 90 %
+12:02:15 pseudo-annotated wells added: 1406 ({'rgb': 890, 'bw': 222, 'pal': 209, 'rgba': 81, 'gray': 4})
+12:02:15 train wells 6881 | val wells 415
+12:02:17 params 60.4 M
+12:03:12 GRAB DONE

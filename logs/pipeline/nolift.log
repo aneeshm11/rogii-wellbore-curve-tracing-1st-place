@@ -1,0 +1,3 @@
+[s_nolift_unf tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9109 | reweighted 0.8996 | bw:0.892 pal:0.850 rgb:0.913 rgba:0.956 | 39s
+[s_nolift2 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9108 | reweighted 0.8994 | bw:0.892 pal:0.849 rgb:0.913 rgba:0.956 | 41s
+[s_nolift tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9106 | reweighted 0.8991 | bw:0.892 pal:0.848 rgb:0.913 rgba:0.956 | 41s

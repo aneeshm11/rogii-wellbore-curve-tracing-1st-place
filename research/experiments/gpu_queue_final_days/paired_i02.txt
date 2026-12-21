@@ -1,0 +1,12 @@
+PM_s60_w2              n 415 | plain -0.008 +- 0.023 | rew +0.002 +- 0.043 | halves -0.021 / +0.005 | better 64 worse 61 | bw:+0.00 pal:+0.06 rgb:-0.02 rgba:+0.03 | unfamiliar -0.147 familiar +0.021
+PM_s60_w6              n 415 | plain +0.005 +- 0.048 | rew +0.018 +- 0.061 | halves +0.073 / -0.063 | better 78 worse 95 | bw:+0.00 pal:+0.10 rgb:+0.00 rgba:-0.06 | unfamiliar -0.269 familiar +0.063
+PM_s60_w12             n 415 | plain -0.103 +- 0.076 | rew -0.090 +- 0.090 | halves -0.006 / -0.200 | better 60 worse 127 | bw:+0.00 pal:-0.11 rgb:-0.12 rgba:-0.06 | unfamiliar -0.692 familiar +0.023
+BW_s61_bw1             n 415 | plain +0.020 +- 0.097 | rew -0.060 +- 0.089 | halves -0.005 / +0.045 | better 202 worse 182 | bw:-0.07 pal:-0.46 rgb:+0.07 rgba:-0.04 | unfamiliar -0.035 familiar +0.032
+BW_s61_bw3             n 415 | plain +0.002 +- 0.100 | rew -0.107 +- 0.109 | halves -0.004 / +0.008 | better 205 worse 184 | bw:-0.32 pal:-0.46 rgb:+0.07 rgba:-0.04 | unfamiliar -0.042 familiar +0.011
+X_s60_w6_p25           n 415 | plain -0.012 +- 0.030 | rew -0.009 +- 0.046 | halves +0.001 / -0.026 | better 55 worse 77 | bw:+0.00 pal:+0.00 rgb:-0.02 rgba:+0.08 | unfamiliar -0.186 familiar +0.024
+X_s60_w6_p35           n 415 | plain -0.031 +- 0.050 | rew -0.010 +- 0.060 | halves +0.028 / -0.090 | better 64 worse 97 | bw:+0.00 pal:+0.08 rgb:-0.05 rgba:+0.08 | unfamiliar -0.368 familiar +0.041
+X_s60_w6_p50           n 415 | plain -0.102 +- 0.068 | rew -0.098 +- 0.090 | halves -0.034 / -0.170 | better 56 worse 117 | bw:+0.00 pal:-0.17 rgb:-0.13 rgba:+0.13 | unfamiliar -0.642 familiar +0.013
+X_s60_w6_q35b50        n 415 | plain -0.049 +- 0.052 | rew -0.041 +- 0.070 | halves +0.003 / -0.101 | better 58 worse 104 | bw:+0.00 pal:-0.04 rgb:-0.07 rgba:+0.08 | unfamiliar -0.445 familiar +0.036
+X_s60_w6_up35          n 415 | plain -0.030 +- 0.044 | rew +0.009 +- 0.058 | halves -0.002 / -0.058 | better 48 worse 85 | bw:+0.00 pal:+0.22 rgb:-0.06 rgba:+0.08 | unfamiliar -0.252 familiar +0.018
+X_s60_w6_dn35          n 415 | plain -0.004 +- 0.027 | rew -0.022 +- 0.023 | halves +0.026 / -0.034 | better 45 worse 47 | bw:+0.00 pal:-0.14 rgb:+0.01 rgba:+0.00 | unfamiliar -0.115 familiar +0.020
+20:41:09 AFTER FUSION DONE

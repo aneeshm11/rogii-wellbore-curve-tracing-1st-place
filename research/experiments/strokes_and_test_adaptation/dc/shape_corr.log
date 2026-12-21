@@ -1,0 +1,11 @@
+kept counted candidates 73325 | paired share 0.956 | 20s
+                  n  paired  f_mean
+rb                                 
+(-0.01, 0.5]  20953   0.945   0.961
+(0.5, 0.8]     9976   0.951   0.962
+(0.8, 0.9]     5578   0.951   0.962
+(0.9, 0.95]    6366   0.973   0.975
+(0.95, 0.98]  10359   0.983   0.980
+(0.98, 1.0]   19725   0.957   0.970
+|r| >= 0.95: weaker of the two (f < partner f) paired share 0.944 n 14549 | stronger 0.987 n 15535
+unpaired kept with |r| >= 0.95: 1013 of all unpaired kept 3191

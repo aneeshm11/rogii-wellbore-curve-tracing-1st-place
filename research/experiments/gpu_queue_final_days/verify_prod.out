@@ -1,0 +1,10 @@
+sample_submission ids 1000 (unique 1000) | wells with candidates 1000
+base frame vs uploaded submission 15: byte-identical 8/8 | 31s
+[None] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 672292 max 2381385 (limit 5,000,000) | raw 8.76 GB | zip 0.653 GB | md5 98614e1c488c7667f321d6a44080a2bd | 364s
+total 642480
+drwxrwxr-x   2 user user       126 Dec 19 15:40 .
+drwxrwxr-x 172 user user      8192 Dec 19 15:34 ..
+-rw-rw-r--   1 user user       517 Dec 19 15:40 manifest.json
+-rw-rw-r--   1 user user 652777429 Dec 19 15:40 submission.csv.zip
+98614e1c488c7667f321d6a44080a2bd /workspace/rogii/subs/verify_prod_1219b/submission.csv.zip
+15:40:31 VERIFY PROD DONE

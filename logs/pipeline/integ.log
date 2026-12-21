@@ -1,0 +1,14 @@
+wells ['f2091ad8', 'f339808f', 'f8987ec5', 'fa9f6fd6', 'fbaf8c72', 'ff253a33'] ['rgb', 'rgb', 'pal', 'pal', 'rgba', 'bw'] windows 29
+fields: ['endr', 'hi', 'lo', 'msc', 'mult', 'phi', 'plo', 'prob', 'qual', 'src', 'ya', 'yb', 'zcol', 'zfrac'] | candidates per window: [48, 48, 48, 48, 48, 48] | below 0.05: [14, 8, 26, 20, 20, 1] | 163s
+6 wells, 1115 candidates, counted by the metric 833, paired share 0.107, 18s
+done 18s
+fitted on 833 candidates of 6 wells -> /workspace/scratch/integ/m.txt
+done 2s
+scored 1115 candidates of 6 wells; mean s2 0.092, share >= 0.4: 0.076
+done 1s
+6 wells -> 5 with pseudo-annotation | errors 0 | clean windows 14/29 | curves/well 3.2 | by mode {'pal': 2, 'rgb': 1, 'rgba': 1, 'bw': 1} | 1s
+6 wells, members 2 | candidates in 1700 -> clusters 1374 | seen by all members 326 | errors 0 | 0s
+6 wells, 1207 candidates, counted by the metric 905, paired share 0.098, 18s
+done 18s
+6 wells from /workspace/scratch/integ/c01
+[tau=0.6 use_mult=False] mean 0.6132 | reweighted 0.5930 | bw:0.964(1) pal:0.351(2) rgb:0.511(2) rgba:0.993(1) | 1s

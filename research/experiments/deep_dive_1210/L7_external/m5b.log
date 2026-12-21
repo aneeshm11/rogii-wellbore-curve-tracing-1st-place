@@ -1,0 +1,22 @@
+b12 reweighted to test mode mix: 0.382
+b12 reweighted to test mode x familiarity mix: 0.404
+
+Top test families by expected keep/drop error mass:
+           test_wells  test_err  test_err_per_win  b12_wells  b12_err_per_win  train_wells_b01_11  share_of_test_err
+m    W                                                                                                              
+rgb  1700         212  3247.752             0.266      139.0            0.324                2040              0.216
+     1650          73   788.650             0.330       39.0            0.414                 480              0.053
+pal  869           28   698.342             1.027        3.0            0.013                  29              0.047
+     909           27   603.123             0.797        9.0            0.528                  32              0.040
+rgb  1275          38   435.365             0.425       17.0            0.342                 208              0.029
+     1696          13   416.918             0.866        5.0            0.485                 110              0.028
+rgba 1700          16   415.556             0.424        2.0            0.431                 104              0.028
+pal  1010          28   398.273             0.881        0.0              NaN                  37              0.027
+bw   1776           2   368.080             1.829        0.0              NaN                   3              0.025
+rgb  850           20   295.385             0.446       21.0            0.381                 200              0.020
+bw   1700           4   279.119             0.992        0.0              NaN                   2              0.019
+     2064          43   269.447             0.155        1.0            0.003                  58              0.018
+pal  949           10   261.500             1.040        0.0              NaN                  11              0.017
+rgb  1695           2   231.061             1.914        0.0              NaN                   1              0.015
+pal  889           11   215.786             0.718        0.0              NaN                   9              0.014
+share of test expected-error mass in families with < 3 b12 wells: 0.486

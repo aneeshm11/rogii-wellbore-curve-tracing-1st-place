@@ -1,0 +1,4 @@
+missed annotated stretches inside pairs, first-order points of the final score: total 0.663 pt | 20s
+  rows the kept curve lacks: 0.169 pt = one of our 12 models traces it 0.099 | only under another kept curve (swap) 0.016 | only under a dropped candidate 0.008 | nobody 0.046
+  rows where it runs elsewhere: 0.494 pt = one of our 12 models traces it 0.138 | only under another kept curve (swap) 0.050 | only under a dropped candidate 0.006 | nobody 0.299
+  by number of models that trace the missed stretch: {1: 0.038, 2: 0.025, 3: 0.019, 4: 0.017, 5: 0.016, 6: 0.015, 7: 0.014, 8: 0.017, 9: 0.053, 10: 0.013, 11: 0.01, 12: 0.0}

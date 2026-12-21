@@ -1,0 +1,5 @@
+05:53:34 GPU 1: 4605 MiB
+05:53:35 entry /workspace/rogii/work/runs/r53_ribc/ribt_r53.py
+host says: OK
+06:07:15 test_col: 06:07:12 === done 8317 regions (45098 colour crops) in 753s
+06:07:15 GPU TEST PART r53 DONE

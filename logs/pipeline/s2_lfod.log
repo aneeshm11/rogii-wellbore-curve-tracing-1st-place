@@ -1,0 +1,6 @@
+b12: 415 wells, 92545 labelled, AUC of the class score 0.9649 | extra: 1059 wells, 242943 rows | 1s
+wg       AUC 0.97214 | logloss 0.17548 | 30s
+lfo      AUC 0.96369 | logloss 0.18509 | 72s
+lfo_xa   AUC 0.96640 | logloss 0.16275 | 194s
+wg_xa    AUC 0.97218 | logloss 0.15957 | 268s
+written /workspace/scratch/pkg/lfod.parquet

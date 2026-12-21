@@ -1,0 +1,36 @@
+
+rgb_1650: training wells 480; annotated curves per scored window (rounded) distribution: {1.0: 29, 2.0: 90, 3.0: 41, 4.0: 42, 5.0: 75, 6.0: 128, 7.0: 39, 8.0: 8, 9.0: 12, 10.0: 4, 11.0: 2, 12.0: 4, 13.0: 1, 14.0: 2, 16.0: 1, 17.0: 1, 21.0: 1}
+b12 wells: actual annotated/window (rounded) vs our kept in-zone/window and score:
+        n      s    kin  kin_min  kin_max
+ann_r                                    
+1.0     2  0.970  1.750    1.500    2.000
+2.0     5  0.973  2.040    1.745    2.456
+3.0     6  0.823  4.745    2.278    6.000
+4.0     3  0.923  4.841    4.000    5.667
+5.0     5  0.688  4.624    3.000    6.000
+6.0    15  0.963  6.019    5.108    6.283
+8.0     2  0.762  6.887    6.750    7.024
+9.0     1  0.659  5.000    5.000    5.000
+test wells: our kept in-zone per window (histogram): [0, 16, 8, 2, 11, 31, 3, 2] bins [0,1.5,2.5,3.5,4.5,5.5,6.5,8,20]
+b12 wells: our kept in-zone per window (histogram): [0, 8, 1, 4, 5, 19, 2, 0]
+per-window kept-count std, b12 wells by actual regime: {1.0: 0.25, 2.0: 0.21, 3.0: 0.56, 4.0: 0.32, 5.0: 1.38, 6.0: 0.56, 8.0: 1.06, 9.0: 0.0} | test wells mean: 0.39
+
+rgb_1700: training wells 2039; annotated curves per scored window (rounded) distribution: {1.0: 354, 2.0: 536, 3.0: 177, 4.0: 82, 5.0: 27, 6.0: 65, 7.0: 25, 8.0: 54, 9.0: 57, 10.0: 177, 11.0: 436, 12.0: 44, 13.0: 2, 14.0: 1, 15.0: 1, 16.0: 1}
+b12 wells: actual annotated/window (rounded) vs our kept in-zone/window and score:
+        n      s     kin  kin_min  kin_max
+ann_r                                     
+1.0    19  0.911   1.687    0.990    2.762
+2.0    38  0.942   1.929    1.000    2.630
+3.0     6  0.950   2.517    1.100    4.000
+4.0     6  0.922   3.431    2.469    4.857
+5.0     3  0.904   5.539    5.056    6.403
+6.0     4  0.949   6.174    5.918    6.699
+7.0     3  0.882   6.651    6.012    7.214
+8.0     1  0.882   5.744    5.744    5.744
+9.0     2  0.908   9.238    7.429   11.048
+10.0   17  0.944  10.494   10.032   11.259
+11.0   38  0.945  10.919   10.000   11.500
+12.0    2  0.912  11.863   11.625   12.101
+test wells: our kept in-zone per window (histogram): [20, 65, 9, 5, 7, 25, 2, 79] bins [0,1.5,2.5,3.5,4.5,5.5,6.5,8,20]
+b12 wells: our kept in-zone per window (histogram): [10, 50, 5, 3, 3, 6, 4, 58]
+per-window kept-count std, b12 wells by actual regime: {1.0: 0.34, 2.0: 0.22, 3.0: 0.15, 4.0: 0.69, 5.0: 0.93, 6.0: 0.46, 7.0: 0.41, 8.0: 1.72, 9.0: 1.31, 10.0: 0.99, 11.0: 1.1, 12.0: 1.66} | test wells mean: 0.65

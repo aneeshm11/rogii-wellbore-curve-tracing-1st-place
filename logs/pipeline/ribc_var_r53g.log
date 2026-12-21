@@ -1,0 +1,16 @@
+06:24:59 val dump: 415 wells | regions 8361, substituted 7049 in 216 wells (geometry transplanted to 32943 base candidates; unfiltered fallback in 525 regions; unfiltered strands added beside colour strands 0) | base candidates removed 5599, specialist strands added 5788 | candidates 112760 -> 112949 | 9s
+06:32:26 pipeline: 06:32:26 held-out CV: BEST s2 tau 0.3: mean 0.9175 reweighted 0.9065 | raw tau 0.5: mean 0.9139 reweighted 0.9028 [s2 tau=0.35] mean 0.9173 | reweighted 0.9062 | bw:0.899 pal:0.857 rgb:0.920 rgba:0.957 
+--- fitted on the substituted table (sB) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9180 | plain +0.207 +- 0.059 pt | reweighted +0.212 +- 0.074 pt | better 93 worse 66
+reweighted levels: a 0.9043 b 0.9064
+wells with substituted regions     n  216 | a 0.9026 b 0.9069 | plain +0.425 +- 0.099 pt | reweighted +0.519 +- 0.153 pt | better 88 worse 58
+wells without (refit noise only)   n  199 | a 0.9303 b 0.9300 | plain -0.029 +- 0.056 pt | reweighted -0.032 +- 0.037 pt | better 5 worse 8
+contribution to the total: substituted wells plain +0.221 pt, reweighted +0.230 pt | other wells plain -0.014 pt, reweighted -0.018 pt
+  substituted, rgb                 n  199 | a 0.9051 b 0.9092 | plain +0.415 +- 0.096 pt | reweighted +0.415 +- 0.096 pt | better 81 worse 53
+  substituted, rgba                n    5 | a 0.9066 b 0.9000 | plain -0.655 +- 1.081 pt | reweighted -0.655 +- 0.967 pt | better 2 worse 2
+  substituted, pal                 n   12 | a 0.8602 b 0.8706 | plain +1.038 +- 0.666 pt | reweighted +1.038 +- 0.637 pt | better 5 worse 3
+--- base models applied to the substituted candidates (sA) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9181 | plain +0.223 +- 0.050 pt | reweighted +0.209 +- 0.067 pt | better 80 worse 47
+reweighted levels: a 0.9043 b 0.9063
+wells with substituted regions     n  216 | a 0.9026 b 0.9069 | plain +0.429 +- 0.094 pt | reweighted +0.471 +- 0.148 pt | better 80 worse 47
+06:45:28 VARIANT r53g DONE

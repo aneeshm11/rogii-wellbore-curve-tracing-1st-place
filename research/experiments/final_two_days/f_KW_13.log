@@ -1,0 +1,1 @@
+KW_13                                    mean 0.9334 rew 0.9235 | bw:0.917 pal:0.880 rgb:0.936 rgba:0.965 || plain +0.997 +- 0.157 pt | rew +0.953 +- 0.129 pt | better 236 worse 22 | n 415 | per window: pairs 4.1594 missed 0.2424 spurious 0.2312 | raw 14.91 MB/well | 112s

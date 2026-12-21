@@ -1,0 +1,17 @@
+4 wells, 180 candidates, counted by the metric 180, paired share 0.622, 12s
+done 12s
+6 wells, 428 candidates, counted by the metric 270, paired share 0.619, 4s
+done 4s
+out-of-fold: 6 wells, 428 candidates, labelled 270, embedding dim 256, 0s
+pca 8: explained variance 0.762
+/workspace/env/lib/python3.12/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+  fold 0: train 34 -> AUC on held-out wells: class score 0.9493 | embedding classifier 0.8930 | 0s
+/workspace/env/lib/python3.12/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+  fold 1: train 236 -> AUC on held-out wells: class score 1.0000 | embedding classifier 1.0000 | 1s
+OUT-OF-FOLD: AUC class score 0.9557 -> embedding classifier 0.7518 | log loss 0.2545 -> 0.7971
+/workspace/env/lib/python3.12/site-packages/sklearn/utils/validation.py:2739: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+applied to /workspace/scratch/embtest/val: 4 wells, 180 candidates | AUC class score 0.9299 -> embedding classifier 0.9326
+done 1s

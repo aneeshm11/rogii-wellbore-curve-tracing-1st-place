@@ -1,0 +1,4 @@
+[PM_K35] pairs 70427 | S-relevant: mean P 0.9736 R 0.9823 | precision-side loss by distance band (pt plain, first order):
+  4-6 px: 0.352 | 6-8 px: 0.111 | 8-12 px: 0.086 | 12-24 px: 0.111 | 24-48 px: 0.100 | >48 px: 0.042 | total 0.802
+recall-side loss by distance band (pt plain, first order):
+  4-6 px: 0.144 | 6-8 px: 0.081 | 8-12 px: 0.095 | 12-24 px: 0.140 | 24-48 px: 0.126 | >48 px: 0.054 | total 0.639

@@ -1,0 +1,5 @@
+wells 1499 windows 56726 pairs 254016 | S plain 0.9021 | P mean 0.9473 R mean 0.9738 | row hit share mean 0.9494 | 944s
+shard 0/3: 500 wells | strips 150725 | all left out -8.010 pt | perfect choice +0.487 pt | errors 0 | 219s
+shard 1/3: 500 wells | strips 152675 | all left out -8.511 pt | perfect choice +0.391 pt | errors 0 | 248s
+shard 2/3: 499 wells | strips 148016 | all left out -8.305 pt | perfect choice +0.246 pt | errors 0 | 239s
+10:02:42 FRAME x09own DONE

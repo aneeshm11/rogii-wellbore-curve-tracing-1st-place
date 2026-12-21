@@ -1,0 +1,10 @@
+loaded 2
+base                             log loss 0.1869 | test mix 0.1847 | AUC 0.9717 | by batch [0.2096, 0.1599, 0.1908] | by type {'bw': 0.1816, 'pal': 0.1755, 'rgb': 0.1922, 'rgba': 0.1454} | 14s
+250 trees                        log loss 0.1760 | test mix 0.1754 | AUC 0.9718 | by batch [0.1939, 0.154, 0.1798] | by type {'bw': 0.1738, 'pal': 0.172, 'rgb': 0.1795, 'rgba': 0.1445} | 21s
+min 300                          log loss 0.1878 | test mix 0.1854 | AUC 0.9715 | by batch [0.2105, 0.1604, 0.1922] | by type {'bw': 0.18, 'pal': 0.1776, 'rgb': 0.1934, 'rgba': 0.1454} | 42s
+lambda 50                        log loss 0.1843 | test mix 0.1818 | AUC 0.9701 | by batch [0.2076, 0.1579, 0.1868] | by type {'bw': 0.1755, 'pal': 0.1748, 'rgb': 0.1895, 'rgba': 0.1444} | 64s
+extra trees                      log loss 0.1836 | test mix 0.1808 | AUC 0.9712 | by batch [0.2048, 0.1573, 0.1883] | by type {'bw': 0.1737, 'pal': 0.1726, 'rgb': 0.1893, 'rgba': 0.1414} | 81s
+wells sqrt, min 300, col 0.3     log loss 0.1910 | test mix 0.1881 | AUC 0.9724 | by batch [0.2116, 0.1627, 0.1982] | by type {'bw': 0.1769, 'pal': 0.1836, 'rgb': 0.1972, 'rgba': 0.1447} | 96s
+no cc_/wl_                       log loss 0.1869 | test mix 0.1847 | AUC 0.9712 | by batch [0.2102, 0.1595, 0.1907] | by type {'bw': 0.1779, 'pal': 0.1795, 'rgb': 0.1922, 'rgba': 0.1472} | 112s
+no trk_                          log loss 0.1877 | test mix 0.1859 | AUC 0.9713 | by batch [0.208, 0.1627, 0.1918] | by type {'bw': 0.1827, 'pal': 0.1783, 'rgb': 0.1921, 'rgba': 0.1501} | 126s
+bag wells 8                      log loss 0.1855 | test mix 0.1837 | AUC 0.9722 | by batch [0.2073, 0.1583, 0.1905] | by type {'bw': 0.1759, 'pal': 0.1805, 'rgb': 0.1906, 'rgba': 0.1457} | 224s

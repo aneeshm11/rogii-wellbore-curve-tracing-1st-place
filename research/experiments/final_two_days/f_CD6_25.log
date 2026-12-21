@@ -1,0 +1,1 @@
+CD6_25                                   mean 0.9324 rew 0.9226 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.903 +- 0.151 pt | rew +0.866 +- 0.124 pt | better 226 worse 23 | n 415 | per window: pairs 4.1596 missed 0.2422 spurious 0.2344 | raw 10.03 MB/well | 90s

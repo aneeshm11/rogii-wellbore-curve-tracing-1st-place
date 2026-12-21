@@ -1,0 +1,23 @@
+415 wells, members 2 | candidates in 272336 -> clusters 131807 | seen by all members 107414 | errors 0 | 9s
+part 1/3: 138 wells, 42270 candidates, 64s
+done 64s
+part 0/3: 139 wells, 43967 candidates, 66s
+done 66s
+part 2/3: 138 wells, 43817 candidates, 81s
+done 81s
+415 wells (dump files 415), 130054 candidates, counted by the metric 108678, paired share 0.661, 1s
+done 1s
+candidates 108574 | paired share 0.661 | AUC prob 0.9557 -> stage2 0.9761 | logloss prob 0.2941 -> 0.1849
+top features by gain: ens_p2:0.312, ens_pmax:0.217, ens_p0:0.065, ens_p3:0.044, prob:0.026, rank:0.015, zfrac:0.015, trk_in_topK:0.013, p_prev:0.012, p_next:0.011, cl_med:0.011, n_dup_hi:0.010, zw_mean:0.010, wl_nconf:0.009
+[prob tau=0.4] mean 0.8888 | reweighted 0.8800 | bw:0.880 pal:0.835 rgb:0.888 rgba:0.947
+[prob tau=0.5] mean 0.8909 | reweighted 0.8816 | bw:0.881 pal:0.835 rgb:0.891 rgba:0.949
+[prob tau=0.6] mean 0.8923 | reweighted 0.8826 | bw:0.882 pal:0.834 rgb:0.893 rgba:0.947
+[s2 tau=0.3] mean 0.9021 | reweighted 0.8915 | bw:0.883 pal:0.846 rgb:0.904 rgba:0.949
+[s2 tau=0.35] mean 0.9018 | reweighted 0.8910 | bw:0.883 pal:0.844 rgb:0.904 rgba:0.949
+[s2 tau=0.4] mean 0.9018 | reweighted 0.8910 | bw:0.883 pal:0.844 rgb:0.904 rgba:0.949
+[s2 tau=0.45] mean 0.9016 | reweighted 0.8907 | bw:0.883 pal:0.843 rgb:0.903 rgba:0.950
+[s2 tau=0.5] mean 0.9008 | reweighted 0.8899 | bw:0.883 pal:0.842 rgb:0.903 rgba:0.950
+[s2 tau=0.6] mean 0.8973 | reweighted 0.8866 | bw:0.880 pal:0.839 rgb:0.899 rgba:0.947
+paired per-well gain of stage 2 (('s2', 0.3) vs ('prob', 0.6)): +0.0098 +- 0.0014 (wells improved 171, worse 62)
+BEST s2 tau 0.3: mean 0.9021 reweighted 0.8915 | raw tau 0.6: mean 0.8923 reweighted 0.8826
+done 292s

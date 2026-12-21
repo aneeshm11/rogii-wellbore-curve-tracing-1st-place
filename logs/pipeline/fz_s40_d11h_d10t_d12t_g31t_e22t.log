@@ -1,0 +1,5 @@
+15:55:08 s40_d11h_d10t_d12t_g31t_e22t: 5 members, weights [2,1,1,1,1], tau 0.35: d10tr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t 
+15:55:39 val merged: 415 wells, members 5 | candidates in 489140 -> clusters 115436 | seen by all members 85591 | errors 0 | 12s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 43s
+[fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 77s
+15:57:00 FUSE s40_d11h_d10t_d12t_g31t_e22t VAL FINISHED

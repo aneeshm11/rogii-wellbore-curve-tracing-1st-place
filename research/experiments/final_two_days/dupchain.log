@@ -1,0 +1,17 @@
+curve-windows 73295 {'paired': 70423, 'missed': 1362, 'dup': 875, 'near': 635}
+annotated curves with >= 1 dup window: 334 | dup windows 875
+                                  curves  dup_windows  paired_windows  nwin
+cls                                                                        
+never paired                          26           46               0    70
+paired in fewer windows than dup      20          247              93   429
+paired in more windows than dup      288          582            8051  8785
+dup windows by the curve's share of dup windows (dup / nwin):
+             size  sum
+sh                    
+(0.0, 0.1]    144  217
+(0.1, 0.25]    55  153
+(0.25, 0.5]   107  259
+(0.5, 0.9]     19  181
+(0.9, 1.0]      9   65
+annotated curves with >= 1 'near' window: 326 | windows 635 | of them in curves that are paired in >= half of their windows: 418 | never paired: 72
+annotated curves with >= 1 'missed' window: 270 | windows 1362 | of them in curves that are paired in >= half of their windows: 304 | never paired: 634

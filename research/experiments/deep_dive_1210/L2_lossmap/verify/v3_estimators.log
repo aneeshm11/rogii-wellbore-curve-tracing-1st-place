@@ -1,0 +1,12 @@
+set                            plain    mode  m x f5  m x f2 f5-mode pts
+all 415                      0.9193 0.9080 0.9027 0.9027       -0.53
+minus fc78d0f2,f8987ec5      0.9237 0.9204 0.9183 0.9175       -0.21
+minus 4 misregistered        0.9280 0.9185 0.9162 0.9148       -0.23
+minus 5 zero wells           0.9305 0.9253 0.9234 0.9226       -0.19
+minus 10 lowest wells        0.9372 0.9327 0.9310 0.9302       -0.17
+
+within-mode unfamiliar - familiar gap on b12 (mean / median), all wells | zero wells excluded
+  bw    n_u  10 n_f  21 | mean gap -14.17 median gap  -3.69 | no-zero mean gap  -5.24
+  pal   n_u  13 n_f  12 | mean gap  -4.91 median gap  -2.35 | no-zero mean gap  +2.05
+  rgb   n_u  45 n_f 284 | mean gap  -6.14 median gap  -3.18 | no-zero mean gap  -4.82
+  rgba  n_u   5 n_f  25 | mean gap  -6.31 median gap  -1.24 | no-zero mean gap  -6.31

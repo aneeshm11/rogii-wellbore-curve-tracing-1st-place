@@ -1,0 +1,4 @@
+415 wells: 2270586 of 92714468 candidate rows erased (2.449%) with dx 10.0, 123s
+[gtmask_0.2 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9167 | reweighted 0.9061 | bw:0.904 pal:0.855 rgb:0.919 rgba:0.958 | 41s
+415 wells: 1309221 of 92714468 candidate rows erased (1.412%) with dx 10.0, 160s
+[gtmask_0.5 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9156 | reweighted 0.9048 | bw:0.901 pal:0.854 rgb:0.918 rgba:0.957 | 41s

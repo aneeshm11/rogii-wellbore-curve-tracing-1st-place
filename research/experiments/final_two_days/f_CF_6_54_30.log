@@ -1,0 +1,1 @@
+CF_6_54_30                               mean 0.9323 rew 0.9226 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.896 +- 0.150 pt | rew +0.864 +- 0.124 pt | better 223 worse 24 | n 415 | per window: pairs 4.1596 missed 0.2422 spurious 0.2348 | raw 10.03 MB/well | 94s

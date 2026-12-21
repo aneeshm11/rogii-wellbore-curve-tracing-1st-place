@@ -1,0 +1,11 @@
+[PM_j256] wells 415 windows 14650 | 196s
+plain : S 91.891 | L_tot 8.109 | L_miss 3.041 | L_spur 2.853 | L_P 1.401 | L_R 0.813
+rew   : S 90.838 | L_tot 9.162 | L_miss 3.795 | L_spur 2.866 | L_P 1.650 | L_R 0.851
+  bw    n  31: S 89.93 | L_tot 10.07 | L_miss 3.09 | L_spur 3.62 | L_P 2.49 | L_R 0.87
+  pal   n  25: S 86.39 | L_tot 13.61 | L_miss 8.32 | L_spur 2.19 | L_P 2.08 | L_R 1.03
+  rgb   n 329: S 92.13 | L_tot 7.87 | L_miss 2.81 | L_spur 2.92 | L_P 1.34 | L_R 0.80
+  rgba  n  30: S 95.84 | L_tot 4.16 | L_miss 1.16 | L_spur 1.83 | L_P 0.42 | L_R 0.74
+pairs 70423: P mean 0.9647 (glen-weighted 0.9741) | R mean 0.9824 (glen-weighted 0.9777) | F mean 0.9714
+P quantiles: 0.05:0.812 0.1:0.898 0.25:0.970 0.5:0.997
+R quantiles: 0.05:0.900 0.1:0.957 0.25:0.994 0.5:1.000
+missed near (best F 0.2-0.5) 1510.0 / far 1239.0 | spurious 2974 | pairs 70423 | G 73295

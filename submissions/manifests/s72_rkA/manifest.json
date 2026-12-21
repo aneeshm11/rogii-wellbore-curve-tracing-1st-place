@@ -1,0 +1,59 @@
+{
+ "spec": {
+  "repfix": true,
+  "alt": {
+   "src": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "smin": 4,
+   "cls": "abs"
+  },
+  "rk": {
+   "feat": "/workspace/scratch/fx/rk_testA",
+   "p": [
+    "/workspace/scratch/fx/rk2A_t/o0",
+    "/workspace/scratch/fx/rk2A_t/o1",
+    "/workspace/scratch/fx/rk2A_t/o2"
+   ],
+   "c0": 0.02,
+   "top": 0.18
+  },
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 6.5,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 782832.241,
+ "vertices_max": 3782954,
+ "raw_bytes": 10167886122,
+ "zip_bytes": 645788635,
+ "md5": "dca86a93026b2f86d3e5fd7902950210",
+ "builder": "fastbuild"
+}

@@ -1,0 +1,35 @@
+jump events (>= 150 px between consecutive rows of a kept candidate): 100289 in 327 wells | 92s
+   A (annotation follows the ink on both sides): 28172 events in 200 wells | |jump| median 16
+   B (annotation continues UNWRAPPED): 1563 events in 107 wells | |jump| median 326
+   C (annotation stops / pauses): 359 events in 66 wells | |jump| median 225
+   D (two different annotated curves): 16846 events in 90 wells | |jump| median 15
+   N (no annotation followed): 33605 events in 287 wells | |jump| median 176
+   O (annotation elsewhere on the other side): 19744 events in 213 wells | |jump| median 275
+wells with A events: 200 | with B events: 107 | with both: 102 | wells where B >= 3 and A == 0: 0 | A >= 3 and B == 0: 55
+cls          A    B   C    D     N     O   tot
+id                                            
+fe084aef  3213  240  99  469  1514  2491  8026
+f41b852b   950   75   8  482   260   730  2505
+fc862672   923   56   0  683   115   542  2319
+f301a88d   574   52  11  271   117   387  1412
+f9d424ac   333   50  10  487   134   358  1372
+f65da9c3   710   48   2  386   129   393  1668
+f0f9f86f  1211   48   3  689   246   998  3195
+fb9dbb1f   304   45   4  419   175   307  1254
+f9ef7e29   684   41   0  454   340   699  2218
+ffaa7e2f   466   41   0  271    59   261  1098
+fd5912f1   251   40   2  311    71   243   918
+fbe703ef   274   36   1  177   134   261   883
+f06260f9   524   34  52  387    76   154  1227
+f341dbb7   916   31   5  473   400   935  2760
+f4e68982   336   30   0  405    56   197  1024
+ffd3f845   271   30  16  541   117   373  1348
+f44ec56e   460   29   4  391   118   377  1379
+f0fcb077   485   29   0  380   111   455  1460
+f814c5a1   460   29   2  478   112   428  1509
+f436829a   286   28   4  144    63   131   656
+f867ec4f   546   27   0  483   116   304  1476
+f31771bc   442   27   7  408    26   247  1157
+f377fc26   348   24   0  145    98   247   862
+f8090203   624   22  11  769   281   813  2520
+f807a29d   404   19   0  387    37   265  1112

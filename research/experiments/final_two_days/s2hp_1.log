@@ -1,0 +1,10 @@
+loaded 2
+with the 4 misplaced wells       log loss 0.1892 | test mix 0.1870 | AUC 0.9698 | by batch [0.2105, 0.163, 0.1937] | by type {'bw': 0.1803, 'pal': 0.1809, 'rgb': 0.1947, 'rgba': 0.1464} | 21s
+15 leaves 400                    log loss 0.1764 | test mix 0.1759 | AUC 0.9717 | by batch [0.1942, 0.1534, 0.1813] | by type {'bw': 0.173, 'pal': 0.1746, 'rgb': 0.1797, 'rgba': 0.1481} | 27s
+min 1000                         log loss 0.1892 | test mix 0.1861 | AUC 0.9712 | by batch [0.2135, 0.1606, 0.1931] | by type {'bw': 0.1793, 'pal': 0.1765, 'rgb': 0.195, 'rgba': 0.1475} | 42s
+columns 0.3                      log loss 0.1852 | test mix 0.1832 | AUC 0.9721 | by batch [0.2073, 0.1572, 0.1906] | by type {'bw': 0.1791, 'pal': 0.1758, 'rgb': 0.1903, 'rgba': 0.1443} | 54s
+wells equal                      log loss 0.1995 | test mix 0.1967 | AUC 0.9720 | by batch [0.2204, 0.1695, 0.2082] | by type {'bw': 0.1861, 'pal': 0.192, 'rgb': 0.2064, 'rgba': 0.1478} | 68s
+no well-level                    log loss 0.1878 | test mix 0.1843 | AUC 0.9702 | by batch [0.2092, 0.1642, 0.1897] | by type {'bw': 0.1714, 'pal': 0.1792, 'rgb': 0.1918, 'rgba': 0.1644} | 82s
+no colour                        log loss 0.1859 | test mix 0.1843 | AUC 0.9721 | by batch [0.209, 0.1571, 0.1912] | by type {'bw': 0.1793, 'pal': 0.1794, 'rgb': 0.1909, 'rgba': 0.146} | 95s
+no zone head                     log loss 0.1865 | test mix 0.1858 | AUC 0.9717 | by batch [0.2089, 0.1591, 0.1912] | by type {'bw': 0.181, 'pal': 0.1845, 'rgb': 0.1914, 'rgba': 0.1439} | 120s
+bag wells 8, min 300, col 0.3    log loss 0.1853 | test mix 0.1831 | AUC 0.9720 | by batch [0.2076, 0.1581, 0.1898] | by type {'bw': 0.174, 'pal': 0.1793, 'rgb': 0.1904, 'rgba': 0.147} | 223s

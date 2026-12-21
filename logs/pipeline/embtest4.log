@@ -1,0 +1,7 @@
+held-out: 4 wells, 180 candidates, paired 0.622, AUC of prob 0.9299 | extra: 6 wells, 270 candidates, paired 0.619, AUC of prob 0.9557
+[val] AUC 0.9036 | best tau 0.45 | mean 0.7851 | reweighted 0.7534 | pal:0.686 rgb:0.759 rgba:0.937
+[extra only] AUC 0.8931 | best tau 0.45 | mean 0.7578 | reweighted 0.7101 | pal:0.734 rgb:0.682 rgba:0.933
+[val+extra] AUC 0.9407 | best tau 0.4 | mean 0.8115 | reweighted 0.7937 | pal:0.694 rgb:0.814 rgba:0.923
+  extra only vs val: plain -0.0273 +- 0.0349 | reweighted -0.0433 | wells better 1, worse 3 | by mode pal:+0.0481 rgb:-0.0763 rgba:-0.0045
+  val+extra vs val: plain +0.0264 +- 0.0285 | reweighted +0.0403 | wells better 2, worse 1 | by mode pal:+0.0085 rgb:+0.0555 rgba:-0.0137
+done 20s

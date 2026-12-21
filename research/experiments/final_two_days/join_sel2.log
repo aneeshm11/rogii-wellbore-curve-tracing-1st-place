@@ -1,0 +1,13 @@
+  gaps 256-384 px, all joined                  joins    7787 | true 0.373 | +0.049 pt | without the 2 best wells +0.022 | wells better 113 worse 11
+  gaps 384-512 px, all joined                  joins   17137 | true 0.207 | +0.049 pt | without the 2 best wells +0.037 | wells better 75 worse 16
+  gaps 512-1000 px, all joined                 joins    5093 | true 0.088 | +0.007 pt | without the 2 best wells +0.000 | wells better 20 worse 14
+  gaps 1000-9999 px, all joined                joins     352 | true 0.000 | -0.000 pt | without the 2 best wells -0.001 | wells better 1 worse 6
+  AUC all 0.784 | longer than 256 px 0.784
+  gaps with p >= 0.1                           joins   22809 | true 0.301 | +0.106 pt | without the 2 best wells +0.077 | wells better 138 worse 20
+  gaps with p >= 0.15                          joins   18694 | true 0.334 | +0.105 pt | without the 2 best wells +0.076 | wells better 139 worse 20
+  gaps with p >= 0.2                           joins   16694 | true 0.359 | +0.104 pt | without the 2 best wells +0.076 | wells better 137 worse 20
+  gaps with p >= 0.3                           joins   14628 | true 0.397 | +0.102 pt | without the 2 best wells +0.074 | wells better 136 worse 16
+  gaps with p >= 0.4                           joins   13195 | true 0.423 | +0.100 pt | without the 2 best wells +0.072 | wells better 133 worse 13
+  gaps with p >= 0.5                           joins   11803 | true 0.439 | +0.092 pt | without the 2 best wells +0.066 | wells better 131 worse 12
+  gaps with p >= 0.7                           joins    8202 | true 0.459 | +0.065 pt | without the 2 best wells +0.050 | wells better 125 worse 7
+  main inputs: {'src_any': 0.161, 'back': 0.106, 'f': 0.082, 'W': 0.079, 'xr': 0.068, 'njump': 0.055, 'src': 0.045, 'w0': 0.039, 'ink': 0.039, 'same_well': 0.031}

@@ -1,0 +1,5 @@
+(i) expected wrong decisions/window: test 0.433 | b12 mode x fam reweighted 0.404, stratified bootstrap 95% [0.351, 0.461] | P(b12 >= test) 0.161
+(ii) bw_unf: b12 0.060 (10 wells) 95% [0.024, 0.098] | test 0.122 (85 wells)
+(ii) pal_fam: b12 0.060 (12 wells) 95% [0.037, 0.083] | test 0.119 (83 wells)
+(ii) pal_unf: b12 0.058 (13 wells) 95% [0.026, 0.083] | test 0.089 (101 wells)
+(ii) rgba_unf: b12 0.029 (5 wells) 95% [0.012, 0.101] | test 0.078 (8 wells)

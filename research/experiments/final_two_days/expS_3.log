@@ -1,0 +1,2 @@
+single-copy override: 27 wells
+test 1000 wells | mean E[S] 0.9405 | quantiles 1/5/10/25/50 [0.749, 0.838, 0.863, 0.923, 0.962]

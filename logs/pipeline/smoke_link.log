@@ -1,0 +1,9 @@
+wells ['f05006c6', 'f0c0bbef', 'f16a0f5c', 'f1ee2331', 'f2a86b44', 'f0341602', 'f04c9484'] windows 104
+f05006c6 windows 14 | same candidate count 9 / 14 | main rows identical to the GPU dump: 0.9666 | context rows: (21, 32) present share 0.813
+f0c0bbef windows 19 | same candidate count 18 / 19 | main rows identical to the GPU dump: 0.9918 | context rows: (8, 32) present share 0.929
+f16a0f5c windows 15 | same candidate count 14 / 15 | main rows identical to the GPU dump: 0.9923 | context rows: (4, 32) present share 0.839
+f1ee2331 windows 14 | same candidate count 7 / 14 | main rows identical to the GPU dump: 0.9352 | context rows: (23, 32) present share 0.865
+f2a86b44 windows 8 | same candidate count 5 / 8 | main rows identical to the GPU dump: 0.9836 | context rows: (22, 32) present share 0.802
+f0341602 windows 17 | same candidate count 17 / 17 | main rows identical to the GPU dump: 0.9724 | context rows: (2, 32) present share 0.928
+f04c9484 windows 17 | same candidate count 17 / 17 | main rows identical to the GPU dump: 0.9849 | context rows: (2, 32) present share 0.88
+804s

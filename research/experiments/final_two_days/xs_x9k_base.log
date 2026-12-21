@@ -1,0 +1,1 @@
+x9k_base                                 mean 0.9029 rew 0.9045 | bw:0.905 gray:0.778 pal:0.914 rgb:0.902 rgba:0.910 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0690 missed 0.3226 spurious 0.4209 | raw 16.28 MB/well | 380s

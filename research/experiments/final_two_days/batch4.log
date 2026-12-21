@@ -1,0 +1,6 @@
+W_max12                                  mean 0.9227 rew 0.9132 | bw:0.909 pal:0.869 rgb:0.925 rgba:0.960 | raw 13.70 MB/well -> test ~12.6 GB | vertices/well mean 1095610 max 3089814 | 136s
+W_max24                                  mean 0.9233 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.960 | raw 11.24 MB/well -> test ~10.3 GB | vertices/well mean 886947 max 2663514 | 125s
+W_max48                                  mean 0.9234 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.91 MB/well -> test ~9.1 GB | vertices/well mean 773467 max 2396518 | 119s
+W_min6                                   mean 0.9227 rew 0.9132 | bw:0.909 pal:0.869 rgb:0.925 rgba:0.960 | raw 7.82 MB/well -> test ~7.2 GB | vertices/well mean 596458 max 1714139 | 106s
+W_6_24                                   mean 0.9226 rew 0.9132 | bw:0.910 pal:0.869 rgb:0.925 rgba:0.960 | raw 9.43 MB/well -> test ~8.7 GB | vertices/well mean 733955 max 2083862 | 112s
+W_even                                   mean 0.9228 rew 0.9134 | bw:0.909 pal:0.870 rgb:0.925 rgba:0.961 | raw 14.59 MB/well -> test ~13.4 GB | vertices/well mean 1165343 max 3419999 | 144s

@@ -1,0 +1,18 @@
+  40-64 px, all joined (= now)             joins    6518 | true 0.503 | +0.0165 pt | best 2 wells +0.0019 worst 2 -0.0000 | wells better 56 worse 0
+  40-64 px, perfect choice                 joins    2650 | true 0.611 | +0.0168 pt | best 2 wells +0.0019 worst 2 +0.0000 | wells better 56 worse 0
+  64-96 px, all joined (= now)             joins    4227 | true 0.418 | +0.0135 pt | best 2 wells +0.0016 worst 2 -0.0000 | wells better 42 worse 0
+  64-96 px, perfect choice                 joins    1653 | true 0.538 | +0.0138 pt | best 2 wells +0.0016 worst 2 +0.0000 | wells better 42 worse 0
+  96-128 px, all joined (= now)            joins    3255 | true 0.324 | +0.0109 pt | best 2 wells +0.0012 worst 2 -0.0000 | wells better 30 worse 0
+  96-128 px, perfect choice                joins    1007 | true 0.434 | +0.0111 pt | best 2 wells +0.0012 worst 2 +0.0000 | wells better 33 worse 0
+  128-192 px, all joined (= now)           joins    5171 | true 0.263 | +0.0172 pt | best 2 wells +0.0030 worst 2 -0.0000 | wells better 40 worse 0
+  128-192 px, perfect choice               joins    1102 | true 0.399 | +0.0176 pt | best 2 wells +0.0030 worst 2 +0.0000 | wells better 42 worse 0
+  192-256 px, all joined (= now)           joins    4760 | true 0.338 | +0.0306 pt | best 2 wells +0.0099 worst 2 -0.0001 | wells better 45 worse 0
+  192-256 px, perfect choice               joins    1187 | true 0.519 | +0.0319 pt | best 2 wells +0.0103 worst 2 +0.0000 | wells better 47 worse 0
+  all 40-256 joined (= now)                joins   23931 | true 0.393 | +0.0888 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.03              joins   23720 | true 0.393 | +0.0888 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.05              joins   23032 | true 0.397 | +0.0887 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.08              joins   21992 | true 0.406 | +0.0886 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.1               joins   21416 | true 0.411 | +0.0885 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.15              joins   20367 | true 0.424 | +0.0884 pt | best 2 wells +0.0114 worst 2 -0.0001 | wells better 136 worse 0
+  joined only where p >= 0.2               joins   19436 | true 0.437 | +0.0879 pt | best 2 wells +0.0112 worst 2 -0.0001 | wells better 135 worse 0
+  joined only where p >= 0.3               joins   17836 | true 0.463 | +0.0860 pt | best 2 wells +0.0109 worst 2 -0.0001 | wells better 134 worse 0

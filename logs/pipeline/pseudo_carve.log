@@ -1,0 +1,2 @@
+1000 wells -> 967 with pseudo-annotation | errors 0 | clean windows 29447/39259 | curves/well 8.0 | by mode {'rgb': 549, 'bw': 191, 'pal': 173, 'rgba': 50, 'gray': 4} | 15s
+1000 wells -> 995 with pseudo-annotation | errors 0 | clean windows 38053/39259 | curves/well 9.4 | by mode {'rgb': 565, 'bw': 192, 'pal': 183, 'rgba': 51, 'gray': 4} | 17s

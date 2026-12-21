@@ -1,0 +1,10 @@
+x06 40 wells 48s
+x09 33 wells 90s
+palbw NB 6 threshold 0.30: 0.7895 | -0.161 +- 0.078 | better 9 worse 24 | bw -0.21 (n 27) pal -0.13 (n 46)
+palbw NB 6 threshold 0.35: 0.7911 | +0.000 +- 0.000 | better 0 worse 0 | bw +0.00 (n 27) pal +0.00 (n 46)
+palbw NB 6 threshold 0.40: 0.7932 | +0.211 +- 0.150 | better 21 worse 19 | bw +0.11 (n 27) pal +0.27 (n 46)
+palbw NB 6 threshold 0.45: 0.7938 | +0.270 +- 0.189 | better 26 worse 23 | bw +0.16 (n 27) pal +0.33 (n 46)
+palbw NB 6 threshold 0.50: 0.7953 | +0.424 +- 0.289 | better 29 worse 26 | bw +0.26 (n 27) pal +0.52 (n 46)
+palbw NB 6 threshold 0.55: 0.7970 | +0.594 +- 0.412 | better 28 worse 28 | bw +0.28 (n 27) pal +0.78 (n 46)
+palbw NB 6 threshold 0.60: 0.7985 | +0.740 +- 0.519 | better 30 worse 29 | bw +0.51 (n 27) pal +0.87 (n 46)
+palbw NB 6 threshold 0.70: 0.7930 | +0.189 +- 0.716 | better 28 worse 34 | bw +0.17 (n 27) pal +0.20 (n 46)

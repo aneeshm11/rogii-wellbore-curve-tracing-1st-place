@@ -1,0 +1,19 @@
+06:07:30 test dump: 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44768 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base candidates removed 19894, specialist strands added 20680 | candidates 267617 -> 268403 | 15s
+06:18:22 single pipeline: 06:18:22 PIPE s20s_d10r53f FINISHED
+val: wells 415 | with substitutions 152 | rows of untouched wells 29934, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 87245, all identical to the base table | hybrid table written
+06:18:25 s23_fuse5t: 5 members, weights [2,1,1,1,1], tau 0.35: d10r53fh s15s_d11 s15s_d12 s17s_e21 s17s_e22 
+06:18:53 val merged: 415 wells, members 5 | candidates in 489858 -> clusters 115947 | seen by all members 86073 | errors 0 | 11s
+[first] best tau 0.35 | mean 0.9184 | reweighted 0.9065 | bw:0.895 pal:0.857 rgb:0.922 rgba:0.958 | unfamiliar 0.8552 familiar 0.9319 | 41s
+[fused] best tau 0.35 | mean 0.9187 | reweighted 0.9078 | bw:0.900 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8559 familiar 0.9321 | 78s
+06:21:01 test merged: 1000 wells, members 5 | candidates in 1126479 -> clusters 268749 | seen by all members 195259 | errors 0 | 22s
+1000 wells | candidates 263162 -> kept 223094 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells, members 5 | candidates in 1126479 -> clusters 268749 | seen by all members 195259 | errors 0 | 22s
+fused table written: /workspace/scratch/fs/s23_fuse5t/mtest/d/fused.parquet | rule fused | 268749 clusters of 1000 wells | mean 0.690 | share >= 0.4: 0.702
+/workspace/scratch/fs/s23_fuse5t/mtest/d/fusedf.parquet: 149 windows filled of 39241 (16 wells) | wells with a kept candidate 999 -> 1000 of 1000 | lifted scores: median 0.168
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 25 | pts/well mean 175268 max 1260413
+/workspace/rogii/subs/s23_fuse5t/submission.csv.zip: 494.1 MB, 1000 wells, col f tau 0.35 {}, 227s
+06:24:56 FUSE s23_fuse5t FINISHED -> /workspace/rogii/subs/s23_fuse5t/submission.csv.zip
+[first] best tau 0.35 | mean 0.9184 | reweighted 0.9065 | bw:0.895 pal:0.857 rgb:0.922 rgba:0.958 | unfamiliar 0.8552 familiar 0.9319 | 41s
+[fused] best tau 0.35 | mean 0.9187 | reweighted 0.9078 | bw:0.900 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8559 familiar 0.9321 | 78s
+06:24:56 SUBMISSION FILE s23_fuse5t DONE

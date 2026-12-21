@@ -1,0 +1,4 @@
+single-copy override: 24 wells
+base frame vs uploaded submission 15: byte-identical 8/8 | 32s
+[None] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 720489 max 2400544 (limit 5,000,000) | raw 9.36 GB | zip 0.665 GB | md5 e2d055ecedb76b2188d7577cccb08f65 | 436s
+21:10:03 BUILD s70_cb DONE

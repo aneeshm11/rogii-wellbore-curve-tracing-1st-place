@@ -1,0 +1,422 @@
+====================================================================================================
+LENS L4: public/private statistics, selection inflation and leaderboard forensics
+SUMMARY: Everything below was measured on CPU from official per-well held-out scores and the six board snapshots. Scripts and logs are in /workspace/scratch/diag/L4_stats/. I wrote nothing to the shared folders; new per-well tables are in L4_stats/pw/.
+
+1. **The new #1 is very likely genuinely ahead.** Its best public score over its first 60 submissions was 0.9047. The 0.9125 came within at most 6 more. Picking the best of that few can add only 0.05–0.27 pt, and probing with 6 submissions only about 0.35 pt. If its true quality equalled ours, a public gap of 0.55 pt would occur with probability 0.05–0.24. Estimated true lead: 0.31–0.53 pt. Probability it finishes ahead of us on private: 0.77–0.92. The earlier log view that the top of the board is within noise held for the old leader (0.9093) and is refuted for the new one.
+
+2. **Ranks 2–10 (0.9041–0.9096) are a statistical tie with us.** Between two teams, the public-to-private reshuffle has an SD of 0.38–0.50 pt. With submission 15 as it is, P(top 3 among the current top 7) ≈ 0.47 and the expected private rank is ≈ 3.8. A true gain of +0.4 pt lifts top-3 to 0.88; +0.8 pt gives P(1st) ≈ 0.80. These assume a frozen board, but the top score rises about 0.1 pt per day.
+
+3. **The held-out ruler is well calibrated for changes; the level offset says nothing about public luck.**
+   - Board change = 0.944 ± 0.022 × held-out change, residual 0.07 pt per step, correlation 0.985.
+   - Offsets are −0.25 pt for submissions 4–10 and −0.11 pt for 11–16. The noise around them is ±0.77 pt.
+   - Our own best-of-file inflation is about 0.03 pt.
+   - Expected private score of submission 15: 0.9055–0.9074, SD about 0.01.
+
+4. **Probing cannot explain the leader and cannot help the private board.**
+   - Tuning thresholds or fusion weights per image mode on the public set: +0.01–0.08 pt public, −0.01 to −0.02 pt private.
+   - Swapping groups of wells to a second, equally good, independent pipeline: +0.35, +0.51 and +0.81 pt public with 6, 16 and 64 submissions, about 0 private.
+   - The thresholds and fusion weights themselves are exhausted. The best per-mode setting beats the current one by only +0.011 pt (thresholds) and +0.039 pt (weights).
+
+5. **Two blind spots matter.**
+   - The 56 held-out 1-bit and palette wells carry 71–85 % of the variance of every reweighted decision.
+   - The loss sits in wells nothing we have can score: 7 wells stay at or below 0.22 under all 307 variants, and 5 are at 0. Choosing the best existing output per well, with perfect knowledge, would recover only 1.71 pt.
+
+So the next gains must come from new capability, and must be about 0.4 pt or more to change our rank.
+- L4-F1 | high | measured | pts 0.3
+   CLAIM: A 300-well public score scatters ±0.77 pt (1 SE) around its 1,000-well test mean. Differences between pipelines are far more precise: 0.002–0.06 pt for tweaks, 0.05–0.09 pt for bundle/fusion changes, 0.14–0.19 pt between our lineage models, and 0.26 pt between independent models.
+   EVIDENCE: t1_sd.py (b12 per-well official scores, test-mode weights).
+- Per-well SD of submission 15: S = 0.160 (mode weights), 0.169 (mode × familiarity). Per mode: bw 0.185, pal 0.215, rgb 0.134, rgba 0.072.
+- SE(public − test) = 0.0483·S = 0.77 pt (0.82 mode × familiarity; 0.76 if the split is stratified by mode).
+- SE(public − private) = 1.11 pt; SE(private − test) = 0.33 pt. The bootstrap check gives 0.79 / 1.12 pt.
+- Per-well SD of paired differences (mode mixture) and the resulting SE on 300 public wells:
+  - decoder tweaks 0.04–0.35 pt → 0.002–0.017
+  - keep/drop variants 0.32–1.31 pt → 0.015–0.063
+  - bundle transplant 1.02–1.07 pt → 0.05
+  - d10 → submission 15: 1.77 pt → 0.085
+  - submission 9 → d10: 3.10 pt → 0.15
+  - lineage singles: 2.83–4.01 pt → 0.14–0.19
+  - independent ConvNeXt-B vs lineage: 5.28–5.52 pt → 0.26 (vs test), 0.31 (vs population), 0.37–0.38 (public minus private).
+- L4-F2 | high | measured | pts 0.3
+   CLAIM: Taking the best public score of N files with equal true quality inflates it (versus private) by about 0.06–0.08 pt for near-identical files, 0.11–0.14 pt for bundle/fusion-level variants, 0.25–0.33 pt for lineage-level models, and up to 0.39–0.52 pt for fully independent models (N = 16–65). Against the 1,000-well test mean the inflation is 0.7× these.
+   EVIDENCE: t2_sel.py: bootstrap with 4,000 draws of a 1,000-well 'test' from b12 at the test mode mix, random 300 public. Real variant vectors are centred per mode; for N above the family size, synthetic variants are mixed well by well and re-centred.
+- Near-identical (25 variants, pairwise SD 0.79 pt): 0.064 / 0.073 / 0.082 pt for N = 16 / 30 / 65.
+- Bundle/fusion (24 variants): 0.113 / 0.128 / 0.141.
+- Lineage (12 single models, SD 3.5 pt): 0.250 / 0.280 / 0.313.
+- Lineage + independent ConvNeXt-B: 0.242 / 0.297 / 0.346.
+- Gaussian with τ = SD/√600 matches within 10 %; independent (SD 5.4 pt): 0.39 / 0.45 / 0.52.
+- A uniform 0.5 pt spread of true scores reduces this (lineage, N = 65: 0.21; independent: 0.37). See t2_spread.csv.
+- L4-F3 | medium | measured | pts 0.4
+   CLAIM: A public 0.9125 is not consistent with a true ~0.907 pipeline once the leader's own history is used. Its best over the first 60 submissions was 0.9047, and the +0.78 pt came within at most 6 more. Estimated true lead over us: 0.31–0.53 pt; P(ahead of us on private) 0.77–0.92. The earlier log view that the top of the board is noise held for the old leader and is refuted for the new one.
+   EVIDENCE: t4_lb.py (anonymised trajectories): #1 0.9021@55 → 0.9033@56 → 0.9047@60 (12-08 02:09 to 08:33) → 0.9125@66 (last submission 12-09 02:59).
+
+t2b_teams.py, using a between-team per-well SD of 5.4 pt (measured: independent ConvNeXt-B vs our lineage) with 4 and 7 pt as sensitivity:
+- With 6 near-top files, the expected best-of-file excess is 0.05 / 0.16 / 0.27 pt (fusion-level / lineage / independent diversity), against ours of 0.03.
+- P(public gap ≥ 0.55 | equal true quality) = 0.05–0.24.
+- It reaches 0.41–0.44 only if all 66 files had equal true scores and independent diversity, which the trajectory rules out.
+- Probing cannot supply it either: 6 group-swap submissions with an equally good independent pipeline give at most +0.35 pt public (t5_probe2.py).
+- Posterior true lead 0.31–0.53 pt (SD 0.32–0.35). P(truly better) 0.82–0.95 at 5.4 pt; 0.76–0.99 across 4–7 pt.
+- L4-F4 | medium | measured | pts 0.4
+   CLAIM: Ranks 2–10 (0.9041–0.9096) are statistically tied with us. With submission 15 as it is, P(top 3 among the current top 7) ≈ 0.47 and the expected private rank is ≈ 3.8 (frozen board). Only a true gain of about 0.4 pt or more changes the odds materially.
+   EVIDENCE: t2b_teams.py and t2c_need.py. The pairwise public → private reshuffle SD is 0.38–0.50 pt.
+- #2 (0.9096@65) crept up from 0.9088@50 over 15 submissions. True lead over us 0.03–0.21 pt; P(ahead of us on private) 0.53–0.71.
+- P(ahead of us on private) for the next teams: #4 (0.9068@29) 0.34–0.45, #5 0.26–0.37, #6 0.30, #7 0.20.
+- Effect of a true gain on our odds (frozen board):
+  - +0.2 pt: P(top 3) 0.71
+  - +0.4 pt: P(top 3) 0.88, P(1st) 0.39
+  - +0.6 pt: P(1st) 0.61
+  - +0.8 pt: P(1st) 0.80
+- L4-F5 | high | measured | pts 0
+   CLAIM: The held-out reweighted score is a calibrated ruler for changes. The level offset (−0.10 pt for submission 15) cannot reveal public luck and shows none. Expected private score of submission 15: 0.9055–0.9074, SD 0.009–0.010.
+   EVIDENCE: t3_calib.py, using submissions 1–16 from the research-log tables.
+- Board = 0.0488 + 0.944 (±0.022) × reweighted, residual SD 0.091 pt.
+- Consecutive changes: correlation 0.985, residual SD 0.070 pt over 14 steps (expected 0.02–0.25 pt).
+- Offset board − reweighted: +0.01 pt (submissions 1–3), −0.25 ± 0.04 (4–10), −0.11 ± 0.03 (11–16).
+- Board − plain: −1.25 pt. Board − mode × familiarity: +0.17 to +0.52 pt (+0.41 for submission 15; its mode × familiarity estimate is 0.9029).
+- Posterior for the private score: 0.9074 ± 0.0093 (mode prior), 0.9055 ± 0.0100 (mode × familiarity prior), 0.9070 ± 0.0111 (flat prior); 80 % interval about 0.893–0.919.
+- Implied public luck: −0.04 / +0.15 pt, against its own SD of 0.77 pt.
+- L4-F6 | medium | measured | pts 0
+   CLAIM: Two earlier log readings over-read noise. They are refuted as evidence: (a) submission 11's 'board paid +0.18 pt more than predicted, ~2.5 SE'; (b) 'distilled pipelines are ~0.2 pt optimistic on b12'.
+   EVIDENCE: The expected residual SD of (board change − held-out change) is √(SD_d²/300 + SE_b12²):
+- d10 → fusion: 0.15 pt (SD_d 1.77, b12 SE 0.112). Observed residual +0.18, so 1.2–1.5 SD. The log (line ~2198) counted only the board side (0.07 pt) and plain weights.
+- Submission 12 then gave 0.00 against +0.01 predicted.
+- Offset shift from submission 3 to 10: −0.19 pt against an expected SD of about 0.29 pt for a lineage change (SD_d 3.5), so about 0.7 SD.
+(t3_calib.py, t1_sd.py)
+- L4-F7 | high | measured | pts 0
+   CLAIM: Systematic leaderboard probing moves only the public board. Probing thresholds or fusion weights is worth almost nothing even on public. Group-swap probing with an equally good second pipeline could fake +0.35 / +0.51 / +0.81 pt public with 6 / 16 / 64 submissions while leaving the private score unchanged. Neither explains the leader's jump.
+   EVIDENCE: t5_eval.py (8 CPU processes): official per-well b12 scores of submission 15 at 10 thresholds and 15 member weightings. Threshold 0.35 reproduces 0.9193 / 0.9080. Weightings span 0.9070–0.9081; single members 0.9044–0.9065. Thresholds 0.25–0.40 span 0.9073–0.9080.
+
+Knob probing (t5_probe.py, 20,000 bootstrap public draws at the test mix):
+- Per-mode thresholds (36 submissions): public +0.044 pt (p90 0.083), private −0.020.
+- Per-mode weights (56 submissions): +0.076 / −0.008.
+- One global threshold or weighting: +0.01–0.03 / −0.01 to −0.02.
+- Best possible per-mode setting vs current: +0.011 pt (thresholds), +0.039 pt (weights).
+
+Group swap, with the board rounded to 4 decimals (t5_probe.py, t5_probe2.py):
+- With our real, weaker second pipelines over 6–64 submissions: public +0.00–0.13 pt, private −0.03 to −0.15.
+- With an equally good second pipeline (roles swapped at random per well): public +0.35 / 0.51 / 0.81 / 1.07 pt for 6 / 16 / 64 / 300 submissions; private ≈ 0 (+0.00–0.05 is a bootstrap duplicate artefact).
+- L4-F8 | high | measured | pts 0
+   CLAIM: The board is moving fast; the owner's concern is confirmed. The top score rose 0.72 pt in 6.4 days, and the number of teams at 0.905 or above went from 2 to 7 in three days.
+   EVIDENCE: t4b_topk.py / t4_lb.py.
+- Top-1: 0.9053 → 0.9125 (+0.112 pt/day). Top-5: +0.100 pt/day. Top-10: 0.8903 → 0.9041 (+0.215 pt/day).
+- Teams ≥ 0.90: 8 → 15.
+- Since our last file (2.3 days): 22 of the top 30 improved, using 147 submissions. Jumps: #1 +0.78 (6 submissions), #4 +0.35 (7), #7 +2.42 (14), #9 +1.69 (11), #14 +0.87 (9); the old leader +0.03 (10).
+- Spearman(score, submission count): top 50 +0.43 (p = 0.002), top 25 +0.12 (not significant), all teams +0.68.
+- One team has held 0.9029 since 11-26 with 6 submissions.
+- L4-F9 | high | measured | pts 0
+   CLAIM: Validation blind spot: 56 1-bit and palette wells (13.5 % of b12) carry 71–85 % of the variance of every reweighted held-out decision. One zero-scored 1-bit or palette well moves the reweighted b12 level by 0.62 / 0.74 pt.
+   EVIDENCE: t1b_share.py.
+- Per-well weight relative to an rgb well: bw 3.58×, pal 4.26×.
+- Share of variance from 1-bit + palette wells: level of submission 15 85 %; d10 → submission 15 77 %; c03 → c04 71 %; bundle transplant 78 % (palette only); bagging 55 %.
+- With the test mode mix at the same 415 wells, the SE would drop by 20–30 % (level 1.11 → 0.79 pt; d10 → submission 15 0.113 → 0.088).
+- L4-F10 | high | measured | pts 1.7
+   CLAIM: The loss is concentrated in wells that no existing variant can score. Recombining existing outputs per well is capped at +1.71 pt even with perfect knowledge. The leader's 0.55 pt public lead is the size of about two catastrophic public wells.
+   EVIDENCE: t1c_tail.py and t1d_oracle.py (307 non-oracle variants; label-using ones excluded).
+- 7 b12 wells stay ≤ 0.22 under every variant; 5 are at exactly 0 (fff8a87b, fc78d0f2, fb4c2baf, f8987ec5, fee92755).
+- 8 wells below 0.5 (3 % of test weight) hold 27.9 % of the 9.20 pt reweighted loss; the 10 worst hold 33.5 %.
+- Best per-well choice among all variants: +1.71 pt (18.6 % of the loss); among single models: +1.03 pt.
+- At the test mix, ~6.7 of the 300 public wells are expected below 0.2; each is worth up to 0.33 pt public.
+- 4 of the 7 carry TIFF resolution tags. Those wells are 16 % of the reweighted weight and hold 29 % of the loss; their test share is 19.5 % vs b12 16.6 %.
+Q4: **For changes: yes, very well calibrated. For the absolute level: uninformative, and no sign of luck.** (t3_calib.py, 15 submissions)
+
+- **Changes:** board change = 0.944 (±0.022) × held-out reweighted change; correlation 0.985; residual SD 0.07 pt per step. That is below the 0.15–0.25 pt expected for model-level changes.
+- **Level offset (board − reweighted):**
+  - +0.01 pt for submissions 1–3
+  - −0.25 ± 0.04 pt for 4–10
+  - −0.11 ± 0.03 pt for 11–16 (−0.10 for submission 15)
+  - against the plain mean: −1.25 pt
+  - against mode × familiarity: +0.17 to +0.52 pt (+0.41 for submission 15)
+- **Why the level says nothing about luck:** any 300-well public mean scatters ±0.77 pt (1 SE) around its 1,000-well test mean, so neither offset is large. Posterior public luck for submission 15 is −0.04 pt (mode prior) or +0.15 pt (mode × familiarity prior).
+- **Expected private score of submission 15:** 0.9074 ± 0.0093 (mode prior), 0.9055 ± 0.0100 (mode × familiarity prior), 0.9070 ± 0.0111 (flat prior); 80 % interval about 0.893–0.919.
+- **Private risk is sampling only.** Public and private are random parts of the same test set (assumed), so mode and familiarity effects hit both alike. Our private − public SD is 1.1 pt in absolute terms, but only 0.38–0.50 pt relative to another team.
+- **Selection:** our own best-of-file inflation is about 0.03 pt (near-identical top files). Competitors with 30–66 files carry 0.05–0.3 pt more.
+- **Refutations:** the '+0.18 pt, 2.5 SE' surprise at submi
+Q2: **Partly redundant, and under-powered for small model-level effects.**
+
+- **Resolution of b12 (415 wells):** SE 0.002–0.07 pt for tweaks, but 0.15–0.24 pt for model-level changes (MDE80 ≈ 0.5–0.65 pt). 71–85 % of that variance comes from the 56 1-bit and palette wells (t1b_share.py).
+- **Exhausted knobs:**
+  - Best per-mode threshold vs current: +0.011 pt.
+  - Best per-mode fusion weighting vs current: +0.039 pt.
+  - 15 weightings span 0.9070–0.9081; thresholds 0.25–0.40 span 0.9073–0.9080.
+  - Further threshold, weight or fusion experiments are redundant (t5_probe.py).
+- **Practical rule:** model-level effects below ~0.2 pt were never resolvable on b12 or the board. Size experiments for gains of 0.4 pt or more; that is also the size that changes our rank odds (L4-F4).
+Q3: **The decision and fusion layer is saturated.** Thresholds and member weights are flat (above). Even a perfect per-well choice among all 307 existing non-oracle variants adds only 1.71 pt (18.6 % of the 9.2 pt reweighted loss); among single models, 1.03 pt. Seven wells stay at or below 0.22 under every variant (t1d_oracle.py). Further gains need new capability on specific wells, not recombination of existing outputs.
+Q5: 1. **Validation blind spot:** 31 1-bit and 25 palette wells carry 71–85 % of decision variance. One zero well there moves the reweighted level by 0.62–0.74 pt.
+2. **Familiarity shift:** unresolved. The mode × familiarity estimate (0.9029) and the mode-only estimate (0.9080) bracket the board (0.9070), and one public draw cannot separate them. It does not affect ranks, because public and private share the composition.
+3. **Public/private split:** assumed random; this cannot be verified. If so, there is no shift between public and private, only sampling noise (1.1 pt absolute, 0.38–0.50 pt team-relative).
+4. **The board as a leak:** systematic probing gives public-only gains. Tuning thresholds or weights gives +0.01–0.08 pt. Swapping groups of wells to an equally good independent second pipeline gives +0.35 / 0.51 / 0.81 pt with 6 / 16 / 64 submissions. Private gain is about 0. It is not allowed and useless for the final ranking.
+5. **Over-read noise in the log:** see L4-F6.
+Q9: From this lens only: recombining existing outputs is capped at +1.71 pt with a perfect per-well choice (+1.03 pt among single models). Beyond that, the ceiling depends on the 7 wells that score 0–0.22 under every variant. Each 1-bit or palette zero well is worth 0.62–0.74 pt of the reweighted b12 score. At the test mix, about 6.7 such wells are expected among the 300 public wells, each worth up to 0.33 pt public.
+Q10: **Rank-wise:** we trail #1 by about 0.3–0.5 pt in true terms and are tied with #2–#10. With the current file, P(top 3 of the current top 7) ≈ 0.47. A true gain of +0.4 pt lifts that to 0.88 (P(1st) 0.39); +0.8 pt gives P(1st) ≈ 0.80. These assume a frozen board, but the top score rises about 0.1 pt per day.
+
+**Score-wise:** the bleeding is concentrated. 8 wells below 0.5 hold 28 % of the reweighted loss, and the 10 worst hold 33.5 %. Gains under 0.2 pt (thresholds, weights, decoder) cannot change the outcome.
+BT: {"idea": "Target the catastrophic wells directly: 7 b12 wells (5 at 0) are failed by every existing variant. First triage them into annotation that does not register with the scan (irreducible) versus genuine model failure (unfamiliar templates, files with TIFF resolution tags). Then build a targeted repair for the second group.", "evidence": "t1d_oracle.py and t1c_tail.py.\n- The 7 wells are \u2264 0.22 under all 307 variants; 8 wells below 0.5 hold 28 % of the 9.2 pt reweighted loss.\n- Single-well weights: rgb 0.17, 1-bit 0.62, palette 0.74 pt of reweighted b12.\n- At the test mix, ~6.7 of the 300 public wells are expected below 0.2.\n- 4 of the 7 have TIFF resolution tags. Those wells hold 29 % of the loss on 16 % of the weight, and are 19.5 % of test vs 16.6 % of b12.\n- The leader's 0.55 pt public lead equals about 2 such public wells. This identifies where the points are, not how to get them.", "test": "Hand-inspect the 7 b12 wells and classify each by cause, overlaying annotation on the scan; held-out wells only, never test.\n- Candidates: fff8a87b, f2091ad8 (rgb, familiarity 0); f8987ec5 (palette, familiarity 7); fc78d0f2 (1-bit, familiarity 2).\n- If any are model failures, build the targeted repair, measure it paired on b12, then check that its rule fires on a similar share of test wells.", "allowed": true, "cost": "CPU triage ~1\u20132 h; a repair is unknown, possibly GPU", "est_gain_pts": 0.4}
+BT: {"idea": "Two-read decision protocol for structural candidates such as the hard-well retraining and any new first-stage model. Use the b12 paired difference and the board paired difference as two independent reads, weighted by inverse variance. Also enlarge the 1-bit/palette held-out set (for example with cross-fitted first stages) so that 37.6 % of the test weight is not judged on 56 wells.", "evidence": "- The board tracks held-out changes at slope 0.944 \u00b1 0.022 with residual 0.07 pt (t3_calib.py).\n- The board SE for a lineage-level change is ~0.15\u20130.19 pt; b12's is ~0.17\u20130.24.\n- Combined SE is ~0.12 pt, so a +0.4 pt change becomes a ~3.3 SE read.\n- The 1-bit and palette wells carry 71\u201385 % of b12 decision variance (t1b_share.py).", "test": "For the next model-level candidate, compute both paired reads and their pooled estimate. Accept only if pooled gain > 2 SE. Limit to a few full-model comparisons, not systematic probing.", "allowed": true, "cost": "1 submission per structural candidate", "est_gain_pts": 0}
+BT: {"idea": "Hedge the second final file with a pipeline of equal expected score but different lineage, not a near-duplicate of submission 15.", "evidence": "The expected private gain of the better of two files with equal expectations is 0.564 \u00d7 SD_d / \u221a1400 (t1_sd.py SDs):\n- +0.05 pt for lineage-level diversity (SD_d 3.4 pt)\n- +0.08 pt for independent diversity\n- about 0.01 pt for submissions 14 / 15 / 16, which are near-identical\nThis helps only if the second file's held-out score is within ~0.05 pt of submission 15.", "test": "Pick the final pair by held-out score among files within 0.05 pt of the best, preferring the largest per-well difference SD.", "allowed": true, "cost": "none", "est_gain_pts": 0.05}
+BT: {"idea": "NOT ALLOWED reference point (do not do): group-swap leaderboard probing, choosing a second pipeline per group of wells from public feedback.", "evidence": "t5_probe2.py: with an equally good second pipeline, public +0.35 / 0.51 / 0.81 pt for 6 / 16 / 64 submissions; private \u2248 0. With our real, weaker pipelines: public +0.00\u20130.13, private \u22120.03 to \u22120.15. Knob probing (thresholds and weights per mode): public +0.04\u20130.08, private \u22120.01 to \u22120.02 (t5_probe.py). This marks where the line sits: probing can inflate a public score by up to ~0.8 pt but buys nothing on private.", "test": "Not to be run. It is a breach of the no-systematic-probing rule and has zero private value.", "allowed": false, "cost": "6\u201364 submissions", "est_gain_pts": 0}
+====================================================================================================
+LENS L2 — loss map of submission 15 (five-model fusion + bundles) on the 415 held-out b12 wells, reweighted to the TEST composition (mode x familiarity). Working dir /workspace/scratch/diag/L2_lossmap/
+SUMMARY: Submission 15 on b12 scores 0.9193 plain and 0.9080 mode-reweighted. My per-window decomposition (win_f.py) reproduces the official score exactly (0.91929). Reweighted to the TEST (mode x familiarity) composition it predicts 0.9027, with a bootstrap SD of 1.2 pt. On the test scale the predicted loss is 9.73 pt: keep/drop decisions 4.07, tracing 2.91 and coverage 2.69. Without the 4 known misregistered-annotation wells, coverage is 1.31; those 4 wells cost 1.35 pt and no method can recover it.
+
+1. What fusion and bundles fixed (MEASURED, paired per well, mode-reweighted): the candidate pool. The selection-oracle level rose +0.42 ± 0.08, the tracing gap fell −0.14 ± 0.03 and the coverage gap fell −0.19 ± 0.06. Of the +0.37 test-pt gain, +0.23 came from windows with 6 or more curves.
+2. What they did not fix: decisions. The decision gap went from +3.81 to +3.84 (change +0.04 ± 0.13), and windows with a single curve gained nothing.
+3. Why decisions resist: 72.7% of the fused keep/drop error impact is made by all five members, and 65% is unanimous and confident. The median wrongly kept candidate has f = 0.84; the median wrongly dropped one has f = 0.12.
+4. Count and threshold oracles: knowing the true curve count per window gives only +0.62 test pt, the best threshold per well +1.17, the best threshold per window +1.61, and perfect decisions +4.07. About 2.5 pt is therefore a ranking problem that needs new information. More members or new thresholds will not close it.
+5. The test-weighted loss is concentrated. The top-10 b12 wells hold 37%, the top-30 55%, and the 5 zero-score wells 23%. 35% sits in 9 cells with fewer than 10 b12 wells (28 wells), and 3 of those wells carry 2.04 pt.
+6. Calibration: the board (0.9070) is consistent with every estimator. Mode-only gives 0.9080, the shrunk (mode x familiarity) estimate 0.9073 and a label-free predictor run on the actual test wells 0.9077. The raw (mode x familiarity) estimate of 0.9027 is the outlier, driven by two wells.
+7. Board noise: one submission's public score has a sampling SD of about 1 pt. A difference between two independently built pipelines has an SE of about 0.33 pt on 300 wells, and the public-to-private reshuffle SE is about 0.40 pt. Picking the best of up to 66 submissions inflates a public reading by at most 0.03 pt, so selection does not explain the leaders' lead.
+
+Refuted:
+- Familiarity does not transfer through pseudo-labelled test wells of the same template (coefficient −0.025 ± 0.012).
+- Single-curve windows are not a general mechanism: 2.23 of their 2.88 test pt sit in 5 unusual wells.
+- Edge windows are not a large block: 0.53 pt in regular wells, the same in d10.
+
+No hidden allowed block of 1 pt or more is addressable with the evidence of this lens. The leaders' 0.26–0.55 pt lead is within what one or two unusual public wells (0.33 pt each) or a different convention for which curves to emit would produce. It does not require breaking the rules.
+- L2-F1 | high | measured | pts 0
+   CLAIM: Item 1: fusion and bundles improved the candidate pool and geometry; the keep/drop decision gap did not shrink at all.
+   EVIDENCE: MEASURED. tools/oracle_ladder.py ladder_f 0.35 f (ladder_f.log); compared with the d10 ladder in a3_ladder_cmp.py; standard errors from a20_se.py.
+
+Fused ladder base: 0.9185 plain / 0.9070 mode-reweighted (official 0.9193 / 0.9080).
+
+Per mode (base → all decisions right → + perfect tracing → + coverage):
+- bw (31 wells): 0.8971 → 0.9204 → 0.9582 → 0.9996
+- pal (25 wells): 0.8589 → 0.9273 → 0.9609 → 0.9940
+- rgb: 0.9214 → 0.9569 → 0.9828 → 0.9992
+- rgba: 0.9579 → 0.9780 → 0.9920 → 1.0000
+- plain: 0.9185 → 0.9539 → 0.9803 → 0.9990
+- mode-reweighted: 0.9070 → 0.9455 → 0.9745 → 0.9984
+- test (mode x fam): 0.9017 → 0.9425 → 0.9716 → 0.9984
+
+Each repair alone, mode-reweighted, fused vs d10 (pt):
+- emit dropped annotated: +1.62 vs +1.53
+- drop off-curve: +0.98 vs +1.02
+- drop partial: +0.43 vs +0.43
+- drop beside-zone: +0.40 vs +0.41
+- drop duplicates: +0.25 vs +0.27
+- all decisions: +3.84 vs +3.81
+- tracing: +2.57 vs +2.70
+- decisions + tracing: +6.74 vs +6.89
+- coverage after both: +2.39 vs +2.58
+
+Paired per well, fused − d10, mode-reweighted (pt):
+- base: +0.385 ± 0.112
+- decision gap: +0.037 ± 0.134
+- tracing gap: −0.140 ± 0.030
+- coverage gap: −0.189 ± 0.064
+- selection-oracle level: +0.423 ± 0.077
+
+Decision gap change per mode (pt): bw −0.32 (dropped −0.40), pal 0.00, rgb +0.18 (dropped +0.22), rgba −0.04.
+
+By window type, test-weighted (a10_fuse_vs_d10_win.py): 6–9-curve windows +0.106, 10+-curve windows +0.127 (tracing gap −0.133 there), single-curve windows −0.010 (decision gap +0.109).
+
+Per well: 124 wells better and 58 worse by more than 0.1 pt; the largest swings are decision flips (−13.8 to +12.8 pt on one well).
+- L2-F2 | high | measured | pts 1.1
+   CLAIM: The remaining keep/drop errors are shared by all five members and made with high confidence. Ensembling or re-thresholding the current members cannot reach most of the decision block.
+   EVIDENCE: MEASURED. a16_member_agree.py on the counted, labelled rows of best_val_table (member scores p0..p4). Impact per error is approximated as 0.5 / window denominator, times the test weight.
+
+- Fused errors: 5,122 candidates, 5.13 approx test pt.
+- Number of members (of 5) that decided right, share of error impact: 0 → 72.7%, 1 → 13.7%, 2 → 10.6%, 3 → 2.9%.
+- An oracle that picks a right member whenever one exists would remove only 27%.
+- Majority vote: 5.17. Each single member: 5.38–6.03.
+- Median score of wrongly kept candidates 0.84; median of wrongly dropped candidates 0.12. Confident errors (kept with f ≥ 0.8 or dropped with f ≤ 0.1) carry 66% of the impact.
+- Unanimous and confident errors carry 65%: kept on never-annotated curves 1.16, kept on partly-annotated curves 1.05, dropped on always-annotated curves 0.83, dropped on partly-annotated curves 0.30.
+- They sit in 189 wells; the top-10 wells hold 59%, the top-30 79%.
+- Share of the error impact that is unanimous and confident, by cell: bw unfamiliar 90%, pal unfamiliar 73%, rgb familiar 57%.
+
+By curve (a11_chain_err.py): whole-curve-type errors (curve never annotated but kept, or always annotated but dropped) 59% of the impact; errors on partly annotated curves 41% (0.88 of it at a start/stop of the annotation).
+- L2-F3 | high | measured | pts 1.61
+   CLAIM: The decision block is a ranking problem, not a count or threshold problem. The global threshold is already at its optimum.
+   EVIDENCE: MEASURED. count_oracle.py (oracle-ladder machinery, fused scores, all counted candidates) and a8_count.py. Gains over tau 0.35 (plain / mode-reweighted / test-weighted, pt):
+- tau 0.30: −0.01 / −0.03 / −0.05
+- tau 0.40: −0.09 / −0.07 / −0.06
+- true curve count per window, top-n candidates by score: +0.79 / +0.56 / +0.62
+- best threshold per well: +1.16 / +1.13 / +1.17
+- best threshold per window: +1.61 / +1.57 / +1.61
+- all decisions right: +3.55 / +3.84 / +4.07
+
+The count oracle hurts in 43 wells (−0.46 pt). Its gain is +0.48 of the test scale in rgb familiar and −0.04 in bw familiar.
+- L2-F4 | high | measured | pts 0.43
+   CLAIM: Item 3: reweighted to the TEST (mode x familiarity) composition, b12 predicts 0.9027 against a board of 0.9070. The difference is noise: two thin-cell wells drive it.
+   EVIDENCE: MEASURED. a2_testweight.py, a5_extra.py (part D), a17_shift.py, a13_tags.py.
+
+Composition: 30.2% of test wells are unfamiliar (fewer than 20 training wells of the same width and mode) against 17.6% of b12. Familiarity bins 0 / 1-4 / 5-19 / 20-99 / 100+: test 7.6 / 10.8 / 11.8 / 27.8 / 42.0%, b12 4.8 / 7.0 / 5.8 / 22.7 / 59.8%.
+
+Estimators of the test score:
+- plain b12: 0.9193
+- mode-only: 0.9080 (bootstrap SD 1.0 pt)
+- (mode x familiarity), 5 bins: 0.9027 (bootstrap SD 1.2 pt, 90% interval 0.882–0.922); 2 bins: 0.9027
+- familiarity only: 0.9104
+- cell means shrunk towards the mode mean: 0.9052 (prior weight 2 wells), 0.9073 (5), 0.9087 (10)
+- label-free predictor fitted on b12 (uncertainty share + member disagreement + mode), applied to the 1,000 test wells: 0.9077 (unfamiliar 0.8899, familiar 0.9154)
+- resolution-tag composition adds −0.18 pt (tagged files −5.9 ± 1.8 pt within cells; 19.5% of test vs 16.6% of b12)
+
+Influence of single wells on the (mode x familiarity) estimate: fc78d0f2 −0.91 pt, f8987ec5 −0.65, f372c9fd −0.32, f7d05600 −0.29.
+
+Without the 4 misregistered-annotation wells: 0.9162 (mode x familiarity) / 0.9185 (mode-only).
+- L2-F5 | high | measured | pts 3.4
+   CLAIM: Item 3: the predicted test loss sits in a few cells, and 35% of it rests on cells with fewer than 10 b12 wells.
+   EVIDENCE: MEASURED. a2_testweight.py and a18_thin.py. Predicted test loss 9.73 pt by (mode, familiarity bin), with b12 wells per cell:
+- rgb 100+: 2.79 (237 wells)
+- bw 1-4: 1.18 (4 wells; fc78d0f2 alone 0.98)
+- pal 5-19: 1.17 (8 wells; f8987ec5 0.71)
+- pal 20-99: 0.96 (12)
+- rgb 0: 0.84 (16)
+- bw 20-99: 0.59 (21)
+- rgb 20-99: 0.45 (47)
+- bw 5-19: 0.44 (3; f7d05600 0.34)
+- pal 1-4: 0.35 (4)
+- rgb 1-4: 0.29 (18)
+- rgb 5-19: 0.24 (11)
+- bw 0: 0.17 (3)
+- rgba, all bins: 0.19
+- gray: 0.06 (no b12 well; borrowed from the familiarity bin)
+
+Thin cells (fewer than 10 b12 wells): 9 of 20 cells, 28 wells, 19.4% of the test, 3.40 pt (35%) of the predicted loss. f8987ec5, fc78d0f2 and f7d05600 carry 2.04 pt of that.
+
+Unfamiliar wells hold 4.83 of 9.73 pt on 73 b12 wells. bw unfamiliar has 10 b12 wells against 85 test wells; pal unfamiliar 13 against 101.
+- L2-F6 | high | measured | pts 1.45
+   CLAIM: Item 4: the top-30 b12 wells carry 55% of the predicted test loss; about 70% of that is misregistered annotations or documented one-off annotator choices.
+   EVIDENCE: MEASURED. a4_top30.py and a19_top30.py; per-well ladder classes from ladder_f_0.35.parquet.
+
+- Top-10 wells: 3.57 pt (36.7%). Top-30: 5.37 pt (55.2%); the same 30 hold 35.8% of the plain loss.
+- Within the top-30:
+  - misregistered annotation, 1.45 pt: fc78d0f2 (shifted −26 px) 0.98, fb4c2baf 0.17, fee92755 (image rotated 180°) 0.15, fab67445 (page drift) 0.15
+  - documented one-off annotator choices, 2.36 pt: f8987ec5 (faint straight line, candidate F 0.99 but score 0.01–0.03) 0.71; f372c9fd (one curve annotated as 39 sections) 0.37; f7d05600 (3 coincident curves, 1 annotated) 0.34; fff8a87b (montage of 8 panels) 0.25; f2091ad8 (mud log, 1 of 8 gas curves) 0.20; dense palette logs f9a358ef / fa9f6fd6 / ff8cf893 0.49
+  - 18 wells not yet viewed: 1.56 pt
+- Dominant ladder cause in the top-30: coverage 13 wells (2.75 pt), emit-dropped 6 (1.26), tracing 6 (0.50), off-curve 2 (0.39), duplicate 1 (0.34), beside-zone 2 (0.13).
+- Over all wells: tracing-dominated 283 wells (2.54 pt), coverage 25 (3.11), dropped 41 (1.93), off-curve 30 (1.12), duplicate 10 (0.47), beside-zone 22 (0.46), partial 4 (0.12).
+- The 5 zero-score wells hold 2.26 pt (23%).
+- L2-F7 | high | measured | pts 4.07
+   CLAIM: Item 5: on the test-weighted scale the blocks are decisions 4.07, tracing 2.91 and coverage 2.69 pt (1.31 reachable). The only large block measured on a solid sample is rgb familiar.
+   EVIDENCE: MEASURED. a4_top30.py and a9_blocks_pos.py (sequential ladder blocks: decisions, then tracing, then coverage).
+
+By mode (pt):
+- bw (31 wells): 2.39 = decisions 0.56 + tracing 0.73 + coverage 1.14
+- pal (25 wells): 2.50 = 1.22 + 0.60 + 0.59 (dropped 0.84)
+- rgb (329 wells): 4.65 = 2.19 + 1.53 + 0.93
+- rgba (30 wells): 0.19
+
+By mode x familiarity (pt):
+- rgb familiar (284 wells): 3.23 = decisions 1.39 (dropped 0.44, off-curve 0.40, beside-zone 0.23, partial 0.19, duplicates 0.11) + tracing 1.10 + coverage 0.75
+- bw unfamiliar (10): 1.80, of which coverage 1.03 (mostly fc78d0f2)
+- pal unfamiliar (13): 1.55, of which decisions 0.95 (dropped 0.75, mostly f8987ec5)
+- rgb unfamiliar (45): 1.41, of which decisions 0.80
+- pal familiar (12): 0.96
+- bw familiar (21): 0.59, of which tracing 0.38
+- rgba unfamiliar (5, thin): 0.07
+
+Fewer than 10 wells in the 5-bin cells: bw 0 (3), bw 1-4 (4), bw 5-19 (3), pal 0 (1), pal 1-4 (4), pal 5-19 (8), rgba 1-4 (3), rgba 5-19 (2), gray and rgba 0 (0, borrowed).
+
+Without the 4 misregistered wells: decisions 4.02, tracing 2.89, coverage 1.31.
+- L2-F8 | high | measured | pts 0.53
+   CLAIM: Item 2: almost all of the test loss sits in windows where the number of curves is wrong. Single-curve and edge windows are not general mechanisms.
+   EVIDENCE: MEASURED. win_f.py reproduces the official score exactly (0.91929; largest per-well difference 9e-5). Also a1_perwell.py, a5_extra.py, a7_single.py, a12_edge.py.
+
+Plain b12 loss split (8.07 pt): geometry 2.24, missed 2.97, spurious 2.86.
+
+Mean score per well by group:
+- mode: bw 0.900, pal 0.859, rgb 0.922, rgba 0.958
+- familiarity 0 / 1-4 / 5-19 / 20-99 / 100+: 0.809 (20 wells) / 0.883 (29) / 0.865 (24) / 0.937 (94) / 0.931 (248)
+- scan width: ≤896 px 0.896 (64), 1729–2048 px 0.877 (32), >2048 px 0.827 (15), 1153–1472 px 0.952 (51)
+- well length: 1–5 windows 0.824 (23), 41–80 windows 0.948, 81+ windows 0.866 (25)
+- zero-score wells: 5 (1.21 plain pt, 15%); wells below 0.5: 8 (1.74 pt)
+
+Per window, test-weighted:
+- Windows with at least one missed or spurious curve are 28.6% of the weight and hold 8.18 of 9.73 pt. Windows where every curve pairs hold 1.55 pt (mean window score 0.979).
+- Single-curve windows: 16% of the weight, 2.88 pt. 2.23 of it is in 5 unusual wells; only 0.69 elsewhere.
+- First / last windows score 0.896 / 0.891 against 0.927 inside the well. In regular wells (6 or more windows, 9 unusual wells excluded) the excess is +3.05 ± 0.43 pt per edge window and 0.53 test pt in total, identical in d10.
+- Curve-count error, predicted − annotated: −1 holds 2.56 pt, +1 holds 1.36 pt.
+- L2-F9 | medium | measured | pts 0.4
+   CLAIM: Board noise: one submission's public score has about 1 pt of sampling noise. A cross-team gap carries about 0.33 pt SE on the public set and about 0.40 pt SE from public to private. Picking the best of many submissions adds at most 0.03 pt.
+   EVIDENCE: MEASURED, using our own pipelines as proxies. a5_extra.py (part C), a6_noise.py, a15_bestofn.py.
+
+- Per-well SD of the score, test-weighted: 0.171. Simulated public score from 300 test-like wells: mean 0.9026, SD 0.0099. Public vs private-700 SE: 1.18 pt.
+- Per-well SD of the difference between submission 15 and another pipeline, and the resulting SE over 300 wells:
+  - d10: 0.0174, 0.10 pt
+  - c03 single: 0.0413, 0.24 pt
+  - e01 (independent ConvNeXt-B): 0.058, 0.33 pt; public-to-private SE 0.40 pt
+- Best public reading out of N of our 270 realistic versions, inflation net of the shared draw: +0.021 / +0.026 / +0.028 / +0.033 pt for N = 5 / 15 / 30 / 66.
+- One zero-score well is 0.33 pt of a 300-well board.
+- Board snapshot (a14_lb.py): 0.9125 (66 submissions), 0.9096 (65), then 0.9070 to 0.9029 for ranks 3–13.
+- L2-F10 | medium | measured | pts 0
+   CLAIM: Refuted: pseudo-labelled test wells of the same template do not make b12 wells score better. b12 cannot measure any test-side self-training benefit, and its cells are not representative of the test cells.
+   EVIDENCE: MEASURED. a5_extra.py (part B) and a17_shift.py.
+
+- Linear fit on b12, zero wells excluded: score ~ log1p(training wells of same width/mode) + log1p(test wells of same width/mode) + mode. Training-well term +0.0249 ± 0.0098; test-well term −0.0245 ± 0.0120.
+- Unfamiliar b12 wells by number of same-template test wells: 0 → 0.867 (40 wells), 1–4 → 0.838 (18), 5+ → 0.852 (15).
+- Label-free statistics differ between test and b12 inside the same cell (median uncertain share, 0.1 ≤ f < 0.9): pal familiar 0.287 vs 0.111; pal unfamiliar 0.133 vs 0.215; rgb unfamiliar 0.158 vs 0.253.
+- Median kept curves per window: rgb familiar 4.0 vs 3.4.
+- L2-F11 | medium | estimated | pts 0.55
+   CLAIM: Allowed vs not allowed line, seen from the loss map: the leaders' lead does not need rule-breaking. Labels or probing would leave a different and larger signature.
+   EVIDENCE: Mixed: the ladder numbers are MEASURED; the signature argument is ESTIMATED.
+
+Measured on the test scale:
+- Perfect tracing of today's selection (geometry oracle): +2.55 pt.
+- Reachable coverage: about +1.3 pt.
+- Misregistered annotation: 1.35 pt; about 1.2% of wells, so about 3–4 public wells, about 1.2 pt of the public board.
+- Ceiling with today's candidates: perfect decisions 0.9425; plus perfect tracing 0.9716.
+
+Estimated: hand-labelling the public wells would mostly remove tracing and coverage loss (+2–4 pt). Recovering misregistered wells needs the labels or probing. Either would put a team around 0.93 or above; nobody is there.
+
+The actual leads (+0.26 and +0.55) match one or two public unusual wells (0.33 pt each, measured leverage), or a different convention for which curves to emit, within the ±0.33–0.40 pt cross-team noise. Best-of-66 selection contributes at most 0.03 pt (measured).
+Q1: Partly. The data composition (modes, familiarity) was understood. What is under-weighted is that the score is decided almost entirely by whether each window has the right curves:
+- Windows with at least one missed or spurious curve are 28.6% of the test weight and hold 8.18 of 9.73 predicted pt. Windows where every curve pairs hold only 1.55 pt (mean score 0.979).
+- Because windows are averaged within a well and wells equally, 5 zero-score wells hold 23% of the predicted test loss. One zero well is 0.33 pt of the 300-well board.
+
+Moving parts, by test-weighted size (L2-F7):
+- keep/drop decisions: 4.07 pt, 65% of it unanimous confident errors concentrated in about 30 wells
+- tracing: 2.91
+- reachable coverage: 1.31
+- misregistered annotations: 1.35 (irreducible)
+Q2: Yes, for the largest block. Going from d10 to the five-model fusion left the decision gap unchanged (+0.04 ± 0.13 pt). 72.7% of the fused error impact is made by all five members, and an oracle that picks a right member whenever one exists would remove only 27%.
+
+The fusion's real gains were in the candidate pool: tracing −0.14 ± 0.03, coverage −0.19 ± 0.06, mostly in windows with 6 or more curves. More members of the same recipe are redundant for decisions (L2-F1, L2-F2).
+Q3: Saturated with the current inputs:
+- The global threshold is flat between 0.30 and 0.40 (±0.05 pt).
+- Even the true curve count per window gives only +0.62 test pt; the best threshold per window gives +1.61.
+- The remaining ~2.5 pt of the decision block are confident ranking errors (median f 0.84 for wrongly kept, 0.12 for wrongly dropped).
+
+It is under-optimised only in that nothing new about which curves the annotator traced enters the ranking (L2-F3).
+Q4: Calibrated within noise, but the instrument is coarse.
+- Board 0.9070 against mode-reweighted 0.9080 (−0.1), shrunk (mode x familiarity) 0.9073, label-free predictor on the test wells 0.9077, raw (mode x familiarity) 0.9027.
+- The raw estimate's bootstrap SD is 1.2 pt; fc78d0f2 moves it by −0.91 pt and f8987ec5 by −0.65.
+- One submission's public score has about 1.0 pt of sampling noise.
+- Paired differences between our own versions have SE 0.10 pt; between independently built pipelines about 0.33 pt, with a ±0.40 pt public-to-private reshuffle.
+- Picking the best public reading inflates it by at most 0.03 pt.
+
+No sign of public overfitting. Any surprise of 0.3–0.5 pt either way is one or two wells (L2-F4, L2-F9).
+Q5: 1. 35% of the predicted test loss sits in 9 cells with fewer than 10 b12 wells (28 wells, 19.4% of test), and 3 wells carry 2.04 pt. b12 has 10 bw-unfamiliar and 13 pal-unfamiliar wells against 186 such test wells, so it cannot steer work on those families.
+2. Inside a cell, test wells do not look like b12 wells: the uncertain-candidate share is 0.287 vs 0.111 for pal familiar and 0.158 vs 0.253 for rgb unfamiliar.
+3. Pseudo-labelled test wells of the same template do not raise b12 scores (−0.025 ± 0.012), so b12 cannot see any transductive self-training benefit.
+4. Resolution-tagged TIFFs score −5.9 ± 1.8 pt within cells and are more common in test: −0.18 pt that no reweighting captures.
+5. Four misregistered-annotation wells cost 1.35 test pt (irreducible).
+
+No leakage route showed up in this lens.
+Q6: The threshold of 0.35 sits at the metric's optimum. Averaging member scores cannot fix errors that all members share (73% of the impact). The loss is in ranking: which curve the annotator traced. More capacity of the same kind and score averaging do not touch it (L2-F2, L2-F3).
+Q7: Two directions are missing:
+- **Decision diversity:** no member decides differently on the confidently wrong curves. A member or decision model with genuinely different information, not another seed of the same recipe, is the gap. Its error overlap with the current five can be measured on b12 before any GPU training (a16_member_agree.py).
+- **A validation set for unfamiliar families:** about half of the predicted test loss is in unfamiliar wells, measured on only 73 b12 wells.
+Q9: On today's candidates, test-weighted ladder:
+- base 0.9017
+- perfect decisions 0.9425
+- plus perfect tracing 0.9716
+- plus coverage 0.9984
+
+Misregistered annotations cost 1.35 pt, so the ceiling for anyone without labels is about 0.985. Fusion raised every oracle level by 0.2–0.44 pt except the decision gap.
+
+Back-tracked:
+- the ~2.5 pt of ranking errors need new information about which curves the annotator traced
+- tracing 2.9 pt
+- reachable coverage 1.3 pt
+Q10: Test-weighted:
+- rgb familiar: 3.23 pt (decisions 1.39, tracing 1.10, coverage 0.75). This is the only block measurable to about ±0.1 pt.
+- bw unfamiliar: 1.80, of which coverage 1.03 (about one misregistered well).
+- pal unfamiliar: 1.55, of which dropped curves 0.75 (about one well).
+- rgb unfamiliar: 1.41, of which decisions 0.80.
+- pal familiar: 0.96.
+- bw familiar: 0.59, of which tracing 0.38.
+
+Inside decisions, the unanimous confident errors split into: kept on never-annotated curves 1.16, kept on partly annotated curves 1.05, dropped on always-annotated curves 0.83 (approximate pt). Edge windows add only 0.53 pt in regular wells.
+BT: {"idea": "Screen any new first-stage member or keep/drop model for decision diversity: how much of its error impact overlaps the current five members' unanimous errors. Only train or fuse members that disagree on the confidently wrong curves; stop adding seeds or rounds of the same recipe.", "evidence": "72.7% of the fused error impact is unanimous across the five members. An oracle that picks a right member whenever one exists removes 27% (about 1.1 ladder-pt upper bound). The decision gap was unchanged by fusion (+0.04 \u00b1 0.13 pt).", "test": "Run a16_member_agree.py with the candidate member's scores added as an extra column on b12 (CPU, minutes). Require it to be right on more than 15% of the currently unanimous error impact before investing GPU time. Then compare paired on fixed folds (rib_pair.py).", "allowed": true, "cost": "CPU minutes per candidate member; GPU only for members that pass", "est_gain_pts": 0.3}
+BT: {"idea": "Build a validation set of unfamiliar families: first-stage models trained with whole (width, mode) families held out, so the unfamiliar 30% of test (about half of its predicted loss) can be measured on hundreds of wells instead of 73 b12 wells (23 of them bw/pal).", "evidence": "35% of the predicted test loss rests on 28 b12 wells in 9 thin cells; 3 wells move the estimate by 2 pt; bootstrap SD of the (mode x familiarity) estimate is 1.2 pt. Test cells differ from b12 cells in label-free statistics. Pseudo-label transfer is invisible on b12.", "test": "Train 1\u20132 members with about 15% of the b01\u2013b11 families held out (bw/pal/rgb unfamiliar-like families). Report per-cell paired differences with SE. Re-evaluate the last self-training rounds on it.", "allowed": true, "cost": "GPU-hours for the held-out-family members; CPU for evaluation", "est_gain_pts": 0}
+BT: {"idea": "Use the window count as a keep/drop input: learn the number of annotated curves per window, or the best cut of the ranking, from window and well context, instead of a single global threshold.", "evidence": "Upper bounds on the test scale: true count with top-n by score +0.62; best threshold per well +1.17; best threshold per window +1.61. The global threshold is flat at 0.30\u20130.40. Earlier work found only 2.9% of candidates in the 0.2\u20130.6 band, so the realistic share is small.", "test": "Fit a window-count / cut regressor on b12 out-of-fold using count_oracle.parquet as the target, with the fixed 5-fold GroupKFold. Measure with dec_eval and rib_pair.", "allowed": true, "cost": "CPU, about 1 hour", "est_gain_pts": 0.15}
+BT: {"idea": "NOT A RECOMMENDATION; listed only to mark the line. Hand-labelling test wells, or probing the public board to repair misregistered public wells, would mainly remove tracing and coverage loss and the misregistered-annotation loss.", "evidence": "On the test scale: geometry oracle +2.55 pt, reachable coverage +1.3 pt, misregistered annotations 1.35 pt (about 3\u20134 public wells, about 1.2 public pt). A team doing this would plausibly score around 0.93 or above, which nobody does; the observed leads (+0.26 / +0.55) need none of it.", "test": "None. Forbidden by the rules: no hand-labelling of test and no systematic board probing.", "allowed": false, "cost": "n/a", "est_gain_pts": 0}

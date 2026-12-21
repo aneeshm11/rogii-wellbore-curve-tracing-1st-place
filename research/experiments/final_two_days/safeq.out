@@ -1,0 +1,4 @@
+SF_old                                   mean 0.9233 rew 0.9114 | bw:0.899 pal:0.863 rgb:0.927 rgba:0.961 || plain -0.011 +- 0.150 pt | rew -0.259 +- 0.123 pt | better 57 worse 208 | n 415 | per window: pairs 4.1569 missed 0.2449 spurious 0.2351 | raw 3.02 MB/well | 38s
+SF_n35                                   mean 0.9232 rew 0.9111 | bw:0.899 pal:0.861 rgb:0.927 rgba:0.961 || plain -0.019 +- 0.156 pt | rew -0.287 +- 0.131 pt | better 58 worse 214 | n 415 | per window: pairs 4.1564 missed 0.2454 spurious 0.2311 | raw 3.02 MB/well | 35s
+SF_n25                                   mean 0.9229 rew 0.9107 | bw:0.899 pal:0.861 rgb:0.926 rgba:0.961 || plain -0.053 +- 0.158 pt | rew -0.324 +- 0.132 pt | better 53 worse 222 | n 415 | per window: pairs 4.1555 missed 0.2463 spurious 0.2306 | raw 3.01 MB/well | 41s
+09:43:40 SAFEQ DONE

@@ -1,0 +1,50 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/fastscore.py", line 27, in one
+    wid, cur, nv = V.build(wid)
+                   ^^^^^^^^^^^^
+  File "/workspace/scratch/g1/variants_g1.py", line 537, in build
+    r = build_one(wid, scale_K(spec, f))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/g1/variants_g1.py", line 571, in build_one
+    cands = modify(wid, wi, w, cands, spec)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/alt_var.py", line 101, in modify
+    m = rank_of(wid, rk); f = (float(spec.get("wref", 29.0)) / max(1, spec.get("_nwin") or 29)) ** float(spec.get("wgam") or 0.0); f = min(4.0, max(0.25, f)); out = []
+        ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fx/alt_var.py", line 52, in rank_of
+    z = np.load(f); g = z["ya"].astype(np.int64) * 1000 + z["k"]; r = z["row"]; q = np.column_stack([np.load(f"{d}/{wid}.npy") for d in rk["p"]]); e = np.flatnonzero(np.r_[True, g[1:] != g[:-1], True])
+                                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/numpy/lib/_npyio_impl.py", line 459, in load
+    fid = stack.enter_context(open(os.fspath(file), "rb"))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/fx/rk2C/o0/f5f61574.npy'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/fastscore.py", line 54, in <module>
+    t0 = time.time(); s = score(spec).dropna(); s.to_frame("s").to_parquet(f"{V.RES}/{spec['tag']}.parquet"); line, _ = L.summarize(s, base, spec["tag"])
+                          ^^^^^^^^^^^
+  File "/workspace/scratch/fx/fastscore.py", line 46, in score
+    with get_context("fork").Pool(procs) as pool: r = pool.map(one, ids, chunksize=1)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 774, in get
+    raise self._value
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/fx/rk2C/o0/f5f61574.npy'
+RC_12K65                                 mean 0.9269 rew 0.9180 | bw:0.914 pal:0.876 rgb:0.929 rgba:0.962 || plain +0.356 +- 0.078 pt | rew +0.403 +- 0.070 pt | better 172 worse 23 | n 415 | raw 9.08 MB/well | 64s

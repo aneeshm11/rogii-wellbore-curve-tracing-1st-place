@@ -1,0 +1,1 @@
+PF_c38                                   mean 0.9207 rew 0.9091 | bw:0.897 pal:0.862 rgb:0.924 rgba:0.959 || plain -0.270 +- 0.124 pt | rew -0.484 +- 0.120 pt | better 50 worse 200 | n 415 | per window: pairs 4.1468 missed 0.2550 spurious 0.2427 | raw 3.00 MB/well | 25s

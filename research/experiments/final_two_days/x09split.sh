@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# x09split.sh <tag> <'' | strip dir> <thr>   official score of the x09 frame (1,499 unseen wells, stroke-free) with split edges
+cd /workspace/rogii/work; X=/workspace/scratch/fx; S=""; [ -n "$2" ] && S="\"strip\":{\"dir\":\"$X/$2\",\"thr\":$3,\"mode\":\"comb\",\"m\":6,\"lim\":46},"
+rm -f $X/xs_$1.log; SOL_PATH=$X/sol_x09.parquet G1_PRED=/workspace/scratch/fs/x09_new G1_TABLE=$X/km_x09.parquet G1_COL=f SUB_NDIGITS=1 FAM_SET=all MIN_PROB=0 LOG=$X/xs_$1.log bash cpu.sh 9 $X/fastscore.py "[{\"tag\":\"$1\",$S\"kind\":\"infl\",\"rows\":\"sweep\",\"dend\":16,\"xmargin\":16,\"a_mode\":\"aw\",\"a_max\":16,\"auto_K\":true,\"pick\":\"widest\",\"dot_len\":400,\"stroke_nd\":0,\"max_dot\":2000,\"K\":${4:-0},\"wgam\":1.0,\"dec\":{\"max_jump\":256.0,\"max_gap\":8}}]"; grep -v -i warn $X/xs_$1.log | tail -1 | cut -c1-260

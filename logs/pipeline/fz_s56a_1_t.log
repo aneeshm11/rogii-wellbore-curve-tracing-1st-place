@@ -1,0 +1,9 @@
+17:25:12 s56a_1_t: 6 members, weights [2,2,2,2,2,2], tau 0.35: d10tr53fh d10gr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t 
+17:26:04 test merged: 1000 wells, members 6 | candidates in 1350415 -> clusters 274396 | seen by all members 192653 | errors 0 | 26s
+1000 wells | candidates 264781 -> kept 225876 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells, members 6 | candidates in 1350415 -> clusters 274396 | seen by all members 192653 | errors 0 | 26s
+fused table written: /workspace/scratch/fs/s56a_1_t/mtest/d/fused.parquet | rule fused | 274396 clusters of 1000 wells | mean 0.676 | share >= 0.4: 0.687
+/workspace/scratch/fs/s56a_1_t/mtest/d/fusedf.parquet: 186 windows filled of 39248 (18 wells) | wells with a kept candidate 1000 -> 1000 of 1000 | lifted scores: median 0.219
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.4 max 26 | pts/well mean 183549 max 1340085
+/workspace/rogii/subs/s56a_1_t/submission.csv.zip: 512.7 MB, 1000 wells, col f tau 0.35 {}, 232s
+17:30:04 FUSE s56a_1_t FINISHED -> /workspace/rogii/subs/s56a_1_t/submission.csv.zip

@@ -1,0 +1,24 @@
+{
+  "id": "moranzavdi/rogii-curve-pq-validation-benchmark",
+  "id_no": 148586914,
+  "title": "ROGII Curve-PQ Validation Benchmark",
+  "code_file": "rogii-curve-pq-validation-benchmark.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "asimandia/rogii-wellbore-test",
+    "asimandia/rogii-wellbore-train"
+  ],
+  "kernel_sources": [
+    "asimandia/rogii-baseline-unet-2gpu-local"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

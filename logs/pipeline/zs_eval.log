@@ -1,0 +1,7 @@
+errors 9 ["ValueError('operands could not be broadcast together with shapes (1,252) (4,800) ')", "ValueError('operands could not be broadcast together with shapes (1,246) (8,800) ')"]
+215 ribbon crops, 1569 annotated strands | 1s
+candidates from                    cands/crop strands paired mean F of pairs best-F per strand run width px
+full-window dump (as in production)       10.3          0.978          0.9154            0.9093          nan
+narrow crop, zoom 1                      20.1          0.980          0.8684            0.8670          4.4
+narrow crop, zoom 2 sideways             19.4          0.971          0.8497            0.8479          2.8
+narrow crop, zoom 3 sideways             18.7          0.958          0.8189            0.8162          2.5

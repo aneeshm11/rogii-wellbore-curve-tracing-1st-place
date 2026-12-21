@@ -1,0 +1,9 @@
+05:33:16 s64_fex2: 6 members, weights [2,2,2,2,2,2], tau 0.35: s28s_d10t_fex2 s52s_d10x_fex2 s27s_d11h_fex2 s28s_d12t_fex2 s28s_g31t_fex2 s28s_e22t_fex2 
+05:33:26 test merged: 1 wells, members 6 | candidates in 333 -> clusters 67 | seen by all members 47 | errors 0 | 0s
+1 wells | candidates 59 -> kept 57 (score s2 >= 0.02) | errors 0 | 0s
+1 wells, members 6 | candidates in 333 -> clusters 67 | seen by all members 47 | errors 0 | 0s
+fused table written: /workspace/scratch/fs/s64_fex2/mtest/d/fused.parquet | rule fused | 67 clusters of 1 wells | mean 0.461 | share >= 0.4: 0.463
+/workspace/scratch/fs/s64_fex2/mtest/d/fusedf.parquet: 0 windows filled of 23 (0 wells) | wells with a kept candidate 1 -> 1 of 1 | lifted scores: median nan
+{'mis': 999, 'ok': 1} | empty wells: 999 | curves/well mean 0.0 max 2 | pts/well mean 43 max 42647
+/workspace/rogii/subs/s64_fex2/submission.csv.zip: 0.1 MB, 1000 wells, col f tau 0.35 {}, 1s
+05:33:33 FUSE s64_fex2 FINISHED -> /workspace/rogii/subs/s64_fex2/submission.csv.zip

@@ -1,0 +1,9 @@
+415 wells in 95 families (largest 139 wells, singletons 57) | 1s
+lfo_base       feats  98 | AUC 0.97534 | logloss 0.17812 | 72s
+lfo_noid       feats  96 | AUC 0.97585 | logloss 0.17608 | 148s
+lfo_noidpos    feats  90 | AUC 0.97452 | logloss 0.18090 | 218s
+lfo_noidcol    feats  89 | AUC 0.97506 | logloss 0.17937 | 284s
+lfo_noall      feats  83 | AUC 0.97372 | logloss 0.18259 | 355s
+lfo_reg        feats  98 | AUC 0.97403 | logloss 0.16929 | 388s
+lfo_noid_reg   feats  96 | AUC 0.97447 | logloss 0.16797 | 433s
+class head alone: AUC 0.97415

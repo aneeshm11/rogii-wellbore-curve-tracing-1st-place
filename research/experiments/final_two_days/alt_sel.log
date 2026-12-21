@@ -1,0 +1,12 @@
+135798 runs, 105878 on paired curves, first-order plain points at K 6.5
+  rule in the file now: absent rows, 4+ models   runs   26294 | +0.059 pt | without the best well +0.055 | wells better 188 worse 28
+  absent rows, any model                         runs   44364 | +0.061 pt | without the best well +0.056 | wells better 195 worse 60
+  absent rows, 2+ models                         runs   34784 | +0.065 pt | without the best well +0.060 | wells better 199 worse 45
+  rows that differ, any model                    runs   91434 | +0.013 pt | without the best well +0.011 | wells better 117 worse 49
+  rows that differ, 4+ models                    runs   52184 | +0.013 pt | without the best well +0.010 | wells better 114 worse 37
+  everything                                     runs  135798 | +0.074 pt | without the best well +0.069 | wells better 203 worse 69
+  learned selector, p >= 0.3                     runs  119857 | +0.092 pt | without the best well +0.087 | wells better 228 worse 39
+  learned selector, p >= 0.4                     runs  106668 | +0.094 pt | without the best well +0.089 | wells better 233 worse 30
+  learned selector, p >= 0.5                     runs   90699 | +0.093 pt | without the best well +0.088 | wells better 234 worse 28
+  learned selector, p >= 0.6                     runs   74401 | +0.090 pt | without the best well +0.086 | wells better 232 worse 23
+  main inputs: {'s_mean': 0.102, 'frac': 0.093, 'kept_on': 0.061, 'jump': 0.061, 'agree': 0.06, 'nrows': 0.057, 'len': 0.05, 'Nc': 0.043, 'col_c': 0.041, 'plen': 0.039}

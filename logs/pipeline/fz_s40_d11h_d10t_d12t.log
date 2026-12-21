@@ -1,0 +1,5 @@
+12:58:39 s40_d11h_d10t_d12t: 5 members, weights [2,1,1,1,1], tau 0.35: d10tr53fh s27s_d11h s28s_d12t s19s_g31 s17s_e22 
+12:59:07 val merged: 415 wells, members 5 | candidates in 490113 -> clusters 115920 | seen by all members 85758 | errors 0 | 12s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 39s
+[fused] best tau 0.35 | mean 0.9186 | reweighted 0.9060 | bw:0.888 pal:0.860 rgb:0.922 rgba:0.957 | unfamiliar 0.8554 familiar 0.9321 | 71s
+13:00:21 FUSE s40_d11h_d10t_d12t VAL FINISHED

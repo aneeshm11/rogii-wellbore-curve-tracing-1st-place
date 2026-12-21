@@ -1,0 +1,13 @@
+model from /workspace/scratch/bundle/r51_s1000.pt step 1000
+20/237 crops, 150s
+40/237 crops, 312s
+60/237 crops, 452s
+80/237 crops, 594s
+100/237 crops, 748s
+120/237 crops, 909s
+140/237 crops, 1069s
+160/237 crops, 1233s
+180/237 crops, 1390s
+200/237 crops, 1553s
+220/237 crops, 1735s
+done 237 crops in 1880s

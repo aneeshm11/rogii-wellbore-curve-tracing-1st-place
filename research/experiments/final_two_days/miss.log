@@ -1,0 +1,8 @@
+pairs 70511 mean P 0.9559 mean R 0.9884
+first-order loss in points by distance of the missed annotated points (px)
+                                       where    4-6    6-8   8-12  12-16  16-24  24-48    >48    sum
+0         steep / our curve is in these rows  0.140  0.051  0.037  0.013  0.010  0.005  0.003  0.260
+1         steep / our curve has no row there  0.004  0.004  0.006  0.005  0.006  0.012  0.027  0.064
+2  flat (swing) / our curve is in these rows  0.049  0.027  0.033  0.020  0.026  0.036  0.066  0.258
+3  flat (swing) / our curve has no row there  0.000  0.000  0.001  0.001  0.002  0.003  0.009  0.017
+total 0.599

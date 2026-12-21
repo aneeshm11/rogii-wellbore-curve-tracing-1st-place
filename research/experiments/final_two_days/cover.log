@@ -1,0 +1,2 @@
+sources: 11
+recall still missing in matched curves 0.557 pt | reached by the matched path of a model (selector said no) 0.131 | by another candidate of a model 0.092 | by a dropped fused candidate 0.000 | by nothing 0.334 (of it within 12 px of our own path 0.030)

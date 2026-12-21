@@ -1,0 +1,1 @@
+H_0K                                     mean 0.9197 rew 0.9086 | bw:0.898 pal:0.863 rgb:0.922 rgba:0.962 || plain -0.365 +- 0.094 pt | rew -0.537 +- 0.096 pt | better 66 worse 208 | n 415 | per window: pairs 4.1537 missed 0.2481 spurious 0.2639 | raw 3.30 MB/well | 26s

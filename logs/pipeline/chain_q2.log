@@ -1,0 +1,7 @@
+same annotated curve in consecutive windows -> same chain: 0.9258 (399 of 431)
+same chain in consecutive windows -> same annotated curve: 0.8926
+      same  diff  lp_same  lp_diff  link_recall  link_precision
+mode                                                           
+bw      62     0       62        1       1.0000          0.9841
+rgb    337    32      337       47       0.9133          0.8776
+annotated curves seen in >= 3 windows: 60 | mean windows 8.1 | mean number of chains covering one curve 1.43 | share covered by ONE chain 0.733 | chains per 10 windows 0.61 breaks

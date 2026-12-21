@@ -1,0 +1,83 @@
+b12 mean 0.9193 | reweighted (mode) 0.9080
+mode only (ridge)            R2 -0.009 | spearman -0.012 | MAE 0.0799 | mean pred 0.9195 vs 0.9193 | unf pred 0.9117 vs 0.8567 | fam pred 0.9212 vs 0.9326 | bw:0.902/0.900 pal:0.861/0.859 rgb:0.922/0.922 rgba:0.957/0.958
+mode+fam (ridge)             R2 +0.011 | spearman 0.100 | MAE 0.0783 | mean pred 0.9195 vs 0.9193 | unf pred 0.8581 vs 0.8567 | fam pred 0.9326 vs 0.9326 | bw:0.902/0.900 pal:0.860/0.859 rgb:0.922/0.922 rgba:0.958/0.958
+small ridge a=10             R2 +0.164 | spearman 0.569 | MAE 0.0659 | mean pred 0.9192 vs 0.9193 | unf pred 0.8596 vs 0.8567 | fam pred 0.9319 vs 0.9326 | bw:0.903/0.900 pal:0.861/0.859 rgb:0.922/0.922 rgba:0.956/0.958
+small ridge a=50             R2 +0.176 | spearman 0.600 | MAE 0.0647 | mean pred 0.9194 vs 0.9193 | unf pred 0.8617 vs 0.8567 | fam pred 0.9317 vs 0.9326 | bw:0.906/0.900 pal:0.866/0.859 rgb:0.921/0.922 rgba:0.956/0.958
+all ridge a=50               R2 +0.166 | spearman 0.509 | MAE 0.0657 | mean pred 0.9180 vs 0.9193 | unf pred 0.8622 vs 0.8567 | fam pred 0.9299 vs 0.9326 | bw:0.906/0.900 pal:0.872/0.859 rgb:0.919/0.922 rgba:0.955/0.958
+all ridge a=200              R2 +0.201 | spearman 0.545 | MAE 0.0639 | mean pred 0.9182 vs 0.9193 | unf pred 0.8631 vs 0.8567 | fam pred 0.9300 vs 0.9326 | bw:0.908/0.900 pal:0.881/0.859 rgb:0.919/0.922 rgba:0.952/0.958
+small lgb                    R2 +0.094 | spearman 0.559 | MAE 0.0672 | mean pred 0.9199 vs 0.9193 | unf pred 0.8703 vs 0.8567 | fam pred 0.9305 vs 0.9326 | bw:0.920/0.900 pal:0.899/0.859 rgb:0.919/0.922 rgba:0.947/0.958
+all lgb                      R2 +0.141 | spearman 0.570 | MAE 0.0640 | mean pred 0.9200 vs 0.9193 | unf pred 0.8760 vs 0.8567 | fam pred 0.9295 vs 0.9326 | bw:0.910/0.900 pal:0.909/0.859 rgb:0.919/0.922 rgba:0.950/0.958
+
+extrapolation (fit on A, predict B): mean predicted vs actual on B
+  familiar -> unfamiliar     ridge_50  12 feats: n=73 predicted 0.9004 actual 0.8567 (A mean 0.9326) | spearman 0.700
+  familiar -> unfamiliar     lgb       12 feats: n=73 predicted 0.9103 actual 0.8567 (A mean 0.9326) | spearman 0.663
+  familiar -> unfamiliar     ridge_50  16 feats: n=73 predicted 0.8988 actual 0.8567 (A mean 0.9326) | spearman 0.689
+  familiar -> unfamiliar     ridge_50  42 feats: n=73 predicted 0.8882 actual 0.8567 (A mean 0.9326) | spearman 0.642
+  familiar -> unfamiliar     lgb       42 feats: n=73 predicted 0.9018 actual 0.8567 (A mean 0.9326) | spearman 0.664
+  rgb+rgba -> bw+pal         ridge_50  12 feats: n=56 predicted 0.9262 actual 0.8816 (A mean 0.9252) | spearman 0.638
+  rgb+rgba -> bw+pal         lgb       12 feats: n=56 predicted 0.9241 actual 0.8816 (A mean 0.9252) | spearman 0.550
+  rgb+rgba -> bw+pal         ridge_50  16 feats: n=56 predicted 0.9250 actual 0.8816 (A mean 0.9252) | spearman 0.618
+  rgb+rgba -> bw+pal         ridge_50  42 feats: n=56 predicted 0.9140 actual 0.8816 (A mean 0.9252) | spearman 0.662
+  rgb+rgba -> bw+pal         lgb       42 feats: n=56 predicted 0.9246 actual 0.8816 (A mean 0.9252) | spearman 0.575
+  unfamiliar -> familiar     ridge_50  12 feats: n=342 predicted 0.8629 actual 0.9326 (A mean 0.8567) | spearman 0.568
+  unfamiliar -> familiar     lgb       12 feats: n=342 predicted 0.8986 actual 0.9326 (A mean 0.8567) | spearman 0.455
+  unfamiliar -> familiar     ridge_50  16 feats: n=342 predicted 0.8892 actual 0.9326 (A mean 0.8567) | spearman 0.602
+  unfamiliar -> familiar     ridge_50  42 feats: n=342 predicted 0.9271 actual 0.9326 (A mean 0.8567) | spearman 0.434
+  unfamiliar -> familiar     lgb       42 feats: n=342 predicted 0.8987 actual 0.9326 (A mean 0.8567) | spearman 0.361
+  clean>=0.8 -> clean<0.8    ridge_50  12 feats: n=161 predicted 0.9158 actual 0.8738 (A mean 0.9481) | spearman 0.548
+  clean>=0.8 -> clean<0.8    lgb       12 feats: n=161 predicted 0.8956 actual 0.8738 (A mean 0.9481) | spearman 0.496
+  clean>=0.8 -> clean<0.8    ridge_50  16 feats: n=161 predicted 0.9212 actual 0.8738 (A mean 0.9481) | spearman 0.549
+  clean>=0.8 -> clean<0.8    ridge_50  42 feats: n=161 predicted 0.9465 actual 0.8738 (A mean 0.9481) | spearman 0.294
+  clean>=0.8 -> clean<0.8    lgb       42 feats: n=161 predicted 0.9031 actual 0.8738 (A mean 0.9481) | spearman 0.480
+TEST ridge_small : predicted mean 0.8981 (bootstrap of the b12 fit: sd 0.0103) | by mode bw:0.889 gray:0.810 pal:0.849 rgb:0.914 rgba:0.938 | unf 0.8398 fam 0.9234
+TEST ridge_all   : predicted mean 0.8998 (bootstrap of the b12 fit: sd 0.0094) | by mode bw:0.889 gray:0.843 pal:0.856 rgb:0.914 rgba:0.936 | unf 0.8502 fam 0.9212
+TEST lgb_small   : predicted mean 0.9082 (bootstrap of the b12 fit: sd 0.0073) | by mode bw:0.904 gray:0.817 pal:0.878 rgb:0.919 rgba:0.924 | unf 0.8680 fam 0.9257
+TEST lgb_all     : predicted mean 0.9064 (bootstrap of the b12 fit: sd 0.0066) | by mode bw:0.885 gray:0.832 pal:0.878 rgb:0.922 rgba:0.925 | unf 0.8737 fam 0.9206
+TEST modefam     : predicted mean 0.9041 (bootstrap of the b12 fit: sd 0.0100) | by mode bw:0.891 gray:0.852 pal:0.857 rgb:0.919 rgba:0.959 | unf 0.8477 fam 0.9284
+
+domain classifier b12 vs test (logistic, 5-fold): AUC 0.651
+importance-weighted b12 mean 0.8625 (effective sample size 177 of 415) | plain 0.9193
+doubly robust (ridge_small + weighted OOF residual): 0.8779 | residual term -0.0202
+domain classifier coefficients (standardised; + = more test-like):
+kstd_mean     -0.408
+pstd_mean     -0.318
+f_mean        -0.242
+kf_mean       -0.219
+fmax_mean     -0.178
+empty_share   -0.170
+lfam          -0.163
+unc_share_L   -0.143
+kept_wmean    -0.112
+mid_k_sh      -0.101
+trk_sur_abs   -0.100
+col_k_sh      -0.085
+flip_pw       -0.079
+zunc_k_sh     -0.069
+ed_pw         -0.053
+dup_k_sh      -0.046
+flip_share    -0.038
+kept_zfrac    -0.033
+cnt_off       -0.027
+lkept         -0.010
+lcand         -0.009
+m_rgba        -0.003
+cnt_dev        0.021
+err_d_pk       0.029
+iso_k_sh       0.031
+unf            0.036
+W              0.043
+nk_std         0.053
+kflip_sh       0.059
+exp_err_pw     0.059
+kept_jit       0.065
+frag_k_sh      0.089
+unc_pw         0.118
+ek_pw          0.121
+clean_share    0.133
+near_d_pk      0.192
+lnwin          0.212
+kept_qual_L    0.216
+unc_share      0.222
+err_k_pk       0.225
+m_bw           0.344
+m_pal          0.472

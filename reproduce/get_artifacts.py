@@ -1,0 +1,46 @@
+"""Downloads the published data from Hugging Face and unpacks it into the folder layout that the packages expect.
+
+  python reproduce/get_artifacts.py <target folder> [--what cpu|gpu|train|final_stage|all] [--source <local copy of the dataset>]
+
+  cpu          raw predictions, bundle strands, id lists       -> rebuild the final file on a CPU (about 11 GB)
+  gpu          + the 24 models                                  -> also run the tracing models yourself
+  train        + the pseudo-label sets                          -> also train the lineage again
+  final_stage  test-side results and learned models of the final run (inspection, quick experiments)
+"""
+import argparse, os, shutil, sys, tarfile
+
+REPO = "aneeshm44/rogii-wellbore-curve-tracing-1st-place"
+SETS = {"cpu": ["dumps/*", "bundle/*", "extra/*"], "gpu": ["models/*"], "train": ["pseudo/*"], "final_stage": ["final_stage/*"]}
+
+
+def main():
+    a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    a.add_argument("target"); a.add_argument("--what", default="cpu", choices=["cpu", "gpu", "train", "final_stage", "all"]); a.add_argument("--source", default=None)
+    a = a.parse_args(); os.makedirs(a.target, exist_ok=True)
+    chain = {"cpu": ["cpu"], "gpu": ["cpu", "gpu"], "train": ["cpu", "gpu", "train"], "final_stage": ["final_stage"], "all": list(SETS)}[a.what]
+    pat = [p for s in chain for p in SETS[s]]
+    if a.source: src = a.source
+    else:
+        from huggingface_hub import snapshot_download
+        src = snapshot_download(REPO, repo_type="dataset", allow_patterns=pat, local_dir=os.path.join(a.target, "_download"))
+    for top in sorted({p.split("/")[0] for p in pat}):
+        for d, _, fs in os.walk(os.path.join(src, top)):
+            for f in sorted(fs):
+                p = os.path.join(d, f); rel = os.path.relpath(p, src)
+                if f.endswith(".tar"):
+                    out = a.target if top != "final_stage" else os.path.join(a.target, "final_stage")
+                    with tarfile.open(p) as t: t.extractall(out, filter="data")
+                    print("unpacked", rel, flush=True)
+                else:
+                    q = os.path.join(a.target, rel); os.makedirs(os.path.dirname(q), exist_ok=True)
+                    if not os.path.exists(q): shutil.copy2(p, q)
+    ps = os.path.join(a.target, "pseudo", "s24_carve")
+    if os.path.isdir(ps):
+        import pandas as pd
+        w = pd.read_parquet(f"{ps}/wells.parquet"); w["part"] = w.src.map({"test": "ptest", "val": "pval"}); t = f"{ps}_t"; os.makedirs(t, exist_ok=True); w.to_parquet(f"{t}/wells.parquet")
+        if not os.path.exists(f"{t}/npz"): os.symlink("../s24_carve/npz", f"{t}/npz")
+    print("ready:", os.path.abspath(a.target), sorted(x for x in os.listdir(a.target) if not x.startswith("_")))
+
+
+if __name__ == "__main__":
+    main()

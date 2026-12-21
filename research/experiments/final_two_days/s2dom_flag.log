@@ -1,0 +1,10 @@
+s28s_d10t flag: AUC 0.9776 logloss 0.1431 (wells with a right annotation) | 160s
+   tau 0.3: 0.9143 / 0.9028
+   tau 0.35: 0.9149 / 0.9033
+   tau 0.4: 0.9153 / 0.9037
+   tau 0.45: 0.9154 / 0.9034
+Exception ignored in: <function Pool.__del__ at 0x1511c51d4180>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

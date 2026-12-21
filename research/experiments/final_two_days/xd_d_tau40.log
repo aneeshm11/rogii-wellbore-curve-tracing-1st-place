@@ -1,0 +1,1 @@
+d_tau40                                  mean 0.8963 rew 0.8969 | bw:0.892 gray:0.745 pal:0.906 rgb:0.896 rgba:0.901 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0434 missed 0.3481 spurious 0.4037 | raw 3.29 MB/well | 98s

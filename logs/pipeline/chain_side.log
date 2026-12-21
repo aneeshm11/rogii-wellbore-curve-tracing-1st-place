@@ -1,0 +1,17 @@
+13:44:00 d10_cst finished (0 OOM skips)
+host says: OK
+13:44:39 c11_st launched on GPU 2
+14:22:25 c11_st finished (0 OOM skips)
+host says: OK
+host says: OK
+14:52:32 c10_long fvall: 415 wells dumped
+14:53:02 c11_st fvall: 415 wells dumped
+host says: OK
+host says: OK
+16:03:50 c10_long ftest: 1000 wells dumped
+16:06:20 c11_st ftest: 1000 wells dumped
+host says: OK
+host says: OK
+16:37:36 d10_cst fvall: 415 wells dumped
+16:58:57 d10_cst ftest: 1000 wells dumped
+16:58:57 CHAIN SIDE FINISHED

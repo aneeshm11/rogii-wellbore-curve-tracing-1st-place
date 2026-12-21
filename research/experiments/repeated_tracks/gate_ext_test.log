@@ -1,0 +1,2 @@
+1df7d603 P 331 copies 2 | windows 103 | kept 103 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.91, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+56cbab7f P 252 copies 2 | windows 36 | kept 88 (2.44/window) | gate g of kept: quantiles 10/50/90 [0.81, 0.92, 0.95] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 14, of them g < 0.5: 0

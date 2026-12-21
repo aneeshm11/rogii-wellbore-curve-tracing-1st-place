@@ -1,0 +1,5 @@
+resume hf_r1 30000
+dump hf_r1 fvall,fhf
+wait /workspace/scratch/g1/yard_driver.out appended
+train hf_stm hf_r0 13000 {"init":"/workspace/rogii/work/runs/hf_r0/final.pt","lr":0.0001,"warmup":300,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet","pseudo":"/workspace/rogii/work/pseudo/yd_minus","seed":111}
+dump hf_stm fvall,fhf

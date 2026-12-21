@@ -1,0 +1,6 @@
+f59723cd window 56000 | annotated 10 | emitted 10 | pairs 10 | unpaired emitted [] | unmatched annotated [] | pair F: [0.86, 0.9, 0.95, 0.96, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0]
+/workspace/scratch/viz/bundle_f59723cd.png (802, 2600, 3) x 85 645 y 56500 57020
+f9d424ac window 59200 | annotated 11 | emitted 10 | pairs 10 | unpaired emitted [] | unmatched annotated [8] | pair F: [0.58, 0.78, 0.85, 0.86, 0.89, 0.97, 0.98, 1.0, 1.0, 1.0]
+/workspace/scratch/viz/bundle_f9d424ac.png (802, 2600, 3) x 217 777 y 59700 60220
+f214cd83 window 43200 | annotated 6 | emitted 6 | pairs 6 | unpaired emitted [] | unmatched annotated [] | pair F: [0.95, 0.99, 1.0, 1.0, 1.0, 1.0]
+/workspace/scratch/viz/bundle_f214cd83.png (802, 2600, 3) x 5 565 y 43700 44220

@@ -1,0 +1,21 @@
+b09 all_plus_b12     training wells  1388 | AUC 0.9723 logloss 0.1757 | 40s fast
+b09 all_plus_b12     training wells  1388 | AUC 0.9723 logloss 0.1757 (wells equal) | score by threshold [(0.35, 0.9112), (0.4, 0.912), (0.45, 0.912)] | 219s
+b09 b12_i02          training wells   411 | AUC 0.9649 logloss 0.2110 | 19s fast
+b09 b12_i02          training wells   411 | AUC 0.9649 logloss 0.2110 (wells equal) | score by threshold [(0.35, 0.9086), (0.4, 0.9084), (0.45, 0.908)] | 194s
+b09 other_parts_390  training wells   390 | AUC 0.9697 logloss 0.1890 | 15s fast
+b09 other_parts_390  training wells   390 | AUC 0.9697 logloss 0.1890 (wells equal) | score by threshold [(0.35, 0.9112), (0.4, 0.9102), (0.45, 0.91)] | 192s
+b09 other_parts_all  training wells   977 | AUC 0.9707 logloss 0.1811 | 16s fast
+b09 other_parts_all  training wells   977 | AUC 0.9707 logloss 0.1811 (wells equal) | score by threshold [(0.35, 0.9108), (0.4, 0.9115), (0.45, 0.9118)] | 198s
+b09 same_part_cv     training wells   400 | AUC 0.9733 logloss 0.1783 | 129s fast
+b09 same_part_cv     training wells   400 | AUC 0.9733 logloss 0.1783 (wells equal) | score by threshold [(0.35, 0.913), (0.4, 0.9126), (0.45, 0.9109)] | 300s
+b11 all_plus_b12     training wells  1396 | AUC 0.9753 logloss 0.1615 | 55s fast
+b11 all_plus_b12     training wells  1396 | AUC 0.9753 logloss 0.1615 (wells equal) | score by threshold [(0.35, 0.9098), (0.4, 0.9094), (0.45, 0.9091)] | 208s
+b11 b12_i02          training wells   411 | AUC 0.9705 logloss 0.1902 | 15s fast
+b11 b12_i02          training wells   411 | AUC 0.9705 logloss 0.1902 (wells equal) | score by threshold [(0.35, 0.9048), (0.4, 0.9045), (0.45, 0.9038)] | 178s
+b11 other_parts_390  training wells   390 | AUC 0.9728 logloss 0.1770 | 14s fast
+b11 other_parts_390  training wells   390 | AUC 0.9728 logloss 0.1770 (wells equal) | score by threshold [(0.35, 0.9092), (0.4, 0.9087), (0.45, 0.907)] | 184s
+b11 other_parts_all  training wells   985 | AUC 0.9751 logloss 0.1630 | 125s fast
+b11 other_parts_all  training wells   985 | AUC 0.9751 logloss 0.1630 (wells equal) | score by threshold [(0.35, 0.9094), (0.4, 0.9095), (0.45, 0.9092)] | 265s
+b11 same_part_cv     training wells   400 | AUC 0.9708 logloss 0.1849 | 49s fast
+b11 same_part_cv     training wells   400 | AUC 0.9708 logloss 0.1849 (wells equal) | score by threshold [(0.35, 0.9064), (0.4, 0.9063), (0.45, 0.905)] | 212s
+09:42:44 S2BATCH DONE

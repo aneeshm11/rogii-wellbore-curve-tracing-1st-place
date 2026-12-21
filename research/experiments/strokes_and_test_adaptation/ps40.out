@@ -1,0 +1,2 @@
+s40_carve_pm: 1407 wells | {('test', 'bw'): 192, ('test', 'gray'): 4, ('test', 'pal'): 184, ('test', 'rgb'): 561, ('test', 'rgba'): 51, ('val', 'bw'): 31, ('val', 'pal'): 25, ('val', 'rgb'): 329, ('val', 'rgba'): 30} | clean>=0.2 1405
+03:29:02 PS40 DONE

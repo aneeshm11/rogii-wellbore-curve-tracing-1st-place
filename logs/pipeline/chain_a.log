@@ -1,0 +1,6 @@
+[chain tau=0.3] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9101 | reweighted 0.8994 | bw:0.895 pal:0.850 rgb:0.912 rgba:0.957 | 43s
+[chain tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9106 | reweighted 0.8997 | bw:0.897 pal:0.847 rgb:0.912 rgba:0.957 | 81s
+[chain tau=0.4] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9111 | reweighted 0.9002 | bw:0.897 pal:0.848 rgb:0.913 rgba:0.957 | 122s
+[chain tau=0.5] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9100 | reweighted 0.8988 | bw:0.894 pal:0.847 rgb:0.912 rgba:0.954 | 165s
+[chmed tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9108 | reweighted 0.8999 | bw:0.897 pal:0.848 rgb:0.913 rgba:0.957 | 40s
+[chmed tau=0.5] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9102 | reweighted 0.8990 | bw:0.894 pal:0.847 rgb:0.912 rgba:0.956 | 73s

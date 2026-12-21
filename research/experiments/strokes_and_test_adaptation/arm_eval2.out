@@ -1,0 +1,50 @@
+01:07:05 hf_sth2 dumps present: 415 / 925
+01:15:58 pipeline hf_sth2v: 01:15:11 held-out CV: BEST s2 tau 0.3: mean 0.9108 reweighted 0.8965 | raw tau 0.5: mean 0.9071 reweighted 0.8931
+01:18:50 hf_sth2 on 925: [yard_hf_sth2.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8955 | test-mode reweighted 0.8776 | bw:0.822(112) gray:0.790(7) pal:0.869(142) rgb:0.892(453) rgba:0.963(211) | 90s
+[hf_sth2 vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_sth2 0.8955 vs yard_hf_r0 0.8888 | plain +0.672 +- 0.151 pt | rew +0.777 +- 0.177 | half A +0.714 half B +0.632 | better 277 worse 207 | by mode bw:+0.64(n112) gray:+1.05(n7) pal:+0.35(n142) rgb:+1.02(n453) rgba:+0.15(n211) | scanned +0.49(n261) other +0.74
+[hf_sth2 vs hf_r0] b12 (415): n 415 | yard_hf_sth2_b12 0.9108 vs yard_hf_r0_b12 0.9052 | plain +0.555 +- 0.145 pt | rew +0.525 +- 0.148 | half A +0.638 half B +0.474 | better 158 worse 91 | by mode bw:+0.29(n31) pal:+0.60(n25) rgb:+0.61(n329) rgba:+0.16(n30) | scanned +0.10(n25) other +0.58
+01:18:52 hf_sth2 evaluated
+05:06:53 hf_bp dumps present: 415 / 925
+05:15:56 pipeline hf_bpv: 05:15:34 held-out CV: BEST s2 tau 0.35: mean 0.9096 reweighted 0.8956 | raw tau 0.5: mean 0.9059 reweighted 0.8924
+05:19:02 hf_bp on 925: [yard_hf_bp.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8905 | test-mode reweighted 0.8725 | bw:0.824(112) gray:0.780(7) pal:0.866(142) rgb:0.884(453) rgba:0.960(211) | 93s
+[hf_bp vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_bp 0.8905 vs yard_hf_r0 0.8888 | plain +0.171 +- 0.159 pt | rew +0.268 +- 0.183 | half A +0.356 half B -0.000 | better 251 worse 247 | by mode bw:+0.78(n112) gray:+0.09(n7) pal:+0.05(n142) rgb:+0.21(n453) rgba:-0.14(n211) | scanned +0.36(n261) other +0.10
+[hf_bp vs hf_r0] b12 (415): n 415 | yard_hf_bp_b12 0.9096 vs yard_hf_r0_b12 0.9052 | plain +0.432 +- 0.150 pt | rew +0.438 +- 0.208 | half A +0.512 half B +0.353 | better 126 worse 107 | by mode bw:+0.98(n31) pal:-0.06(n25) rgb:+0.45(n329) rgba:+0.10(n30) | scanned +0.33(n25) other +0.44
+05:19:04 hf_bp evaluated
+09:34:05 hf_dash dumps present: 415 / 925
+09:42:48 pipeline hf_dashv: 09:42:25 held-out CV: BEST s2 tau 0.3: mean 0.9084 reweighted 0.8932 | raw tau 0.6: mean 0.9051 reweighted 0.8903
+09:46:01 hf_dash on 925: [yard_hf_dash.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8930 | test-mode reweighted 0.8747 | bw:0.823(112) gray:0.809(7) pal:0.868(142) rgb:0.887(453) rgba:0.963(211) | 90s
+[hf_dash vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_dash 0.8930 vs yard_hf_r0 0.8888 | plain +0.423 +- 0.183 pt | rew +0.491 +- 0.215 | half A +0.516 half B +0.338 | better 263 worse 231 | by mode bw:+0.74(n112) gray:+3.03(n7) pal:+0.32(n142) rgb:+0.48(n453) rgba:+0.12(n211) | scanned +0.57(n261) other +0.36
+[hf_dash vs hf_r0] b12 (415): n 415 | yard_hf_dash_b12 0.9078 vs yard_hf_r0_b12 0.9052 | plain +0.256 +- 0.178 pt | rew +0.154 +- 0.168 | half A +0.383 half B +0.131 | better 149 worse 107 | by mode bw:-0.30(n31) pal:+0.08(n25) rgb:+0.30(n329) rgba:+0.52(n30) | scanned -0.58(n25) other +0.31
+09:46:04 hf_dash evaluated
+19:30:05 hf_stp dumps present: 415 / 925
+19:39:55 pipeline hf_stpv: 19:39:29 held-out CV: BEST s2 tau 0.3: mean 0.9064 reweighted 0.8902 | raw tau 0.6: mean 0.9036 reweighted 0.8873
+19:43:04 hf_stp on 925: [yard_hf_stp.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8902 | test-mode reweighted 0.8710 | bw:0.817(112) gray:0.796(7) pal:0.868(142) rgb:0.882(453) rgba:0.964(211) | 96s
+[hf_stp vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_stp 0.8902 vs yard_hf_r0 0.8888 | plain +0.139 +- 0.168 pt | rew +0.120 +- 0.200 | half A +0.143 half B +0.136 | better 255 worse 233 | by mode bw:+0.08(n112) gray:+1.73(n7) pal:+0.31(n142) rgb:+0.06(n453) rgba:+0.18(n211) | scanned +0.25(n261) other +0.10
+[hf_stp vs hf_r0] b12 (415): n 415 | yard_hf_stp_b12 0.9064 vs yard_hf_r0_b12 0.9052 | plain +0.115 +- 0.225 pt | rew -0.123 +- 0.227 | half A +0.132 half B +0.099 | better 137 worse 97 | by mode bw:-0.73(n31) pal:-0.73(n25) rgb:+0.23(n329) rgba:+0.39(n30) | scanned -1.84(n25) other +0.24
+19:43:07 hf_stp evaluated
+19:45:07 hf_sth dumps present: 415 / 925
+19:54:22 pipeline hf_sthv: 19:53:59 held-out CV: BEST s2 tau 0.3: mean 0.9117 reweighted 0.8973 | raw tau 0.6: mean 0.9090 reweighted 0.8939
+19:57:43 hf_sth on 925: [yard_hf_sth.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8890 | test-mode reweighted 0.8707 | bw:0.822(112) gray:0.750(7) pal:0.866(142) rgb:0.881(453) rgba:0.961(211) | 99s
+[hf_sth vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_sth 0.8890 vs yard_hf_r0 0.8888 | plain +0.023 +- 0.176 pt | rew +0.089 +- 0.200 | half A +0.145 half B -0.091 | better 245 worse 247 | by mode bw:+0.58(n112) gray:-2.96(n7) pal:+0.12(n142) rgb:-0.05(n453) rgba:-0.08(n211) | scanned +0.23(n261) other -0.06
+[hf_sth vs hf_r0] b12 (415): n 415 | yard_hf_sth_b12 0.9113 vs yard_hf_r0_b12 0.9052 | plain +0.609 +- 0.174 pt | rew +0.570 +- 0.210 | half A +0.643 half B +0.574 | better 145 worse 102 | by mode bw:+0.81(n31) pal:+0.13(n25) rgb:+0.64(n329) rgba:+0.40(n30) | scanned +0.64(n25) other +0.61
+19:57:45 hf_sth evaluated
+23:42:46 hf_stm dumps present: 415 / 925
+23:51:27 pipeline hf_stmv: 23:51:06 held-out CV: BEST s2 tau 0.3: mean 0.9076 reweighted 0.8937 | raw tau 0.6: mean 0.9036 reweighted 0.8901
+23:54:58 hf_stm on 925: [yard_hf_stm.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8857 | test-mode reweighted 0.8657 | bw:0.816(112) gray:0.794(7) pal:0.866(142) rgb:0.874(453) rgba:0.964(211) | 104s
+[hf_stm vs hf_r0] 925 held-out-family wells: n 925 | yard_hf_stm 0.8857 vs yard_hf_r0 0.8888 | plain -0.306 +- 0.206 pt | rew -0.408 +- 0.239 | half A -0.241 half B -0.367 | better 241 worse 214 | by mode bw:-0.02(n112) gray:+1.49(n7) pal:+0.05(n142) rgb:-0.75(n453) rgba:+0.20(n211) | scanned +0.06(n261) other -0.45
+[hf_stm vs hf_r0] b12 (415): n 415 | yard_hf_stm_b12 0.9077 vs yard_hf_r0_b12 0.9052 | plain +0.246 +- 0.220 pt | rew +0.246 +- 0.205 | half A +0.387 half B +0.106 | better 149 worse 93 | by mode bw:+0.49(n31) pal:+0.01(n25) rgb:+0.23(n329) rgba:+0.36(n30) | scanned +0.31(n25) other +0.24
+[hf_stm vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_stm 0.8857 vs yard_hf_sth 0.8890 | plain -0.329 +- 0.205 pt | rew -0.497 +- 0.236 | half A -0.386 half B -0.276 | better 237 worse 225 | by mode bw:-0.60(n112) gray:+4.45(n7) pal:-0.07(n142) rgb:-0.70(n453) rgba:+0.29(n211) | scanned -0.18(n261) other -0.39
+[hf_stm vs hf_sth] b12 (415): n 415 | yard_hf_stm_b12 0.9077 vs yard_hf_sth_b12 0.9113 | plain -0.363 +- 0.251 pt | rew -0.324 +- 0.200 | half A -0.256 half B -0.468 | better 106 worse 80 | by mode bw:-0.32(n31) pal:-0.12(n25) rgb:-0.41(n329) rgba:-0.04(n30) | scanned -0.33(n25) other -0.36
+23:55:02 hf_stm evaluated
+23:56:02 final single-variable table (each arm vs hf_sth):
+[hf_stp vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_stp 0.8902 vs yard_hf_sth 0.8890 | plain +0.117 +- 0.161 pt | rew +0.031 +- 0.182 | half A -0.003 half B +0.227 | better 195 worse 207 | by mode bw:-0.50(n112) gray:+4.69(n7) pal:+0.19(n142) rgb:+0.10(n453) rgba:+0.27(n211) | scanned +0.01(n261) other +0.16
+[hf_stp vs hf_sth] b12 (415): n 415 | yard_hf_stp_b12 0.9064 vs yard_hf_sth_b12 0.9113 | plain -0.494 +- 0.238 pt | rew -0.692 +- 0.320 | half A -0.511 half B -0.476 | better 86 worse 96 | by mode bw:-1.54(n31) pal:-0.86(n25) rgb:-0.41(n329) rgba:-0.01(n30) | scanned -2.48(n25) other -0.37
+[hf_bp vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_bp 0.8905 vs yard_hf_sth 0.8890 | plain +0.148 +- 0.147 pt | rew +0.178 +- 0.170 | half A +0.210 half B +0.090 | better 175 worse 222 | by mode bw:+0.20(n112) gray:+3.05(n7) pal:-0.07(n142) rgb:+0.25(n453) rgba:-0.05(n211) | scanned +0.13(n261) other +0.16
+[hf_bp vs hf_sth] b12 (415): n 415 | yard_hf_bp_b12 0.9096 vs yard_hf_sth_b12 0.9113 | plain -0.177 +- 0.143 pt | rew -0.131 +- 0.124 | half A -0.131 half B -0.222 | better 85 worse 123 | by mode bw:+0.16(n31) pal:-0.19(n25) rgb:-0.20(n329) rgba:-0.31(n30) | scanned -0.31(n25) other -0.17
+[hf_dash vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_dash 0.8930 vs yard_hf_sth 0.8890 | plain +0.400 +- 0.200 pt | rew +0.401 +- 0.221 | half A +0.370 half B +0.428 | better 210 worse 201 | by mode bw:+0.16(n112) gray:+5.99(n7) pal:+0.20(n142) rgb:+0.53(n453) rgba:+0.21(n211) | scanned +0.34(n261) other +0.42
+[hf_dash vs hf_sth] b12 (415): n 415 | yard_hf_dash_b12 0.9078 vs yard_hf_sth_b12 0.9113 | plain -0.352 +- 0.188 pt | rew -0.415 +- 0.229 | half A -0.260 half B -0.443 | better 88 worse 113 | by mode bw:-1.11(n31) pal:-0.05(n25) rgb:-0.35(n329) rgba:+0.11(n30) | scanned -1.22(n25) other -0.30
+[hf_sth2 vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_sth2 0.8955 vs yard_hf_sth 0.8890 | plain +0.649 +- 0.160 pt | rew +0.688 +- 0.174 | half A +0.569 half B +0.723 | better 219 worse 157 | by mode bw:+0.06(n112) gray:+4.00(n7) pal:+0.23(n142) rgb:+1.07(n453) rgba:+0.24(n211) | scanned +0.26(n261) other +0.80
+[hf_sth2 vs hf_sth] b12 (415): n 415 | yard_hf_sth2_b12 0.9108 vs yard_hf_sth_b12 0.9113 | plain -0.053 +- 0.153 pt | rew -0.044 +- 0.177 | half A -0.005 half B -0.101 | better 99 worse 90 | by mode bw:-0.52(n31) pal:+0.47(n25) rgb:-0.03(n329) rgba:-0.25(n30) | scanned -0.54(n25) other -0.02
+[hf_stm vs hf_sth] 925 held-out-family wells: n 925 | yard_hf_stm 0.8857 vs yard_hf_sth 0.8890 | plain -0.329 +- 0.205 pt | rew -0.497 +- 0.236 | half A -0.386 half B -0.276 | better 237 worse 225 | by mode bw:-0.60(n112) gray:+4.45(n7) pal:-0.07(n142) rgb:-0.70(n453) rgba:+0.29(n211) | scanned -0.18(n261) other -0.39
+[hf_stm vs hf_sth] b12 (415): n 415 | yard_hf_stm_b12 0.9077 vs yard_hf_sth_b12 0.9113 | plain -0.363 +- 0.251 pt | rew -0.324 +- 0.200 | half A -0.256 half B -0.468 | better 106 worse 80 | by mode bw:-0.32(n31) pal:-0.12(n25) rgb:-0.41(n329) rgba:-0.04(n30) | scanned -0.33(n25) other -0.36
+23:56:11 ARM EVAL2 DONE

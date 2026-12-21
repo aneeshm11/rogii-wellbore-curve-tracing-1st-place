@@ -1,0 +1,2 @@
+415 wells, 116054 clusters, members 5 | specialist strands among the cluster representatives 34763 (expected 42946) | of them seen by all members 0.890, by the first member only 0.025
+specialist strands kept at 0.35: f0 30725 | f1 31160 | f2 31258 | f3 31094 | first member's score >= 0.35 but f0 < 0.35: 617

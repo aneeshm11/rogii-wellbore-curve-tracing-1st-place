@@ -1,0 +1,13 @@
+19:28:46 submitted mask dump d10t
+19:43:06 d10t: 19:43:01 === done 1351 windows in 852s (oom retries 0)
+19:43:06 submitted mask dump d10x
+19:58:57 d10x: 19:58:54 === done 1351 windows in 943s (oom retries 0)
+19:58:57 submitted mask dump d11h
+20:07:37 d11h: 20:07:30 === done 1351 windows in 510s (oom retries 0)
+20:07:37 submitted mask dump d12t
+20:14:17 d12t: 20:14:11 === done 1351 windows in 391s (oom retries 0)
+20:14:17 submitted mask dump g31t
+20:20:57 g31t: 20:20:56 === done 1351 windows in 396s (oom retries 0)
+20:20:57 submitted mask dump e22t
+20:27:47 e22t: 20:27:43 === done 1351 windows in 402s (oom retries 0)
+20:27:47 MASK DUMPS DONE

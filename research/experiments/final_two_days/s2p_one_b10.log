@@ -1,0 +1,7 @@
+b10 <- b12 (411 wells) | logloss by type (wells equal): {'bw': (28, 0.2147), 'pal': (24, 0.2176), 'rgb': (393, 0.1576), 'rgba': (43, 0.1257)} | all 0.161 | 9s
+b10 <- b12 | score {'t35': 0.9163, 't40': 0.915} | by type {'bw': 0.8894, 'pal': 0.8907, 'rgb': 0.9196, 'rgba': 0.9181} | 120s
+Exception ignored in: <function Pool.__del__ at 0x1512aa1e8180>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

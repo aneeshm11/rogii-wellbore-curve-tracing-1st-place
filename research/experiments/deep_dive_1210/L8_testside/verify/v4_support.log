@@ -1,0 +1,33 @@
+(1) null exceedance rate of the analyst's out-of-support rule (rgb b12 wells as reference and as pseudo-test):
+   n_ref 25: mean 0.076 | median 0.066 | 90th pct 0.145 | P(rate >= 0.133) 0.13 | P(rate >= 0.163) 0.07
+   n_ref 30: mean 0.068 | median 0.060 | 90th pct 0.120 | P(rate >= 0.133) 0.08 | P(rate >= 0.163) 0.04
+   n_ref 31: mean 0.069 | median 0.062 | 90th pct 0.128 | P(rate >= 0.133) 0.08 | P(rate >= 0.163) 0.04
+
+(2) test - b12 difference of cell means, family-cluster bootstrap 95 % interval (2,000 resamples):
+   bw_unf   exp_err_pw  : b12 0.410 (n 10, 9 fam) | test 0.609 (n 89, 44 fam) | diff +0.198, 95% [-0.060, +0.472] | top test family share 0.13 (bw_1816)
+   bw_unf   clean_share : b12 0.751 (n 10, 9 fam) | test 0.663 (n 89, 44 fam) | diff -0.088, 95% [-0.257, +0.088] | top test family share 0.13 (bw_1816)
+   bw_unf   cnt_dev     : b12 0.341 (n 10, 9 fam) | test 0.558 (n 89, 44 fam) | diff +0.217, 95% [-0.017, +0.476] | top test family share 0.13 (bw_1816)
+   pal_fam  exp_err_pw  : b12 0.399 (n 12, 2 fam) | test 0.903 (n 83, 3 fam) | diff +0.504, 95% [+0.298, +0.965] | top test family share 0.34 (pal_869)
+   pal_fam  clean_share : b12 0.789 (n 12, 2 fam) | test 0.511 (n 83, 3 fam) | diff -0.277, 95% [-0.545, -0.149] | top test family share 0.34 (pal_869)
+   pal_fam  unc_share   : b12 0.045 (n 12, 2 fam) | test 0.121 (n 83, 3 fam) | diff +0.075, 95% [+0.039, +0.142] | top test family share 0.34 (pal_869)
+   pal_unf  cnt_dev     : b12 0.292 (n 13, 10 fam) | test 0.598 (n 101, 36 fam) | diff +0.306, 95% [+0.074, +0.570] | top test family share 0.11 (pal_889)
+   rgb_unf  clean_share : b12 0.556 (n 45, 40 fam) | test 0.689 (n 104, 77 fam) | diff +0.133, 95% [-0.009, +0.266] | top test family share 0.07 (rgb_1651)
+   rgb_fam  exp_err_pw  : b12 0.341 (n 284, 21 fam) | test 0.333 (n 465, 20 fam) | diff -0.008, 95% [-0.081, +0.130] | top test family share 0.46 (rgb_1700)
+   bw_fam   exp_err_pw  : b12 0.139 (n 21, 4 fam) | test 0.138 (n 107, 4 fam) | diff -0.001, 95% [-0.277, +0.131] | top test family share 0.40 (bw_2064)
+
+(3) b12-vs-test domain classifier on confidence statistics only (no mode / familiarity / member spread), 5-fold CV AUC:
+   rgb  fam : n b12 284 test 465 | AUC 0.507 | permutation null mean 0.488, 95th pct 0.527
+   rgb  unf : n b12  45 test 104 | AUC 0.603 | permutation null mean 0.475, 95th pct 0.560
+   rgb  all : n b12 329 test 569 | AUC 0.512 | permutation null mean 0.491, 95th pct 0.544
+   bw   fam : n b12  21 test 107 | AUC 0.478 | permutation null mean 0.463, 95th pct 0.592
+   bw   unf : n b12  10 test  89 | AUC 0.658 | permutation null mean 0.474, 95th pct 0.692
+   bw   all : n b12  31 test 196 | AUC 0.502 | permutation null mean 0.500, 95th pct 0.629
+   pal  fam : n b12  12 test  83 | AUC 0.667 | permutation null mean 0.435, 95th pct 0.608
+   pal  unf : n b12  13 test 101 | AUC 0.449 | permutation null mean 0.474, 95th pct 0.617
+   pal  all : n b12  25 test 184 | AUC 0.558 | permutation null mean 0.492, 95th pct 0.632
+
+(4) b12 wells with a family of >= 3 training wells: 379; spearman(lr_near, s) -0.293; spearman(lr_near, OOF residual) 0.035; spearman(lr_near, pred_oof) -0.394
+   lr_near in [0, 0.1): b12 245 wells s 0.937 pred_oof 0.938 residual -0.0006 (se 0.0078) | test 517 wells, predicted 0.931
+   lr_near in [0.1, 0.26): b12 72 wells s 0.925 pred_oof 0.918 residual +0.0063 (se 0.0097) | test 163 wells, predicted 0.896
+   lr_near in [0.26, 0.5): b12 34 wells s 0.922 pred_oof 0.895 residual +0.0270 (se 0.0109) | test 88 wells, predicted 0.886
+   lr_near in [0.5, 9): b12 28 wells s 0.857 pred_oof 0.877 residual -0.0197 (se 0.0360) | test 98 wells, predicted 0.872

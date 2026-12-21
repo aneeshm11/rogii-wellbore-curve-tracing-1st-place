@@ -1,0 +1,16 @@
+1059 wells, 32938 windows, 221s
+base: plain 0.8916 reweighted 0.8916 | with perfect cuts: plain 0.8966 reweighted 0.8960 | gain plain +0.0050 +- 0.0003, reweighted +0.0044
+by mode: {'bw': 0.0075, 'gray': 0.0037, 'pal': 0.0068, 'rgb': 0.0029, 'rgba': 0.0008} | wells that gain > 0.02: 81 | windows with a cut: 539 (1.636%)
+windows where an annotated curve starts or ends inside the window: 20.168% | inner ends per annotated curve-window: 0.1329
+           gain   base mode  ncurves
+id                                  
+2035c8e8  0.095  0.707  rgb       20
+aaef5c1c  0.072  0.688  pal       12
+4a9b74dd  0.068  0.619  rgb       31
+e6812ab2  0.067  0.892  pal       16
+0b7d2c07  0.060  0.783   bw       16
+1051cd37  0.057  0.746  pal       17
+a9a13b98  0.054  0.938  pal        4
+cda48109  0.051  0.873  rgb       14
+3f11d963  0.049  0.813   bw       12
+d5ffd746  0.048  0.880   bw        6

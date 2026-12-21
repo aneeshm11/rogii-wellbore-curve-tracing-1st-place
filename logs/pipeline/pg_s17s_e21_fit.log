@@ -1,0 +1,6 @@
+fitted on 93552 candidates of 415 wells -> /workspace/rogii/subs/s17s_e21/stage2.txt
+done 8s
+scored 259328 candidates of 1000 wells; mean s2 0.716, share >= 0.4: 0.730
+done 5s
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 25 | pts/well mean 185671 max 1415795
+/workspace/rogii/subs/s17s_e21/submission.csv.zip: 517.5 MB, 1000 wells, col s2 tau 0.35 {}, 247s

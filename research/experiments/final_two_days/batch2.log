@@ -1,0 +1,3 @@
+V_iso                                    mean 0.9225 rew 0.9137 | bw:0.911 pal:0.871 rgb:0.924 rgba:0.960 | raw 8.07 MB/well -> test ~7.4 GB | vertices/well mean 617986 max 1859977 | 87s
+V_geo_union_p                            mean 0.9193 rew 0.9099 | bw:0.910 pal:0.862 rgb:0.921 rgba:0.958 | raw 10.85 MB/well -> test ~10.0 GB | vertices/well mean 835849 max 2660644 | 159s
+V_geo_inter_p                            mean 0.9219 rew 0.9119 | bw:0.910 pal:0.863 rgb:0.924 rgba:0.959 | raw 9.13 MB/well -> test ~8.4 GB | vertices/well mean 707431 max 2078028 | 117s

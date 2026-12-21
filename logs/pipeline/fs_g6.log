@@ -1,0 +1,14 @@
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 112949 -> kept 97653 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113954 -> kept 97558 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 115516 -> kept 98547 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113885 -> kept 97915 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 6 | candidates in 587773 -> clusters 118300 | seen by all members 85220 | errors 0 | 13s
+415 wells, 118300 clusters, members 6; seen by: m0 0.83, m1 0.83, m2 0.82, m3 0.82, m4 0.83, m5 0.83 | all 0.72
+[s14] best tau 0.35 | mean 0.9187 | reweighted 0.9078 | bw:0.900 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8559 familiar 0.9321 | 41s
+[swap] best tau 0.35 | mean 0.9192 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8565 familiar 0.9326 | 77s
+[six] best tau 0.35 | mean 0.9182 | reweighted 0.9073 | bw:0.900 pal:0.859 rgb:0.921 rgba:0.958 | unfamiliar 0.8557 familiar 0.9315 | 114s
+[heavy] best tau 0.35 | mean 0.9191 | reweighted 0.9077 | bw:0.900 pal:0.858 rgb:0.922 rgba:0.958 | unfamiliar 0.8550 familiar 0.9327 | 151s
+[g31_first_geom] best tau 0.35 | mean 0.9157 | reweighted 0.9044 | bw:0.900 pal:0.851 rgb:0.918 rgba:0.957 | unfamiliar 0.8515 familiar 0.9295 | 187s
+MANY g6 DONE

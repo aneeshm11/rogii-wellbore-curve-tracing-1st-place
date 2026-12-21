@@ -1,0 +1,4 @@
+13:00:46 held-out of s40_d11h_d10t_d12t: 13:00:21 fusion s40_d11h_d10t_d12t (held-out): [fused] best tau 0.35 | mean 0.9186 | reweighted 0.9060 | bw:0.888 pal:0.860 rgb:0.922 rgba:0.957 | unfamiliar 0.8554 familiar 0.9321 | 71s
+13:12:36 test file: base frame vs uploaded submission 15: byte-identical 40/40 | 37s
+[TF3] wells 1000 | errors 0 [] | curves max 27 | vertices/well mean 736173 max 2565423 (limit 5,000,000) | raw 9.54 GB | zip 0.674 GB | md5 27a37cf8ee9bf5b6f00308b96e75e487 | 401s
+13:12:36 TF PARTIAL DONE

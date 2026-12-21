@@ -1,0 +1,3 @@
+M_s24_all                                mean 0.9236 rew 0.9135 | bw:0.910 pal:0.865 rgb:0.926 rgba:0.960 | raw 8.90 MB/well -> test ~8.2 GB | vertices/well mean 689252 max 2056559 | 110s
+M_adapt_all                              mean 0.9229 rew 0.9127 | bw:0.904 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.27 MB/well -> test ~8.5 GB | vertices/well mean 718578 max 2148858 | 123s
+M_pal_s24                                mean 0.9231 rew 0.9131 | bw:0.910 pal:0.865 rgb:0.925 rgba:0.961 | raw 9.14 MB/well -> test ~8.4 GB | vertices/well mean 708229 max 2148858 | 116s

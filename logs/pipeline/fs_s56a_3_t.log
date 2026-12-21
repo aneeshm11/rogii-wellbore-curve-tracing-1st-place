@@ -1,0 +1,13 @@
+1000 wells | candidates 267896 -> kept 223172 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 272703 -> kept 227744 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 264331 -> kept 224827 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 264781 -> kept 225876 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells | candidates 264043 -> kept 224876 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells | candidates 269011 -> kept 226014 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 259280 -> kept 224247 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 262243 -> kept 224549 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells, members 8 | candidates in 1801305 -> clusters 286211 | seen by all members 188932 | errors 0 | 31s
+fused table written: /workspace/scratch/fs/s56a_3_t/mtest/d/fused.parquet | rule fused | 286211 clusters of 1000 wells | mean 0.648 | share >= 0.4: 0.658
+/workspace/scratch/fs/s56a_3_t/mtest/d/fusedf.parquet: 191 windows filled of 39249 (19 wells) | wells with a kept candidate 1000 -> 1000 of 1000 | lifted scores: median 0.206
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.3 max 26 | pts/well mean 183468 max 1355802
+/workspace/rogii/subs/s56a_3_t/submission.csv.zip: 512.5 MB, 1000 wells, col f tau 0.35 {}, 245s

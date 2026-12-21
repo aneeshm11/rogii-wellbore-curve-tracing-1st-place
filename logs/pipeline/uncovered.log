@@ -1,0 +1,24 @@
+annotated curve-windows 17670 | uncovered 0.0276 | partial (0.2 <= bestF < 0.5) 0.0179 | nothing (< 0.2) 0.0097
+             n  length    yspan   xstd  travel  short  straight  spiky  bprec  brec  wells
+unc                                                                                       
+False  17182.0  1938.0  1599.11  16.57    1.24   0.01      0.04   0.14   0.92  0.95  118.0
+True     488.0   585.5   875.73  11.46    1.19   0.33      0.20   0.16   0.27  0.53   56.0
+
+uncovered share by curve type:
+                                 n  uncovered
+type                                         
+ordinary                     14079      0.015
+short (<400 rows in window)    370      0.435
+spiky (travel > 3 px/row)     2465      0.020
+straight line                  756      0.083
+
+by mode:
+          n  uncovered
+mode                  
+bw     2197      0.051
+pal    1915      0.043
+rgb   13358      0.021
+rgba    200      0.035
+
+uncovered curve-windows are concentrated in wells: top 10 wells hold 0.56 of them {'fff8a87b': 98, 'f9b67403': 28, 'f372c9fd': 23, 'f2b36553': 21, 'f34cde77': 18, 'fb39fad0': 18, 'f26c04e8': 18, 'fd4272b1': 17, 'f9d424ac': 16, 'faa07c27': 16}
+partial coverage: precision 0.37 recall 0.64 of the best candidate (uncovered with bestF >= 0.2)

@@ -1,0 +1,6 @@
+out-of-fold: 6 wells, 156 tokens (117 labelled), tokens/well median 7 max 68, 0s
+  fold 0: 3 wells -> held-out chain AUC: mean class score 0.9394 | policy 0.5516 | 14s
+  fold 1: 3 wells -> held-out chain AUC: mean class score 1.0000 | policy 0.9110 | 18s
+OUT-OF-FOLD chain AUC (ctx=1): mean class score 0.9520 -> policy 0.5414
+applied to /workspace/scratch/embtest/val: 4 wells, 61 tokens | chain AUC: mean class score 0.9399 -> policy 0.5654
+done 18s

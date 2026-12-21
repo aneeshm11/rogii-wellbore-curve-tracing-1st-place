@@ -1,0 +1,9 @@
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 112760 -> kept 97689 (score s2 >= 0.02) | errors 0 | 5s
+415 wells, members 3 | candidates in 293789 -> clusters 108291 | seen by all members 89353 | errors 0 | 8s
+415 wells, 108291 clusters, members 3; seen by: m0 0.90, m1 0.90, m2 0.91 | all 0.83
+[d10first_d10] best tau 0.35 | mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9292 | 47s
+[d10first_all] best tau 0.35 | mean 0.9154 | reweighted 0.9048 | bw:0.899 pal:0.857 rgb:0.918 rgba:0.957 | unfamiliar 0.8527 familiar 0.9288 | 88s
+[d10first_all211] best tau 0.35 | mean 0.9165 | reweighted 0.9055 | bw:0.899 pal:0.856 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9300 | 130s
+MANY fc DONE

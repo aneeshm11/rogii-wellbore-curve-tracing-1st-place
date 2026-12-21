@@ -1,0 +1,9 @@
+415 wells, 139229 candidates, counted by the metric 113221, paired share 0.633, 215s
+done 215s
+1059 wells, 316544 candidates, counted by the metric 243672, paired share 0.597, 401s
+done 401s
+held-out: 415 wells, 113103 candidates, paired 0.633, AUC of prob 0.9609 | extra: 1059 wells, 242943 candidates, paired 0.597, AUC of prob 0.9576
+[val] AUC 0.9766 | best tau 0.35 | mean 0.8906 | reweighted 0.8783 | bw:0.865 pal:0.829 rgb:0.893 rgba:0.946
+[B 1500x63] AUC 0.9789 | best tau 0.3 | mean 0.8955 | reweighted 0.8829 | bw:0.869 pal:0.834 rgb:0.898 rgba:0.950
+  B 1500x63 vs val: plain +0.0049 +- 0.0011 | reweighted +0.0047 | wells better 118, worse 73 | by mode bw:+0.0034 pal:+0.0050 rgb:+0.0050 rgba:+0.0044
+done 1022s

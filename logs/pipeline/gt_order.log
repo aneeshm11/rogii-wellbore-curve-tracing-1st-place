@@ -1,0 +1,6 @@
+errors 0 | bundle pairs (window level) 62983 in 181 wells | 4s
+pairs that are clearly apart in >= 10 rows: 59941 | rows apart per pair: median 546 | minority-order share: mean 0.165, weighted by rows apart 0.166
+  share of such pairs with minority order below 5 pct: 0.365 | below 20 pct: 0.623 | above 40 pct (order flips freely): 0.121
+  windows with 2-5 curves: pairs 515 | minority-order share (row weighted) 0.245 | pairs below 5 pct minority 0.231
+  windows with 6-8 curves: pairs 1065 | minority-order share (row weighted) 0.164 | pairs below 5 pct minority 0.396
+  windows with 9-100 curves: pairs 58361 | minority-order share (row weighted) 0.165 | pairs below 5 pct minority 0.366

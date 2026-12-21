@@ -1,0 +1,63 @@
+ladder base vs official per-well score: corr 0.9995, mean 0.9185 vs 0.9193
+
+== by mode: base and gain of each repair alone (points of the per-well mean x100)
+        n    base  -xleak  -off  -dup  -partial  +dropped  selection  geometry  sel+geo  sel+geo+cover
+mode                                                                                                  
+bw     31  0.8971    0.01  0.59  0.44      0.62      0.50       2.33      3.57     6.12          10.26
+pal    25  0.8589    0.31  1.23  0.12      0.43      4.72       6.83      2.92    10.19          13.51
+rgb   329  0.9214    0.56  1.05  0.23      0.39      1.11       3.55      2.23     6.14           7.78
+rgba   30  0.9579    0.51  0.78  0.23      0.13      0.27       2.00      1.23     3.41           4.21
+
+== by cellA: base and gain of each repair alone (points of the per-well mean x100)
+            n    base  -xleak  -off  -dup  -partial  +dropped  selection  geometry  sel+geo  sel+geo+cover
+cellA                                                                                                     
+rgbx_fam  309  0.9328    0.51  0.80  0.24      0.38      0.87       2.85      2.05     5.12           6.64
+rgbx_unf   50  0.8726    0.84  2.43  0.15      0.26      2.13       6.94      2.73    10.82          12.70
+scan_fam   33  0.9214    0.24  0.60  0.11      0.41      0.59       1.98      3.74     5.96           7.44
+scan_unf   23  0.8207    0.00  1.28  0.58      0.72      4.96       7.73      2.62    10.78          17.82
+
+== by cellB: base and gain of each repair alone (points of the per-well mean x100)
+            n    base  -xleak  -off  -dup  -partial  +dropped  selection  geometry  sel+geo  sel+geo+cover
+cellB                                                                                                     
+bw_fam     21  0.9426    0.01  0.47  0.07      0.34      0.28       1.20      3.37     4.73           5.74
+bw_unf     10  0.8015    0.00  0.87  1.24      1.20      0.97       4.71      4.00     9.03          19.73
+pal_fam    12  0.8845    0.64  0.82  0.19      0.52      1.14       3.34      4.39     8.10          10.42
+pal_unf    13  0.8353    0.00  1.60  0.07      0.34      8.03      10.06      1.56    12.13          16.35
+rgb_fam   284  0.9297    0.50  0.85  0.24      0.40      0.93       2.97      2.13     5.32           6.95
+rgb_unf    45  0.8689    0.93  2.32  0.17      0.29      2.27       7.24      2.85    11.29          13.05
+rgba_fam   25  0.9685    0.61  0.24  0.28      0.16      0.17       1.55      1.15     2.78           3.15
+rgba_unf    5  0.9053    0.00  3.47  0.00      0.00      0.81       4.28      1.62     6.56           9.47
+
+== deficit vs rgb/rgba-familiar, decomposed (points): selection | geometry (after selection) | coverage (after both)
+  rgbx_fam  deficit +0.00 = selection +0.00 + geometry +0.00 + coverage +0.00 + rest +0.00
+  rgbx_unf  deficit +6.03 = selection +4.09 + geometry +1.61 + coverage +0.36 + rest -0.03
+  scan_fam  deficit +1.14 = selection -0.87 + geometry +1.71 + coverage -0.03 + rest +0.34
+  scan_unf  deficit +11.22 = selection +4.88 + geometry +0.78 + coverage +5.52 + rest +0.04
+  bw        (vs rgb) deficit +2.43 = selection -1.22 + geometry +1.20 + coverage +2.50
+  pal       (vs rgb) deficit +6.25 = selection +3.28 + geometry +0.77 + coverage +1.67
+  rgb       (vs rgb) deficit +0.00 = selection +0.00 + geometry +0.00 + coverage +0.00
+  rgba      (vs rgb) deficit -3.65 = selection -1.55 + geometry -1.18 + coverage -0.85
+  (order geometry -> selection -> coverage):
+  rgbx_fam  deficit +0.00 = geometry +0.00 + selection +0.00 + coverage +0.00
+  rgbx_unf  deficit +6.03 = geometry +0.68 + selection +5.02 + coverage +0.36
+  scan_fam  deficit +1.14 = geometry +1.69 + selection -0.85 + coverage -0.03
+  scan_unf  deficit +11.22 = geometry +0.57 + selection +5.09 + coverage +5.52
+
+== per annotated curve: false positives / false negatives by cell (+ annotated curves per scored window)
+          fp_xleak  fp_off  fp_dup  fp_partial  fn_dropped  fn_nocand  n_g_per_win
+cellA                                                                             
+rgbx_fam    0.0059  0.0153  0.0090      0.0072      0.0234     0.0111       5.3625
+rgbx_unf    0.0228  0.0634  0.0051      0.0063      0.0457     0.0271       3.0284
+scan_fam    0.0055  0.0218  0.0040      0.0138      0.0207     0.0324       3.7199
+scan_unf    0.0000  0.0198  0.0081      0.0176      0.0455     0.0484       3.0767
+
+== wells with s < 0.3 by cell: {'sum': {'rgbx_fam': 3, 'rgbx_unf': 2, 'scan_fam': 0, 'scan_unf': 2}, 'mean': {'rgbx_fam': 0.01, 'rgbx_unf': 0.04, 'scan_fam': 0.0, 'scan_unf': 0.087}}
+   loss share of s<0.3 wells by cell: {'rgbx_fam': 0.141, 'rgbx_unf': 0.284, 'scan_fam': 0.0, 'scan_unf': 0.488}
+
+== calibration re-derived (candidate-weighted and well-averaged):
+          n_kept  mean_f  kept_prec  dropped_paired  recall_lost_to_drop  kept_prec_wellavg
+cellA                                                                                      
+rgbx_fam   65285   0.971      0.960           0.102                0.025              0.949
+rgbx_unf    4032   0.924      0.905           0.038                0.045              0.894
+scan_fam    2716   0.961      0.954           0.097                0.023              0.968
+scan_unf    1292   0.962      0.951           0.138                0.048              0.904

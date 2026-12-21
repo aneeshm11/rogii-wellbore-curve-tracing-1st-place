@@ -1,0 +1,111 @@
+  r1 fold 0 step 20/585 loss 0.1262 | 2s
+  r1 fold 0 step 200/585 loss 0.1591 | 4s
+  r1 fold 0 step 400/585 loss 0.1535 | 7s
+r1 fold 0: 585 steps | AUC 0.97814 log loss 0.1518 | memory 3 GB | 9s
+  r1 fold 1 step 20/595 loss 0.1725 | 9s
+  r1 fold 1 step 200/595 loss 0.1615 | 11s
+  r1 fold 1 step 400/595 loss 0.1622 | 14s
+r1 fold 1: 595 steps | AUC 0.97182 log loss 0.1615 | memory 3 GB | 16s
+  r1 fold 2 step 20/584 loss 0.0641 | 16s
+  r1 fold 2 step 200/584 loss 0.1605 | 18s
+  r1 fold 2 step 400/584 loss 0.1616 | 20s
+r1 fold 2: 584 steps | AUC 0.97861 log loss 0.1533 | memory 3 GB | 22s
+  r1 fold 3 step 20/582 loss 0.1328 | 22s
+  r1 fold 3 step 200/582 loss 0.1578 | 24s
+  r1 fold 3 step 400/582 loss 0.1612 | 26s
+r1 fold 3: 582 steps | AUC 0.97641 log loss 0.1619 | memory 3 GB | 28s
+  r1 fold 4 step 20/584 loss 0.1450 | 29s
+  r1 fold 4 step 200/584 loss 0.1539 | 30s
+  r1 fold 4 step 400/584 loss 0.1545 | 32s
+r1 fold 4: 584 steps | AUC 0.97824 log loss 0.1462 | memory 3 GB | 34s
+  r0 fold 0 step 20/585 loss 0.1262 | 34s
+  r0 fold 0 step 200/585 loss 0.1583 | 36s
+  r0 fold 0 step 400/585 loss 0.1532 | 38s
+r0 fold 0: 585 steps | AUC 0.97824 log loss 0.1512 | memory 3 GB | 40s
+  r0 fold 1 step 20/595 loss 0.1725 | 40s
+  r0 fold 1 step 200/595 loss 0.1615 | 42s
+  r0 fold 1 step 400/595 loss 0.1621 | 44s
+r0 fold 1: 595 steps | AUC 0.97163 log loss 0.1620 | memory 3 GB | 46s
+  r0 fold 2 step 20/584 loss 0.0641 | 46s
+  r0 fold 2 step 200/584 loss 0.1605 | 47s
+  r0 fold 2 step 400/584 loss 0.1618 | 49s
+r0 fold 2: 584 steps | AUC 0.97895 log loss 0.1525 | memory 3 GB | 51s
+  r0 fold 3 step 20/582 loss 0.1328 | 51s
+  r0 fold 3 step 200/582 loss 0.1574 | 53s
+  r0 fold 3 step 400/582 loss 0.1616 | 55s
+r0 fold 3: 582 steps | AUC 0.97614 log loss 0.1623 | memory 3 GB | 57s
+  r0 fold 4 step 20/584 loss 0.1450 | 57s
+  r0 fold 4 step 200/584 loss 0.1535 | 59s
+  r0 fold 4 step 400/584 loss 0.1544 | 60s
+r0 fold 4: 584 steps | AUC 0.97832 log loss 0.1456 | memory 3 GB | 62s
+  r2 fold 0 step 20/1169 loss 0.1262 | 63s
+  r2 fold 0 step 200/1169 loss 0.1594 | 67s
+  r2 fold 0 step 400/1169 loss 0.1553 | 70s
+  r2 fold 0 step 600/1169 loss 0.1660 | 73s
+  r2 fold 0 step 800/1169 loss 0.1485 | 76s
+  r2 fold 0 step 1000/1169 loss 0.1549 | 79s
+r2 fold 0: 1169 steps | AUC 0.97824 log loss 0.1521 | memory 3 GB | 81s
+  r2 fold 1 step 20/1190 loss 0.1725 | 82s
+  r2 fold 1 step 200/1190 loss 0.1619 | 84s
+  r2 fold 1 step 400/1190 loss 0.1634 | 87s
+  r2 fold 1 step 600/1190 loss 0.1619 | 90s
+  r2 fold 1 step 800/1190 loss 0.1585 | 93s
+  r2 fold 1 step 1000/1190 loss 0.1525 | 96s
+r2 fold 1: 1190 steps | AUC 0.97146 log loss 0.1613 | memory 3 GB | 98s
+  r2 fold 2 step 20/1168 loss 0.0641 | 99s
+  r2 fold 2 step 200/1168 loss 0.1615 | 101s
+  r2 fold 2 step 400/1168 loss 0.1637 | 103s
+  r2 fold 2 step 600/1168 loss 0.1582 | 105s
+  r2 fold 2 step 800/1168 loss 0.1535 | 108s
+  r2 fold 2 step 1000/1168 loss 0.1515 | 111s
+r2 fold 2: 1168 steps | AUC 0.97748 log loss 0.1569 | memory 3 GB | 113s
+  r2 fold 3 step 20/1164 loss 0.1328 | 114s
+  r2 fold 3 step 200/1164 loss 0.1583 | 116s
+  r2 fold 3 step 400/1164 loss 0.1629 | 119s
+  r2 fold 3 step 600/1164 loss 0.1558 | 121s
+  r2 fold 3 step 800/1164 loss 0.1554 | 124s
+  r2 fold 3 step 1000/1164 loss 0.1535 | 127s
+r2 fold 3: 1164 steps | AUC 0.97611 log loss 0.1626 | memory 3 GB | 129s
+  r2 fold 4 step 20/1167 loss 0.1450 | 130s
+  r2 fold 4 step 200/1167 loss 0.1546 | 132s
+  r2 fold 4 step 400/1167 loss 0.1564 | 134s
+  r2 fold 4 step 600/1167 loss 0.1546 | 137s
+  r2 fold 4 step 800/1167 loss 0.1515 | 139s
+  r2 fold 4 step 1000/1167 loss 0.1549 | 142s
+r2 fold 4: 1167 steps | AUC 0.97720 log loss 0.1495 | memory 3 GB | 144s
+  f2 fold 0 step 20/1023 loss 0.6160 | 145s
+  f2 fold 0 step 200/1023 loss 0.2011 | 147s
+  f2 fold 0 step 400/1023 loss 0.1691 | 150s
+  f2 fold 0 step 600/1023 loss 0.1805 | 152s
+  f2 fold 0 step 800/1023 loss 0.1596 | 155s
+  f2 fold 0 step 1000/1023 loss 0.1650 | 157s
+f2 fold 0: 1023 steps | AUC 0.97310 log loss 0.1702 | memory 3 GB | 157s
+  f2 fold 1 step 20/1041 loss 1.4985 | 158s
+  f2 fold 1 step 200/1041 loss 0.2231 | 160s
+  f2 fold 1 step 400/1041 loss 0.1828 | 162s
+  f2 fold 1 step 600/1041 loss 0.1748 | 164s
+  f2 fold 1 step 800/1041 loss 0.1718 | 167s
+  f2 fold 1 step 1000/1041 loss 0.1648 | 169s
+f2 fold 1: 1041 steps | AUC 0.96387 log loss 0.1866 | memory 3 GB | 170s
+  f2 fold 2 step 20/1022 loss 0.2842 | 170s
+  f2 fold 2 step 200/1022 loss 0.1923 | 172s
+  f2 fold 2 step 400/1022 loss 0.1820 | 174s
+  f2 fold 2 step 600/1022 loss 0.1710 | 176s
+  f2 fold 2 step 800/1022 loss 0.1680 | 178s
+  f2 fold 2 step 1000/1022 loss 0.1632 | 181s
+f2 fold 2: 1022 steps | AUC 0.97527 log loss 0.1704 | memory 3 GB | 181s
+  f2 fold 3 step 20/1019 loss 0.5618 | 182s
+  f2 fold 3 step 200/1019 loss 0.1930 | 184s
+  f2 fold 3 step 400/1019 loss 0.1774 | 186s
+  f2 fold 3 step 600/1019 loss 0.1697 | 189s
+  f2 fold 3 step 800/1019 loss 0.1665 | 191s
+  f2 fold 3 step 1000/1019 loss 0.1653 | 193s
+f2 fold 3: 1019 steps | AUC 0.97157 log loss 0.1829 | memory 3 GB | 193s
+  f2 fold 4 step 20/1021 loss 0.5757 | 193s
+  f2 fold 4 step 200/1021 loss 0.1922 | 195s
+  f2 fold 4 step 400/1021 loss 0.1737 | 198s
+  f2 fold 4 step 600/1021 loss 0.1712 | 200s
+  f2 fold 4 step 800/1021 loss 0.1647 | 202s
+  f2 fold 4 step 1000/1021 loss 0.1676 | 205s
+f2 fold 4: 1021 steps | AUC 0.97559 log loss 0.1589 | memory 3 GB | 205s
+NET DONE ['r1', 'r0', 'r2', 'f2'] [0, 1, 2, 3, 4] | 205s

@@ -1,0 +1,6 @@
+fold 0 done | 33s
+fold 1 done | 63s
+fold 2 done | 90s
+fold 3 done | 115s
+fold 4 done | 149s
+written ['chk1_d10c', 'chk1_d10c5', 'chk1_d10co']

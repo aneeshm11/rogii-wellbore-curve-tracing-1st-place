@@ -1,0 +1,4 @@
+single_e01_0.35    mean 0.8998 | sub15 - it: plain +1.95 test-w +2.13 pts | per-well SD 0.0578 | SE over 300 0.33 pts | pub-vs-priv SE 0.40 pts | corr 0.919
+single_c03_0.35    mean 0.9084 | sub15 - it: plain +1.09 test-w +1.18 pts | per-well SD 0.0413 | SE over 300 0.24 pts | pub-vs-priv SE 0.28 pts | corr 0.966
+d10_base_0.35      mean 0.9159 | sub15 - it: plain +0.34 test-w +0.36 pts | per-well SD 0.0174 | SE over 300 0.10 pts | pub-vs-priv SE 0.12 pts | corr 0.993
+base_0.35          mean 0.9094 | sub15 - it: plain +0.99 test-w +1.03 pts | per-well SD 0.0315 | SE over 300 0.18 pts | pub-vs-priv SE 0.22 pts | corr 0.975

@@ -1,0 +1,4 @@
+15:46:03 fit: fitted on 350544 candidates of 1474 wells -> /workspace/rogii/subs/s13_routed/stage2x.txt
+15:46:15 apply: scored 313562 candidates of 1000 wells; mean s2 0.593, share >= 0.4: 0.604
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 1148 of 25533 candidates in routed wells
+15:46:20 ROUTE DONE

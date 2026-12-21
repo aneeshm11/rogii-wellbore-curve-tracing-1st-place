@@ -1,0 +1,32 @@
+3 wells | candidates 805 -> kept 427 (score s2 >= 0.02) | errors 0 | 0s
+3 wells | candidates 796 -> kept 412 (score s2 >= 0.02) | errors 0 | 0s
+3 wells | candidates 594 -> kept 336 (score s2 >= 0.02) | errors 0 | 0s
+3 wells | candidates 568 -> kept 366 (score s2 >= 0.02) | errors 0 | 0s
+3 wells | candidates 776 -> kept 456 (score s2 >= 0.02) | errors 0 | 0s
+3 wells | candidates 887 -> kept 433 (score s2 >= 0.02) | errors 0 | 0s
+3 wells, members 6 | candidates in 2430 -> clusters 685 | seen by all members 208 | errors 0 | 1s
+fused table written: /workspace/scratch/fs/s64_fext/mtest/d/fused.parquet | rule fused | 685 clusters of 3 wells | mean 0.275 | share >= 0.4: 0.292
+/workspace/scratch/fs/s64_fext/mtest/d/fusedf.parquet: 4 windows filled of 145 (1 wells) | wells with a kept candidate 3 -> 3 of 3 | lifted scores: median 0.321
+{'mis': 998, 'ok': 2} | empty wells: 998 | curves/well mean 0.0 max 4 | pts/well mean 188 max 106655
+          id   status
+0   003bf3a0  missing
+1   006edb3a  missing
+2   00da89e8  missing
+3   010427c0  missing
+4   0122b4c7  missing
+5   0176a9bf  missing
+6   01acbc73  missing
+7   01b2e7a1  missing
+8   01d088c8  missing
+9   020290f9  missing
+10  0216d33d  missing
+11  0310cffd  missing
+12  033ddecf  missing
+13  0376f354  missing
+14  037731d8  missing
+15  03e73814  missing
+16  042d1fc2  missing
+17  045b736e  missing
+18  04b7d549  missing
+19  04c06ec7  missing
+/workspace/rogii/subs/s64_fext/submission.csv.zip: 0.5 MB, 1000 wells, col f tau 0.35 {}, 1s

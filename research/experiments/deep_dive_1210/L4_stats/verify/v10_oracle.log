@@ -1,0 +1,30 @@
+dec files before 12-10: 309; kept as non-oracle: 282; excluded: ['apply_insample_0.35', 'br_oracle_0.35', 'cut_oracle_0.35', 'gtmask_0.2_0.35', 'gtmask_0.35', 'gtmask_0.5_0.35', 'or_curve_0.35', 'or_part2_0.35', 'or_part_0.35', 'or_unf_0.35', 'orc2_v1_0.35', 'orc2_v2_0.35', 'orc2_v3_0.35', 'orc2_v4_0.35', 'orc2_v5_0.35', 'orcb_orc_in_0.35', 'orcb_orc_out_0.35', 'seam_oracle_0.35', 'trim_a_0.35', 'trim_b_0.35', 'trim_c_0.35', 'trim_oa_0.35', 'trim_ob_0.35', 'trim_oc_0.35', 'trim_pa_0.35', 'trim_pb_0.35', 'trim_pc_0.35']
+n variants 307
+sub15 reweighted 90.80; per-well max over all 92.51 (+1.71 pt)
+per-well max over 38 production-like files: +1.15 pt
+   random   5 variants: per-well max gain +0.39 pt
+   random  20 variants: per-well max gain +0.89 pt
+   random  80 variants: per-well max gain +1.32 pt
+   random 160 variants: per-well max gain +1.53 pt
+   random 307 variants: per-well max gain +1.71 pt
+
+worst 10 wells of sub15: id | sub15 | max over all variants | mode
+  fff8a87b | 0.000 | 0.031 | rgb
+  fc78d0f2 | 0.000 | 0.000 | bw
+  fb4c2baf | 0.000 | 0.000 | rgb
+  f8987ec5 | 0.000 | 0.000 | pal
+  fee92755 | 0.000 | 0.000 | rgb
+  fab67445 | 0.114 | 0.139 | rgb
+  f2091ad8 | 0.194 | 0.220 | rgb
+  f372c9fd | 0.466 | 0.788 | pal
+  fa95e801 | 0.570 | 0.585 | rgb
+  fe08bedf | 0.611 | 0.742 | rgb
+wells <= 0.22 under every variant: 6 | exactly 0 under every variant: 4 | sub15 exactly 0: 5
+expected public wells (of 300) with sub15 score < 0.2: 6.7
+expected public wells (of 300) with sub15 score < 0.5: 8.9
+
+has_res in b12: 69 of 415 wells (16.6 %), share of reweighted weight 16.0 %
+share of reweighted loss on has_res wells 28.9 %
+has_res among wells <= 0.22 under every variant: 4 of 6
+has_res share: test 19.5 % (n=1000); b12 plain 16.6 %
+has_res share in training batches b01-b11: 13.0 %

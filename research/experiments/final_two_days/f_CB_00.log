@@ -1,0 +1,1 @@
+CB_00                                    mean 0.9293 rew 0.9199 | bw:0.915 pal:0.877 rgb:0.931 rgba:0.965 || plain +0.590 +- 0.146 pt | rew +0.596 +- 0.120 pt | better 161 worse 97 | n 415 | per window: pairs 4.1582 missed 0.2436 spurious 0.2354 | raw 9.82 MB/well | 143s

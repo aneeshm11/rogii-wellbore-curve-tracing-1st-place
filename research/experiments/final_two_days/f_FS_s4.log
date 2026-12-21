@@ -1,0 +1,2 @@
+max |difference| to ALT_s4 : 0.0
+FS_s4                                    mean 0.9241 rew 0.9146 | bw:0.910 pal:0.871 rgb:0.926 rgba:0.961 || plain +0.069 +- 0.073 pt | rew +0.064 +- 0.057 pt | better 51 worse 56 | n 415 | 67s

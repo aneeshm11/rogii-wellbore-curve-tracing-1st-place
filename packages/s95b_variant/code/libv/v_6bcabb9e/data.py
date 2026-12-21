@@ -1,0 +1,229 @@
+import os, json, math
+import numpy as np, pandas as pd, torch
+from torch.utils.data import Dataset, DataLoader, Sampler
+from . import store, imio, geom
+
+ANN = os.path.join(os.environ["RG_WORK"], "ann")
+MODE_NAMES = {"1_bool_MINISBLACK": "bw", "1_uint8_MINISBLACK": "gray", "1_uint8_PALETTE": "pal", "3_uint8_RGB": "rgb", "4_uint8_RGB": "rgba"}
+TEST_MODE_P = {"bw": 0.192, "gray": 0.004, "pal": 0.184, "rgb": 0.569, "rgba": 0.051}
+BUCKETS = (704, 896, 1024, 1152, 1280, 1472, 1728, 2048)
+
+
+def wells_table():
+    w = pd.read_parquet(f"{ANN}/wells.parquet")
+    w["mode"] = (w.C.astype(str) + "_" + w.dtype + "_" + w.photo).map(MODE_NAMES)
+    return w
+
+
+def test_table():
+    t = pd.read_parquet(f"{ANN}/test_wells.parquet")
+    t["mode"] = (t.C.astype(str) + "_" + t.dtype + "_" + t.photo).map(MODE_NAMES)
+    return t
+
+
+def bucket_of(W, buckets=BUCKETS):
+    for b in buckets:
+        if W <= b:
+            return b
+    return buckets[-1]
+
+
+class _Cache:
+
+    def __init__(self, n):
+        self.n, self.d = n, {}
+
+    def get(self, key, make):
+        v = self.d.get(key)
+        if v is None:
+            if len(self.d) >= self.n:
+                k0 = next(iter(self.d)); v0 = self.d.pop(k0)
+                if hasattr(v0, "close"):
+                    v0.close()
+            v = make(key); self.d[key] = v
+        else:
+            self.d[key] = self.d.pop(key)
+        return v
+
+
+class Ann:
+
+    def __init__(self, wid, root=None):
+        self.curves, self.zone = imio.load_ann(wid, root) if root else imio.load_ann(wid)
+        self.zone = np.asarray(self.zone, np.float32).reshape(-1, 4)
+        self.y0 = np.array([min(a[0, 1] for a in c) if c else 1e9 for c in self.curves], np.float64)
+        self.y1 = np.array([max(a[-1, 1] for a in c) if c else -1e9 for c in self.curves], np.float64)
+
+    def crop(self, y0, y1, x0, x1, min_rows=4, scale=1.0, out_hw=None):
+        if scale == 1.0:
+            H, Wd = y1 - y0, x1 - x0
+        else:
+            H, Wd = out_hw
+        out = []; ids = []
+        for k in np.flatnonzero((self.y1 >= y0 - 2) & (self.y0 < y1 + 2)):
+            if scale == 1.0:
+                lo, hi = geom.curve_rows(self.curves[k], y0, y1)
+                lo = lo - x0; hi = hi - x0
+            else:
+                parts = []
+                for a in self.curves[k]:
+                    if len(a) < 2 or a[-1, 1] < y0 - 2 or a[0, 1] > y1 + 2:
+                        continue
+                    i0 = max(0, np.searchsorted(a[:, 1], y0 - 2, "left") - 1); i1 = min(len(a), np.searchsorted(a[:, 1], y1 + 2, "right") + 1)
+                    b = a[i0:i1].astype(np.float64)
+                    parts.append(np.column_stack([(b[:, 0] - x0 + 0.5) * scale - 0.5, (b[:, 1] - y0 + 0.5) * scale - 0.5]))
+                lo, hi = geom.curve_rows(parts, 0, H)
+            ok = hi >= lo
+            if ok.sum() < min_rows:
+                continue
+            vis = ok & (hi >= 0) & (lo <= (Wd - 1))
+            if vis.sum() < min_rows:
+                continue
+            lo[~ok] = geom.INF; hi[~ok] = -geom.INF
+            out.append(np.stack([lo, hi], 1)); ids.append(k)
+        K = len(out)
+        lohi = np.stack(out) if K else np.zeros((0, H, 2), np.float32)
+        ends = []
+        for k in ids:
+            c = self.curves[k]
+            if not c:
+                continue
+            for pt in (c[0][0], c[-1][-1]):
+                ex = (float(pt[0]) - x0 + 0.5) * scale - 0.5 if scale != 1.0 else float(pt[0]) - x0
+                ey = (float(pt[1]) - y0 + 0.5) * scale - 0.5 if scale != 1.0 else float(pt[1]) - y0
+                if 2 <= ey <= H - 3 and 0 <= ex <= Wd - 1:
+                    ends.append((ex, ey))
+        self._last_ends = np.asarray(ends, np.float32).reshape(-1, 2)
+        z = self.zone.copy()
+        z[:, [0, 2]] -= x0; z[:, [1, 3]] -= y0
+        if scale != 1.0:
+            z = (z + 0.5) * scale - 0.5
+        keep = (z[:, 3] > 0) & (z[:, 1] < H) & (z[:, 2] > 0) & (z[:, 0] < Wd)
+        return lohi.astype(np.float32), z[keep], np.asarray(ids, np.int64)
+
+
+class CropData(Dataset):
+
+    def __init__(self, wells, crop_h=1024, cache=48, max_k=64, scale=None, p_scale=0.5):
+        self.w = wells.reset_index(drop=True)
+        self.crop_h, self.max_k = crop_h, max_k
+        self.scale, self.p_scale = scale, p_scale
+        self._stores = None; self._anns = None; self._ncache = cache
+        self._root = {}
+        if "ann_root" in self.w.columns:
+            self._root = {i: r for i, r in zip(self.w.id, self.w.ann_root) if isinstance(r, str) and r}
+
+    def _init(self):
+        if self._stores is None:
+            self._stores = _Cache(self._ncache); self._anns = _Cache(self._ncache)
+
+    def __len__(self):
+        return len(self.w)
+
+    def __getitem__(self, item):
+        i, Wc, seed = item
+        self._init()
+        r = self.w.iloc[i]
+        rng = np.random.default_rng(seed)
+        st = self._stores.get(r.id, store.open_store)
+        ann = self._anns.get(r.id, lambda wid: Ann(wid, self._root.get(wid)))
+        H, W, Hc = st.H, st.W, self.crop_h
+        sc = 1.0
+        if self.scale is not None and rng.random() < self.p_scale:
+            hi_s = min(self.scale[1], Wc / W) if W <= Wc else self.scale[1]
+            if hi_s > self.scale[0]:
+                sc = float(rng.uniform(self.scale[0], hi_s))
+        Hs = int(round(Hc / sc)); Ws = int(np.ceil(Wc / sc))
+        za, zb = float(ann.zone[:, 1].min()), float(ann.zone[:, 3].max())
+        lo_y = max(0, int(za) - Hs // 2); hi_y = min(max(0, H - Hs), int(zb) - Hs // 2)
+        y0 = int(rng.integers(lo_y, max(lo_y, hi_y) + 1)) if H > Hs else 0
+        if W > Ws:
+            z = ann.zone[rng.integers(len(ann.zone))]
+            cx = float(rng.uniform(z[0], z[2]))
+            x0 = int(np.clip(cx - Ws / 2 + rng.uniform(-Ws / 4, Ws / 4), 0, W - Ws))
+        else:
+            x0 = 0
+        if sc == 1.0:
+            img = st.crop(y0, y0 + Hc, x0, x0 + Wc)
+            lohi, zone, ids = ann.crop(y0, y0 + Hc, x0, x0 + Wc)
+        else:
+            import cv2
+            src = st.crop(y0, y0 + Hs, x0, x0 + Ws)
+            img = cv2.resize(src, (Wc, Hc), interpolation=cv2.INTER_AREA if sc < 1 else cv2.INTER_LINEAR)
+            if r["mode"] == "bw":
+                img = np.where(img < 180, 0, 255).astype(np.uint8)
+            sx = Wc / Ws; sy = Hc / Hs
+            lohi, zone, ids = ann.crop(y0, y0 + Hs, x0, x0 + Ws, scale=(sx + sy) / 2, out_hw=(Hc, Wc))
+        ends = ann._last_ends.copy()
+        if len(lohi) > self.max_k:
+            sel = np.sort(rng.permutation(len(lohi))[: self.max_k]); lohi = lohi[sel]; ids = ids[sel]
+        return dict(img=torch.from_numpy(img), lohi=torch.from_numpy(lohi), zone=torch.from_numpy(zone), ends=torch.from_numpy(ends),
+                    meta=(r.id, y0, x0, H, W))
+
+
+class BucketSampler(Sampler):
+
+    def __init__(self, wells, crop_h, px_budget, weights=None, seed=0, steps=1000, buckets=BUCKETS, max_bs=16):
+        self.W = wells.W.values
+        self.b = np.array([bucket_of(x, buckets) for x in self.W])
+        self.weights = np.ones(len(wells)) if weights is None else np.asarray(weights, float)
+        self.crop_h, self.px, self.seed, self.steps, self.max_bs = crop_h, px_budget, seed, steps, max_bs
+        self.groups = {b: np.flatnonzero(self.b == b) for b in np.unique(self.b)}
+        self.gw = {b: self.weights[ix].sum() for b, ix in self.groups.items()}
+        self.epoch = 0
+
+    def __len__(self):
+        return self.steps
+
+    def bs_of(self, b):
+        return int(max(1, min(self.max_bs, self.px // (self.crop_h * b))))
+
+    def __iter__(self):
+        rng = np.random.default_rng(self.seed + 1000003 * self.epoch); self.epoch += 1
+        bs_keys = sorted(self.groups)
+        p = np.array([self.gw[b] / self.bs_of(b) for b in bs_keys]); p /= p.sum()
+        for _ in range(self.steps):
+            b = bs_keys[rng.choice(len(bs_keys), p=p)]
+            ix = self.groups[b]; pw = self.weights[ix] / self.weights[ix].sum()
+            sel = rng.choice(ix, size=self.bs_of(b), p=pw, replace=len(ix) < self.bs_of(b))
+            yield [(int(i), int(b), int(rng.integers(1 << 62))) for i in sel]
+
+
+def collate(batch):
+    B = len(batch)
+    H, W = batch[0]["img"].shape[:2]
+    K = max(1, max(len(b["lohi"]) for b in batch)); Z = max(1, max(len(b["zone"]) for b in batch))
+    img = torch.stack([b["img"] for b in batch])
+    lohi = torch.empty(B, K, H, 2); lohi[..., 0] = float(geom.INF); lohi[..., 1] = -float(geom.INF)
+    zone = torch.zeros(B, Z, 4); nk = torch.zeros(B, dtype=torch.long); nz = torch.zeros(B, dtype=torch.long)
+    for i, b in enumerate(batch):
+        k = len(b["lohi"]); z = len(b["zone"])
+        if k: lohi[i, :k] = b["lohi"]
+        if z: zone[i, :z] = b["zone"]
+        nk[i] = k; nz[i] = z
+    E = max(1, max(len(b["ends"]) for b in batch))
+    ends = torch.full((B, E, 2), -1e6); ne = torch.zeros(B, dtype=torch.long)
+    for i, b in enumerate(batch):
+        e = len(b["ends"])
+        if e: ends[i, :e] = b["ends"]
+        ne[i] = e
+    return dict(img=img, lohi=lohi, zone=zone, nk=nk, nz=nz, ends=ends, ne=ne, meta=[b["meta"] for b in batch])
+
+
+def mode_weights(wells, blend=0.7):
+    p_train = wells["mode"].value_counts(normalize=True).to_dict()
+    w = np.array([(1 - blend) + blend * TEST_MODE_P.get(m, 0.0) / p_train[m] for m in wells["mode"]])
+    return w / w.mean()
+
+
+def make_loader(wells, crop_h, px_budget, steps, workers=8, seed=0, blend=0.7, max_bs=16, pin=False, scale=None, p_scale=0.5):
+    ds = CropData(wells, crop_h, scale=scale, p_scale=p_scale)
+    sampler = BucketSampler(wells, crop_h, px_budget, weights=mode_weights(wells, blend), seed=seed, steps=steps, max_bs=max_bs)
+    return DataLoader(ds, batch_sampler=sampler, num_workers=workers, collate_fn=collate, pin_memory=pin,
+                      persistent_workers=workers > 0, prefetch_factor=4 if workers > 0 else None,
+                      worker_init_fn=_worker_init)
+
+
+def _worker_init(_):
+    import cv2
+    cv2.setNumThreads(1); torch.set_num_threads(1)

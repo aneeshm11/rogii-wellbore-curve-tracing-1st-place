@@ -1,0 +1,25 @@
+06:03:58 d12s held-out dump: 415
+06:12:26 single s27s_d12s: 06:12:26 held-out CV: BEST s2 tau 0.35: mean 0.9143 reweighted 0.9030 | raw tau 0.6: mean 0.9122 reweighted 0.9000
+06:12:26    (d12 single s15s_d12: BEST s2 tau 0.3: mean 0.9159 reweighted 0.9039 | raw tau 0.6: mean 0.9126 reweighted 0.9011)
+06:14:13 fusion s35_d12s (held-out): [fused] best tau 0.35 | mean 0.9189 | reweighted 0.9081 | bw:0.899 pal:0.862 rgb:0.922 rgba:0.957 | unfamiliar 0.8564 familiar 0.9323 | 77s
+06:14:13 reference s24 fused:          [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+06:14:13 PROD EVAL D12S DONE
+06:16:01 fusion s36_add_d12s (6 members, held-out): [fused] best tau 0.35 | mean 0.9183 | reweighted 0.9074 | bw:0.899 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8562 familiar 0.9316 | 76s
+Traceback (most recent call last):
+  File "<stdin>", line 5, in <module>
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 667, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 267, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 140, in _get_path_or_handle
+    handles = get_handle(
+              ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/fuse/s24_fuse5g_fused.parquet'
+06:16:03 PER-MODE CHECK DONE
+06:37:41 test side of s27s_d12s: 06:37:41 PIPE s27s_d12s FINISHED
+06:37:41 D12S TEST SIDE DONE

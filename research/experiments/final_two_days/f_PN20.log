@@ -1,0 +1,1 @@
+PN20                                     mean 0.9324 rew 0.9225 | bw:0.917 pal:0.878 rgb:0.935 rgba:0.967 || plain +0.898 +- 0.157 pt | rew +0.855 +- 0.127 pt | better 216 worse 26 | n 415 | per window: pairs 4.1573 missed 0.2445 spurious 0.2286 | raw 8.15 MB/well | 78s

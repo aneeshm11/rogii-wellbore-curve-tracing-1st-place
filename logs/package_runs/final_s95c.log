@@ -1,0 +1,202 @@
+
+===== cell 0 start 14:22:14 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s95c/code | /workspace/scratch/repro_run/final_s95c/work
+===== cell 0 done in 0s
+
+===== cell 1 start 14:22:14 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 14:22:14 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 14:22:14 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 14:22:14 UTC
+models: /workspace/rogii/repro/artifacts_s92/models | bundle strands: /workspace/rogii/repro/artifacts_s92/bundle
+===== cell 4 done in 0s
+
+===== cell 5 start 14:22:14 UTC
+===== cell 5 done in 0s
+
+===== cell 6 start 14:22:14 UTC
+  re-used: keep / drop pipeline s13s_d10
+  re-used: transplant d10_cst d10r53f_cst
+  re-used: keep / drop pipeline s20s_d10r53f
+  re-used: hybrid s20s_d10r53f d10r53f_cst s13s_d10
+  re-used: keep / drop pipeline s15s_d11
+  re-used: keep / drop pipeline s15s_d12
+  re-used: keep / drop pipeline s19s_g31
+  re-used: keep / drop pipeline s17s_e22
+===== cell 6 done in 0s
+
+===== cell 7 start 14:22:14 UTC
+===== cell 7 done in 0s
+
+===== cell 8 start 14:22:14 UTC
+test-adapted members: ['d10t', 'd10x', 'd11h', 'd12t', 'g31t', 'e22t']
+===== cell 8 done in 0s
+
+===== cell 9 start 14:22:14 UTC
+  re-used: keep / drop pipeline s28s_d10t
+  re-used: keep / drop pipeline s52s_d10x
+  re-used: keep / drop pipeline s27s_d11h
+  re-used: keep / drop pipeline s28s_d12t
+  re-used: keep / drop pipeline s28s_g31t
+  re-used: keep / drop pipeline s28s_e22t
+  re-used: transplant d10t d10tr53f_cst
+  re-used: keep / drop pipeline s28s_d10tr53f
+  re-used: hybrid s28s_d10tr53f d10tr53f_cst s28s_d10t
+  re-used: transplant d10x d10xr53f_cst
+  re-used: keep / drop pipeline s52s_d10xr53f
+  re-used: hybrid s52s_d10xr53f d10xr53f_cst s52s_d10x
+  re-used: keep / drop pipeline s60s_i02
+  re-used: final/inkall.py b12,b09,b10,b11,b06,b07,b08,b01,b02,b03,b04,b05
+labelled scans whose annotation does not lie on their ink: 69 (never trained on)
+  re-used: final/pool.py cfg.json fold 0
+  re-used: final/pool.py cfg.json fold 1
+  re-used: final/pool.py cfg.json fold 2
+  re-used: final/pool.py cfg.json fold 3
+  re-used: final/pool.py cfg.json fold 4
+  re-used: final/pool.py cfg.json all
+pooled keep / drop model: 11 members, further models ['x09', 'x06', 'x03']: 8s
+===== cell 9 done in 8s
+
+===== cell 10 start 14:22:22 UTC
+  [s24] start 14:22:22 F24, F24_VAL = fuse("s24p", with_pool(S24), val=True)
+  [s52] start 14:22:22 F52, F52_VAL = fuse("s52p", with_pool(S52A1), val=True)
+s24p: 5 members | 329s | /workspace/scratch/repro_run/final_s95c/out/s24p/submission.csv.zip | csv md5 09ea129eb9264208a2bb4c69c3a4e35b
+  [s24] done in 347s
+s52p: 6 members | 339s | /workspace/scratch/repro_run/final_s95c/out/s52p/submission.csv.zip | csv md5 5d19eb408636b49be98f2e9011a0817e
+  [s52] done in 357s
+===== cell 10 done in 357s
+
+===== cell 11 start 14:28:19 UTC
+  re-used: final/period.py b12
+  re-used: final/period.py test
+  re-used: final/localrep2.py test
+  re-used: final/exact_rep.py test localp_test.parquet rep_exact_test.json
+  re-used: final/make_masked.py 
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+repeated-track scans: 35 (27 in the test set)
+===== cell 11 done in 346s
+
+===== cell 12 start 14:34:05 UTC
+  [held-out] start 14:34:23 run("final/alt_side.py", FX / "alt12", sources("val"), log=log_of("alt_side_val"), **VE)
+  [test] start 14:34:23 run("final/alt_side.py", FX / "alt12_t", sources("test"), log=log_of("alt_side_test"), **T1)
+  [held-out] done in 27s
+  [held-out] start 14:34:50 run("final/conf_side.py", WORK / "runs" / "d10t" / "pred_rvall", FX / "conf", log=log_of("conf_val"), **VE)
+  [held-out] done in 7s
+  [held-out] start 14:34:57 run("final/rowdiag.py", FX / "rd", log=log_of("row_labels"), **VE)
+  [test] done in 56s
+  [test] start 14:35:19 run("final/conf_side.py", WORK / "runs" / "d10t" / "pred_rtest", FX / "conf_t", log=log_of("conf_test"), **T1)
+  [test] done in 12s
+  [test] start 14:35:31 shards("final/rk_feat.py", ["test", FX / "rk_test", FX / "alt12_t", CONF_TEST], 3, T1, "rk_feat_test")
+  [test] done in 164s
+  [test] start 14:38:15 shards("final/th_feat.py", ["test", FX / "th_test", FX / "alt12_t", CONF_TEST], 3, T1, "th_feat_test")
+  [held-out] done in 253s
+  [held-out] start 14:39:09 shards("final/rk_feat.py", ["val", FX / "rk_val", FX / "alt12", CONF_VAL], 3, VE, "rk_feat_val")
+  [held-out] done in 75s
+  [held-out] start 14:40:25 shards("final/rk_lab.py", [FX / "rk_val", FX / "rk_lab"], 2, VE, "rk_lab")
+  [held-out] done in 17s
+  [held-out] start 14:40:42 shards("final/th_feat.py", ["val", FX / "th_val", FX / "alt12", CONF_VAL], 3, VE, "th_feat_val")
+  [test] done in 149s
+  [test] start 14:40:43 shards("final/alt_tab.py", ["test", FX / "alt_tab_t", FX / "alt12_t", FX / "conf_t"], 3, T1, "alt_tab_test")
+  [test] done in 64s
+  [test] start 14:41:47 shards("final/join_tab2.py", ["test", FX / "join_tab_t", FX / "alt12_t", FX / "conf_t"], 3, T1, "join_tab_test
+  [held-out] done in 69s
+  [held-out] start 14:41:51 shards("final/alt_tab.py", ["val", FX / "alt_tab", FX / "alt12", FX / "conf"], 3, VE, "alt_tab_val")
+  [test] done in 28s
+  [test] start 14:42:15 shards("final/strip_tab5.py", ["test", FX / "strip_tab_t"], 3, T1, "strip_tab_test")
+  [held-out] done in 39s
+  [held-out] start 14:42:29 shards("final/alt_tab.py", ["val", FX / "alt_tab0", FX / "alt12", FX / "conf"], 3, dict(VE, ALTK=0), "alt_tab0
+  [held-out] done in 37s
+  [held-out] start 14:43:06 shards("final/join_tab2.py", ["val", FX / "join_tab", FX / "alt12", FX / "conf"], 3, VE, "join_tab_val")
+  [held-out] done in 17s
+  [held-out] start 14:43:23 shards("final/strip_tab5.py", ["val", FX / "strip_tab"], 3, dict(VE, RD_DIR=FX / "rd"), "strip_tab_val")
+  [test] done in 112s
+  [held-out] done in 57s
+row, stretch, join and strip tables: 597s
+  re-used: tools/stage2.py apply new stage2.txt
+  re-used: tools/rescore_dump.py new cands_s2.parquet s2 x09_new 0.02
+  re-used: final/km_from_dump.py x09_new km_x09.parquet
+  re-used: final/rowdiag.py rd_x09
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+with the unseen wells of x09_s301: 618s
+===== cell 12 done in 635s
+
+===== cell 13 start 14:44:40 UTC
+  start 14:44:40 final/rk_train2.py rk_lab
+  start 14:44:40 final/rk_train2.py rk_lab
+  start 14:44:40 final/rk_train2.py rk_lab
+  start 14:44:40 final/th_train.py th_p
+  start 14:44:40 final/alt_sel.py alt_acc
+  final/alt_sel.py alt_acc done in 23s
+  start 14:45:04 final/alt_sel.py alt_acc0
+  final/alt_sel.py alt_acc0 done in 18s
+  start 14:45:22 final/join_sel2.py join_p
+  final/th_train.py th_p done in 141s
+  start 14:47:01 final/strip_sel7.py split_p
+  final/join_sel2.py join_p done in 108s
+  start 14:47:10 final/strip_sel7.py strip_p
+  final/strip_sel7.py split_p done in 59s
+  final/strip_sel7.py strip_p done in 72s
+  final/rk_train2.py rk_lab done in 389s
+  start 14:51:09 final/rk_pred.py o1
+  final/rk_pred.py o1 done in 116s
+  final/rk_train2.py rk_lab done in 837s
+  start 14:58:37 final/rk_pred.py o2
+  final/rk_train2.py rk_lab done in 899s
+  start 14:59:39 final/rk_pred.py o0
+  final/rk_pred.py o2 done in 115s
+  final/rk_pred.py o0 done in 114s
+rk_train_0 | option 0: rows 1915944 | AUC 0.8468 | hit share above quantile 0.00:0.9808 0.50:0.9968 0.75:0.9983 0.90:0.9990 | 573s
+th_train | curves 8922, rows 563841 | hit share 0.9508 | AUC 0.7712 | mean hit share of every curve's best quarter 0.9693 | 79s
+alt_sel |   test: 210897 of 329326 runs accepted (0.640); held-out 0.632
+join_sel |   test: long joins accepted 35037 of 70218 (0.499); held-out 0.501
+split_sel |   test: 25890 of 163760 strips left out (0.158); held-out 0.151
+strip_sel |   test: 15075 of 163760 strips left out (0.092); held-out 0.083
+rankers and selectors: 1013s
+===== cell 13 done in 1013s
+
+===== cell 14 start 15:01:33 UTC
+final_s95c | [fastbuild] wells 1000 | errors 0 [] | curves max 28 | vertices/well mean 1117887 max 4586982 (limit 5,000,000) | raw 14.27 GB | zip 0.701 GB | md5 4e8f74adaccb20b35b64698f54e97672 | built in 124s, total 203s | 206s
+===== cell 14 done in 206s
+
+===== cell 15 start 15:05:00 UTC
+/workspace/scratch/repro_run/final_s95c/out/final_s95c/submission.csv.zip: 0.701 GB zip | wells 1000 | curves/well max 28 | points/well max 4586982 | csv md5 0f00fc052ce46705b4db3fccd45935d6
+===== cell 15 done in 830s
+
+===== NOTEBOOK DONE in 3396s

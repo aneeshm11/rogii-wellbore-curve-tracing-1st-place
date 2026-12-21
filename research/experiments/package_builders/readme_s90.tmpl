@@ -1,0 +1,53 @@
+# rogii_{name}: reproduces the two final files of 20 December
+
+| File | What it is | Public score |
+|---|---|---|
+| `OUT/{name}/submission.csv.zip` | traced curves with extra strokes on the most reliable rows | {pub_main} |
+| `OUT/{name}_nostroke/submission.csv.zip` | the same curves, every point once | {pub_plain} |
+
+The strokes are the metric-aware element: the metric counts points with multiplicity, so repeated points on reliable rows raise a curve's precision. The second file does not use them.
+
+**Method, in the order of the notebook**
+
+1. **Tracing models.** Six test-adapted models (d10t, d10x, d11h, d12t, g31t, e22t) trace colour, palette and gray scans; five earlier models (d10_cst, d11_cst, d12_cst, g31_cst, e22_cst) trace the 1-bit scans. Each model has its own keep/drop model (LightGBM) fitted on the 415 labelled wells of part b12, which no tracing model has seen. The candidates of the models are then fused; curves with a score of at least 0.35 are kept.
+2. **Scans that repeat the same track side by side** (26 test scans, found by comparing the columns of the scan with each other). The six models run again on a copy of the scan in which only the first track is visible. A gate decides per window between the two results.
+3. **Tables for the learned decisions**, computed for the 415 labelled wells (with the annotation as target) and for the test wells. Inputs are the paths of 12 models (the 11 above and the independent model i02_s201), the per-row confidence of d10t, and the ink along the path.
+4. **Learned decisions**, all LightGBM models that are cross-validated by well:
+   - which stretches that another model traced are added to a curve,
+   - which sideways jumps of more than 256 px are joined across the track (the organiser confirmed that curves which leave a track and re-enter on the other side count as one curve),
+   - where a curve runs along the edge of its track and probably belongs to a track that was not annotated{x09_line}: there the first file splits the curve into pieces whose part beyond the border stays shorter than 50 px (the metric ignores shorter runs), and the second file leaves that part out,
+   - which rows are reliable enough to carry strokes, separately for rows with sideways movement and for smooth curves.
+5. **Writing the two files.** Strokes: 6.25 times the length of the curve, on the best 18 % of the rows with sideways movement; smooth curves get them along the line on the best 12 % of their 24-row cells. The file without strokes uses its own choice of added stretches and a stricter threshold for joins (0.5 instead of 0.4).
+
+**Run**
+
+Open `rogii_{name}.ipynb` and run all cells. Paths come from environment variables; the defaults are Kaggle paths.
+
+| Variable | Content |
+|---|---|
+| `RG_DATA` | competition files (`metric.py`, `sample_submission.csv`, `train_curves_b*.csv`, image folders). Without it, the notebook joins the public Kaggle datasets `asimandia/rogii-wellbore-test` and `asimandia/rogii-wellbore-train`. |
+| `RG_CODE` | this folder's `code/` |
+| `RG_ART` | the artifacts: `models/`, `dumps/`, `bundle/`, `pseudo/`{extra_dir} |
+| `RG_PREP` | image store and annotation tables (`store/`, `ann/`, `eda/out/e06_agree.parquet`), or set `RUN_PREP = True` to build them from the competition data |
+| `RG_WORK`, `RG_TMP`, `RG_OUT` | working, temporary and output folders |
+
+Switches in the first cell:
+
+- `RUN_PREP`: builds the annotation tables and the image store from the competition files (CPU, a few hours).
+- `RUN_DUMPS`: runs all tracing models from `ART/models` on the labelled and the test wells, including the confidence run of d10t, the single-track copies{x09_dump} (one 80 GB GPU, 35 to 50 minutes per model and side).
+- `RUN_TRAIN`: retrains all models from `ART/models/a01r_init_r3.pt` (GPU-days). Each model uses the library version it was trained with (`code/libv/v_*`) and its original configuration and seed (`code/configs/lineage.json`).
+
+**Verification**
+
+With all switches off, the notebook rebuilds every table, every learned decision and both files on CPU in about {hours} hours on 8 to 27 cores (10 per process). Checksums of the CSV inside each zip:
+
+| File | md5 | Result of the rebuild |
+|---|---|---|
+| `{name}` | `{md5_main}` | {res_main} |
+| `{name}_nostroke` | `{md5_plain}` | {res_plain} |
+| `s24_fuse5g` (intermediate) | `f22dd4b1ff2c6637d1d1708dab31e347` | identical |
+| `s52a_1_t` (intermediate) | `ed15bf176528caa07cf50d29b058d95e` | identical |
+
+**Environment**
+
+Python 3.12.13, `requirements.txt`; CUDA 12.8 on an H100 80 GB for the GPU stages.

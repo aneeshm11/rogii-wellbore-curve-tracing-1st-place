@@ -1,0 +1,18 @@
+16:08:55 waiting for 'SIDE.FINISHED' in chain_side.log
+16:59:06 waiting for 'PSEUDO3.DONE' in mk_pseudo3.log
+17:04:57 d12_cst launched on GPU 2 (13000 steps from runs/d10_cst)
+20:23:31 d12_cst finished (0 OOM skips)
+20:23:51 d12_cst fvall dump launched on GPU 2
+20:24:18 d12_cst ftest dump launched on GPU 2
+20:53:54 d12_cst fvall: 415 wells dumped 
+21:15:45 d12_cst ftest: 1000 wells dumped 
+21:40:41 e22_cst launched on GPU 2 (13000 steps from runs/c12_long)
+00:59:45 e22_cst finished (0 OOM skips)
+01:00:05 e22_cst fvall dump launched on GPU 2
+01:00:32 e22_cst ftest dump launched on GPU 2
+01:30:08 e22_cst fvall: 415 wells dumped 
+01:52:29 e22_cst ftest: 1000 wells dumped 
+01:56:24 r51_rib launched on GPU 2 (5000 steps from runs/d10_cst)
+03:20:26 r51_rib finished (0 OOM skips)
+03:56:46 r53_ribc launched on GPU 2 (5000 steps from runs/r51_rib)
+05:16:48 r53_ribc finished (0 OOM skips)

@@ -1,0 +1,1 @@
+W_nofill                                 mean 0.9274 rew 0.9186 | bw:0.917 pal:0.876 rgb:0.929 rgba:0.964 || plain +0.404 +- 0.047 pt | rew +0.466 +- 0.064 pt | better 200 worse 21 | n 415 | per window: pairs 4.1536 missed 0.2482 spurious 0.2574 | raw 9.76 MB/well | 74s

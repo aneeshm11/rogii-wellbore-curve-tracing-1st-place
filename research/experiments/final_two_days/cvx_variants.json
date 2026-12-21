@@ -1,0 +1,4 @@
+[["own", 0.0, {"n_estimators": 800, "num_leaves": 31, "min_child_samples": 60}],
+ ["own + new", 1.0, {"n_estimators": 800, "num_leaves": 31, "min_child_samples": 60}],
+ ["own + new x0.4", 0.4, {"n_estimators": 800, "num_leaves": 31, "min_child_samples": 60}],
+ ["own + new, larger", 1.0, {"n_estimators": 1600, "num_leaves": 63, "min_child_samples": 120}]]

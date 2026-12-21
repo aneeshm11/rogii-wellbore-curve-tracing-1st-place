@@ -1,0 +1,17 @@
+40 wells, 1093 scored windows, tau 0.5, 44s
+      wells  windows  actual  oracle_sel  oracle_geo  gt_paired  gt_sel_miss  gt_no_cand  meanF_pairs  em_per_gt  em_spur  em_off
+bw     12.0    264.0   0.810       0.872       0.939      0.712        0.167       0.117        0.910      0.879    0.190   0.134
+pal    10.0    188.0   0.608       0.797       0.869      0.723        0.073       0.161        0.929      1.020    0.291   0.254
+rgb    15.0    604.0   0.777       0.913       0.967      0.888        0.041       0.036        0.933      1.127    0.212   0.124
+rgba    3.0     37.0   0.824       0.886       0.897      0.811        0.000       0.000        0.986      1.000    0.189   0.189
+ALL    40.0   1093.0   0.748       0.870       0.929      0.832        0.070       0.066        0.928      1.061    0.216   0.140
+mode-reweighted actual: 0.7545
+window score by number of annotated curves in the window:
+     actual  oracle_sel  oracle_geo
+b                                  
+1     0.930       0.964       0.982
+2     0.815       0.890       0.945
+3     0.709       0.840       0.873
+4-5   0.728       0.862       0.923
+6-8   0.627       0.856       0.942
+9+    0.757       0.902       0.981

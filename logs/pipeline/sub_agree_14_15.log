@@ -1,0 +1,30 @@
+1000 wells | mean agreement 0.9948 | wells identical (>= 0.999): 0.591 | below 0.9: 0.002 | below 0.7: 0.000 | 85s
+        n  agree  below09
+mode                     
+bw    192  0.996    0.000
+gray    4  0.987    0.000
+pal   184  0.992    0.000
+rgb   569  0.995    0.004
+rgba   51  0.996    0.000
+         n  agree  below09
+unf                       
+False  698  0.996    0.001
+True   302  0.993    0.003
+/workspace/scratch/geo/sub_agree.py:44: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  print(d.groupby(pd.cut(d.fam, [-1, 0, 5, 20, 100, 10000])).agg(n=("agree", "size"), agree=("agree", "mean"), below09=("agree", lambda s: float((s < 0.9).mean()))).round(3).to_string())
+                n  agree  below09
+fam                              
+(-1, 0]        76  0.990    0.013
+(0, 5]        123  0.992    0.000
+(5, 20]       103  0.994    0.000
+(20, 100]     278  0.995    0.000
+(100, 10000]  420  0.996    0.002
+/workspace/scratch/geo/sub_agree.py:45: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  print(d.groupby(pd.cut(d.clean, [-0.01, 0.5, 0.8, 0.95, 1.0])).agg(n=("agree", "size"), agree=("agree", "mean"), below09=("agree", lambda s: float((s < 0.9).mean()))).round(3).to_string())
+                n  agree  below09
+clean                            
+(-0.01, 0.5]  220  0.983    0.009
+(0.5, 0.8]    185  0.995    0.000
+(0.8, 0.95]   197  0.998    0.000
+(0.95, 1.0]   398  1.000    0.000
+disagreement mass (1 - agreement) by group, share of the total: unfamiliar 0.43 (30 % of wells) | scanned (1-bit + palette) 0.42 (38 %) | clean share < 0.5: 0.67 (20 %)

@@ -1,0 +1,2 @@
+"""official scores of emuc.py's variants.   emucsc.py <target> <variant>"""
+import sys; src = open("/workspace/scratch/fx/emuxsc.py").read().replace("/emux/{m}.parquet", "/emuc/{m}_{c}.parquet").replace("S.score_with(f\"{R}/{m}/new\", D, c,", "S.score_with(f\"{R}/{m}/new\", D, \"s2\",").replace("/emux/{m}_{c}.parquet\")", "/emuc/{m}_{c}_pw.parquet\")"); assert src.count("emuc") == 2, src.count("emuc"); exec(compile(src, "emucsc", "exec"))

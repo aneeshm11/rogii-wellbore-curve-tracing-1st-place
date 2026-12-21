@@ -1,0 +1,1 @@
+d_sy14                                   mean 0.8954 rew 0.8949 | bw:0.885 gray:0.758 pal:0.904 rgb:0.896 rgba:0.901 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0603 missed 0.3312 spurious 0.4280 | raw 3.31 MB/well | 93s

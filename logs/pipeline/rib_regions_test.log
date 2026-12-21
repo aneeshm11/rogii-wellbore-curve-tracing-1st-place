@@ -1,0 +1,21 @@
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/env/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1243: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a, func=_nanmedian, keepdims=keepdims,
+/workspace/scratch/bundle/rib_regions.py:25: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(d, 1)
+/workspace/scratch/bundle/rib_regions.py:25: RuntimeWarning: All-NaN slice encountered
+  med = np.nanmedian(d, 1)
+1000 wells | regions 10946 in 483 wells | usable (40..352 px) 9570 in 417 wells | too wide 1376 | errors 0 | strands median 7.0 | width quantiles 50/90 [135.0, 227.0] | 7s

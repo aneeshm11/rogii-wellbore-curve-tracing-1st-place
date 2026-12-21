@@ -1,0 +1,10 @@
+V_padm1                                  mean 0.9225 rew 0.9132 | bw:0.909 pal:0.870 rgb:0.924 rgba:0.960 | raw 6.08 MB/well -> test ~5.6 GB | vertices/well mean 475529 max 1855264 | 86s
+V_padm05                                 mean 0.9226 rew 0.9133 | bw:0.909 pal:0.870 rgb:0.924 rgba:0.960 | raw 6.46 MB/well -> test ~5.9 GB | vertices/well mean 507436 max 1968152 | 90s
+V_padp05                                 mean 0.9233 rew 0.9139 | bw:0.910 pal:0.871 rgb:0.925 rgba:0.961 | raw 10.12 MB/well -> test ~9.3 GB | vertices/well mean 789469 max 2279985 | 125s
+V_padp1                                  mean 0.9227 rew 0.9133 | bw:0.909 pal:0.870 rgb:0.924 rgba:0.961 | raw 11.09 MB/well -> test ~10.2 GB | vertices/well mean 870444 max 2491824 | 136s
+V_wide25                                 mean 0.9234 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.20 MB/well -> test ~8.5 GB | vertices/well mean 712989 max 2148858 | 119s
+V_wide4                                  mean 0.9225 rew 0.9130 | bw:0.909 pal:0.869 rgb:0.924 rgba:0.960 | raw 6.88 MB/well -> test ~6.3 GB | vertices/well mean 542435 max 2077602 | 98s
+V_xc2                                    mean 0.9192 rew 0.9091 | bw:0.905 pal:0.862 rgb:0.921 rgba:0.959 | raw 15.11 MB/well -> test ~13.9 GB | vertices/well mean 1081646 max 4163267 | 177s
+V_xc3                                    mean 0.9088 rew 0.8990 | bw:0.899 pal:0.849 rgb:0.910 rgba:0.955 | raw 15.11 MB/well -> test ~13.9 GB | vertices/well mean 1081646 max 4163267 | 175s
+V_simp05                                 mean 0.9234 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.28 MB/well -> test ~8.5 GB | vertices/well mean 717673 max 2149381 | 120s
+V_simp15                                 mean 0.9233 rew 0.9139 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 8.30 MB/well -> test ~7.6 GB | vertices/well mean 647745 max 2095407 | 110s

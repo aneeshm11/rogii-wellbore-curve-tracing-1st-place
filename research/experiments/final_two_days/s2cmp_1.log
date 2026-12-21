@@ -1,0 +1,2 @@
+cands_s2d_own:0.35           AUC 0.9675 logloss 0.1654 (wells equal) score 0.9161
+cands_s2d_flag:0.42          AUC 0.9677 logloss 0.1520 (wells equal) score 0.9152

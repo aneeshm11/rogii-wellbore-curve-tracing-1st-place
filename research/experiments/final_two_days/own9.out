@@ -1,0 +1,5 @@
+candidates 413063 | paired share 0.633 | AUC prob 0.9543 -> stage2 0.9663 | logloss prob 0.2712 -> 0.2216
+o9_50                                    mean 0.9014 rew 0.9014 | bw:0
+o9_35                                    mean 0.9021 rew 0.9016 | bw:0
+o9_42                                    mean 0.9022 rew 0.9019 | bw:0
+09:26:36 OWN9 DONE

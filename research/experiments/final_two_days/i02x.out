@@ -1,0 +1,8 @@
+candidates 99692 | paired share 0.721 | AUC prob 0.9713 -> stage2 0.9770 | logloss prob 0.1910 -> 0.1627
+09:30:56 scores done
+weight 0: [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9057 | bw:0.888 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8558 familiar 0.9310 | 165s
+weight 2: [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9056 | bw:0.887 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8539 familiar 0.9314 | 140s
+weight 4: [fused] best tau 0.35 | mean 0.9176 | reweighted 0.9056 | bw:0.886 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8531 familiar 0.9314 | 175s
+weight 8: [fused] best tau 0.4 | mean 0.9174 | reweighted 0.9049 | bw:0.886 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8512 familiar 0.9315 | 167s
+weight 4o: [fused] best tau 0.35 | mean 0.9176 | reweighted 0.9055 | bw:0.886 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8533 familiar 0.9313 | 137s
+09:37:48 I02X DONE

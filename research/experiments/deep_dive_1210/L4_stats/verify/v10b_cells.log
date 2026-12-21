@@ -1,0 +1,9 @@
+post-stratified by mode            : 0.9080  (test share in cells empty in b12: 0.0 %)
+post-stratified by modexunf        : 0.9029  (test share in cells empty in b12: 0.0 %)
+post-stratified by modexres        : 0.9055  (test share in cells empty in b12: 0.0 %)
+post-stratified by modexunfxres    : 0.9044  (test share in cells empty in b12: 0.3 %)
+
+cross-tab has_res x familiarity (share of wells):
+b12 : {'f': {'n': 0.687, 'r': 0.137}, 'u': {'n': 0.147, 'r': 0.029}}
+test: {'f': {'n': 0.571, 'r': 0.13}, 'u': {'n': 0.236, 'r': 0.063}}
+b12 mean score by res x unf: {'count': {('n', 'f'): 285, ('n', 'u'): 61, ('r', 'f'): 57, ('r', 'u'): 12}, 'mean': {('n', 'f'): 0.9435, ('n', 'u'): 0.8641, ('r', 'f'): 0.8782, ('r', 'u'): 0.819}}

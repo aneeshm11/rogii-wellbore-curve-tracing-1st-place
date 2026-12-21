@@ -1,0 +1,7 @@
+sub11 fusion choice (8 variants)      : full-sample best 90.55 (pick mval_d10first_all211.parquet), spread 0.17 pt | bootstrap optimism of the pick +0.030 pt | if all equal +0.077 pt
+sub12 five-model choice (6)           : full-sample best 90.62 (pick mval_four_e22.parquet), spread 0.10 pt | bootstrap optimism of the pick +0.044 pt | if all equal +0.053 pt
+sub14-16 final choice (6)             : full-sample best 90.80 (pick mval_swap.parquet), spread 0.14 pt | bootstrap optimism of the pick +0.028 pt | if all equal +0.052 pt
+bundle variant choice (14)            : full-sample best 90.64 (pick ctrl_s20s_d10r53g_sB_0.35.pa), spread 0.26 pt | bootstrap optimism of the pick +0.039 pt | if all equal +0.080 pt
+d10 decoder choice (13)               : full-sample best 90.44 (pick d10_sx75_0.35.parquet), spread 0.12 pt | bootstrap optimism of the pick -0.002 pt | if all equal +0.007 pt
+first-stage model choice (9 singles)  : full-sample best 90.43 (pick orcb_s2_0.35.parquet), spread 1.12 pt | bootstrap optimism of the pick +0.018 pt | if all equal +0.212 pt
+sum over these 6 decisions: +0.157 pt (equal-truth bound +0.481 pt)

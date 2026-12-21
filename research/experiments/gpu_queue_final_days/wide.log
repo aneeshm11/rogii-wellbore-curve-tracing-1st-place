@@ -1,0 +1,5 @@
+13:06:46 fusion s63_w11 (held-out, plain decode): [fused] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.888 pal:0.860 rgb:0.921 rgba:0.958 | unfamiliar 0.8546 familiar 0.9309 | 74s
+13:07:00 fusion s63_w15 (held-out, plain decode): [fused] best tau 0.35 | mean 0.9175 | reweighted 0.9051 | bw:0.888 pal:0.859 rgb:0.921 rgba:0.958 | unfamiliar 0.8539 familiar 0.9311 | 72s
+13:08:56 STROKE FRAME s63_w11: PM_s63_w11                               mean 0.9230 rew 0.9133 | bw:0.910 pal:0.867 rgb:0.925 rgba:0.961 | raw 9.19 MB/well -> test ~8.5 GB | vertice
+13:10:31 STROKE FRAME s63_w15: PM_s63_w15                               mean 0.9231 rew 0.9133 | bw:0.910 pal:0.867 rgb:0.925 rgba:0.961 | raw 9.19 MB/well -> test ~8.5 GB | vertice
+13:10:31 WIDE DONE

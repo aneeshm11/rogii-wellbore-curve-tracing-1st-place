@@ -1,0 +1,4 @@
+PD10                                     mean 0.9331 rew 0.9230 | bw:0.916 pal:0.878 rgb:0.936 rgba:0.967 || plain +0.971 +- 0.158 pt | rew +0.903 +- 0.129 pt | better 224 worse 29 | n 415 | per window: pairs 4.1610 missed 0.2408 spurious 0.2281 | raw 16.01 MB/well | 113s
+PD05                                     mean 0.9334 rew 0.9233 | bw:0.917 pal:0.879 rgb:0.936 rgba:0.967 || plain +0.997 +- 0.158 pt | rew +0.938 +- 0.129 pt | better 230 worse 26 | n 415 | per window: pairs 4.1608 missed 0.2410 spurious 0.2278 | raw 14.90 MB/well | 126s
+PD20                                     mean 0.9315 rew 0.9211 | bw:0.914 pal:0.875 rgb:0.934 rgba:0.966 || plain +0.811 +- 0.159 pt | rew +0.715 +- 0.132 pt | better 181 worse 61 | n 415 | per window: pairs 4.1614 missed 0.2404 spurious 0.2275 | raw 17.01 MB/well | 130s
+08:59:21 PADQ DONE

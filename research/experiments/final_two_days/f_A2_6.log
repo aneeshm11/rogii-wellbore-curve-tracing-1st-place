@@ -1,0 +1,1 @@
+A2_6                                     mean 0.9324 rew 0.9225 | bw:0.917 pal:0.878 rgb:0.935 rgba:0.965 || plain +0.904 +- 0.157 pt | rew +0.857 +- 0.128 pt | better 222 worse 27 | n 415 | per window: pairs 4.1591 missed 0.2427 spurious 0.2324 | raw 10.09 MB/well | 86s

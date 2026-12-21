@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "ZADD3_j256",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 3.5,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 25,
+ "vertices_mean": 673378.657,
+ "vertices_max": 2308208,
+ "raw_bytes": 8773312311,
+ "zip_bytes": 653623390,
+ "md5": "555bec3801bbf28516a6084ac458ebdb",
+ "base_identity": "8/8"
+}

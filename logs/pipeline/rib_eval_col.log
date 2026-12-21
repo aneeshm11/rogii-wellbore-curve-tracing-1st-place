@@ -1,0 +1,8 @@
+errors 7 ["ValueError('operands could not be broadcast together with shapes (1,246) (8,800) ')", "ValueError('operands could not be broadcast together with shapes (1,742) (8,800) ')"]
+[colzs] 190 ribbon crops in 70 wells, 1423 annotated strands | min prob 0.3 | 1s
+candidates from                              cands/crop strands paired mean F of pairs best-F per strand
+production dump (full window), centre +0.5          7.7          0.965          0.9143            0.9081
+production dump, centre +1.0 (old reading)          7.7          0.965          0.9152            0.9096
+specialist, zoomed crop                            26.5          0.977          0.9210            0.9101
+paired per crop, sum F of pairs / strands: production 0.8758 | specialist 0.8907 | difference +0.0149 +- 0.0061 | crops better 66, worse 34
+specialist run width 4.25 px

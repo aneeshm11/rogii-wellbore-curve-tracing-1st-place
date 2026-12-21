@@ -1,0 +1,1 @@
+CG_10_44                                 mean 0.9327 rew 0.9228 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.927 +- 0.156 pt | rew +0.884 +- 0.128 pt | better 221 worse 25 | n 415 | per window: pairs 4.1594 missed 0.2424 spurious 0.2315 | raw 10.04 MB/well | 93s

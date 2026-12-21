@@ -1,0 +1,140 @@
+
+===== cell 0 start 11:37:30 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s95b/code | /workspace/scratch/repro_run/final_s95b/work
+===== cell 0 done in 0s
+
+===== cell 1 start 11:37:31 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 11:37:31 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 11:37:31 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 11:37:31 UTC
+models: /workspace/rogii/repro/artifacts_s92/models | bundle strands: /workspace/rogii/repro/artifacts_s92/bundle
+===== cell 4 done in 0s
+
+===== cell 5 start 11:37:31 UTC
+===== cell 5 done in 0s
+
+===== cell 6 start 11:37:31 UTC
+  re-used: keep / drop pipeline s13s_d10
+  re-used: transplant d10_cst d10r53f_cst
+  re-used: keep / drop pipeline s20s_d10r53f
+  re-used: hybrid s20s_d10r53f d10r53f_cst s13s_d10
+  re-used: keep / drop pipeline s15s_d11
+  re-used: keep / drop pipeline s15s_d12
+  re-used: keep / drop pipeline s19s_g31
+  re-used: keep / drop pipeline s17s_e22
+===== cell 6 done in 0s
+
+===== cell 7 start 11:37:31 UTC
+===== cell 7 done in 0s
+
+===== cell 8 start 11:37:31 UTC
+test-adapted members: ['d10t', 'd10x', 'd11h', 'd12t', 'g31t', 'e22t']
+===== cell 8 done in 0s
+
+===== cell 9 start 11:37:31 UTC
+  re-used: keep / drop pipeline s28s_d10t
+  re-used: keep / drop pipeline s52s_d10x
+  re-used: keep / drop pipeline s27s_d11h
+  re-used: keep / drop pipeline s28s_d12t
+  re-used: keep / drop pipeline s28s_g31t
+  re-used: keep / drop pipeline s28s_e22t
+  re-used: transplant d10t d10tr53f_cst
+  re-used: keep / drop pipeline s28s_d10tr53f
+  re-used: hybrid s28s_d10tr53f d10tr53f_cst s28s_d10t
+  re-used: transplant d10x d10xr53f_cst
+  re-used: keep / drop pipeline s52s_d10xr53f
+  re-used: hybrid s52s_d10xr53f d10xr53f_cst s52s_d10x
+  re-used: keep / drop pipeline s60s_i02
+  re-used: final/inkall.py b12,b09,b10,b11,b06,b07,b08
+labelled scans whose annotation does not lie on their ink: 69 (never trained on)
+  re-used: final/pool.py cfg.json fold 0
+  re-used: final/pool.py cfg.json fold 1
+  re-used: final/pool.py cfg.json fold 2
+  re-used: final/pool.py cfg.json fold 3
+  re-used: final/pool.py cfg.json fold 4
+  re-used: final/pool.py cfg.json all
+pooled keep / drop model: 11 members, further models ['x09', 'x06']: 8s
+===== cell 9 done in 8s
+
+===== cell 10 start 11:37:39 UTC
+s24p: 5 members | 354s | /workspace/scratch/repro_run/final_s95b/out/s24p/submission.csv.zip | csv md5 90b68f34979383085a7154b384958938
+s52p: 6 members | 338s | /workspace/scratch/repro_run/final_s95b/out/s52p/submission.csv.zip | csv md5 bf7a6962f93636190542e270c3e4fedb
+===== cell 10 done in 726s
+
+===== cell 11 start 11:49:45 UTC
+  re-used: final/period.py b12
+  re-used: final/period.py test
+  re-used: final/localrep2.py test
+  re-used: final/exact_rep.py test localp_test.parquet rep_exact_test.json
+  re-used: final/make_masked.py 
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+repeated-track scans: 35 (27 in the test set)
+===== cell 11 done in 219s
+
+===== cell 12 start 11:53:24 UTC
+row, stretch, join and strip tables: 1103s
+  re-used: tools/stage2.py apply new stage2.txt
+  re-used: tools/rescore_dump.py new cands_s2.parquet s2 x09_new 0.02
+  re-used: final/km_from_dump.py x09_new km_x09.parquet
+  re-used: final/rowdiag.py rd_x09
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+  re-used: final/strip_tab5.py val strip_tab_x09 3
+with the unseen wells of x09_s301: 1124s
+===== cell 12 done in 1143s
+
+===== cell 13 start 12:12:27 UTC
+rk_train_0 | option 0: rows 1915810 | AUC 0.8470 | hit share above quantile 0.00:0.9809 0.50:0.9969 0.75:0.9982 0.90:0.9992 | 388s
+th_train | curves 8949, rows 565567 | hit share 0.9496 | AUC 0.7662 | mean hit share of every curve's best quarter 0.9681 | 27s
+alt_sel |   test: 214508 of 327139 runs accepted (0.656); held-out 0.633
+join_sel |   test: long joins accepted 38666 of 64921 (0.596); held-out 0.497
+split_sel |   test: 25260 of 163428 strips left out (0.155); held-out 0.147
+strip_sel |   test: 14336 of 163428 strips left out (0.088); held-out 0.081
+rankers and selectors: 2239s
+===== cell 13 done in 2239s
+
+===== cell 14 start 12:49:46 UTC
+final_s95b | [fastbuild] wells 1000 | errors 0 [] | curves max 28 | vertices/well mean 1107849 max 4507428 (limit 5,000,000) | raw 14.15 GB | zip 0.699 GB | md5 c4367ca7e4e41ce13d14985f2fc98641 | built in 132s, total 219s | 223s
+===== cell 14 done in 223s
+
+===== cell 15 start 12:53:29 UTC
+/workspace/scratch/repro_run/final_s95b/out/final_s95b/submission.csv.zip: 0.699 GB zip | wells 1000 | curves/well max 28 | points/well max 4507428 | csv md5 d48de60d2c4f22cae02086e5ad8af297
+===== cell 15 done in 811s
+
+===== NOTEBOOK DONE in 5369s

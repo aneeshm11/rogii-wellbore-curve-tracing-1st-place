@@ -1,0 +1,15 @@
+precision loss in pairs (stroke-free frame): 1.418 pt plain, 70423 pairs, 30379 with a miss row
+  off-annotation rows lying on ANOTHER annotation that is PAIRED elsewhere : 0.463 pt
+  off-annotation rows lying on ANOTHER annotation that is MISSED            : 0.125 pt
+  off-annotation rows on NO annotation                                      : 0.751 pt
+  ... of all miss rows: in a block at the candidate's top/bottom end        : 0.366 pt
+  ... on sweep rows (width > 3 px)                                          : 0.739 pt
+  ... crowded (another kept candidate within 4 px)                          : 0.562 pt
+  ... members disagree at the row                                           : 0.142 pt
+  P >= 0.98  n  49182 | loss 0.109 pt | other-paired 0.017 other-missed 0.001 none 0.041 | end-block 0.007
+  0.9-0.98   n  14057 | loss 0.377 pt | other-paired 0.126 other-missed 0.005 none 0.220 | end-block 0.035
+  0.7-0.9    n   5419 | loss 0.434 pt | other-paired 0.177 other-missed 0.023 none 0.230 | end-block 0.087
+  P < 0.7    n   1765 | loss 0.498 pt | other-paired 0.143 other-missed 0.097 none 0.258 | end-block 0.236
+  by mode (pt plain): {'bw': 0.189, 'pal': 0.127, 'rgb': 1.072, 'rgba': 0.031}
+  top-20 wells hold 24.6 % of this loss; top-60 50.9 %
+{'fb286385': 0.041, 'f372c9fd': 0.035, 'fd9c6e57': 0.025, 'f07c1a02': 0.023, 'fe209fdf': 0.02, 'f772a1ff': 0.019, 'f1bc2c1e': 0.018, 'fd31ca5e': 0.016, 'ffacae6f': 0.014, 'ffd3f845': 0.013, 'f65da9c3': 0.013, 'f301a88d': 0.013}

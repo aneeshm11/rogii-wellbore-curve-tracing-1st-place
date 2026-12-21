@@ -1,0 +1,1 @@
+e_j128                                   mean 0.9082 rew 0.9085 | bw:0.906 gray:0.835 pal:0.913 rgb:0.908 rgba:0.916 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0828 missed 0.3087 spurious 0.3963 | raw 22.88 MB/well | 346s

@@ -1,0 +1,1 @@
+pseudo set /workspace/rogii/work/pseudo/s24_h06_l02: 1362 wells | by source {'test': 960, 'val': 402} | clean_frac >= 0.5: 1124 {'rgb': 726, 'bw': 190, 'pal': 139, 'rgba': 67, 'gray': 2}

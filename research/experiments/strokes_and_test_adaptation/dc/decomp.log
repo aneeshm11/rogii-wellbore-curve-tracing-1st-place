@@ -1,0 +1,23 @@
+[WA37_j512] wells 415 windows 14650 | 540s
+plain : S 92.453 | L_tot 7.547 | L_miss 2.940 | L_spur 2.903 | L_P 0.979 | L_R 0.725
+rew   : S 91.422 | L_tot 8.578 | L_miss 3.780 | L_spur 2.928 | L_P 1.102 | L_R 0.768
+  bw    n  31: S 91.09 | L_tot 8.91 | L_miss 3.09 | L_spur 3.62 | L_P 1.41 | L_R 0.79
+  pal   n  25: S 86.52 | L_tot 13.48 | L_miss 8.73 | L_spur 2.37 | L_P 1.42 | L_R 0.96
+  rgb   n 329: S 92.68 | L_tot 7.32 | L_miss 2.66 | L_spur 2.96 | L_P 0.97 | L_R 0.72
+  rgba  n  30: S 96.30 | L_tot 3.70 | L_miss 1.04 | L_spur 1.94 | L_P 0.24 | L_R 0.48
+pairs 70389: P mean 0.9738 (glen-weighted 0.9811) | R mean 0.9832 (glen-weighted 0.9812) | F mean 0.9769
+P quantiles: 0.05:0.855 0.1:0.928 0.25:0.984 0.5:0.999
+R quantiles: 0.05:0.905 0.1:0.958 0.25:0.994 0.5:1.000
+missed near (best F 0.2-0.5) 1522.0 / far 1268.0 | spurious 2990 | pairs 70389 | G 73295
+[base] wells 415 windows 14650 | 159s
+plain : S 91.929 | L_tot 8.071 | L_miss 2.974 | L_spur 2.855 | L_P 1.301 | L_R 0.941
+rew   : S 90.804 | L_tot 9.196 | L_miss 3.820 | L_spur 2.886 | L_P 1.499 | L_R 0.990
+  bw    n  31: S 89.96 | L_tot 10.04 | L_miss 3.08 | L_spur 3.59 | L_P 2.43 | L_R 0.95
+  pal   n  25: S 85.94 | L_tot 14.06 | L_miss 8.84 | L_spur 2.34 | L_P 1.59 | L_R 1.28
+  rgb   n 329: S 92.22 | L_tot 7.78 | L_miss 2.69 | L_spur 2.91 | L_P 1.26 | L_R 0.93
+  rgba  n  30: S 95.80 | L_tot 4.20 | L_miss 1.06 | L_spur 1.92 | L_P 0.39 | L_R 0.83
+pairs 70348: P mean 0.9665 (glen-weighted 0.9761) | R mean 0.9803 (glen-weighted 0.9753) | F mean 0.9713
+P quantiles: 0.05:0.822 0.1:0.904 0.25:0.973 0.5:0.997
+R quantiles: 0.05:0.884 0.1:0.949 0.25:0.992 0.5:1.000
+missed near (best F 0.2-0.5) 1592.0 / far 1231.0 | spurious 2989 | pairs 70348 | G 73295
+DONE

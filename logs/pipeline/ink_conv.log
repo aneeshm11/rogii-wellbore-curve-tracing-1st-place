@@ -1,0 +1,17 @@
+363806 rows sampled on steep stretches of well-paired curves
+/workspace/scratch/tiff/ink_conv.py:69: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  g = d.groupby(pd.cut(d.t, [0, 1, 2, 3, 4, 5, 6, 8, 10, 14, 30])).agg(n=("t", "size"), ann_minus_left=("ann_minus_left", "mean"), ann_minus_centre=("ann_minus_centre", "mean"), sd_centre=("ann_minus_centre", "std"),
+by ink thickness (px) on the row:
+               n  ann_minus_left  ann_minus_centre  sd_centre  pred_minus_centre  pred_minus_ann  sd_pa
+t                                                                                                      
+(0, 1]     27284           -0.11             -0.11       2.73               0.35            0.46   0.84
+(1, 2]     78171            0.33             -0.17       1.40               0.39            0.56   0.93
+(2, 3]    100362            1.04              0.04       1.15               0.51            0.47   0.92
+(3, 4]     65570            1.52              0.02       1.34               0.63            0.61   1.07
+(4, 5]     34221            2.08              0.08       1.56               0.68            0.60   1.20
+(5, 6]     22639            2.61              0.11       1.84               0.78            0.67   1.33
+(6, 8]     20728            3.20             -0.00       2.32               0.59            0.60   1.39
+(8, 10]     7899            4.22              0.03       2.83               0.58            0.55   1.45
+(10, 14]    4899            5.65              0.11       3.72               0.60            0.49   1.50
+(14, 30]    2033            9.24             -0.13       7.02               0.46            0.59   1.37
+48s

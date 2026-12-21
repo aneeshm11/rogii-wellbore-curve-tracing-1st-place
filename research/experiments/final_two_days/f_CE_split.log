@@ -1,0 +1,1 @@
+CE_split                                 mean 0.9273 rew 0.9178 | bw:0.912 pal:0.875 rgb:0.929 rgba:0.965 || plain +0.391 +- 0.163 pt | rew +0.384 +- 0.133 pt | better 117 worse 151 | n 415 | per window: pairs 4.1567 missed 0.2451 spurious 0.2296 | raw 10.07 MB/well | 174s

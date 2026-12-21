@@ -1,0 +1,21 @@
+wells 415
+plain means: {'best15 (sub15 fusion)': 0.9193, 'd10 single': 0.9159, 'base (older)': 0.9094, 'lc_a01 (early model)': 0.8934, 'c03 (12-05 model)': 0.9087}
+reweighted means: {'best15 (sub15 fusion)': 0.908, 'd10 single': 0.9043, 'base (older)': 0.8981, 'lc_a01 (early model)': 0.8815, 'c03 (12-05 model)': 0.8972}
+per-well SD of score (reweighted): {'best15 (sub15 fusion)': 0.16, 'd10 single': 0.162, 'base (older)': 0.163, 'lc_a01 (early model)': 0.166, 'c03 (12-05 model)': 0.166}
+
+Paired difference ref - other: per-well SD and the SD of (public 300 mean - full 1000 mean) of that difference
+best15 (sub15 fusion) - d10 single            : true gap +0.38 pt | per-well SD 1.8 pt | public-gap SD 0.10 pt | P(public gap <= 0) 0.000 | corr(public, private gap) +0.00
+best15 (sub15 fusion) - base (older)          : true gap +0.99 pt | per-well SD 3.1 pt | public-gap SD 0.18 pt | P(public gap <= 0) 0.000 | corr(public, private gap) -0.01
+best15 (sub15 fusion) - lc_a01 (early model)  : true gap +2.66 pt | per-well SD 5.0 pt | public-gap SD 0.29 pt | P(public gap <= 0) 0.000 | corr(public, private gap) +0.02
+best15 (sub15 fusion) - c03 (12-05 model)     : true gap +1.08 pt | per-well SD 3.6 pt | public-gap SD 0.20 pt | P(public gap <= 0) 0.000 | corr(public, private gap) -0.01
+
+same pipeline, public(300) minus private(700) mean: SD 1.11 pt (absolute-level luck of the public draw)
+selection inflation, paired public-noise SD 0.05 pt, best of 10 equal-true submissions: +0.08 pt
+selection inflation, paired public-noise SD 0.05 pt, best of 30 equal-true submissions: +0.10 pt
+selection inflation, paired public-noise SD 0.05 pt, best of 60 equal-true submissions: +0.12 pt
+selection inflation, paired public-noise SD 0.10 pt, best of 10 equal-true submissions: +0.15 pt
+selection inflation, paired public-noise SD 0.10 pt, best of 30 equal-true submissions: +0.20 pt
+selection inflation, paired public-noise SD 0.10 pt, best of 60 equal-true submissions: +0.23 pt
+selection inflation, paired public-noise SD 0.20 pt, best of 10 equal-true submissions: +0.31 pt
+selection inflation, paired public-noise SD 0.20 pt, best of 30 equal-true submissions: +0.41 pt
+selection inflation, paired public-noise SD 0.20 pt, best of 60 equal-true submissions: +0.47 pt

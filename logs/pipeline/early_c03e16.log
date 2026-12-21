@@ -1,0 +1,29 @@
+part 0/3: 139 wells, 42196 candidates, 70s
+done 70s
+part 1/3: 138 wells, 41351 candidates, 77s
+done 77s
+part 2/3: 138 wells, 43658 candidates, 79s
+done 79s
+415 wells (dump files 415), 127205 candidates, counted by the metric 105990, paired share 0.679, 1s
+done 1s
+candidates 105888 | paired share 0.679 | AUC prob 0.9675 -> stage2 0.9791 | logloss prob 0.2335 -> 0.1698
+top features by gain: prob:0.528, ens_pmax:0.104, p_prev:0.027, p_next:0.025, trk_in_topK:0.022, wl_nconf:0.013, cl_jit:0.012, rank:0.009, zw_mean:0.009, trk_width:0.009, ens_p2:0.008, trk_Kstd:0.008, wl_lowq:0.007, cl_zfrac:0.007
+[prob tau=0.4] mean 0.8953 | reweighted 0.8852 | bw:0.884 pal:0.835 rgb:0.896 rgba:0.950
+[prob tau=0.5] mean 0.8971 | reweighted 0.8874 | bw:0.888 pal:0.837 rgb:0.898 rgba:0.949
+[prob tau=0.6] mean 0.8979 | reweighted 0.8876 | bw:0.888 pal:0.835 rgb:0.899 rgba:0.949
+[s2 tau=0.3] mean 0.9056 | reweighted 0.8936 | bw:0.885 pal:0.841 rgb:0.908 rgba:0.956
+[s2 tau=0.35] mean 0.9062 | reweighted 0.8941 | bw:0.885 pal:0.842 rgb:0.908 rgba:0.956
+[s2 tau=0.4] mean 0.9060 | reweighted 0.8936 | bw:0.885 pal:0.840 rgb:0.908 rgba:0.956
+[s2 tau=0.45] mean 0.9050 | reweighted 0.8926 | bw:0.884 pal:0.838 rgb:0.907 rgba:0.956
+[s2 tau=0.5] mean 0.9046 | reweighted 0.8922 | bw:0.884 pal:0.837 rgb:0.907 rgba:0.955
+[s2 tau=0.6] mean 0.9027 | reweighted 0.8907 | bw:0.885 pal:0.836 rgb:0.905 rgba:0.954
+paired per-well gain of stage 2 (('s2', 0.35) vs ('prob', 0.6)): +0.0083 +- 0.0014 (wells improved 180, worse 54)
+BEST s2 tau 0.35: mean 0.9062 reweighted 0.8941 | raw tau 0.6: mean 0.8979 reweighted 0.8876
+done 304s
+[tau_end=None] mean 0.9062 | reweighted 0.8941 | bw:0.885 pal:0.842 rgb:0.908 rgba:0.956
+[tau_end=0.5] mean 0.9017 | reweighted 0.8890 | bw:0.881 pal:0.833 rgb:0.904 rgba:0.953 | vs no cut -0.0045 +- 0.0010 (wells better 41, worse 114)
+[tau_end=0.7] mean 0.9037 | reweighted 0.8910 | bw:0.882 pal:0.835 rgb:0.906 rgba:0.957 | vs no cut -0.0025 +- 0.0009 (wells better 43, worse 78)
+[tau_end=0.85] mean 0.9053 | reweighted 0.8926 | bw:0.882 pal:0.838 rgb:0.908 rgba:0.957 | vs no cut -0.0008 +- 0.0004 (wells better 45, worse 56)
+[tau_end=0.95] mean 0.9064 | reweighted 0.8939 | bw:0.883 pal:0.841 rgb:0.909 rgba:0.957 | vs no cut +0.0002 +- 0.0003 (wells better 50, worse 26)
+done 134s
+EARLY c03e16 FINISHED 20:08:53

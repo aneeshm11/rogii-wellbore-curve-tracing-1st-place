@@ -1,0 +1,11 @@
+pairs 70423 rows 54391396 | base S plain 0.9189
+production rule K3.5 (simulated)               plain +0.021 pt | rew +0.072 pt | bw:+0.85 pal:-0.44 rgb:-0.00 rgba:-0.17
+ORACLE hits on production sites K3.5           plain +0.901 pt | rew +1.136 pt | bw:+1.98 pal:+1.50 rgb:+0.81 rgba:+0.28
+ORACLE site choice (hit rows only) K3.5        plain +0.889 pt | rew +1.116 pt | bw:+1.94 pal:+1.46 rgb:+0.80 rgba:+0.28
+production rule K8                             plain +0.064 pt | rew +0.123 pt | bw:+0.88 pal:-0.32 rgb:+0.04 rgba:-0.21
+ORACLE site choice K8                          plain +1.007 pt | rew +1.248 pt | bw:+2.13 pal:+1.61 rgb:+0.92 rgba:+0.31
+ORACLE site choice K30                         plain +1.095 pt | rew +1.343 pt | bw:+2.25 pal:+1.71 rgb:+1.01 rgba:+0.33
+ORACLE any hit row K30 (perfect precision)     plain +1.349 pt | rew +1.597 pt | bw:+2.43 pal:+2.03 rgb:+1.28 rgba:+0.41
+exact: precision = 1 for every pair            plain +1.401 pt | rew +1.650 pt | bw:+2.49 pal:+2.08 rgb:+1.34 rgba:+0.42
+exact: recall = 1 for every pair               plain +0.733 pt | rew +0.764 pt | bw:+0.78 pal:+0.90 rgb:+0.72 rgba:+0.71
+exact: F = 1 for every pair                    plain +2.215 pt | rew +2.501 pt | bw:+3.36 pal:+3.11 rgb:+2.13 rgba:+1.16

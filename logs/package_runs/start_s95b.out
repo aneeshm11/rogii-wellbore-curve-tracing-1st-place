@@ -1,0 +1,6 @@
+artifact + /workspace/rogii/repro/artifacts_s92/dumps/x06_s302/pred_fx 1500
+written /workspace/rogii/repro/final_s95b/rogii_final_s95b.ipynb 16 cells | launcher /workspace/scratch/repro_tools/launch_final_s95b.sh
+6.9G
+23
+11:37:30 version B prepared
+13:07:00 version B finished: ===== NOTEBOOK DONE in 5369s

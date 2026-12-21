@@ -1,0 +1,11 @@
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 112760 -> kept 97689 (score s2 >= 0.02) | errors 0 | 5s
+415 wells, members 3 | candidates in 293789 -> clusters 108298 | seen by all members 89335 | errors 0 | 8s
+415 wells, 108298 clusters, members 3; seen by: m0 0.90, m1 0.90, m2 0.91 | all 0.82
+[d12first_d12] best tau 0.35 | mean 0.9157 | reweighted 0.9035 | bw:0.889 pal:0.855 rgb:0.919 rgba:0.956 | unfamiliar 0.8488 familiar 0.9299 | 51s
+[d12first_d12d10] best tau 0.35 | mean 0.9160 | reweighted 0.9042 | bw:0.892 pal:0.856 rgb:0.919 rgba:0.955 | unfamiliar 0.8525 familiar 0.9296 | 97s
+[d12first_d12d11] best tau 0.35 | mean 0.9152 | reweighted 0.9038 | bw:0.893 pal:0.857 rgb:0.918 rgba:0.953 | unfamiliar 0.8498 familiar 0.9291 | 142s
+[d12first_all] best tau 0.35 | mean 0.9153 | reweighted 0.9041 | bw:0.894 pal:0.857 rgb:0.918 rgba:0.956 | unfamiliar 0.8512 familiar 0.9290 | 180s
+[d12first_all211] best tau 0.35 | mean 0.9165 | reweighted 0.9050 | bw:0.895 pal:0.857 rgb:0.919 rgba:0.957 | unfamiliar 0.8518 familiar 0.9303 | 216s
+MANY fa DONE

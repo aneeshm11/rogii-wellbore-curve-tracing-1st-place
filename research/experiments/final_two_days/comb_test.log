@@ -1,0 +1,7 @@
+0 in the neighbour's zone: None | own zone: precision 0.9556 recall 1.0 pieces 6 share beyond the border 0.071
+1 in the neighbour's zone: None | own zone: precision 0.9631 recall 1.0 pieces 11 share beyond the border 0.165
+2 in the neighbour's zone: None | own zone: precision 0.9751 recall 1.0 pieces 15 share beyond the border 0.273
+3 in the neighbour's zone: None | own zone: precision 1.0 recall 1.0 pieces 6 share beyond the border 0.087
+4 in the neighbour's zone: None | own zone: precision 0.9839 recall 1.0 pieces 7 share beyond the border 0.113
+5 in the neighbour's zone: None | own zone: precision 0.6364 recall 1.0 pieces 45 share beyond the border 0.516
+cases still counted in the neighbour's zone: 0 of 400

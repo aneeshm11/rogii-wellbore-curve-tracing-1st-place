@@ -1,0 +1,110 @@
+
+===== cell 0 start 11:16:26 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s95a/code | /workspace/scratch/repro_run/final_s95a/work
+===== cell 0 done in 0s
+
+===== cell 1 start 11:16:26 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 11:16:26 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 11:16:26 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 11:16:26 UTC
+models: /workspace/rogii/repro/artifacts_s92/models | bundle strands: /workspace/rogii/repro/artifacts_s92/bundle
+===== cell 4 done in 0s
+
+===== cell 5 start 11:16:26 UTC
+===== cell 5 done in 0s
+
+===== cell 6 start 11:16:26 UTC
+  re-used: keep / drop pipeline s13s_d10
+  re-used: transplant d10_cst d10r53f_cst
+  re-used: keep / drop pipeline s20s_d10r53f
+  re-used: hybrid s20s_d10r53f d10r53f_cst s13s_d10
+  re-used: keep / drop pipeline s15s_d11
+  re-used: keep / drop pipeline s15s_d12
+  re-used: keep / drop pipeline s19s_g31
+  re-used: keep / drop pipeline s17s_e22
+===== cell 6 done in 0s
+
+===== cell 7 start 11:16:26 UTC
+===== cell 7 done in 0s
+
+===== cell 8 start 11:16:26 UTC
+test-adapted members: ['d10t', 'd10x', 'd11h', 'd12t', 'g31t', 'e22t']
+===== cell 8 done in 0s
+
+===== cell 9 start 11:16:26 UTC
+  re-used: keep / drop pipeline s28s_d10t
+  re-used: keep / drop pipeline s52s_d10x
+  re-used: keep / drop pipeline s27s_d11h
+  re-used: keep / drop pipeline s28s_d12t
+  re-used: keep / drop pipeline s28s_g31t
+  re-used: keep / drop pipeline s28s_e22t
+  re-used: transplant d10t d10tr53f_cst
+  re-used: keep / drop pipeline s28s_d10tr53f
+  re-used: hybrid s28s_d10tr53f d10tr53f_cst s28s_d10t
+  re-used: transplant d10x d10xr53f_cst
+  re-used: keep / drop pipeline s52s_d10xr53f
+  re-used: hybrid s52s_d10xr53f d10xr53f_cst s52s_d10x
+  re-used: keep / drop pipeline s60s_i02
+  re-used: final/inkall.py b12,b09,b10,b11
+labelled scans whose annotation does not lie on their ink: 69 (never trained on)
+  re-used: final/pool.py cfg.json fold 0
+  re-used: final/pool.py cfg.json fold 1
+  re-used: final/pool.py cfg.json fold 2
+  re-used: final/pool.py cfg.json fold 3
+  re-used: final/pool.py cfg.json fold 4
+  re-used: final/pool.py cfg.json all
+pooled keep / drop model: 11 members, further models ['x09']: 9s
+===== cell 9 done in 9s
+
+===== cell 10 start 11:16:35 UTC
+s24p: 5 members | 352s | /workspace/scratch/repro_run/final_s95a/out/s24p/submission.csv.zip | csv md5 aca22cfb1e660b1b326173e3ee54b529
+s52p: 6 members | 371s | /workspace/scratch/repro_run/final_s95a/out/s52p/submission.csv.zip | csv md5 7e28e7377372b0ef5367a343420ce871
+===== cell 10 done in 757s
+
+===== cell 11 start 11:29:12 UTC
+  re-used: final/period.py b12
+  re-used: final/period.py test
+  re-used: final/localrep2.py test
+  re-used: final/exact_rep.py test localp_test.parquet rep_exact_test.json
+  re-used: final/make_masked.py 
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+  re-used: tools/merge_dumps.py test {"f_min": 0.6, "views": [1]} pred_fmask
+  re-used: tools/stage2.py tpart test 0 3
+  re-used: tools/stage2.py tpart test 1 3
+  re-used: tools/stage2.py tpart test 2 3
+  re-used: tools/stage2.py tmerge test 3
+repeated-track scans: 35 (27 in the test set)
+===== cell 11 done in 159s
+
+===== cell 12 start 11:31:51 UTC

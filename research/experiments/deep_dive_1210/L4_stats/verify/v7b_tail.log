@@ -1,0 +1,6 @@
+B equal,  6 probes: public gain mean +0.326, p90 +0.597, P(>=0.55) 0.136, P(>=0.78) 0.024
+B equal, 16 probes: public gain mean +0.499, p90 +0.775, P(>=0.55) 0.370, P(>=0.78) 0.096
+B equal, 60 probes: public gain mean +0.797, p90 +1.081, P(>=0.55) 0.891, P(>=0.78) 0.493
+B weaker by 0.2 pt,  6 probes: public gain mean +0.231, p90 +0.466, P(>=0.55) 0.052, P(>=0.78) 0.006
+B weaker by 0.2 pt, 16 probes: public gain mean +0.401, p90 +0.647, P(>=0.55) 0.198, P(>=0.78) 0.036
+B weaker by 0.2 pt, 60 probes: public gain mean +0.701, p90 +0.964, P(>=0.55) 0.765, P(>=0.78) 0.322

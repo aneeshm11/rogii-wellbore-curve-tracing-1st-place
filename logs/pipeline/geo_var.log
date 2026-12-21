@@ -1,0 +1,9 @@
+415 wells, members 2 | candidates in 240529 -> clusters 133584 | seen by all members 106945 | errors 0 | 8s
+415 wells, members 2 | candidates in 240529 -> clusters 133584 | seen by all members 106945 | errors 0 | 8s
+415 wells, members 2 | candidates in 240529 -> clusters 133584 | seen by all members 106945 | errors 0 | 8s
+415 wells, members 2 | candidates in 240529 -> clusters 133584 | seen by all members 106945 | errors 0 | 8s
+[geo_inter_p tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9104 | reweighted 0.8990 | bw:0.891 pal:0.848 rgb:0.913 rgba:0.955 | 37s
+[geo_union tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9102 | reweighted 0.8985 | bw:0.889 pal:0.849 rgb:0.913 rgba:0.956 | 37s
+[geo_union_inter tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9099 | reweighted 0.8981 | bw:0.889 pal:0.847 rgb:0.913 rgba:0.956 | 40s
+[geo_union_p tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9102 | reweighted 0.8985 | bw:0.889 pal:0.849 rgb:0.913 rgba:0.956 | 40s
+GEO_DONE

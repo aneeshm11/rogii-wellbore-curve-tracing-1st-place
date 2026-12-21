@@ -1,0 +1,1 @@
+CE_trim                                  mean 0.9308 rew 0.9214 | bw:0.917 pal:0.878 rgb:0.933 rgba:0.965 || plain +0.737 +- 0.133 pt | rew +0.743 +- 0.113 pt | better 217 worse 31 | n 415 | per window: pairs 4.1593 missed 0.2425 spurious 0.2472 | raw 9.87 MB/well | 160s

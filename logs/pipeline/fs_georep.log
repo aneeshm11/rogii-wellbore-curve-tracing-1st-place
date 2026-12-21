@@ -1,0 +1,16 @@
+415 wells, members 6 | candidates in 605424 -> clusters 120430 | seen by all members 86204 | errors 0 | 14s
+415 wells, members 6 | candidates in 605424 -> clusters 120389 | seen by all members 86284 | errors 0 | 13s
+415 wells, members 6 | candidates in 605424 -> clusters 120447 | seen by all members 86191 | errors 0 | 14s
+415 wells, members 6 | candidates in 605424 -> clusters 120425 | seen by all members 85687 | errors 0 | 14s
+415 wells, members 6 | candidates in 605424 -> clusters 120491 | seen by all members 86102 | errors 0 | 14s
+415 wells, 120389 clusters, members 6; seen by: m0 0.82, m1 0.85, m2 0.83, m3 0.85, m4 0.85, m5 0.83 | all 0.72
+415 wells, 120447 clusters, members 6; seen by: m0 0.85, m1 0.85, m2 0.83, m3 0.85, m4 0.82, m5 0.83 | all 0.72
+415 wells, 120430 clusters, members 6; seen by: m0 0.83, m1 0.85, m2 0.85, m3 0.85, m4 0.82, m5 0.83 | all 0.72
+[rep_c10] best tau 0.35 | mean 0.9137 | reweighted 0.9025 | bw:0.901 pal:0.847 rgb:0.916 rgba:0.956 | unfamiliar 0.8453 familiar 0.9283 | 43s
+[rep_c04] best tau 0.35 | mean 0.9149 | reweighted 0.9035 | bw:0.898 pal:0.852 rgb:0.917 rgba:0.957 | unfamiliar 0.8486 familiar 0.9290 | 46s
+[rep_c11] best tau 0.35 | mean 0.9145 | reweighted 0.9026 | bw:0.895 pal:0.849 rgb:0.917 rgba:0.957 | unfamiliar 0.8448 familiar 0.9294 | 49s
+415 wells, 120425 clusters, members 6; seen by: m0 0.85, m1 0.83, m2 0.85, m3 0.85, m4 0.82, m5 0.83 | all 0.71
+415 wells, 120491 clusters, members 6; seen by: m0 0.83, m1 0.85, m2 0.83, m3 0.85, m4 0.85, m5 0.82 | all 0.71
+[rep_c05] best tau 0.35 | mean 0.9139 | reweighted 0.9021 | bw:0.897 pal:0.847 rgb:0.917 rgba:0.956 | unfamiliar 0.8440 familiar 0.9288 | 43s
+[rep_conf] best tau 0.35 | mean 0.9146 | reweighted 0.9034 | bw:0.898 pal:0.852 rgb:0.917 rgba:0.955 | unfamiliar 0.8467 familiar 0.9290 | 45s
+GEOREP DONE

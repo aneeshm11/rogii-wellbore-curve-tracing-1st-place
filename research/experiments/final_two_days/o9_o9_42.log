@@ -1,0 +1,1 @@
+o9_42                                    mean 0.9022 rew 0.9019 | bw:0.895 gray:0.821 pal:0.909 rgb:0.902 rgba:0.908 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0481 missed 0.3434 spurious 0.3670 | raw 3.25 MB/well | 85s

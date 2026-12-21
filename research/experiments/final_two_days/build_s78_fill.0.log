@@ -1,0 +1,3 @@
+single-copy override: 24 wells
+shard 0/3: 334 wells in 108s
+[fastbuild] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 783624 max 3747564 (limit 5,000,000) | raw 10.18 GB | zip 0.653 GB | md5 629beb7da7e320930901d1b734edce2b | built in 109s, total 169s

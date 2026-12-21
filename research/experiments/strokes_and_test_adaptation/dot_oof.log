@@ -1,0 +1,7 @@
+fold 0: train 6000000 test 5570755 | AUC 0.8439 | 102s
+   gain importance: n_kept:0.14 fam:0.11 f:0.10 msc:0.08 ep_max:0.08 qual:0.07 ep_min:0.06 n_sel:0.06 xrange:0.06 ep_mean:0.05
+fold 1: train 6000000 test 5619256 | AUC 0.7383 | 199s
+fold 2: train 6000000 test 4985633 | AUC 0.7390 | 323s
+fold 3: train 6000000 test 5015310 | AUC 0.8498 | 432s
+fold 4: train 6000000 test 3606338 | AUC 0.8064 | 545s
+OOF AUC 0.7886 | hit rate overall 0.7833 | among p >= q50/q80/q90/q95: 0.9235 0.9259 0.9010 0.8740 | 560s

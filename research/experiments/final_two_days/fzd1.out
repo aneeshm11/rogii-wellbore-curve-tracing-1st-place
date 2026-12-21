@@ -1,0 +1,6 @@
+c0: [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9057 | bw:0.888 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8558 familiar 0.9310 | 155s#
+c50: [fused] best tau 0.4 | mean 0.9185 | reweighted 0.9061 | bw:0.887 pal:0.862 rgb:0.922 rgba:0.959 | unfamiliar 0.8555 familiar 0.9319 | 168s#
+c75: [fused] best tau 0.4 | mean 0.9187 | reweighted 0.9065 | bw:0.887 pal:0.864 rgb:0.922 rgba:0.960 | unfamiliar 0.8558 familiar 0.9321 | 162s#
+c100: [fused] best tau 0.4 | mean 0.9181 | reweighted 0.9058 | bw:0.886 pal:0.863 rgb:0.922 rgba:0.959 | unfamiliar 0.8551 familiar 0.9316 | 168s#
+c25: [fused] best tau 0.35 | mean 0.9179 | reweighted 0.9058 | bw:0.887 pal:0.863 rgb:0.921 rgba:0.959 | unfamiliar 0.8547 familiar 0.9314 | 177s#
+10:33:42 FZDELTA DONE

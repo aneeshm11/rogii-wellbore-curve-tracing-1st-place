@@ -1,0 +1,5 @@
+well means of the ranker inputs, shift test - held-out in held-out SDs (SE 0.06): {'mode': -0.59, 'n_pres': -0.21, 'nrows': -0.17, 'ink_c': -0.15, 'ink_seg': -0.15, 'run': 0.14, 'wshare': 0.12, 'n12': -0.11, 'swp': -0.1, 'ink_full': -0.09, 'tort': -0.09, 'dend': -0.08}
+held-out  curves with ranked rows per well 175 | predicted hit share of the rows used: mean 0.9925, share of curves below 0.95 0.019, below 0.9 0.003
+test      curves with ranked rows per well 166 | predicted hit share of the rows used: mean 0.9925, share of curves below 0.95 0.019, below 0.9 0.004
+held-out  filled stretches per kept curve 1.02 | curves without sideways rows 0.133
+test      filled stretches per kept curve 1.23 | curves without sideways rows 0.126

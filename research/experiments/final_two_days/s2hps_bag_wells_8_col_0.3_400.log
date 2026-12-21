@@ -1,0 +1,6 @@
+bag_wells_8_col_0.3_400            {'t35': 0.9111, 't40': 0.9107, 't45': 0.9099} | 1474 wells | 518s
+Exception ignored in: <function Pool.__del__ at 0x154f65281120>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

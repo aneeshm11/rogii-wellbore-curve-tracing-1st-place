@@ -1,0 +1,17 @@
+307 non-oracle pipelines/variants; sub15 rew 90.80 | per-well max over all 92.51 (+1.71 pt) | per-well max over singles only: +1.03 pt
+
+worst 12 b12 wells of sub15: score | best score of any pipeline | mode | familiarity
+  fff8a87b: 0.000 | 0.031 (single_c02_st_0.35) | rgb | fam 0
+  fc78d0f2: 0.000 | 0.000 (cpe4_0.35) | bw | fam 2
+  fb4c2baf: 0.000 | 0.000 (cpe4_0.35) | rgb | fam 2040
+  f8987ec5: 0.000 | 0.000 (cpe4_0.35) | pal | fam 7
+  fee92755: 0.000 | 0.000 (cpe4_0.35) | rgb | fam 74
+  fab67445: 0.114 | 0.139 (pad05_w09_0.35) | rgb | fam 480
+  f2091ad8: 0.194 | 0.220 (single_c01_r3_0.35) | rgb | fam 0
+  f372c9fd: 0.466 | 0.788 (seam_all_x_0.35) | pal | fam 29
+  fa95e801: 0.570 | 0.585 (pad05_w3_0.35) | rgb | fam 200
+  fe08bedf: 0.611 | 0.742 (single_c04_st_0.35) | rgb | fam 4
+  f7d05600: 0.634 | 0.643 (single_c11_st_0.35) | bw | fam 14
+  fd9c6e57: 0.636 | 0.667 (seam_all_x_0.35) | rgb | fam 2040
+
+reweighted loss: sub15 9.20 pt; per-well best of all 7.49 pt -> selection among existing pipelines recovers 18.6% of it

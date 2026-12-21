@@ -1,0 +1,1 @@
+[or_curve tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9323 | reweighted 0.9197 | bw:0.906 pal:0.869 rgb:0.936 rgba:0.968 | 34s

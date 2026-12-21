@@ -1,0 +1,10 @@
+pairs 70104 | geometry loss (reweighted) 0.0269 | 144s
+  over (prediction where the annotation has a gap / has ended)  : 0.0066 (0.24 of the geometry loss) | pairs where it is the main cause: 5662
+  pdev (prediction on a different path)                         : 0.0112 (0.42 of the geometry loss) | pairs where it is the main cause: 34092
+  under (annotation where the prediction is missing)            : 0.0018 (0.07 of the geometry loss) | pairs where it is the main cause: 1707
+  gdev (annotation on a different path)                         : 0.0073 (0.27 of the geometry loss) | pairs where it is the main cause: 4901
+pairs with F < 0.9: 9599 (0.137) hold 0.63 of the loss; their mean shares: over 0.076 pdev 0.147 under 0.033 gdev 0.123
+  F in [0.5, 0.7): n 1514 loss share 0.19 | over 0.177 pdev 0.208 under 0.071 gdev 0.203 | glen median 1736 plen median 2524
+  F in [0.7, 0.9): n 8085 loss share 0.44 | over 0.058 pdev 0.136 under 0.026 gdev 0.108 | glen median 1842 plen median 2976
+  F in [0.9, 0.98): n 13738 loss share 0.29 | over 0.016 pdev 0.051 under 0.007 gdev 0.026 | glen median 1867 plen median 2768
+short annotated pieces (< 400 px in the window): pairs 688 loss share 0.023 | mean F 0.926

@@ -1,0 +1,15 @@
+136425 runs, 106259 on paired curves, first-order plain points at K 6.5
+  rule in the file now: absent rows, 4+ models   runs   26541 | +0.035 pt | without the best well +0.031 | wells better 189 worse 39
+  absent rows, any model                         runs   44968 | -0.046 pt | without the best well -0.051 | wells better 181 worse 86
+  absent rows, 2+ models                         runs   35138 | +0.007 pt | without the best well +0.002 | wells better 191 worse 63
+  rows that differ, any model                    runs   91457 | -0.490 pt | without the best well -0.491 | wells better 117 worse 58
+  rows that differ, 4+ models                    runs   52499 | -0.078 pt | without the best well -0.079 | wells better 110 worse 45
+  everything                                     runs  136425 | -0.536 pt | without the best well -0.541 | wells better 184 worse 96
+  stretches that pull an idle curve into the zone runs     475 | -0.631 pt | without the best well -0.631 | wells better 0 worse 46
+  stretches that rescue a missed curve           runs      43 | +0.019 pt | without the best well +0.016 | wells better 31 worse 0
+  learned selector, p >= 0.3                     runs  113634 | +0.066 pt | without the best well +0.061 | wells better 215 worse 53
+  learned selector, p >= 0.4                     runs  102072 | +0.076 pt | without the best well +0.071 | wells better 219 worse 44
+  learned selector, p >= 0.5                     runs   86180 | +0.079 pt | without the best well +0.074 | wells better 222 worse 38
+  learned selector, p >= 0.6                     runs   69259 | +0.078 pt | without the best well +0.073 | wells better 218 worse 34
+  main inputs: {'jump': 0.34, 'dx': 0.098, 'nrows': 0.056, 'col_a': 0.05, 'kept_on': 0.049, 's_t': 0.039, 's_mean': 0.039, 'jp': 0.037, 'Nc': 0.036, 'agree': 0.034}
+  test: 210897 of 329326 runs accepted (0.640); held-out 0.632

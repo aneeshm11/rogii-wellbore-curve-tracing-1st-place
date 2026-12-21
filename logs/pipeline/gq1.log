@@ -1,0 +1,23 @@
+16:08:56 waiting for '===.done' in predict.log
+16:44:07 t31_st launched on GPU 1 (2400 steps from runs/c03_long)
+17:05:08 t31_st was stopped early
+17:05:08 t31_st did not finish - queue continues
+17:05:08 waiting for 'PSEUDO3.DONE' in mk_pseudo3.log
+17:05:08 d11_cst launched on GPU 1 (13000 steps from runs/c11_st)
+20:18:28 d11_cst finished (0 OOM skips)
+20:18:48 d11_cst fvall dump launched on GPU 1
+20:19:15 d11_cst ftest dump launched on GPU 1
+20:48:11 d11_cst fvall: 415 wells dumped 
+21:10:51 d11_cst ftest: 1000 wells dumped 
+21:40:32 e21_cst launched on GPU 1 (13000 steps from runs/c05_st)
+00:53:37 e21_cst finished (0 OOM skips)
+00:53:57 e21_cst fvall dump launched on GPU 1
+00:54:24 e21_cst ftest dump launched on GPU 1
+01:24:10 e21_cst fvall: 415 wells dumped 
+01:45:40 e21_cst ftest: 1000 wells dumped 
+01:45:51 g31_cst launched on GPU 1 (13000 steps from runs/c05_st)
+05:00:41 g31_cst finished (0 OOM skips)
+05:01:01 g31_cst fvall dump launched on GPU 1
+05:01:28 g31_cst ftest dump launched on GPU 1
+05:30:44 g31_cst fvall: 415 wells dumped 
+05:52:45 g31_cst ftest: 1000 wells dumped 

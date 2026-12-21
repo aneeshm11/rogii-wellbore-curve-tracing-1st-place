@@ -1,0 +1,5 @@
+35 wells, members 1 | candidates in 3720 -> clusters 3720 | seen by all members 3720 | errors 0 | 0s
+35 wells (dump files 35), 3235 candidates, counted by the metric 399, paired share 0.622, 0s
+done 0s
+held-out wells 8: out-of-sample model fitted on 91380 candidates of 407 wells
+scored 3235 candidates of 35 wells | mean s2 0.620 | share >= 0.35: 0.683

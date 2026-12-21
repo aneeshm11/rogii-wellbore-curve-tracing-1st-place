@@ -1,0 +1,1 @@
+[L6v_chk1_c07_prob tau=0.6] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9015 | reweighted 0.8901 | bw:0.892 pal:0.831 rgb:0.904 rgba:0.947 | 51s

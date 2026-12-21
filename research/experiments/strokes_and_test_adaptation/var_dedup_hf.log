@@ -1,0 +1,1 @@
+DD_bw8                                   mean 0.8918 rew 0.8733 | bw:0.820 gray:0.800 pal:0.866 rgb:0.886 rgba:0.962 || plain +0.304 +- 0.078 pt | rew +0.348 +- 0.097 pt | better 406 worse 106 | raw 7.60 MB/well -> test ~7.0 GB | vertices/well mean 609323 max 3345133 | 221s

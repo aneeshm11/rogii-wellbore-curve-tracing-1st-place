@@ -1,0 +1,7 @@
+14:53:18 held-out dumps present
+14:56:17 single c10_long: [single_c10_long tau=0.35]  | mean 0.9096 | reweighted 0.8990 | bw:0.901 pal:0.844 rgb:0.911 rgba:0.956 | 42s
+14:59:37 single c11_st: [single_c11_st tau=0.35]  | mean 0.9117 | reweighted 0.8993 | bw:0.890 pal:0.846 rgb:0.915 rgba:0.953 | 47s
+15:08:37 swapped order (c11, c10): [s2 tau=0.35] mean 0.9096 | reweighted 0.8985 | bw:0.899 pal:0.841 rgb:0.912 rgba:0.952
+15:08:37 new pair: [s2 tau=0.35] mean 0.9105 | reweighted 0.8994 | bw:0.900 pal:0.843 rgb:0.913 rgba:0.954
+15:17:42 fusion: [new] best tau 0.35 | mean 0.9105 | reweighted 0.8994 | bw:0.900 pal:0.843 rgb:0.913 rgba:0.954 | unfamiliar 0.8404 familiar 0.9254 | 98s;[f31] best tau 0.4 | mean 0.9114 | reweighted 0.9003 | bw:0.902 pal:0.842 rgb:0.914 rgba:0.954 | unfamiliar 0.8422 familiar 0.9262 | 199s;[f21] best tau 0.4 | mean 0.9117 | reweighted 0.9005 | bw:0.902 pal:0.843 rgb:0.914 rgba:0.955 | unfamiliar 0.8426 familiar 0.9265 | 307s;[f11] best tau 0.35 | mean 0.9125 | reweighted 0.9012 | bw:0.901 pal:0.845 rgb:0.915 rgba:0.957 | unfamiliar 0.8451 familiar 0.9269 | 417s;[old] best tau 0.35 | mean 0.9118 | reweighted 0.9006 | bw:0.897 pal:0.848 rgb:0.914 rgba:0.953 | unfamiliar 0.8456 familiar 0.9259 | 525s;
+15:17:42 AUTO EVAL FINISHED

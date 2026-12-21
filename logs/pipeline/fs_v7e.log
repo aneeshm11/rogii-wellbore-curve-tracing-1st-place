@@ -1,0 +1,15 @@
+415 wells | candidates 112760 -> kept 97689 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 133584 -> kept 102789 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 117113 -> kept 99803 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 124851 -> kept 102413 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 133631 -> kept 102232 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 115939 -> kept 98280 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 116529 -> kept 99907 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 7 | candidates in 703113 -> clusters 122869 | seen by all members 84942 | errors 0 | 14s
+415 wells, 122869 clusters, members 7; seen by: m0 0.80, m1 0.84, m2 0.81, m3 0.83, m4 0.83, m5 0.80, m6 0.81 | all 0.69
+[dfirst_d10only] best tau 0.35 | mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | unfamiliar 0.8534 familiar 0.9292 | 38s
+[dfirst_A7] best tau 0.35 | mean 0.9150 | reweighted 0.9038 | bw:0.899 pal:0.852 rgb:0.918 rgba:0.957 | unfamiliar 0.8490 familiar 0.9291 | 71s
+[dfirst_d2] best tau 0.35 | mean 0.9152 | reweighted 0.9039 | bw:0.899 pal:0.852 rgb:0.918 rgba:0.957 | unfamiliar 0.8497 familiar 0.9291 | 105s
+[dfirst_d4] best tau 0.35 | mean 0.9156 | reweighted 0.9044 | bw:0.897 pal:0.855 rgb:0.918 rgba:0.958 | unfamiliar 0.8516 familiar 0.9293 | 140s
+[dfirst_d7] best tau 0.35 | mean 0.9158 | reweighted 0.9045 | bw:0.898 pal:0.853 rgb:0.918 rgba:0.957 | unfamiliar 0.8521 familiar 0.9293 | 173s
+MANY v7e DONE

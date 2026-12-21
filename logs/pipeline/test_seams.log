@@ -1,0 +1,6 @@
+[no seam cuts] cuts 0 | mean 0.8510 | bw:0.846 pal:0.811 rgb:0.865 rgba:0.905 | vs base +0.0000 +- 0.0000 (better 0, worse 0)
+[blank<0.02, run>=1] cuts 2670 | mean 0.8139 | bw:0.717 pal:0.811 rgb:0.857 rgba:0.905 | vs base -0.0371 +- 0.0116 (better 7, worse 23)
+[blank<0.02, run>=2] cuts 1478 | mean 0.8307 | bw:0.784 pal:0.811 rgb:0.856 rgba:0.905 | vs base -0.0202 +- 0.0096 (better 3, worse 11)
+[blank<0.005, run>=1] cuts 385 | mean 0.8448 | bw:0.836 pal:0.811 rgb:0.857 rgba:0.905 | vs base -0.0061 +- 0.0037 (better 9, worse 8)
+[blank<0.05, run>=1] cuts 155009 | mean 0.4347 | bw:0.122 pal:0.481 rgb:0.575 rgba:0.514 | vs base -0.4162 +- 0.0394 (better 13, worse 68)
+[blank<0.02 any-row, run>=1] cuts 5011 | mean 0.7846 | bw:0.616 pal:0.801 rgb:0.854 rgba:0.905 | vs base -0.0663 +- 0.0143 (better 16, worse 35)

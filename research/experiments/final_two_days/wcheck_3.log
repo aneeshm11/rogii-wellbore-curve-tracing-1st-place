@@ -1,0 +1,5 @@
+c05_st | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+d10t | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+d12t | package final.pt 0.24 GB, run final.pt 0.97 GB | identical tensors 541 of 541
+i02_s201 | package final.pt 0.24 GB, run ema_030000.pt 0.24 GB | identical tensors 541 of 541
+x09_s301 | package final.pt 0.24 GB, run ema_016000.pt 0.24 GB | identical tensors 541 of 541

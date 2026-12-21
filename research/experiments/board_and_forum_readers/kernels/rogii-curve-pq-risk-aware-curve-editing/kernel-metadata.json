@@ -1,0 +1,23 @@
+{
+  "id": "matveyvarfolomeev/rogii-curve-pq-risk-aware-curve-editing",
+  "id_no": 152178056,
+  "title": "ROGII Curve-PQ Risk-Aware Curve Editing",
+  "code_file": "rogii-curve-pq-risk-aware-curve-editing.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "matveyvarfolomeev/rogii-curve-pq-08545-inference",
+    "matveyvarfolomeev/rogii-tracing-checkpoints",
+    "asimandia/rogii-wellbore-test"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66",
+  "machine_shape": "None"
+}

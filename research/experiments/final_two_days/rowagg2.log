@@ -1,0 +1,103 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/rowagg.py", line 4, in <module>
+    P = pd.read_parquet(f"{D}/pairs.parquet")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 667, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 274, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1858, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1427, in __init__
+    [fragment], schema=schema or fragment.physical_schema,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/_dataset.pyx", line 1477, in pyarrow._dataset.Fragment.physical_schema.__get__
+  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowInvalid: Could not open Parquet input source '<Buffer>': Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+rows 54391396 pairs 70423
+
+row-centre hit rate (rows of paired candidates), by width x crowding:
+cb      alone  crowd4  near12
+wb                           
+<=3    0.9796  0.9372  0.9732
+3-6    0.9897  0.9562  0.9867
+6-12   0.9869  0.9603  0.9842
+12-24  0.9826  0.9665  0.9792
+24-48  0.9761  0.9646  0.9665
+>48    0.9653  0.9562  0.9407
+
+row counts (millions):
+cb     alone  crowd4  near12
+wb                          
+<=3    10.90   13.41    1.86
+3-6     9.11    9.51    0.74
+6-12    3.85    1.04    0.12
+12-24   2.10    0.34    0.05
+24-48   0.84    0.13    0.02
+>48     0.32    0.05    0.00
+
+row-centre hit rate by width x distance-to-end:
+db        <16   16-63    >=64
+wb                           
+<=3    0.9407  0.9530  0.9589
+3-6    0.9646  0.9703  0.9739
+6-12   0.9761  0.9787  0.9819
+12-24  0.9736  0.9783  0.9809
+24-48  0.9681  0.9747  0.9748
+>48    0.9567  0.9615  0.9646
+
+production-stroke hit share (hs) by width x crowding (rows w > 3):
+cb      alone  crowd4  near12
+wb                           
+3-6    0.9888  0.9517  0.9861
+6-12   0.9852  0.9511  0.9824
+12-24  0.9812  0.9618  0.9772
+24-48  0.9747  0.9619  0.9639
+>48    0.9641  0.9546  0.9397
+
+within LOW-precision pairs (P < 0.9): centre hit rate by width x crowding, and row counts (k):
+cb      alone  crowd4  near12
+wb                           
+<=3    0.6543  0.7103  0.7205
+3-6    0.8173  0.8264  0.8520
+6-12   0.8152  0.8683  0.8758
+12-24  0.8158  0.8569  0.8517
+24-48  0.7996  0.8171  0.7984
+>48    0.7840  0.8098  0.7086
+cb     alone  crowd4  near12
+wb                          
+<=3    441.0  2004.0   134.0
+3-6    356.0  1699.0    46.0
+6-12   158.0   207.0     8.0
+12-24  100.0    46.0     4.0
+24-48   50.0    13.0     2.0
+>48     22.0     5.0     1.0
+
+production site rule: share of rows 0.3717 | centre hit 0.9795 | stroke hit share 0.9774 ; all rows centre hit 0.9666
+  narrow alone d>=16    : rows 0.1922 | centre hit 0.9800 | in low-P pairs: rows 0.0797 hit 0.6576
+  narrow crowd4 d>=16   : rows 0.2364 | centre hit 0.9382 | in low-P pairs: rows 0.3624 hit 0.7130
+  any alone d>=16       : rows 0.4781 | centre hit 0.9842 | in low-P pairs: rows 0.2037 hit 0.7540
+  sweep alone d>=16     : rows 0.2859 | centre hit 0.9871 | in low-P pairs: rows 0.1239 hit 0.8160
+  sweep crowd4          : rows 0.1951 | centre hit 0.9575 | in low-P pairs: rows 0.3565 hit 0.8329
+
+pairs: 70423 | with >= 10 production sites: 0.8646 | no site at all: 0.1204
+  all    n  70423 | sites>=10 0.865 | mean P 0.965 | mean row hit 0.964 | mean stroke hit at sites 0.975 | n_p mean 8.0
+  P<0.9  n   7184 | sites>=10 0.820 | mean P 0.769 | mean row hit 0.761 | mean stroke hit at sites 0.840 | n_p mean 9.6
+  P<0.7  n   1765 | sites>=10 0.719 | mean P 0.576 | mean row hit 0.547 | mean stroke hit at sites 0.686 | n_p mean 9.2
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/rowagg.py", line 52, in <module>
+    R["agr"] = np.where(R.rp >= 254, -1, R.rp & 15); R["npr"] = np.where(R.rp >= 254, -1, R.rp >> 4)
+                                                                                          ~~~~~^^~~
+TypeError: unsupported operand type(s) for >>: 'Series' and 'int'

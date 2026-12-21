@@ -1,0 +1,1607 @@
+12-19 13:06:55 util 96% mem 75203 MiB mine 1 | i02_s201 step 4250/30000
+12-19 13:07:55 util 79% mem 75203 MiB mine 1 | i02_s201 step 4350/30000
+12-19 13:08:55 util 87% mem 75203 MiB mine 1 | i02_s201 step 4400/30000
+12-19 13:09:56 util 59% mem 75203 MiB mine 1 | i02_s201 step 4450/30000
+12-19 13:10:56 util 92% mem 75203 MiB mine 1 | i02_s201 step 4550/30000
+12-19 13:11:56 util 78% mem 75203 MiB mine 1 | i02_s201 step 4600/30000
+12-19 13:12:56 util 100% mem 75203 MiB mine 1 | i02_s201 step 4700/30000
+12-19 13:13:57 util 97% mem 75203 MiB mine 1 | i02_s201 step 4750/30000
+12-19 13:14:57 util 91% mem 75203 MiB mine 1 | i02_s201 step 4800/30000
+12-19 13:15:57 util 84% mem 75203 MiB mine 1 | i02_s201 step 4850/30000
+12-19 13:16:58 util 91% mem 75203 MiB mine 1 | i02_s201 step 4950/30000
+12-19 13:17:58 util 98% mem 75203 MiB mine 1 | i02_s201 step 5000/30000
+12-19 13:18:58 util 88% mem 75203 MiB mine 1 | i02_s201 step 5050/30000
+12-19 13:19:58 util 65% mem 75203 MiB mine 1 | i02_s201 step 5150/30000
+12-19 13:20:59 util 61% mem 75203 MiB mine 1 | i02_s201 step 5200/30000
+12-19 13:21:59 util 83% mem 75203 MiB mine 1 | i02_s201 step 5250/30000
+12-19 13:22:59 util 86% mem 75203 MiB mine 1 | i02_s201 step 5350/30000
+12-19 13:24:00 util 85% mem 75203 MiB mine 1 | i02_s201 step 5400/30000
+12-19 13:25:00 util 86% mem 75203 MiB mine 1 | i02_s201 step 5450/30000
+12-19 13:26:00 util 93% mem 75203 MiB mine 1 | i02_s201 step 5550/30000
+12-19 13:27:01 util 84% mem 75203 MiB mine 1 | i02_s201 step 5600/30000
+12-19 13:28:01 util 93% mem 75203 MiB mine 1 | i02_s201 step 5650/30000
+12-19 13:29:01 util 92% mem 75203 MiB mine 1 | i02_s201 step 5750/30000
+12-19 13:30:01 util 100% mem 75203 MiB mine 1 | i02_s201 step 5800/30000
+12-19 13:31:02 util 90% mem 75203 MiB mine 1 | i02_s201 step 5850/30000
+12-19 13:32:02 util 80% mem 75203 MiB mine 1 | i02_s201 step 5950/30000
+12-19 13:33:02 util 87% mem 75203 MiB mine 1 | i02_s201 
+12-19 13:34:02 util 89% mem 75203 MiB mine 1 | i02_s201 step 6050/30000
+12-19 13:35:03 util 90% mem 75203 MiB mine 1 | i02_s201 step 6150/30000
+12-19 13:36:03 util 100% mem 75203 MiB mine 1 | i02_s201 step 6200/30000
+12-19 13:37:03 util 100% mem 75203 MiB mine 1 | i02_s201 step 6250/30000
+12-19 13:38:03 util 92% mem 75203 MiB mine 1 | i02_s201 step 6350/30000
+12-19 13:39:03 util 100% mem 75203 MiB mine 1 | i02_s201 step 6400/30000
+12-19 13:40:04 util 49% mem 75203 MiB mine 1 | i02_s201 step 6450/30000
+12-19 13:41:04 util 100% mem 75203 MiB mine 1 | i02_s201 step 6550/30000
+12-19 13:42:04 util 68% mem 75203 MiB mine 1 | i02_s201 step 6600/30000
+12-19 13:43:04 util 96% mem 75203 MiB mine 1 | i02_s201 step 6650/30000
+12-19 13:44:05 util 91% mem 75203 MiB mine 1 | i02_s201 step 6750/30000
+12-19 13:45:05 util 100% mem 75203 MiB mine 1 | i02_s201 step 6800/30000
+12-19 13:46:05 util 67% mem 75203 MiB mine 1 | i02_s201 step 6850/30000
+12-19 13:47:06 util 89% mem 75203 MiB mine 1 | i02_s201 step 6950/30000
+12-19 13:48:06 util 100% mem 75203 MiB mine 1 | i02_s201 step 7000/30000
+12-19 13:49:06 util 98% mem 75203 MiB mine 1 | i02_s201 step 7050/30000
+12-19 13:50:06 util 85% mem 75203 MiB mine 1 | i02_s201 step 7150/30000
+12-19 13:51:07 util 95% mem 75203 MiB mine 1 | i02_s201 step 7200/30000
+12-19 13:52:07 util 100% mem 75203 MiB mine 1 | i02_s201 step 7250/30000
+12-19 13:53:07 util 100% mem 75203 MiB mine 1 | i02_s201 step 7350/30000
+12-19 13:54:08 util 95% mem 75203 MiB mine 1 | i02_s201 step 7400/30000
+12-19 13:55:08 util 90% mem 75203 MiB mine 1 | i02_s201 step 7500/30000
+12-19 13:56:08 util 94% mem 75203 MiB mine 1 | i02_s201 step 7550/30000
+12-19 13:57:08 util 92% mem 75203 MiB mine 1 | i02_s201 step 7600/30000
+12-19 13:58:09 util 88% mem 75203 MiB mine 1 | i02_s201 step 7700/30000
+12-19 13:59:09 util 92% mem 75203 MiB mine 1 | i02_s201 step 7750/30000
+12-19 14:00:09 util 82% mem 75203 MiB mine 1 | i02_s201 step 7850/30000
+12-19 14:01:10 util 92% mem 75203 MiB mine 1 | i02_s201 step 7900/30000
+12-19 14:02:10 util 84% mem 75203 MiB mine 1 | i02_s201 step 7950/30000
+12-19 14:03:10 util 92% mem 75203 MiB mine 1 | i02_s201 step 8050/30000
+12-19 14:04:11 util 66% mem 75203 MiB mine 1 | i02_s201 step 8100/30000
+12-19 14:05:11 util 85% mem 75203 MiB mine 1 | i02_s201 step 8150/30000
+12-19 14:06:11 util 80% mem 75203 MiB mine 1 | i02_s201 step 8250/30000
+12-19 14:07:11 util 100% mem 75203 MiB mine 1 | i02_s201 step 8300/30000
+12-19 14:08:12 util 100% mem 75203 MiB mine 1 | i02_s201 step 8400/30000
+12-19 14:09:12 util 80% mem 75203 MiB mine 1 | i02_s201 step 8450/30000
+12-19 14:10:13 util 91% mem 75203 MiB mine 1 | i02_s201 step 8500/30000
+12-19 14:11:13 util 100% mem 75203 MiB mine 1 | i02_s201 step 8600/30000
+12-19 14:12:13 util 81% mem 75203 MiB mine 1 | i02_s201 step 8650/30000
+12-19 14:13:14 util 92% mem 75203 MiB mine 1 | i02_s201 step 8700/30000
+12-19 14:14:14 util 91% mem 75203 MiB mine 1 | i02_s201 step 8800/30000
+12-19 14:15:14 util 88% mem 75203 MiB mine 1 | i02_s201 step 8850/30000
+12-19 14:16:14 util 98% mem 75203 MiB mine 1 | i02_s201 step 8900/30000
+12-19 14:17:14 util 40% mem 75203 MiB mine 1 | i02_s201 step 9000/30000
+12-19 14:18:15 util 77% mem 75203 MiB mine 1 | i02_s201 step 9050/30000
+12-19 14:19:15 util 100% mem 75203 MiB mine 1 | i02_s201 step 9100/30000
+12-19 14:20:15 util 91% mem 75203 MiB mine 1 | i02_s201 step 9200/30000
+12-19 14:21:15 util 91% mem 75203 MiB mine 1 | i02_s201 step 9250/30000
+12-19 14:22:16 util 100% mem 75267 MiB mine 1 | i02_s201 step 9300/30000
+12-19 14:23:16 util 100% mem 75267 MiB mine 1 | i02_s201 step 9400/30000
+12-19 14:24:16 util 77% mem 75267 MiB mine 1 | i02_s201 step 9450/30000
+12-19 14:25:16 util 85% mem 75267 MiB mine 1 | i02_s201 step 9500/30000
+12-19 14:26:17 util 91% mem 75267 MiB mine 1 | i02_s201 step 9600/30000
+12-19 14:27:17 util 84% mem 75267 MiB mine 1 | i02_s201 step 9650/30000
+12-19 14:28:17 util 87% mem 75267 MiB mine 1 | i02_s201 step 9700/30000
+12-19 14:29:18 util 90% mem 75267 MiB mine 1 | i02_s201 step 9800/30000
+12-19 14:30:18 util 99% mem 75267 MiB mine 1 | i02_s201 step 9850/30000
+12-19 14:31:18 util 72% mem 75267 MiB mine 1 | i02_s201 step 9950/30000
+12-19 14:32:19 util 98% mem 75267 MiB mine 1 | i02_s201 step 10000/30000
+12-19 14:33:19 util 90% mem 75267 MiB mine 1 | i02_s201 step 10050/30000
+12-19 14:34:19 util 100% mem 75267 MiB mine 1 | i02_s201 step 10150/30000
+12-19 14:35:19 util 92% mem 75267 MiB mine 1 | i02_s201 step 10200/30000
+12-19 14:36:19 util 100% mem 75267 MiB mine 1 | i02_s201 step 10250/30000
+12-19 14:37:20 util 100% mem 75267 MiB mine 1 | i02_s201 step 10350/30000
+12-19 14:38:20 util 79% mem 75267 MiB mine 1 | i02_s201 step 10400/30000
+12-19 14:39:20 util 1% mem 75267 MiB mine 1 | i02_s201 step 10500/30000
+12-19 14:40:21 util 58% mem 75267 MiB mine 1 | i02_s201 step 10550/30000
+12-19 14:41:21 util 100% mem 75267 MiB mine 1 | i02_s201 step 10600/30000
+12-19 14:42:21 util 100% mem 75267 MiB mine 1 | i02_s201 step 10700/30000
+12-19 14:43:21 util 91% mem 75267 MiB mine 1 | i02_s201 step 10750/30000
+12-19 14:44:22 util 100% mem 75267 MiB mine 1 | i02_s201 step 10800/30000
+12-19 14:45:22 util 78% mem 75267 MiB mine 1 | i02_s201 step 10900/30000
+12-19 14:46:22 util 79% mem 75267 MiB mine 1 | i02_s201 step 10950/30000
+12-19 14:47:22 util 100% mem 75267 MiB mine 1 | i02_s201 step 11000/30000
+12-19 14:48:22 util 86% mem 75267 MiB mine 1 | i02_s201 step 11100/30000
+12-19 14:49:22 util 87% mem 75267 MiB mine 1 | i02_s201 step 11150/30000
+12-19 14:50:23 util 100% mem 75267 MiB mine 1 | i02_s201 step 11250/30000
+12-19 14:51:23 util 82% mem 75267 MiB mine 1 | i02_s201 step 11300/30000
+12-19 14:52:23 util 100% mem 75267 MiB mine 1 | i02_s201 step 11350/30000
+12-19 14:53:23 util 94% mem 75267 MiB mine 1 | i02_s201 step 11450/30000
+12-19 14:54:24 util 78% mem 75267 MiB mine 1 | i02_s201 step 11500/30000
+12-19 14:55:24 util 83% mem 75267 MiB mine 1 | i02_s201 step 11550/30000
+12-19 14:56:24 util 58% mem 75267 MiB mine 1 | i02_s201 step 11650/30000
+12-19 14:57:24 util 100% mem 75267 MiB mine 1 | i02_s201 step 11700/30000
+12-19 14:58:24 util 98% mem 75267 MiB mine 1 | i02_s201 step 11750/30000
+12-19 14:59:25 util 84% mem 75397 MiB mine 1 | i02_s201 step 11850/30000
+12-19 15:00:25 util 100% mem 75397 MiB mine 1 | i02_s201 step 11900/30000
+12-19 15:01:25 util 100% mem 75397 MiB mine 1 | i02_s201 step 11950/30000
+12-19 15:02:25 util 93% mem 75397 MiB mine 1 | i02_s201 
+12-19 15:03:26 util 100% mem 75397 MiB mine 1 | i02_s201 step 12100/30000
+12-19 15:04:26 util 100% mem 75397 MiB mine 1 | i02_s201 step 12150/30000
+12-19 15:05:26 util 89% mem 75397 MiB mine 1 | i02_s201 step 12250/30000
+12-19 15:06:26 util 91% mem 75397 MiB mine 1 | i02_s201 step 12300/30000
+12-19 15:07:26 util 92% mem 75397 MiB mine 1 | i02_s201 step 12350/30000
+12-19 15:08:27 util 95% mem 75397 MiB mine 1 | i02_s201 step 12450/30000
+12-19 15:09:27 util 90% mem 75397 MiB mine 1 | i02_s201 step 12500/30000
+12-19 15:10:27 util 91% mem 75397 MiB mine 1 | i02_s201 step 12600/30000
+12-19 15:11:27 util 81% mem 75397 MiB mine 1 | i02_s201 step 12650/30000
+12-19 15:12:27 util 89% mem 75397 MiB mine 1 | i02_s201 step 12700/30000
+12-19 15:13:28 util 83% mem 75397 MiB mine 1 | i02_s201 step 12800/30000
+12-19 15:14:28 util 77% mem 75397 MiB mine 1 | i02_s201 step 12850/30000
+12-19 15:15:28 util 92% mem 75397 MiB mine 1 | i02_s201 step 12900/30000
+12-19 15:16:28 util 88% mem 75397 MiB mine 1 | i02_s201 step 13000/30000
+12-19 15:17:29 util 100% mem 75397 MiB mine 1 | i02_s201 step 13050/30000
+12-19 15:18:29 util 91% mem 75397 MiB mine 1 | i02_s201 step 13150/30000
+12-19 15:19:29 util 65% mem 75397 MiB mine 1 | i02_s201 step 13200/30000
+12-19 15:20:29 util 92% mem 75397 MiB mine 1 | i02_s201 step 13250/30000
+12-19 15:21:30 util 91% mem 75397 MiB mine 1 | i02_s201 step 13350/30000
+12-19 15:22:30 util 100% mem 75397 MiB mine 1 | i02_s201 step 13400/30000
+12-19 15:23:30 util 100% mem 75397 MiB mine 1 | i02_s201 step 13500/30000
+12-19 15:24:30 util 99% mem 75397 MiB mine 1 | i02_s201 step 13550/30000
+12-19 15:25:31 util 100% mem 75397 MiB mine 1 | i02_s201 step 13600/30000
+12-19 15:26:31 util 85% mem 75397 MiB mine 1 | i02_s201 step 13700/30000
+12-19 15:27:31 util 91% mem 75397 MiB mine 1 | i02_s201 step 13750/30000
+12-19 15:28:31 util 92% mem 75397 MiB mine 1 | i02_s201 step 13800/30000
+12-19 15:29:32 util 89% mem 75397 MiB mine 1 | i02_s201 step 13900/30000
+12-19 15:30:32 util 84% mem 75397 MiB mine 1 | i02_s201 step 13950/30000
+12-19 15:31:32 util 83% mem 75397 MiB mine 1 | i02_s201 step 14000/30000
+12-19 15:32:32 util 100% mem 75397 MiB mine 1 | i02_s201 step 14100/30000
+12-19 15:33:32 util 97% mem 75397 MiB mine 1 | i02_s201 step 14150/30000
+12-19 15:34:33 util 100% mem 75397 MiB mine 1 | i02_s201 step 14250/30000
+12-19 15:35:33 util 100% mem 75397 MiB mine 1 | i02_s201 step 14300/30000
+12-19 15:36:33 util 100% mem 75397 MiB mine 1 | i02_s201 step 14350/30000
+12-19 15:37:33 util 78% mem 75397 MiB mine 1 | i02_s201 step 14450/30000
+12-19 15:38:34 util 100% mem 75397 MiB mine 1 | i02_s201 step 14500/30000
+12-19 15:39:34 util 91% mem 75397 MiB mine 1 | i02_s201 step 14550/30000
+12-19 15:40:34 util 90% mem 75397 MiB mine 1 | i02_s201 step 14650/30000
+12-19 15:41:34 util 92% mem 75397 MiB mine 1 | i02_s201 step 14700/30000
+12-19 15:42:35 util 98% mem 75397 MiB mine 1 | i02_s201 step 14750/30000
+12-19 15:43:35 util 93% mem 75397 MiB mine 1 | i02_s201 step 14850/30000
+12-19 15:44:35 util 98% mem 75397 MiB mine 1 | i02_s201 step 14900/30000
+12-19 15:45:35 util 1% mem 75397 MiB mine 1 | i02_s201 step 15000/30000
+12-19 15:46:35 util 95% mem 75397 MiB mine 1 | i02_s201 step 15050/30000
+12-19 15:47:36 util 100% mem 75397 MiB mine 1 | i02_s201 step 15100/30000
+12-19 15:48:36 util 96% mem 75397 MiB mine 1 | i02_s201 step 15150/30000
+12-19 15:49:36 util 98% mem 75397 MiB mine 1 | i02_s201 step 15250/30000
+12-19 15:50:37 util 100% mem 75397 MiB mine 1 | i02_s201 step 15300/30000
+12-19 15:51:37 util 90% mem 75397 MiB mine 1 | i02_s201 step 15350/30000
+12-19 15:52:37 util 81% mem 75397 MiB mine 1 | i02_s201 step 15450/30000
+12-19 15:53:37 util 95% mem 75397 MiB mine 1 | i02_s201 step 15500/30000
+12-19 15:54:38 util 100% mem 75397 MiB mine 1 | i02_s201 step 15550/30000
+12-19 15:55:38 util 100% mem 75397 MiB mine 1 | i02_s201 step 15650/30000
+12-19 15:56:38 util 89% mem 75397 MiB mine 1 | i02_s201 step 15700/30000
+12-19 15:57:38 util 99% mem 75397 MiB mine 1 | i02_s201 step 15800/30000
+12-19 15:58:38 util 79% mem 75397 MiB mine 1 | i02_s201 step 15850/30000
+12-19 15:59:39 util 100% mem 75397 MiB mine 1 | i02_s201 step 15900/30000
+12-19 16:00:39 util 91% mem 75397 MiB mine 1 | i02_s201 step 16000/30000
+12-19 16:01:39 util 58% mem 75397 MiB mine 1 | i02_s201 step 16050/30000
+12-19 16:02:39 util 91% mem 75397 MiB mine 1 | i02_s201 step 16100/30000
+12-19 16:03:40 util 100% mem 75397 MiB mine 1 | i02_s201 step 16200/30000
+12-19 16:04:40 util 79% mem 75397 MiB mine 1 | i02_s201 step 16250/30000
+12-19 16:05:40 util 94% mem 75397 MiB mine 1 | i02_s201 step 16350/30000
+12-19 16:06:40 util 100% mem 75397 MiB mine 1 | i02_s201 step 16400/30000
+12-19 16:07:41 util 92% mem 75397 MiB mine 1 | i02_s201 step 16450/30000
+12-19 16:08:41 util 100% mem 75397 MiB mine 1 | i02_s201 step 16550/30000
+12-19 16:09:41 util 94% mem 75397 MiB mine 1 | i02_s201 step 16600/30000
+12-19 16:10:41 util 91% mem 75397 MiB mine 1 | i02_s201 step 16650/30000
+12-19 16:11:41 util 90% mem 75397 MiB mine 1 | i02_s201 step 16750/30000
+12-19 16:12:42 util 91% mem 75397 MiB mine 1 | i02_s201 step 16800/30000
+12-19 16:13:42 util 100% mem 75397 MiB mine 1 | i02_s201 step 16850/30000
+12-19 16:14:42 util 100% mem 75397 MiB mine 1 | i02_s201 step 16950/30000
+12-19 16:15:42 util 100% mem 75397 MiB mine 1 | i02_s201 step 17000/30000
+12-19 16:16:43 util 75% mem 75397 MiB mine 1 | i02_s201 step 17050/30000
+12-19 16:17:43 util 91% mem 75397 MiB mine 1 | i02_s201 step 17150/30000
+12-19 16:18:43 util 52% mem 75397 MiB mine 1 | i02_s201 step 17200/30000
+12-19 16:19:43 util 90% mem 75397 MiB mine 1 | i02_s201 step 17300/30000
+12-19 16:20:44 util 100% mem 75397 MiB mine 1 | i02_s201 step 17350/30000
+12-19 16:21:44 util 84% mem 75397 MiB mine 1 | i02_s201 step 17400/30000
+12-19 16:22:44 util 80% mem 75397 MiB mine 1 | i02_s201 step 17500/30000
+12-19 16:23:44 util 100% mem 75397 MiB mine 1 | i02_s201 step 17550/30000
+12-19 16:24:45 util 100% mem 75397 MiB mine 1 | i02_s201 step 17600/30000
+12-19 16:25:45 util 82% mem 75397 MiB mine 1 | i02_s201 step 17700/30000
+12-19 16:26:45 util 91% mem 75397 MiB mine 1 | i02_s201 step 17750/30000
+12-19 16:27:45 util 100% mem 75397 MiB mine 1 | i02_s201 step 17800/30000
+12-19 16:28:45 util 100% mem 75397 MiB mine 1 | i02_s201 step 17900/30000
+12-19 16:29:46 util 93% mem 75397 MiB mine 1 | i02_s201 step 17950/30000
+12-19 16:30:46 util 100% mem 75397 MiB mine 1 | i02_s201 
+12-19 16:31:46 util 100% mem 75397 MiB mine 1 | i02_s201 step 18100/30000
+12-19 16:32:46 util 73% mem 75397 MiB mine 1 | i02_s201 step 18150/30000
+12-19 16:33:47 util 100% mem 75397 MiB mine 1 | i02_s201 step 18200/30000
+12-19 16:34:47 util 88% mem 75397 MiB mine 1 | i02_s201 step 18300/30000
+12-19 16:35:47 util 91% mem 75397 MiB mine 1 | i02_s201 step 18350/30000
+12-19 16:36:47 util 90% mem 75397 MiB mine 1 | i02_s201 step 18400/30000
+12-19 16:37:47 util 91% mem 75397 MiB mine 1 | i02_s201 step 18500/30000
+12-19 16:38:48 util 87% mem 75397 MiB mine 1 | i02_s201 step 18550/30000
+12-19 16:39:48 util 84% mem 75397 MiB mine 1 | i02_s201 step 18650/30000
+12-19 16:40:48 util 90% mem 75397 MiB mine 1 | i02_s201 step 18700/30000
+12-19 16:41:49 util 100% mem 75397 MiB mine 1 | i02_s201 step 18750/30000
+12-19 16:42:49 util 96% mem 75397 MiB mine 1 | i02_s201 step 18850/30000
+12-19 16:43:49 util 81% mem 75397 MiB mine 1 | i02_s201 step 18900/30000
+12-19 16:44:50 util 100% mem 75397 MiB mine 1 | i02_s201 step 18950/30000
+12-19 16:45:50 util 58% mem 75397 MiB mine 1 | i02_s201 step 19050/30000
+12-19 16:46:50 util 99% mem 75397 MiB mine 1 | i02_s201 step 19100/30000
+12-19 16:47:50 util 96% mem 75397 MiB mine 1 | i02_s201 step 19150/30000
+12-19 16:48:51 util 91% mem 75397 MiB mine 1 | i02_s201 step 19250/30000
+12-19 16:49:51 util 66% mem 75397 MiB mine 1 | i02_s201 step 19300/30000
+12-19 16:50:51 util 100% mem 75397 MiB mine 1 | i02_s201 step 19350/30000
+12-19 16:51:52 util 80% mem 75397 MiB mine 1 | i02_s201 step 19450/30000
+12-19 16:52:52 util 100% mem 75397 MiB mine 1 | i02_s201 step 19500/30000
+12-19 16:53:52 util 100% mem 75397 MiB mine 1 | i02_s201 step 19600/30000
+12-19 16:54:53 util 91% mem 75397 MiB mine 1 | i02_s201 step 19650/30000
+12-19 16:55:53 util 67% mem 75397 MiB mine 1 | i02_s201 step 19700/30000
+12-19 16:56:53 util 62% mem 75397 MiB mine 1 | i02_s201 step 19800/30000
+12-19 16:57:54 util 98% mem 75397 MiB mine 1 | i02_s201 step 19850/30000
+12-19 16:58:54 util 100% mem 75397 MiB mine 1 | i02_s201 step 19900/30000
+12-19 16:59:54 util 79% mem 75397 MiB mine 1 | i02_s201 step 20000/30000
+12-19 17:00:55 util 62% mem 75397 MiB mine 1 | i02_s201 step 20050/30000
+12-19 17:01:55 util 81% mem 75397 MiB mine 1 | i02_s201 step 20100/30000
+12-19 17:02:55 util 97% mem 75397 MiB mine 1 | i02_s201 step 20200/30000
+12-19 17:03:56 util 100% mem 75397 MiB mine 1 | i02_s201 step 20250/30000
+12-19 17:04:56 util 90% mem 75397 MiB mine 1 | i02_s201 step 20300/30000
+12-19 17:05:56 util 80% mem 75397 MiB mine 1 | i02_s201 step 20400/30000
+12-19 17:06:56 util 90% mem 75397 MiB mine 1 | i02_s201 step 20450/30000
+12-19 17:07:57 util 91% mem 75397 MiB mine 1 | i02_s201 step 20550/30000
+12-19 17:08:57 util 84% mem 75397 MiB mine 1 | i02_s201 step 20600/30000
+12-19 17:09:57 util 83% mem 75397 MiB mine 1 | i02_s201 step 20650/30000
+12-19 17:10:58 util 88% mem 75397 MiB mine 1 | i02_s201 step 20750/30000
+12-19 17:11:58 util 100% mem 75397 MiB mine 1 | i02_s201 step 20800/30000
+12-19 17:12:58 util 82% mem 75397 MiB mine 1 | i02_s201 step 20850/30000
+12-19 17:13:59 util 97% mem 75397 MiB mine 1 | i02_s201 step 20950/30000
+12-19 17:14:59 util 71% mem 75397 MiB mine 1 | i02_s201 
+12-19 17:15:59 util 92% mem 75397 MiB mine 1 | i02_s201 step 21050/30000
+12-19 17:16:59 util 92% mem 75397 MiB mine 1 | i02_s201 step 21100/30000
+12-19 17:18:00 util 100% mem 75397 MiB mine 1 | i02_s201 step 21200/30000
+12-19 17:19:00 util 91% mem 75397 MiB mine 1 | i02_s201 step 21250/30000
+12-19 17:20:00 util 100% mem 75397 MiB mine 1 | i02_s201 step 21350/30000
+12-19 17:21:00 util 75% mem 75397 MiB mine 1 | i02_s201 step 21400/30000
+12-19 17:22:01 util 92% mem 75397 MiB mine 1 | i02_s201 step 21450/30000
+12-19 17:23:01 util 91% mem 75397 MiB mine 1 | i02_s201 step 21550/30000
+12-19 17:24:01 util 78% mem 75397 MiB mine 1 | i02_s201 step 21600/30000
+12-19 17:25:02 util 74% mem 75397 MiB mine 1 | i02_s201 step 21650/30000
+12-19 17:26:02 util 93% mem 75397 MiB mine 1 | i02_s201 step 21750/30000
+12-19 17:27:03 util 96% mem 75397 MiB mine 1 | i02_s201 step 21800/30000
+12-19 17:28:03 util 100% mem 75397 MiB mine 1 | i02_s201 step 21900/30000
+12-19 17:29:03 util 100% mem 75397 MiB mine 1 | i02_s201 step 21950/30000
+12-19 17:30:03 util 84% mem 75397 MiB mine 1 | i02_s201 step 22000/30000
+12-19 17:31:04 util 63% mem 75397 MiB mine 1 | i02_s201 step 22100/30000
+12-19 17:32:04 util 100% mem 75397 MiB mine 1 | i02_s201 step 22150/30000
+12-19 17:33:04 util 96% mem 75397 MiB mine 1 | i02_s201 step 22200/30000
+12-19 17:34:04 util 95% mem 75397 MiB mine 1 | i02_s201 step 22300/30000
+12-19 17:35:05 util 87% mem 75397 MiB mine 1 | i02_s201 step 22350/30000
+12-19 17:36:05 util 91% mem 75397 MiB mine 1 | i02_s201 step 22400/30000
+12-19 17:37:05 util 100% mem 75397 MiB mine 1 | i02_s201 step 22500/30000
+12-19 17:38:05 util 84% mem 75397 MiB mine 1 | i02_s201 step 22550/30000
+12-19 17:39:05 util 90% mem 75397 MiB mine 1 | i02_s201 step 22600/30000
+12-19 17:40:06 util 100% mem 75397 MiB mine 1 | i02_s201 step 22700/30000
+12-19 17:41:06 util 83% mem 75397 MiB mine 1 | i02_s201 step 22750/30000
+12-19 17:42:06 util 91% mem 75397 MiB mine 1 | i02_s201 step 22800/30000
+12-19 17:43:06 util 80% mem 75397 MiB mine 1 | i02_s201 step 22900/30000
+12-19 17:44:07 util 100% mem 75397 MiB mine 1 | i02_s201 step 22950/30000
+12-19 17:45:07 util 100% mem 75397 MiB mine 1 | i02_s201 step 23050/30000
+12-19 17:46:07 util 92% mem 75397 MiB mine 1 | i02_s201 step 23100/30000
+12-19 17:47:07 util 76% mem 75397 MiB mine 1 | i02_s201 step 23150/30000
+12-19 17:48:08 util 100% mem 75397 MiB mine 1 | i02_s201 step 23250/30000
+12-19 17:49:08 util 100% mem 75397 MiB mine 1 | i02_s201 step 23300/30000
+12-19 17:50:08 util 92% mem 75397 MiB mine 1 | i02_s201 step 23350/30000
+12-19 17:51:08 util 79% mem 75397 MiB mine 1 | i02_s201 step 23450/30000
+12-19 17:52:09 util 100% mem 75397 MiB mine 1 | i02_s201 step 23500/30000
+12-19 17:53:09 util 98% mem 75397 MiB mine 1 | i02_s201 step 23600/30000
+12-19 17:54:09 util 100% mem 75397 MiB mine 1 | i02_s201 step 23650/30000
+12-19 17:55:09 util 76% mem 75397 MiB mine 1 | i02_s201 step 23700/30000
+12-19 17:56:10 util 100% mem 75397 MiB mine 1 | i02_s201 step 23800/30000
+12-19 17:57:10 util 99% mem 75397 MiB mine 1 | i02_s201 step 23850/30000
+12-19 17:58:10 util 100% mem 75397 MiB mine 1 | i02_s201 step 23950/30000
+12-19 17:59:10 util 100% mem 75397 MiB mine 1 | i02_s201 
+12-19 18:00:11 util 77% mem 75397 MiB mine 1 | i02_s201 step 24050/30000
+12-19 18:01:11 util 88% mem 75397 MiB mine 1 | i02_s201 step 24100/30000
+12-19 18:02:11 util 90% mem 75397 MiB mine 1 | i02_s201 step 24200/30000
+12-19 18:03:12 util 90% mem 75397 MiB mine 1 | i02_s201 step 24250/30000
+12-19 18:04:12 util 100% mem 75397 MiB mine 1 | i02_s201 step 24300/30000
+12-19 18:05:12 util 91% mem 75397 MiB mine 1 | i02_s201 step 24400/30000
+12-19 18:06:12 util 89% mem 75397 MiB mine 1 | i02_s201 step 24450/30000
+12-19 18:07:13 util 100% mem 75397 MiB mine 1 | i02_s201 step 24500/30000
+12-19 18:08:13 util 98% mem 75397 MiB mine 1 | i02_s201 step 24600/30000
+12-19 18:09:13 util 85% mem 75397 MiB mine 1 | i02_s201 step 24650/30000
+12-19 18:10:14 util 100% mem 75397 MiB mine 1 | i02_s201 step 24700/30000
+12-19 18:11:14 util 74% mem 75397 MiB mine 1 | i02_s201 step 24800/30000
+12-19 18:12:14 util 100% mem 75397 MiB mine 1 | i02_s201 step 24850/30000
+12-19 18:13:15 util 81% mem 75397 MiB mine 1 | i02_s201 step 24900/30000
+12-19 18:14:15 util 91% mem 75397 MiB mine 1 | i02_s201 step 25000/30000
+12-19 18:15:15 util 91% mem 75397 MiB mine 1 | i02_s201 step 25050/30000
+12-19 18:16:15 util 91% mem 75397 MiB mine 1 | i02_s201 step 25100/30000
+12-19 18:17:16 util 99% mem 75397 MiB mine 1 | i02_s201 step 25200/30000
+12-19 18:18:16 util 78% mem 75397 MiB mine 1 | i02_s201 step 25250/30000
+12-19 18:19:16 util 100% mem 75397 MiB mine 1 | i02_s201 step 25300/30000
+12-19 18:20:16 util 88% mem 75397 MiB mine 1 | i02_s201 step 25400/30000
+12-19 18:21:16 util 96% mem 75397 MiB mine 1 | i02_s201 step 25450/30000
+12-19 18:22:17 util 94% mem 75397 MiB mine 1 | i02_s201 step 25500/30000
+12-19 18:23:17 util 100% mem 75397 MiB mine 1 | i02_s201 step 25600/30000
+12-19 18:24:17 util 86% mem 75397 MiB mine 1 | i02_s201 step 25650/30000
+12-19 18:25:18 util 90% mem 75397 MiB mine 1 | i02_s201 step 25750/30000
+12-19 18:26:18 util 100% mem 75397 MiB mine 1 | i02_s201 step 25800/30000
+12-19 18:27:18 util 92% mem 75397 MiB mine 1 | i02_s201 step 25850/30000
+12-19 18:28:18 util 100% mem 75397 MiB mine 1 | i02_s201 step 25950/30000
+12-19 18:29:19 util 95% mem 75397 MiB mine 1 | i02_s201 step 26000/30000
+12-19 18:30:19 util 88% mem 75397 MiB mine 1 | i02_s201 step 26050/30000
+12-19 18:31:19 util 92% mem 75397 MiB mine 1 | i02_s201 step 26150/30000
+12-19 18:32:20 util 100% mem 75397 MiB mine 1 | i02_s201 step 26200/30000
+12-19 18:33:20 util 81% mem 75397 MiB mine 1 | i02_s201 step 26300/30000
+12-19 18:34:20 util 100% mem 75397 MiB mine 1 | i02_s201 step 26350/30000
+12-19 18:35:21 util 96% mem 75397 MiB mine 1 | i02_s201 step 26400/30000
+12-19 18:36:21 util 92% mem 75397 MiB mine 1 | i02_s201 step 26500/30000
+12-19 18:37:21 util 92% mem 75397 MiB mine 1 | i02_s201 step 26550/30000
+12-19 18:38:22 util 94% mem 75397 MiB mine 1 | i02_s201 step 26650/30000
+12-19 18:39:22 util 83% mem 75397 MiB mine 1 | i02_s201 step 26700/30000
+12-19 18:40:22 util 100% mem 75397 MiB mine 1 | i02_s201 step 26750/30000
+12-19 18:41:22 util 91% mem 75397 MiB mine 1 | i02_s201 step 26850/30000
+12-19 18:42:22 util 85% mem 75397 MiB mine 1 | i02_s201 step 26900/30000
+12-19 18:43:23 util 1% mem 75397 MiB mine 1 | i02_s201 step 27000/30000
+12-19 18:44:23 util 94% mem 75397 MiB mine 1 | i02_s201 step 27050/30000
+12-19 18:45:23 util 92% mem 75397 MiB mine 1 | i02_s201 step 27100/30000
+12-19 18:46:23 util 91% mem 75397 MiB mine 1 | i02_s201 step 27150/30000
+12-19 18:47:24 util 100% mem 75397 MiB mine 1 | i02_s201 step 27250/30000
+12-19 18:48:24 util 97% mem 75397 MiB mine 1 | i02_s201 step 27300/30000
+12-19 18:49:24 util 100% mem 75397 MiB mine 1 | i02_s201 step 27400/30000
+12-19 18:50:25 util 100% mem 75397 MiB mine 1 | i02_s201 step 27450/30000
+12-19 18:51:25 util 100% mem 75397 MiB mine 1 | i02_s201 step 27500/30000
+12-19 18:52:25 util 94% mem 75397 MiB mine 1 | i02_s201 step 27600/30000
+12-19 18:53:25 util 94% mem 75397 MiB mine 1 | i02_s201 step 27650/30000
+12-19 18:54:26 util 92% mem 75397 MiB mine 1 | i02_s201 step 27700/30000
+12-19 18:55:26 util 84% mem 75397 MiB mine 1 | i02_s201 step 27800/30000
+12-19 18:56:26 util 100% mem 75397 MiB mine 1 | i02_s201 step 27850/30000
+12-19 18:57:26 util 93% mem 75397 MiB mine 1 | i02_s201 step 27950/30000
+12-19 18:58:27 util 91% mem 75397 MiB mine 1 | i02_s201 step 28000/30000
+12-19 18:59:27 util 66% mem 75397 MiB mine 1 | i02_s201 step 28050/30000
+12-19 19:00:27 util 100% mem 75397 MiB mine 1 | i02_s201 step 28150/30000
+12-19 19:01:27 util 80% mem 75397 MiB mine 1 | i02_s201 step 28200/30000
+12-19 19:02:28 util 100% mem 75397 MiB mine 1 | i02_s201 step 28300/30000
+12-19 19:03:28 util 90% mem 75397 MiB mine 1 | i02_s201 step 28350/30000
+12-19 19:04:28 util 71% mem 75397 MiB mine 1 | i02_s201 step 28400/30000
+12-19 19:05:28 util 83% mem 75397 MiB mine 1 | i02_s201 step 28500/30000
+12-19 19:06:29 util 92% mem 75397 MiB mine 1 | i02_s201 step 28550/30000
+12-19 19:07:29 util 88% mem 75397 MiB mine 1 | i02_s201 step 28600/30000
+12-19 19:08:29 util 92% mem 75397 MiB mine 1 | i02_s201 step 28700/30000
+12-19 19:09:29 util 100% mem 75397 MiB mine 1 | i02_s201 step 28750/30000
+12-19 19:10:30 util 99% mem 75397 MiB mine 1 | i02_s201 step 28850/30000
+12-19 19:11:30 util 100% mem 75397 MiB mine 1 | i02_s201 step 28900/30000
+12-19 19:12:30 util 100% mem 75397 MiB mine 1 | i02_s201 step 28950/30000
+12-19 19:13:30 util 85% mem 75397 MiB mine 1 | i02_s201 step 29050/30000
+12-19 19:14:31 util 82% mem 75397 MiB mine 1 | i02_s201 step 29100/30000
+12-19 19:15:31 util 93% mem 75397 MiB mine 1 | i02_s201 step 29150/30000
+12-19 19:16:31 util 92% mem 75397 MiB mine 1 | i02_s201 step 29250/30000
+12-19 19:17:31 util 80% mem 75397 MiB mine 1 | i02_s201 step 29300/30000
+12-19 19:18:31 util 100% mem 75397 MiB mine 1 | i02_s201 step 29400/30000
+12-19 19:19:32 util 88% mem 75397 MiB mine 1 | i02_s201 step 29450/30000
+12-19 19:20:32 util 100% mem 75397 MiB mine 1 | i02_s201 step 29500/30000
+12-19 19:21:32 util 79% mem 75397 MiB mine 1 | i02_s201 step 29600/30000
+12-19 19:22:32 util 92% mem 75397 MiB mine 1 | i02_s201 step 29650/30000
+12-19 19:23:32 util 100% mem 75397 MiB mine 1 | i02_s201 step 29750/30000
+12-19 19:24:33 util 96% mem 75397 MiB mine 1 | i02_s201 step 29800/30000
+12-19 19:25:33 util 100% mem 75397 MiB mine 1 | i02_s201 step 29850/30000
+12-19 19:26:33 util 92% mem 75397 MiB mine 1 | i02_s201 step 29950/30000
+12-19 19:27:34 util 3% mem 8354 MiB mine 1 | i02_s201 
+12-19 19:28:34 util 98% mem 33015 MiB mine 1 | i02_s201 
+12-19 19:29:34 util 96% mem 37443 MiB mine 1 | i02_s201 
+12-19 19:30:34 util 100% mem 46299 MiB mine 1 | i02_s201 
+12-19 19:31:34 util 98% mem 46305 MiB mine 1 | i02_s201 
+12-19 19:32:35 util 100% mem 46311 MiB mine 1 | i02_s201 
+12-19 19:33:35 util 99% mem 46313 MiB mine 1 | i02_s201 
+12-19 19:34:35 util 100% mem 46317 MiB mine 1 | i02_s201 
+12-19 19:35:36 util 68% mem 46321 MiB mine 1 | i02_s201 
+12-19 19:36:36 util 55% mem 46325 MiB mine 1 | i02_s201 
+12-19 19:37:36 util 100% mem 47383 MiB mine 1 | i02_s201 
+12-19 19:38:36 util 100% mem 47385 MiB mine 1 | i02_s201 
+12-19 19:39:37 util 89% mem 47389 MiB mine 1 | i02_s201 
+12-19 19:40:37 util 95% mem 47391 MiB mine 1 | i02_s201 
+12-19 19:41:37 util 69% mem 47393 MiB mine 1 | i02_s201 
+12-19 19:42:37 util 97% mem 47395 MiB mine 1 | i02_s201 
+12-19 19:43:38 util 100% mem 42368 MiB mine 1 | i02_s201 
+12-19 19:44:38 util 99% mem 37721 MiB mine 1 | i02_s201 
+12-19 19:45:38 util 79% mem 37725 MiB mine 1 | i02_s201 
+12-19 19:46:38 util 86% mem 38739 MiB mine 1 | i02_s201 
+12-19 19:47:39 util 98% mem 40575 MiB mine 1 | i02_s201 
+12-19 19:48:39 util 100% mem 43745 MiB mine 1 | i02_s201 
+12-19 19:49:39 util 96% mem 43745 MiB mine 1 | i02_s201 
+12-19 19:50:40 util 99% mem 43749 MiB mine 1 | i02_s201 
+12-19 19:51:40 util 98% mem 45601 MiB mine 1 | i02_s201 
+12-19 19:52:40 util 100% mem 45603 MiB mine 1 | i02_s201 
+12-19 19:53:40 util 99% mem 45611 MiB mine 1 | i02_s201 
+12-19 19:54:41 util 95% mem 45613 MiB mine 1 | i02_s201 
+12-19 19:55:41 util 91% mem 45613 MiB mine 1 | i02_s201 
+12-19 19:56:41 util 92% mem 45615 MiB mine 1 | i02_s201 
+12-19 19:57:41 util 98% mem 45617 MiB mine 1 | i02_s201 
+12-19 19:58:42 util 100% mem 45617 MiB mine 1 | i02_s201 
+12-19 19:59:42 util 100% mem 37501 MiB mine 1 | i02_s201 
+12-19 20:00:42 util 98% mem 43741 MiB mine 1 | i02_s201 
+12-19 20:01:42 util 100% mem 46833 MiB mine 1 | i02_s201 
+12-19 20:02:43 util 96% mem 34648 MiB mine 1 | i02_s201 
+12-19 20:03:43 util 91% mem 31729 MiB mine 1 | i02_s201 
+12-19 20:04:43 util 87% mem 37731 MiB mine 1 | i02_s201 
+12-19 20:05:44 util 95% mem 38571 MiB mine 1 | i02_s201 
+12-19 20:06:44 util 96% mem 40483 MiB mine 1 | i02_s201 
+12-19 20:07:45 util 100% mem 32697 MiB mine 1 | i02_s201 
+12-19 20:08:45 util 96% mem 39901 MiB mine 1 | i02_s201 
+12-19 20:09:45 util 98% mem 39901 MiB mine 1 | i02_s201 
+12-19 20:10:46 util 99% mem 39901 MiB mine 1 | i02_s201 
+12-19 20:11:46 util 100% mem 39903 MiB mine 1 | i02_s201 
+12-19 20:12:46 util 100% mem 39903 MiB mine 1 | i02_s201 
+12-19 20:13:46 util 93% mem 39903 MiB mine 1 | i02_s201 
+12-19 20:14:47 util 82% mem 38811 MiB mine 1 | i02_s201 
+12-19 20:15:47 util 94% mem 38811 MiB mine 1 | i02_s201 
+12-19 20:16:47 util 98% mem 38811 MiB mine 1 | i02_s201 
+12-19 20:17:47 util 92% mem 38813 MiB mine 1 | i02_s201 
+12-19 20:18:48 util 98% mem 38813 MiB mine 1 | i02_s201 
+12-19 20:19:48 util 92% mem 38813 MiB mine 1 | i02_s201 
+12-19 20:20:48 util 95% mem 38813 MiB mine 1 | i02_s201 
+12-19 20:21:48 util 69% mem 34476 MiB mine 1 | i02_s201 
+12-19 20:22:48 util 90% mem 32225 MiB mine 1 | i02_s201 
+12-19 20:23:49 util 71% mem 32225 MiB mine 1 | i02_s201 
+12-19 20:24:49 util 96% mem 34351 MiB mine 1 | i02_s201 
+12-19 20:25:50 util 100% mem 34335 MiB mine 1 | i02_s201 
+12-19 20:26:50 util 100% mem 34335 MiB mine 1 | i02_s201 
+12-19 20:27:50 util 57% mem 26889 MiB mine 1 | i02_s201 
+12-19 20:28:51 util 100% mem 29617 MiB mine 1 | i02_s201 
+12-19 20:29:51 util 0% mem 4347 MiB mine 1 | i02_s201 
+12-19 20:30:51 util 0% mem 75481 MiB mine 1 | i03_s202 
+12-19 20:31:51 util 82% mem 75481 MiB mine 1 | i03_s202 step 50/30000
+12-19 20:32:52 util 90% mem 75527 MiB mine 1 | i03_s202 step 100/30000
+12-19 20:33:52 util 90% mem 75663 MiB mine 1 | i03_s202 step 200/30000
+12-19 20:34:52 util 78% mem 75747 MiB mine 1 | i03_s202 step 250/30000
+12-19 20:35:52 util 87% mem 75747 MiB mine 1 | i03_s202 step 300/30000
+12-19 20:36:53 util 100% mem 75747 MiB mine 1 | i03_s202 step 400/30000
+12-19 20:37:53 util 90% mem 75747 MiB mine 1 | i03_s202 step 450/30000
+12-19 20:38:53 util 76% mem 75747 MiB mine 1 | i03_s202 step 500/30000
+12-19 20:39:53 util 100% mem 75747 MiB mine 1 | i03_s202 step 550/30000
+12-19 20:40:53 util 97% mem 75747 MiB mine 1 | i03_s202 step 650/30000
+12-19 20:41:54 util 100% mem 75747 MiB mine 1 | i03_s202 step 700/30000
+12-19 20:42:54 util 87% mem 75747 MiB mine 1 | i03_s202 step 750/30000
+12-19 20:43:54 util 100% mem 75747 MiB mine 1 | i03_s202 step 850/30000
+12-19 20:44:54 util 100% mem 75747 MiB mine 1 | i03_s202 step 900/30000
+12-19 20:45:55 util 92% mem 75747 MiB mine 1 | i03_s202 step 950/30000
+12-19 20:46:55 util 100% mem 75843 MiB mine 1 | i03_s202 step 1050/30000
+12-19 20:47:55 util 100% mem 75843 MiB mine 1 | i03_s202 step 1100/30000
+12-19 20:48:55 util 54% mem 75843 MiB mine 1 | i03_s202 step 1150/30000
+12-19 20:49:56 util 78% mem 75843 MiB mine 1 | i03_s202 step 1250/30000
+12-19 20:50:56 util 92% mem 75843 MiB mine 1 | i03_s202 step 1300/30000
+12-19 20:51:56 util 90% mem 75843 MiB mine 1 | i03_s202 step 1350/30000
+12-19 20:52:56 util 100% mem 75843 MiB mine 1 | i03_s202 step 1400/30000
+12-19 20:53:57 util 100% mem 75843 MiB mine 1 | i03_s202 step 1500/30000
+12-19 20:54:57 util 91% mem 75843 MiB mine 1 | i03_s202 step 1550/30000
+12-19 20:55:57 util 100% mem 75843 MiB mine 1 | i03_s202 step 1600/30000
+12-19 20:56:57 util 100% mem 75843 MiB mine 1 | i03_s202 step 1700/30000
+12-19 20:57:58 util 85% mem 75843 MiB mine 1 | i03_s202 step 1750/30000
+12-19 20:58:58 util 100% mem 75843 MiB mine 1 | i03_s202 step 1800/30000
+12-19 20:59:58 util 100% mem 75843 MiB mine 1 | i03_s202 step 1850/30000
+12-19 21:00:59 util 57% mem 75843 MiB mine 1 | i03_s202 step 1950/30000
+12-19 21:01:59 util 91% mem 75843 MiB mine 1 | i03_s202 step 2000/30000
+12-19 21:02:59 util 95% mem 75843 MiB mine 1 | i03_s202 step 2050/30000
+12-19 21:03:59 util 90% mem 75843 MiB mine 1 | i03_s202 step 2150/30000
+12-19 21:05:00 util 89% mem 75843 MiB mine 1 | i03_s202 step 2200/30000
+12-19 21:06:00 util 100% mem 75843 MiB mine 1 | i03_s202 step 2250/30000
+12-19 21:07:01 util 63% mem 75843 MiB mine 1 | i03_s202 step 2300/30000
+12-19 21:08:01 util 71% mem 75843 MiB mine 1 | i03_s202 step 2400/30000
+12-19 21:09:01 util 100% mem 75843 MiB mine 1 | i03_s202 step 2450/30000
+12-19 21:10:01 util 100% mem 75843 MiB mine 1 | i03_s202 step 2500/30000
+12-19 21:11:01 util 100% mem 75843 MiB mine 1 | i03_s202 step 2600/30000
+12-19 21:12:02 util 99% mem 75843 MiB mine 1 | i03_s202 step 2650/30000
+12-19 21:13:02 util 94% mem 75843 MiB mine 1 | i03_s202 step 2700/30000
+12-19 21:14:02 util 93% mem 75843 MiB mine 1 | i03_s202 step 2800/30000
+12-19 21:15:02 util 98% mem 75843 MiB mine 1 | i03_s202 step 2850/30000
+12-19 21:16:02 util 94% mem 75843 MiB mine 1 | i03_s202 step 2900/30000
+12-19 21:17:03 util 1% mem 75843 MiB mine 1 | i03_s202 step 3000/30000
+12-19 21:18:03 util 83% mem 75843 MiB mine 1 | i03_s202 step 3050/30000
+12-19 21:19:03 util 81% mem 75843 MiB mine 1 | i03_s202 step 3100/30000
+12-19 21:20:03 util 76% mem 75843 MiB mine 1 | i03_s202 step 3150/30000
+12-19 21:21:03 util 100% mem 75843 MiB mine 1 | i03_s202 step 3200/30000
+12-19 21:22:04 util 100% mem 75843 MiB mine 1 | i03_s202 step 3300/30000
+12-19 21:23:04 util 100% mem 75843 MiB mine 1 | i03_s202 step 3350/30000
+12-19 21:24:04 util 0% mem 4647 MiB mine 1 | i03_s202 
+12-19 21:25:04 util 34% mem 27649 MiB mine 1 | i03_s202 
+12-19 21:26:04 util 85% mem 40997 MiB mine 1 | i03_s202 
+12-19 21:27:05 util 100% mem 43985 MiB mine 1 | i03_s202 
+12-19 21:28:05 util 99% mem 43987 MiB mine 1 | i03_s202 
+12-19 21:29:05 util 98% mem 43989 MiB mine 1 | i03_s202 
+12-19 21:30:05 util 83% mem 43991 MiB mine 1 | i03_s202 
+12-19 21:31:05 util 100% mem 43991 MiB mine 1 | i03_s202 
+12-19 21:32:06 util 92% mem 43993 MiB mine 1 | i03_s202 
+12-19 21:33:06 util 100% mem 43993 MiB mine 1 | i03_s202 
+12-19 21:34:06 util 98% mem 43995 MiB mine 1 | i03_s202 
+12-19 21:35:06 util 90% mem 43997 MiB mine 1 | i03_s202 
+12-19 21:36:06 util 92% mem 46105 MiB mine 1 | i03_s202 
+12-19 21:37:06 util 68% mem 47161 MiB mine 1 | i03_s202 
+12-19 21:38:07 util 100% mem 47161 MiB mine 1 | i03_s202 
+12-19 21:39:07 util 97% mem 47163 MiB mine 1 | i03_s202 
+12-19 21:40:07 util 91% mem 47163 MiB mine 1 | i03_s202 
+12-19 21:41:07 util 100% mem 47165 MiB mine 1 | i03_s202 
+12-19 21:42:07 util 69% mem 47165 MiB mine 1 | i03_s202 
+12-19 21:43:08 util 93% mem 47165 MiB mine 1 | i03_s202 
+12-19 21:44:08 util 99% mem 47165 MiB mine 1 | i03_s202 
+12-19 21:45:08 util 97% mem 47167 MiB mine 1 | i03_s202 
+12-19 21:46:08 util 96% mem 47167 MiB mine 1 | i03_s202 
+12-19 21:47:08 util 92% mem 47167 MiB mine 1 | i03_s202 
+12-19 21:48:09 util 99% mem 47169 MiB mine 1 | i03_s202 
+12-19 21:49:09 util 100% mem 47169 MiB mine 1 | i03_s202 
+12-19 21:50:09 util 98% mem 47169 MiB mine 1 | i03_s202 
+12-19 21:51:09 util 97% mem 47169 MiB mine 1 | i03_s202 
+12-19 21:52:10 util 65% mem 47171 MiB mine 1 | i03_s202 
+12-19 21:53:10 util 95% mem 47171 MiB mine 1 | i03_s202 
+12-19 21:54:10 util 85% mem 47173 MiB mine 1 | i03_s202 
+12-19 21:55:10 util 84% mem 47177 MiB mine 1 | i03_s202 
+12-19 21:56:11 util 91% mem 31723 MiB mine 1 | i03_s202 
+12-19 21:57:11 util 97% mem 35651 MiB mine 1 | i03_s202 
+12-19 21:58:12 util 69% mem 37620 MiB mine 1 | i03_s202 
+12-19 21:59:12 util 100% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:00:12 util 89% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:01:12 util 96% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:02:13 util 80% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:03:13 util 100% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:04:13 util 100% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:05:13 util 93% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:06:14 util 96% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:07:14 util 94% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:08:14 util 79% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:09:14 util 97% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:10:15 util 93% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:11:15 util 87% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:12:15 util 71% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:13:15 util 100% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:14:15 util 86% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:15:16 util 87% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:16:16 util 88% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:17:16 util 98% mem 39691 MiB mine 1 | i03_s202 
+12-19 22:18:16 util 86% mem 32497 MiB mine 1 | i03_s202 
+12-19 22:19:17 util 85% mem 35661 MiB mine 1 | i03_s202 
+12-19 22:20:17 util 97% mem 38649 MiB mine 1 | i03_s202 
+12-19 22:21:17 util 92% mem 38653 MiB mine 1 | i03_s202 
+12-19 22:22:17 util 100% mem 38655 MiB mine 1 | i03_s202 
+12-19 22:23:18 util 55% mem 38655 MiB mine 1 | i03_s202 
+12-19 22:24:18 util 100% mem 39671 MiB mine 1 | i03_s202 
+12-19 22:25:18 util 93% mem 39671 MiB mine 1 | i03_s202 
+12-19 22:26:18 util 99% mem 39673 MiB mine 1 | i03_s202 
+12-19 22:27:19 util 96% mem 43849 MiB mine 1 | i03_s202 
+12-19 22:28:19 util 90% mem 43851 MiB mine 1 | i03_s202 
+12-19 22:29:19 util 47% mem 48241 MiB mine 1 | i03_s202 
+12-19 22:30:19 util 96% mem 48243 MiB mine 1 | i03_s202 
+12-19 22:31:19 util 96% mem 48243 MiB mine 1 | i03_s202 
+12-19 22:32:20 util 100% mem 48245 MiB mine 1 | i03_s202 
+12-19 22:33:20 util 99% mem 48245 MiB mine 1 | i03_s202 
+12-19 22:34:21 util 100% mem 48247 MiB mine 1 | i03_s202 
+12-19 22:35:21 util 91% mem 48247 MiB mine 1 | i03_s202 
+12-19 22:36:21 util 98% mem 48247 MiB mine 1 | i03_s202 
+12-19 22:37:21 util 89% mem 48249 MiB mine 1 | i03_s202 
+12-19 22:38:21 util 100% mem 48249 MiB mine 1 | i03_s202 
+12-19 22:39:22 util 96% mem 48249 MiB mine 1 | i03_s202 
+12-19 22:40:22 util 67% mem 48249 MiB mine 1 | i03_s202 
+12-19 22:41:22 util 65% mem 48251 MiB mine 1 | i03_s202 
+12-19 22:42:22 util 98% mem 48251 MiB mine 1 | i03_s202 
+12-19 22:43:22 util 94% mem 48251 MiB mine 1 | i03_s202 
+12-19 22:44:22 util 100% mem 48253 MiB mine 1 | i03_s202 
+12-19 22:45:23 util 100% mem 48255 MiB mine 1 | i03_s202 
+12-19 22:46:23 util 82% mem 48255 MiB mine 1 | i03_s202 
+12-19 22:47:23 util 97% mem 48257 MiB mine 1 | i03_s202 
+12-19 22:48:23 util 95% mem 30975 MiB mine 1 | i03_s202 
+12-19 22:49:24 util 98% mem 38980 MiB mine 1 | i03_s202 
+12-19 22:50:24 util 90% mem 38980 MiB mine 1 | i03_s202 
+12-19 22:51:24 util 100% mem 38980 MiB mine 1 | i03_s202 
+12-19 22:52:24 util 98% mem 44932 MiB mine 1 | i03_s202 
+12-19 22:53:25 util 100% mem 44932 MiB mine 1 | i03_s202 
+12-19 22:54:25 util 100% mem 44932 MiB mine 1 | i03_s202 
+12-19 22:55:25 util 100% mem 44932 MiB mine 1 | i03_s202 
+12-19 22:56:25 util 89% mem 44932 MiB mine 1 | i03_s202 
+12-19 22:57:26 util 100% mem 45106 MiB mine 1 | i03_s202 
+12-19 22:58:26 util 100% mem 45106 MiB mine 1 | i03_s202 
+12-19 22:59:26 util 98% mem 45106 MiB mine 1 | i03_s202 
+12-19 23:00:26 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:01:26 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:02:27 util 99% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:03:27 util 98% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:04:27 util 83% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:05:27 util 80% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:06:28 util 87% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:07:28 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:08:28 util 81% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:09:28 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:10:28 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:11:29 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:12:29 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:13:29 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:14:29 util 92% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:15:30 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:16:30 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:17:30 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:18:30 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:19:31 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:20:31 util 100% mem 46160 MiB mine 1 | i03_s202 
+12-19 23:21:31 util 100% mem 46380 MiB mine 1 | i03_s202 
+12-19 23:22:31 util 99% mem 46380 MiB mine 1 | i03_s202 
+12-19 23:23:32 util 97% mem 39913 MiB mine 1 | i03_s202 
+12-19 23:24:32 util 97% mem 39913 MiB mine 1 | i03_s202 
+12-19 23:25:32 util 71% mem 39913 MiB mine 1 | i03_s202 
+12-19 23:26:32 util 90% mem 39913 MiB mine 1 | i03_s202 
+12-19 23:27:32 util 95% mem 39913 MiB mine 1 | i03_s202 
+12-19 23:28:33 util 100% mem 26313 MiB mine 1 | i03_s202 
+12-19 23:29:33 util 83% mem 36595 MiB mine 1 | i03_s202 
+12-19 23:30:33 util 100% mem 38707 MiB mine 1 | i03_s202 
+12-19 23:31:33 util 98% mem 44679 MiB mine 1 | i03_s202 
+12-19 23:32:33 util 95% mem 44681 MiB mine 1 | i03_s202 
+12-19 23:33:34 util 78% mem 44683 MiB mine 1 | i03_s202 
+12-19 23:34:34 util 99% mem 52663 MiB mine 1 | i03_s202 
+12-19 23:35:34 util 74% mem 52663 MiB mine 1 | i03_s202 
+12-19 23:36:34 util 72% mem 52665 MiB mine 1 | i03_s202 
+12-19 23:37:35 util 97% mem 29950 MiB mine 1 | i03_s202 
+12-19 23:38:35 util 91% mem 28585 MiB mine 1 | i03_s202 
+12-19 23:39:35 util 100% mem 74705 MiB mine 1 | i03_s202 step 3450/30000
+12-19 23:40:35 util 100% mem 74801 MiB mine 1 | i03_s202 step 3500/30000
+12-19 23:41:35 util 72% mem 74859 MiB mine 1 | i03_s202 step 3550/30000
+12-19 23:42:36 util 92% mem 74899 MiB mine 1 | i03_s202 step 3650/30000
+12-19 23:43:36 util 100% mem 74899 MiB mine 1 | i03_s202 step 3700/30000
+12-19 23:44:36 util 99% mem 74899 MiB mine 1 | i03_s202 step 3750/30000
+12-19 23:45:37 util 93% mem 74943 MiB mine 1 | i03_s202 step 3800/30000
+12-19 23:46:37 util 91% mem 74943 MiB mine 1 | i03_s202 step 3900/30000
+12-19 23:47:37 util 94% mem 74943 MiB mine 1 | i03_s202 step 3950/30000
+12-19 23:48:37 util 100% mem 74943 MiB mine 1 | i03_s202 step 4000/30000
+12-19 23:49:38 util 86% mem 74979 MiB mine 1 | i03_s202 step 4100/30000
+12-19 23:50:38 util 61% mem 74979 MiB mine 1 | i03_s202 step 4150/30000
+12-19 23:51:38 util 100% mem 74979 MiB mine 1 | i03_s202 step 4200/30000
+12-19 23:52:38 util 93% mem 74979 MiB mine 1 | i03_s202 step 4250/30000
+12-19 23:53:39 util 77% mem 75019 MiB mine 1 | i03_s202 step 4350/30000
+12-19 23:54:39 util 100% mem 75019 MiB mine 1 | i03_s202 step 4400/30000
+12-19 23:55:39 util 71% mem 75019 MiB mine 1 | i03_s202 step 4450/30000
+12-19 23:56:39 util 98% mem 75019 MiB mine 1 | i03_s202 step 4500/30000
+12-19 23:57:40 util 84% mem 75019 MiB mine 1 | i03_s202 step 4600/30000
+12-19 23:58:40 util 69% mem 75019 MiB mine 1 | i03_s202 step 4650/30000
+12-19 23:59:40 util 86% mem 75019 MiB mine 1 | i03_s202 step 4700/30000
+12-20 00:00:41 util 96% mem 75019 MiB mine 1 | i03_s202 step 4750/30000
+12-20 00:01:41 util 100% mem 75019 MiB mine 1 | i03_s202 step 4850/30000
+12-20 00:02:41 util 100% mem 75019 MiB mine 1 | i03_s202 step 4900/30000
+12-20 00:03:41 util 100% mem 75019 MiB mine 1 | i03_s202 step 4950/30000
+12-20 00:04:42 util 100% mem 75019 MiB mine 1 | i03_s202 step 5050/30000
+12-20 00:05:42 util 89% mem 75019 MiB mine 1 | i03_s202 step 5100/30000
+12-20 00:06:42 util 100% mem 75131 MiB mine 1 | i03_s202 step 5150/30000
+12-20 00:07:42 util 69% mem 75131 MiB mine 1 | i03_s202 step 5200/30000
+12-20 00:08:42 util 68% mem 75131 MiB mine 1 | i03_s202 step 5300/30000
+12-20 00:09:43 util 84% mem 75131 MiB mine 1 | i03_s202 step 5350/30000
+12-20 00:10:43 util 100% mem 75131 MiB mine 1 | i03_s202 step 5400/30000
+12-20 00:11:43 util 93% mem 75131 MiB mine 1 | i03_s202 step 5450/30000
+12-20 00:12:43 util 53% mem 75131 MiB mine 1 | i03_s202 step 5550/30000
+12-20 00:13:43 util 84% mem 75131 MiB mine 1 | i03_s202 step 5600/30000
+12-20 00:14:44 util 93% mem 75131 MiB mine 1 | i03_s202 step 5650/30000
+12-20 00:15:44 util 96% mem 75131 MiB mine 1 | i03_s202 step 5750/30000
+12-20 00:16:44 util 96% mem 75131 MiB mine 1 | i03_s202 step 5800/30000
+12-20 00:17:44 util 65% mem 75131 MiB mine 1 | i03_s202 step 5850/30000
+12-20 00:18:44 util 100% mem 75131 MiB mine 1 | i03_s202 step 5900/30000
+12-20 00:19:45 util 64% mem 75131 MiB mine 1 | i03_s202 step 6000/30000
+12-20 00:20:45 util 94% mem 75131 MiB mine 1 | i03_s202 step 6050/30000
+12-20 00:21:45 util 4% mem 75479 MiB mine 1 | i03_s202 
+12-20 00:22:35 util 99% mem 75775 MiB mine 1 | x09_s301 step 50/16000
+12-20 00:23:35 util 100% mem 75935 MiB mine 1 | x09_s301 step 100/16000
+12-20 00:24:35 util 78% mem 76027 MiB mine 1 | x09_s301 step 150/16000
+12-20 00:25:35 util 80% mem 76027 MiB mine 1 | x09_s301 step 200/16000
+12-20 00:26:35 util 87% mem 76027 MiB mine 1 | x09_s301 step 250/16000
+12-20 00:27:36 util 83% mem 76027 MiB mine 1 | x09_s301 step 350/16000
+12-20 00:28:36 util 97% mem 76027 MiB mine 1 | x09_s301 step 400/16000
+12-20 00:29:36 util 100% mem 76027 MiB mine 1 | x09_s301 step 450/16000
+12-20 00:30:37 util 100% mem 76027 MiB mine 1 | x09_s301 step 500/16000
+12-20 00:31:37 util 71% mem 76027 MiB mine 1 | x09_s301 step 600/16000
+12-20 00:32:37 util 100% mem 76027 MiB mine 1 | x09_s301 step 650/16000
+12-20 00:33:37 util 100% mem 76027 MiB mine 1 | x09_s301 step 700/16000
+12-20 00:34:38 util 83% mem 76027 MiB mine 1 | x09_s301 step 800/16000
+12-20 00:35:38 util 100% mem 76027 MiB mine 1 | x09_s301 step 850/16000
+12-20 00:36:38 util 85% mem 76027 MiB mine 1 | x09_s301 step 900/16000
+12-20 00:37:38 util 97% mem 76027 MiB mine 1 | x09_s301 step 1000/16000
+12-20 00:38:39 util 86% mem 76027 MiB mine 1 | x09_s301 step 1050/16000
+12-20 00:39:39 util 46% mem 76027 MiB mine 1 | x09_s301 step 1100/16000
+12-20 00:40:39 util 100% mem 76027 MiB mine 1 | x09_s301 step 1150/16000
+12-20 00:41:39 util 90% mem 76027 MiB mine 1 | x09_s301 step 1250/16000
+12-20 00:42:39 util 93% mem 76027 MiB mine 1 | x09_s301 step 1300/16000
+12-20 00:43:40 util 97% mem 76027 MiB mine 1 | x09_s301 step 1350/16000
+12-20 00:44:40 util 63% mem 76027 MiB mine 1 | x09_s301 step 1400/16000
+12-20 00:45:40 util 69% mem 76027 MiB mine 1 | x09_s301 step 1500/16000
+12-20 00:46:40 util 100% mem 76027 MiB mine 1 | x09_s301 step 1550/16000
+12-20 00:47:40 util 79% mem 76027 MiB mine 1 | x09_s301 step 1600/16000
+12-20 00:48:41 util 80% mem 76027 MiB mine 1 | x09_s301 step 1700/16000
+12-20 00:49:41 util 91% mem 76027 MiB mine 1 | x09_s301 step 1750/16000
+12-20 00:50:41 util 100% mem 76027 MiB mine 1 | x09_s301 step 1800/16000
+12-20 00:51:41 util 85% mem 76027 MiB mine 1 | x09_s301 step 1850/16000
+12-20 00:52:42 util 87% mem 76027 MiB mine 1 | x09_s301 step 1950/16000
+12-20 00:53:42 util 95% mem 76027 MiB mine 1 | x09_s301 step 2000/16000
+12-20 00:54:42 util 95% mem 76027 MiB mine 1 | x09_s301 step 2050/16000
+12-20 00:55:42 util 92% mem 76027 MiB mine 1 | x09_s301 step 2100/16000
+12-20 00:56:43 util 82% mem 76027 MiB mine 1 | x09_s301 step 2200/16000
+12-20 00:57:43 util 79% mem 76027 MiB mine 1 | x09_s301 step 2250/16000
+12-20 00:58:43 util 100% mem 76027 MiB mine 1 | x09_s301 step 2300/16000
+12-20 00:59:44 util 89% mem 76027 MiB mine 1 | x09_s301 step 2400/16000
+12-20 01:00:44 util 100% mem 76027 MiB mine 1 | x09_s301 step 2450/16000
+12-20 01:01:44 util 75% mem 76027 MiB mine 1 | x09_s301 step 2500/16000
+12-20 01:02:44 util 100% mem 76027 MiB mine 1 | x09_s301 step 2550/16000
+12-20 01:03:45 util 100% mem 76027 MiB mine 1 | x09_s301 step 2650/16000
+12-20 01:04:45 util 100% mem 76027 MiB mine 1 | x09_s301 step 2700/16000
+12-20 01:05:45 util 86% mem 76027 MiB mine 1 | x09_s301 step 2750/16000
+12-20 01:06:46 util 77% mem 76027 MiB mine 1 | x09_s301 step 2800/16000
+12-20 01:07:46 util 40% mem 76027 MiB mine 1 | x09_s301 step 2900/16000
+12-20 01:08:46 util 100% mem 76027 MiB mine 1 | x09_s301 step 2950/16000
+12-20 01:09:47 util 85% mem 76027 MiB mine 1 | x09_s301 step 3000/16000
+12-20 01:10:47 util 89% mem 76027 MiB mine 1 | x09_s301 step 3050/16000
+12-20 01:11:47 util 86% mem 76027 MiB mine 1 | x09_s301 step 3150/16000
+12-20 01:12:47 util 86% mem 76027 MiB mine 1 | x09_s301 step 3200/16000
+12-20 01:13:48 util 86% mem 76027 MiB mine 1 | x09_s301 step 3250/16000
+12-20 01:14:48 util 51% mem 76027 MiB mine 1 | x09_s301 step 3350/16000
+12-20 01:15:48 util 86% mem 76027 MiB mine 1 | x09_s301 step 3400/16000
+12-20 01:16:49 util 100% mem 76027 MiB mine 1 | x09_s301 step 3450/16000
+12-20 01:17:49 util 76% mem 76027 MiB mine 1 | x09_s301 step 3500/16000
+12-20 01:18:49 util 91% mem 76027 MiB mine 1 | x09_s301 step 3550/16000
+12-20 01:19:49 util 78% mem 76027 MiB mine 1 | x09_s301 step 3650/16000
+12-20 01:20:49 util 94% mem 76027 MiB mine 1 | x09_s301 step 3700/16000
+12-20 01:21:50 util 100% mem 76027 MiB mine 1 | x09_s301 step 3800/16000
+12-20 01:22:50 util 79% mem 76027 MiB mine 1 | x09_s301 step 3850/16000
+12-20 01:23:50 util 84% mem 76027 MiB mine 1 | x09_s301 step 3900/16000
+12-20 01:24:50 util 68% mem 76027 MiB mine 1 | x09_s301 step 3950/16000
+12-20 01:25:51 util 95% mem 76027 MiB mine 1 | x09_s301 
+12-20 01:26:51 util 85% mem 76027 MiB mine 1 | x09_s301 step 4100/16000
+12-20 01:27:51 util 81% mem 76027 MiB mine 1 | x09_s301 step 4150/16000
+12-20 01:28:51 util 83% mem 76027 MiB mine 1 | x09_s301 step 4200/16000
+12-20 01:29:52 util 98% mem 76027 MiB mine 1 | x09_s301 step 4300/16000
+12-20 01:30:52 util 91% mem 76027 MiB mine 1 | x09_s301 step 4350/16000
+12-20 01:31:52 util 90% mem 76027 MiB mine 1 | x09_s301 step 4400/16000
+12-20 01:32:52 util 100% mem 76027 MiB mine 1 | x09_s301 step 4450/16000
+12-20 01:33:52 util 99% mem 76027 MiB mine 1 | x09_s301 step 4550/16000
+12-20 01:34:53 util 100% mem 76027 MiB mine 1 | x09_s301 step 4600/16000
+12-20 01:35:53 util 88% mem 76027 MiB mine 1 | x09_s301 step 4650/16000
+12-20 01:36:53 util 80% mem 76027 MiB mine 1 | x09_s301 step 4750/16000
+12-20 01:37:53 util 100% mem 76027 MiB mine 1 | x09_s301 step 4800/16000
+12-20 01:38:54 util 90% mem 76027 MiB mine 1 | x09_s301 step 4850/16000
+12-20 01:39:54 util 84% mem 76027 MiB mine 1 | x09_s301 step 4900/16000
+12-20 01:40:54 util 64% mem 76027 MiB mine 1 | x09_s301 step 5000/16000
+12-20 01:41:54 util 100% mem 76027 MiB mine 1 | x09_s301 step 5050/16000
+12-20 01:42:54 util 78% mem 76027 MiB mine 1 | x09_s301 step 5100/16000
+12-20 01:43:55 util 85% mem 76027 MiB mine 1 | x09_s301 step 5150/16000
+12-20 01:44:55 util 100% mem 76027 MiB mine 1 | x09_s301 step 5250/16000
+12-20 01:45:55 util 100% mem 76027 MiB mine 1 | x09_s301 step 5300/16000
+12-20 01:46:55 util 99% mem 76027 MiB mine 1 | x09_s301 step 5350/16000
+12-20 01:47:56 util 100% mem 76027 MiB mine 1 | x09_s301 step 5450/16000
+12-20 01:48:56 util 100% mem 76027 MiB mine 1 | x09_s301 step 5500/16000
+12-20 01:49:56 util 82% mem 76027 MiB mine 1 | x09_s301 step 5550/16000
+12-20 01:50:57 util 87% mem 76027 MiB mine 1 | x09_s301 step 5600/16000
+12-20 01:51:57 util 82% mem 76027 MiB mine 1 | x09_s301 step 5700/16000
+12-20 01:52:57 util 100% mem 76027 MiB mine 1 | x09_s301 step 5750/16000
+12-20 01:53:57 util 94% mem 76027 MiB mine 1 | x09_s301 step 5800/16000
+12-20 01:54:57 util 99% mem 76027 MiB mine 1 | x09_s301 step 5900/16000
+12-20 01:55:58 util 98% mem 76027 MiB mine 1 | x09_s301 step 5950/16000
+12-20 01:56:58 util 95% mem 76027 MiB mine 1 | x09_s301 step 6000/16000
+12-20 01:57:58 util 91% mem 76027 MiB mine 1 | x09_s301 step 6100/16000
+12-20 01:58:59 util 100% mem 76027 MiB mine 1 | x09_s301 step 6150/16000
+12-20 01:59:59 util 100% mem 76027 MiB mine 1 | x09_s301 step 6200/16000
+12-20 02:00:59 util 92% mem 76027 MiB mine 1 | x09_s301 step 6250/16000
+12-20 02:01:59 util 85% mem 76027 MiB mine 1 | x09_s301 step 6350/16000
+12-20 02:02:59 util 91% mem 76027 MiB mine 1 | x09_s301 step 6400/16000
+12-20 02:04:00 util 85% mem 76027 MiB mine 1 | x09_s301 step 6450/16000
+12-20 02:05:00 util 75% mem 76027 MiB mine 1 | x09_s301 step 6550/16000
+12-20 02:06:00 util 100% mem 76027 MiB mine 1 | x09_s301 step 6600/16000
+12-20 02:07:00 util 100% mem 76027 MiB mine 1 | x09_s301 step 6650/16000
+12-20 02:08:01 util 95% mem 76027 MiB mine 1 | x09_s301 step 6700/16000
+12-20 02:09:01 util 73% mem 76027 MiB mine 1 | x09_s301 step 6800/16000
+12-20 02:10:01 util 61% mem 76027 MiB mine 1 | x09_s301 step 6850/16000
+12-20 02:11:01 util 86% mem 76027 MiB mine 1 | x09_s301 step 6900/16000
+12-20 02:12:02 util 100% mem 76027 MiB mine 1 | x09_s301 step 7000/16000
+12-20 02:13:02 util 98% mem 76027 MiB mine 1 | x09_s301 step 7050/16000
+12-20 02:14:02 util 98% mem 76027 MiB mine 1 | x09_s301 step 7100/16000
+12-20 02:15:02 util 100% mem 76027 MiB mine 1 | x09_s301 step 7200/16000
+12-20 02:16:03 util 100% mem 76027 MiB mine 1 | x09_s301 step 7250/16000
+12-20 02:17:03 util 88% mem 76067 MiB mine 1 | x09_s301 step 7300/16000
+12-20 02:18:03 util 97% mem 76067 MiB mine 1 | x09_s301 step 7400/16000
+12-20 02:19:03 util 90% mem 76067 MiB mine 1 | x09_s301 step 7450/16000
+12-20 02:20:04 util 97% mem 76067 MiB mine 1 | x09_s301 step 7500/16000
+12-20 02:21:04 util 100% mem 76067 MiB mine 1 | x09_s301 step 7550/16000
+12-20 02:22:04 util 71% mem 76067 MiB mine 1 | x09_s301 step 7650/16000
+12-20 02:23:04 util 100% mem 76067 MiB mine 1 | x09_s301 step 7700/16000
+12-20 02:24:05 util 99% mem 76067 MiB mine 1 | x09_s301 step 7750/16000
+12-20 02:25:05 util 94% mem 76067 MiB mine 1 | x09_s301 step 7850/16000
+12-20 02:26:05 util 77% mem 76067 MiB mine 1 | x09_s301 step 7900/16000
+12-20 02:27:05 util 75% mem 76067 MiB mine 1 | x09_s301 step 7950/16000
+12-20 02:28:06 util 92% mem 76067 MiB mine 1 | x09_s301 
+12-20 02:29:06 util 91% mem 76067 MiB mine 1 | x09_s301 step 8100/16000
+12-20 02:30:06 util 77% mem 76067 MiB mine 1 | x09_s301 step 8150/16000
+12-20 02:31:06 util 72% mem 76067 MiB mine 1 | x09_s301 step 8200/16000
+12-20 02:32:07 util 100% mem 76067 MiB mine 1 | x09_s301 step 8300/16000
+12-20 02:33:07 util 96% mem 76067 MiB mine 1 | x09_s301 step 8350/16000
+12-20 02:34:07 util 94% mem 76067 MiB mine 1 | x09_s301 step 8400/16000
+12-20 02:35:07 util 1% mem 76067 MiB mine 1 | x09_s301 step 8500/16000
+12-20 02:35:32 util 100% mem 76067 MiB mine 1 | x09_s301 step 8500/16000
+12-20 02:36:33 util 90% mem 76067 MiB mine 1 | x09_s301 step 8550/16000
+12-20 02:37:33 util 74% mem 76067 MiB mine 1 | x09_s301 step 8650/16000
+12-20 02:38:33 util 92% mem 76067 MiB mine 1 | x09_s301 step 8700/16000
+12-20 02:39:33 util 64% mem 76067 MiB mine 1 | x09_s301 step 8750/16000
+12-20 02:40:34 util 91% mem 76067 MiB mine 1 | x09_s301 step 8850/16000
+12-20 02:41:34 util 100% mem 76067 MiB mine 1 | x09_s301 step 8900/16000
+12-20 02:42:34 util 100% mem 76067 MiB mine 1 | x09_s301 step 8950/16000
+12-20 02:43:34 util 90% mem 76067 MiB mine 1 | x09_s301 step 9000/16000
+12-20 02:44:35 util 92% mem 76067 MiB mine 1 | x09_s301 step 9100/16000
+12-20 02:45:35 util 88% mem 76067 MiB mine 1 | x09_s301 step 9150/16000
+12-20 02:46:35 util 96% mem 76067 MiB mine 1 | x09_s301 step 9200/16000
+12-20 02:47:35 util 84% mem 76067 MiB mine 1 | x09_s301 step 9300/16000
+12-20 02:48:36 util 76% mem 76067 MiB mine 1 | x09_s301 step 9350/16000
+12-20 02:49:36 util 44% mem 76067 MiB mine 1 | x09_s301 step 9400/16000
+12-20 02:50:36 util 62% mem 76067 MiB mine 1 | x09_s301 step 9450/16000
+12-20 02:51:36 util 100% mem 76067 MiB mine 1 | x09_s301 step 9500/16000
+12-20 02:52:38 util 94% mem 76067 MiB mine 1 | x09_s301 step 9600/16000
+12-20 02:53:38 util 61% mem 76067 MiB mine 1 | x09_s301 step 9650/16000
+12-20 02:54:38 util 100% mem 76067 MiB mine 1 | x09_s301 step 9700/16000
+12-20 02:55:38 util 74% mem 76067 MiB mine 1 | x09_s301 step 9750/16000
+12-20 02:56:39 util 92% mem 76067 MiB mine 1 | x09_s301 step 9850/16000
+12-20 02:57:39 util 85% mem 76067 MiB mine 1 | x09_s301 step 9900/16000
+12-20 02:58:39 util 89% mem 76067 MiB mine 1 | x09_s301 step 9950/16000
+12-20 02:59:40 util 91% mem 76067 MiB mine 1 | x09_s301 step 10000/16000
+12-20 03:00:40 util 66% mem 76067 MiB mine 1 | x09_s301 step 10100/16000
+12-20 03:01:40 util 60% mem 76067 MiB mine 1 | x09_s301 step 10150/16000
+12-20 03:02:40 util 100% mem 76067 MiB mine 1 | x09_s301 step 10200/16000
+12-20 03:03:40 util 87% mem 76067 MiB mine 1 | x09_s301 step 10300/16000
+12-20 03:04:41 util 90% mem 76067 MiB mine 1 | x09_s301 step 10350/16000
+12-20 03:05:41 util 91% mem 76067 MiB mine 1 | x09_s301 step 10400/16000
+12-20 03:06:41 util 78% mem 76067 MiB mine 1 | x09_s301 step 10500/16000
+12-20 03:07:41 util 72% mem 76067 MiB mine 1 | x09_s301 step 10550/16000
+12-20 03:08:42 util 91% mem 76067 MiB mine 1 | x09_s301 step 10600/16000
+12-20 03:09:42 util 100% mem 76067 MiB mine 1 | x09_s301 step 10700/16000
+12-20 03:10:42 util 89% mem 76067 MiB mine 1 | x09_s301 step 10750/16000
+12-20 03:11:43 util 91% mem 76067 MiB mine 1 | x09_s301 step 10800/16000
+12-20 03:12:43 util 98% mem 76067 MiB mine 1 | x09_s301 step 10900/16000
+12-20 03:13:43 util 100% mem 76067 MiB mine 1 | x09_s301 step 10950/16000
+12-20 03:14:44 util 85% mem 76067 MiB mine 1 | x09_s301 step 11000/16000
+12-20 03:15:44 util 100% mem 76067 MiB mine 1 | x09_s301 step 11100/16000
+12-20 03:16:44 util 90% mem 76067 MiB mine 1 | x09_s301 step 11150/16000
+12-20 03:17:44 util 89% mem 76067 MiB mine 1 | x09_s301 step 11200/16000
+12-20 03:18:44 util 86% mem 76067 MiB mine 1 | x09_s301 step 11300/16000
+12-20 03:19:45 util 94% mem 76067 MiB mine 1 | x09_s301 step 11350/16000
+12-20 03:20:45 util 85% mem 76067 MiB mine 1 | x09_s301 step 11400/16000
+12-20 03:21:45 util 87% mem 76067 MiB mine 1 | x09_s301 step 11450/16000
+12-20 03:22:45 util 90% mem 76067 MiB mine 1 | x09_s301 step 11550/16000
+12-20 03:23:45 util 82% mem 76067 MiB mine 1 | x09_s301 step 11600/16000
+12-20 03:24:46 util 100% mem 76067 MiB mine 1 | x09_s301 step 11650/16000
+12-20 03:25:46 util 91% mem 76067 MiB mine 1 | x09_s301 step 11750/16000
+12-20 03:26:46 util 95% mem 76067 MiB mine 1 | x09_s301 step 11800/16000
+12-20 03:27:46 util 100% mem 76067 MiB mine 1 | x09_s301 step 11850/16000
+12-20 03:28:46 util 68% mem 76067 MiB mine 1 | x09_s301 step 11900/16000
+12-20 03:29:47 util 66% mem 76067 MiB mine 1 | x09_s301 step 12000/16000
+12-20 03:30:47 util 75% mem 76067 MiB mine 1 | x09_s301 step 12050/16000
+12-20 03:31:47 util 45% mem 76067 MiB mine 1 | x09_s301 step 12100/16000
+12-20 03:32:48 util 100% mem 76067 MiB mine 1 | x09_s301 step 12150/16000
+12-20 03:33:48 util 80% mem 76067 MiB mine 1 | x09_s301 step 12200/16000
+12-20 03:34:48 util 78% mem 76067 MiB mine 1 | x09_s301 step 12300/16000
+12-20 03:35:48 util 96% mem 76067 MiB mine 1 | x09_s301 step 12350/16000
+12-20 03:36:48 util 94% mem 76067 MiB mine 1 | x09_s301 step 12400/16000
+12-20 03:37:49 util 63% mem 76067 MiB mine 1 | x09_s301 step 12500/16000
+12-20 03:38:49 util 89% mem 76067 MiB mine 1 | x09_s301 step 12550/16000
+12-20 03:39:49 util 91% mem 76067 MiB mine 1 | x09_s301 step 12600/16000
+12-20 03:40:49 util 89% mem 76067 MiB mine 1 | x09_s301 step 12700/16000
+12-20 03:41:50 util 100% mem 76067 MiB mine 1 | x09_s301 step 12750/16000
+12-20 03:42:50 util 78% mem 76067 MiB mine 1 | x09_s301 step 12800/16000
+12-20 03:43:50 util 89% mem 76067 MiB mine 1 | x09_s301 step 12900/16000
+12-20 03:44:51 util 84% mem 76067 MiB mine 1 | x09_s301 step 12950/16000
+12-20 03:45:51 util 91% mem 76067 MiB mine 1 | x09_s301 step 13000/16000
+12-20 03:46:51 util 76% mem 76067 MiB mine 1 | x09_s301 step 13100/16000
+12-20 03:47:52 util 89% mem 76067 MiB mine 1 | x09_s301 step 13150/16000
+12-20 03:48:52 util 90% mem 76067 MiB mine 1 | x09_s301 step 13200/16000
+12-20 03:49:52 util 71% mem 76067 MiB mine 1 | x09_s301 step 13300/16000
+12-20 03:50:52 util 87% mem 76067 MiB mine 1 | x09_s301 step 13350/16000
+12-20 03:51:52 util 100% mem 76067 MiB mine 1 | x09_s301 step 13400/16000
+12-20 03:52:53 util 100% mem 76067 MiB mine 1 | x09_s301 step 13450/16000
+12-20 03:53:53 util 88% mem 76067 MiB mine 1 | x09_s301 step 13550/16000
+12-20 03:54:53 util 69% mem 76067 MiB mine 1 | x09_s301 step 13600/16000
+12-20 03:55:53 util 86% mem 76067 MiB mine 1 | x09_s301 step 13650/16000
+12-20 03:56:54 util 75% mem 76067 MiB mine 1 | x09_s301 step 13750/16000
+12-20 03:57:54 util 89% mem 76067 MiB mine 1 | x09_s301 step 13800/16000
+12-20 03:58:54 util 100% mem 76067 MiB mine 1 | x09_s301 step 13850/16000
+12-20 03:59:54 util 92% mem 76067 MiB mine 1 | x09_s301 step 13950/16000
+12-20 04:00:55 util 99% mem 76067 MiB mine 1 | x09_s301 step 14000/16000
+12-20 04:01:55 util 85% mem 76067 MiB mine 1 | x09_s301 step 14050/16000
+12-20 04:02:55 util 100% mem 76067 MiB mine 1 | x09_s301 step 14100/16000
+12-20 04:03:56 util 86% mem 76067 MiB mine 1 | x09_s301 step 14200/16000
+12-20 04:04:57 util 100% mem 76067 MiB mine 1 | x09_s301 step 14250/16000
+12-20 04:05:57 util 94% mem 76067 MiB mine 1 | x09_s301 step 14300/16000
+12-20 04:06:57 util 77% mem 76067 MiB mine 1 | x09_s301 step 14400/16000
+12-20 04:07:57 util 100% mem 76067 MiB mine 1 | x09_s301 step 14450/16000
+12-20 04:08:58 util 91% mem 76067 MiB mine 1 | x09_s301 step 14500/16000
+12-20 04:09:58 util 91% mem 76067 MiB mine 1 | x09_s301 step 14600/16000
+12-20 04:10:58 util 95% mem 76067 MiB mine 1 | x09_s301 step 14650/16000
+12-20 04:11:58 util 75% mem 76067 MiB mine 1 | x09_s301 step 14700/16000
+12-20 04:12:58 util 91% mem 76067 MiB mine 1 | x09_s301 step 14800/16000
+12-20 04:13:59 util 81% mem 76067 MiB mine 1 | x09_s301 step 14850/16000
+12-20 04:14:59 util 100% mem 76067 MiB mine 1 | x09_s301 step 14900/16000
+12-20 04:15:59 util 90% mem 76067 MiB mine 1 | x09_s301 step 15000/16000
+12-20 04:17:00 util 88% mem 76067 MiB mine 1 | x09_s301 step 15050/16000
+12-20 04:18:00 util 86% mem 76067 MiB mine 1 | x09_s301 step 15100/16000
+12-20 04:19:00 util 99% mem 76067 MiB mine 1 | x09_s301 step 15150/16000
+12-20 04:20:00 util 77% mem 76067 MiB mine 1 | x09_s301 step 15250/16000
+12-20 04:21:00 util 79% mem 76067 MiB mine 1 | x09_s301 step 15300/16000
+12-20 04:22:00 util 89% mem 76067 MiB mine 1 | x09_s301 step 15350/16000
+12-20 04:23:01 util 100% mem 76067 MiB mine 1 | x09_s301 step 15450/16000
+12-20 04:24:01 util 89% mem 76067 MiB mine 1 | x09_s301 step 15500/16000
+12-20 04:25:01 util 93% mem 76067 MiB mine 1 | x09_s301 step 15550/16000
+12-20 04:26:01 util 89% mem 76067 MiB mine 1 | x09_s301 step 15650/16000
+12-20 04:27:02 util 99% mem 76067 MiB mine 1 | x09_s301 step 15700/16000
+12-20 04:28:02 util 98% mem 76067 MiB mine 1 | x09_s301 step 15750/16000
+12-20 04:29:02 util 100% mem 76067 MiB mine 1 | x09_s301 step 15850/16000
+12-20 04:30:03 util 89% mem 76067 MiB mine 1 | x09_s301 step 15900/16000
+12-20 04:31:03 util 37% mem 76067 MiB mine 1 | x09_s301 step 15950/16000
+12-20 04:32:03 util 84% mem 27175 MiB mine 1 | x09_s301 
+12-20 04:33:03 util 99% mem 36227 MiB mine 1 | x09_s301 
+12-20 04:34:04 util 100% mem 37281 MiB mine 1 | x09_s301 
+12-20 04:35:04 util 86% mem 39143 MiB mine 1 | x09_s301 
+12-20 04:36:04 util 96% mem 39145 MiB mine 1 | x09_s301 
+12-20 04:37:04 util 99% mem 43185 MiB mine 1 | x09_s301 
+12-20 04:38:05 util 88% mem 44241 MiB mine 1 | x09_s301 
+12-20 04:39:05 util 100% mem 44243 MiB mine 1 | x09_s301 
+12-20 04:40:05 util 92% mem 54481 MiB mine 1 | x09_s301 
+12-20 04:41:05 util 100% mem 54483 MiB mine 1 | x09_s301 
+12-20 04:42:06 util 100% mem 54483 MiB mine 1 | x09_s301 
+12-20 04:43:06 util 90% mem 54483 MiB mine 1 | x09_s301 
+12-20 04:44:06 util 98% mem 56453 MiB mine 1 | x09_s301 
+12-20 04:45:06 util 90% mem 56453 MiB mine 1 | x09_s301 
+12-20 04:46:06 util 100% mem 56455 MiB mine 1 | x09_s301 
+12-20 04:47:07 util 97% mem 56455 MiB mine 1 | x09_s301 
+12-20 04:48:07 util 100% mem 56455 MiB mine 1 | x09_s301 
+12-20 04:49:07 util 90% mem 56455 MiB mine 1 | x09_s301 
+12-20 04:50:07 util 95% mem 56457 MiB mine 1 | x09_s301 
+12-20 04:51:08 util 85% mem 56457 MiB mine 1 | x09_s301 
+12-20 04:52:08 util 99% mem 56457 MiB mine 1 | x09_s301 
+12-20 04:53:08 util 100% mem 56461 MiB mine 1 | x09_s301 
+12-20 04:54:08 util 100% mem 56461 MiB mine 1 | x09_s301 
+12-20 04:55:09 util 99% mem 56461 MiB mine 1 | x09_s301 
+12-20 04:56:09 util 93% mem 56461 MiB mine 1 | x09_s301 
+12-20 04:57:09 util 92% mem 56463 MiB mine 1 | x09_s301 
+12-20 04:58:09 util 94% mem 56463 MiB mine 1 | x09_s301 
+12-20 04:59:10 util 80% mem 56521 MiB mine 1 | x09_s301 
+12-20 05:00:10 util 99% mem 56523 MiB mine 1 | x09_s301 
+12-20 05:01:10 util 95% mem 56523 MiB mine 1 | x09_s301 
+12-20 05:02:11 util 96% mem 56527 MiB mine 1 | x09_s301 
+12-20 05:03:11 util 96% mem 56529 MiB mine 1 | x09_s301 
+12-20 05:04:11 util 99% mem 56529 MiB mine 1 | x09_s301 
+12-20 05:05:11 util 88% mem 56533 MiB mine 1 | x09_s301 
+12-20 05:06:12 util 93% mem 56533 MiB mine 1 | x09_s301 
+12-20 05:07:12 util 97% mem 56533 MiB mine 1 | x09_s301 
+12-20 05:08:12 util 82% mem 56535 MiB mine 1 | x09_s301 
+12-20 05:09:12 util 98% mem 56539 MiB mine 1 | x09_s301 
+12-20 05:10:13 util 95% mem 56541 MiB mine 1 | x09_s301 
+12-20 05:11:13 util 100% mem 56541 MiB mine 1 | x09_s301 
+12-20 05:12:13 util 98% mem 56545 MiB mine 1 | x09_s301 
+12-20 05:13:13 util 80% mem 56545 MiB mine 1 | x09_s301 
+12-20 05:14:13 util 100% mem 56547 MiB mine 1 | x09_s301 
+12-20 05:15:14 util 97% mem 56547 MiB mine 1 | x09_s301 
+12-20 05:16:14 util 95% mem 56547 MiB mine 1 | x09_s301 
+12-20 05:17:14 util 100% mem 38661 MiB mine 1 | x09_s301 
+12-20 05:18:14 util 100% mem 42777 MiB mine 1 | x09_s301 
+12-20 05:19:15 util 100% mem 43831 MiB mine 1 | x09_s301 
+12-20 05:20:15 util 95% mem 43831 MiB mine 1 | x09_s301 
+12-20 05:21:15 util 95% mem 43835 MiB mine 1 | x09_s301 
+12-20 05:22:15 util 80% mem 43835 MiB mine 1 | x09_s301 
+12-20 05:23:16 util 85% mem 43835 MiB mine 1 | x09_s301 
+12-20 05:24:16 util 82% mem 43835 MiB mine 1 | x09_s301 
+12-20 05:25:16 util 99% mem 45943 MiB mine 1 | x09_s301 
+12-20 05:26:17 util 100% mem 46999 MiB mine 1 | x09_s301 
+12-20 05:27:17 util 98% mem 46999 MiB mine 1 | x09_s301 
+12-20 05:28:17 util 98% mem 47003 MiB mine 1 | x09_s301 
+12-20 05:29:17 util 95% mem 47003 MiB mine 1 | x09_s301 
+12-20 05:30:18 util 100% mem 47005 MiB mine 1 | x09_s301 
+12-20 05:31:18 util 94% mem 47663 MiB mine 1 | x09_s301 
+12-20 05:32:18 util 100% mem 33443 MiB mine 1 | x09_s301 
+12-20 05:33:18 util 0% mem 31269 MiB mine 1 | x09_s301 
+12-20 05:34:18 util 0% mem 73777 MiB mine 1 | x06_s302 
+12-20 05:35:19 util 0% mem 73917 MiB mine 1 | x06_s302 step 50/16000
+12-20 05:36:19 util 67% mem 73917 MiB mine 1 | x06_s302 step 100/16000
+12-20 05:37:19 util 67% mem 73917 MiB mine 1 | x06_s302 step 150/16000
+12-20 05:38:20 util 72% mem 73917 MiB mine 1 | x06_s302 step 200/16000
+12-20 05:39:20 util 100% mem 73917 MiB mine 1 | x06_s302 step 300/16000
+12-20 05:40:20 util 79% mem 74013 MiB mine 1 | x06_s302 step 350/16000
+12-20 05:41:20 util 90% mem 74013 MiB mine 1 | x06_s302 step 400/16000
+12-20 05:42:20 util 100% mem 74047 MiB mine 1 | x06_s302 step 450/16000
+12-20 05:43:21 util 100% mem 74047 MiB mine 1 | x06_s302 step 550/16000
+12-20 05:44:22 util 79% mem 74047 MiB mine 1 | x06_s302 step 600/16000
+12-20 05:45:23 util 49% mem 74047 MiB mine 1 | x06_s302 step 650/16000
+12-20 05:46:23 util 69% mem 74047 MiB mine 1 | x06_s302 step 750/16000
+12-20 05:47:25 util 77% mem 74047 MiB mine 1 | x06_s302 step 800/16000
+12-20 05:48:26 util 49% mem 74047 MiB mine 1 | x06_s302 step 850/16000
+12-20 05:49:26 util 93% mem 74047 MiB mine 1 | x06_s302 step 900/16000
+12-20 05:50:28 util 100% mem 74047 MiB mine 1 | x06_s302 step 1000/16000
+12-20 05:51:28 util 68% mem 74047 MiB mine 1 | x06_s302 step 1050/16000
+12-20 05:52:29 util 100% mem 74115 MiB mine 1 | x06_s302 step 1100/16000
+12-20 05:53:29 util 88% mem 74115 MiB mine 1 | x06_s302 step 1150/16000
+12-20 05:54:29 util 76% mem 74115 MiB mine 1 | x06_s302 step 1250/16000
+12-20 05:55:29 util 83% mem 74115 MiB mine 1 | x06_s302 step 1300/16000
+12-20 05:56:30 util 100% mem 74115 MiB mine 1 | x06_s302 step 1350/16000
+12-20 05:57:30 util 100% mem 74115 MiB mine 1 | x06_s302 step 1450/16000
+12-20 05:58:30 util 100% mem 74115 MiB mine 1 | x06_s302 step 1500/16000
+12-20 05:59:31 util 83% mem 74115 MiB mine 1 | x06_s302 step 1550/16000
+12-20 06:00:31 util 83% mem 74155 MiB mine 1 | x06_s302 step 1600/16000
+12-20 06:01:31 util 87% mem 74155 MiB mine 1 | x06_s302 step 1700/16000
+12-20 06:02:31 util 91% mem 74155 MiB mine 1 | x06_s302 step 1750/16000
+12-20 06:03:32 util 89% mem 74155 MiB mine 1 | x06_s302 step 1800/16000
+12-20 06:04:32 util 83% mem 74155 MiB mine 1 | x06_s302 step 1900/16000
+12-20 06:05:32 util 79% mem 74155 MiB mine 1 | x06_s302 step 1950/16000
+12-20 06:06:33 util 62% mem 74155 MiB mine 1 | x06_s302 step 2000/16000
+12-20 06:07:33 util 76% mem 74155 MiB mine 1 | x06_s302 step 2050/16000
+12-20 06:08:33 util 100% mem 74155 MiB mine 1 | x06_s302 step 2100/16000
+12-20 06:09:33 util 100% mem 74155 MiB mine 1 | x06_s302 step 2200/16000
+12-20 06:10:34 util 89% mem 74155 MiB mine 1 | x06_s302 step 2250/16000
+12-20 06:11:34 util 79% mem 74155 MiB mine 1 | x06_s302 step 2300/16000
+12-20 06:12:34 util 93% mem 74155 MiB mine 1 | x06_s302 step 2400/16000
+12-20 06:13:34 util 100% mem 74155 MiB mine 1 | x06_s302 step 2450/16000
+12-20 06:14:35 util 81% mem 74155 MiB mine 1 | x06_s302 step 2500/16000
+12-20 06:15:35 util 100% mem 74155 MiB mine 1 | x06_s302 step 2600/16000
+12-20 06:16:35 util 100% mem 74155 MiB mine 1 | x06_s302 step 2650/16000
+12-20 06:17:35 util 81% mem 74155 MiB mine 1 | x06_s302 step 2700/16000
+12-20 06:18:36 util 100% mem 74155 MiB mine 1 | x06_s302 step 2800/16000
+12-20 06:19:36 util 95% mem 74155 MiB mine 1 | x06_s302 step 2850/16000
+12-20 06:20:36 util 100% mem 74155 MiB mine 1 | x06_s302 step 2900/16000
+12-20 06:21:36 util 1% mem 74155 MiB mine 1 | x06_s302 step 3000/16000
+12-20 06:22:37 util 87% mem 74155 MiB mine 1 | x06_s302 step 3050/16000
+12-20 06:23:37 util 99% mem 74155 MiB mine 1 | x06_s302 step 3100/16000
+12-20 06:24:37 util 88% mem 74155 MiB mine 1 | x06_s302 step 3200/16000
+12-20 06:25:38 util 81% mem 74155 MiB mine 1 | x06_s302 step 3250/16000
+12-20 06:26:38 util 94% mem 74155 MiB mine 1 | x06_s302 step 3300/16000
+12-20 06:27:38 util 92% mem 74155 MiB mine 1 | x06_s302 step 3350/16000
+12-20 06:28:38 util 99% mem 74155 MiB mine 1 | x06_s302 step 3450/16000
+12-20 06:29:38 util 100% mem 74155 MiB mine 1 | x06_s302 step 3500/16000
+12-20 06:30:39 util 97% mem 74155 MiB mine 1 | x06_s302 step 3550/16000
+12-20 06:31:39 util 78% mem 74155 MiB mine 1 | x06_s302 step 3650/16000
+12-20 06:32:39 util 80% mem 74155 MiB mine 1 | x06_s302 step 3700/16000
+12-20 06:33:39 util 75% mem 74155 MiB mine 1 | x06_s302 step 3750/16000
+12-20 06:34:40 util 100% mem 74155 MiB mine 1 | x06_s302 step 3850/16000
+12-20 06:35:40 util 90% mem 74155 MiB mine 1 | x06_s302 step 3900/16000
+12-20 06:36:40 util 98% mem 74155 MiB mine 1 | x06_s302 step 3950/16000
+12-20 06:37:40 util 89% mem 74155 MiB mine 1 | x06_s302 
+12-20 06:38:41 util 94% mem 74155 MiB mine 1 | x06_s302 step 4100/16000
+12-20 06:39:41 util 99% mem 74155 MiB mine 1 | x06_s302 step 4150/16000
+12-20 06:40:41 util 90% mem 74155 MiB mine 1 | x06_s302 step 4200/16000
+12-20 06:41:41 util 100% mem 74155 MiB mine 1 | x06_s302 step 4300/16000
+12-20 06:42:42 util 71% mem 74155 MiB mine 1 | x06_s302 step 4350/16000
+12-20 06:43:42 util 81% mem 74155 MiB mine 1 | x06_s302 step 4400/16000
+12-20 06:44:42 util 1% mem 74155 MiB mine 1 | x06_s302 step 4500/16000
+12-20 06:45:43 util 77% mem 74155 MiB mine 1 | x06_s302 step 4550/16000
+12-20 06:46:43 util 69% mem 74155 MiB mine 1 | x06_s302 step 4600/16000
+12-20 06:47:43 util 100% mem 74155 MiB mine 1 | x06_s302 step 4650/16000
+12-20 06:48:44 util 100% mem 74155 MiB mine 1 | x06_s302 step 4750/16000
+12-20 06:49:44 util 97% mem 74155 MiB mine 1 | x06_s302 step 4800/16000
+12-20 06:50:44 util 100% mem 74155 MiB mine 1 | x06_s302 step 4850/16000
+12-20 06:51:45 util 100% mem 74155 MiB mine 1 | x06_s302 step 4900/16000
+12-20 06:52:45 util 89% mem 74217 MiB mine 1 | x06_s302 step 5000/16000
+12-20 06:53:45 util 100% mem 74217 MiB mine 1 | x06_s302 step 5050/16000
+12-20 06:54:46 util 47% mem 74217 MiB mine 1 | x06_s302 step 5100/16000
+12-20 06:55:46 util 89% mem 74217 MiB mine 1 | x06_s302 step 5200/16000
+12-20 06:56:46 util 80% mem 74217 MiB mine 1 | x06_s302 step 5250/16000
+12-20 06:57:46 util 92% mem 74217 MiB mine 1 | x06_s302 step 5300/16000
+12-20 06:58:47 util 90% mem 74217 MiB mine 1 | x06_s302 step 5400/16000
+12-20 06:59:47 util 90% mem 74217 MiB mine 1 | x06_s302 step 5450/16000
+12-20 07:00:47 util 77% mem 74217 MiB mine 1 | x06_s302 step 5500/16000
+12-20 07:01:47 util 99% mem 74217 MiB mine 1 | x06_s302 step 5550/16000
+12-20 07:02:48 util 86% mem 74217 MiB mine 1 | x06_s302 step 5650/16000
+12-20 07:03:48 util 100% mem 74217 MiB mine 1 | x06_s302 step 5700/16000
+12-20 07:04:48 util 96% mem 74217 MiB mine 1 | x06_s302 step 5750/16000
+12-20 07:05:48 util 100% mem 74217 MiB mine 1 | x06_s302 step 5850/16000
+12-20 07:06:49 util 73% mem 74217 MiB mine 1 | x06_s302 step 5900/16000
+12-20 07:07:49 util 100% mem 74217 MiB mine 1 | x06_s302 step 5950/16000
+12-20 07:08:49 util 58% mem 74217 MiB mine 1 | x06_s302 step 6050/16000
+12-20 07:09:50 util 77% mem 74217 MiB mine 1 | x06_s302 step 6100/16000
+12-20 07:10:50 util 100% mem 74217 MiB mine 1 | x06_s302 step 6150/16000
+12-20 07:11:50 util 90% mem 74217 MiB mine 1 | x06_s302 step 6200/16000
+12-20 07:12:50 util 60% mem 74217 MiB mine 1 | x06_s302 step 6300/16000
+12-20 07:13:50 util 100% mem 74217 MiB mine 1 | x06_s302 step 6350/16000
+12-20 07:14:51 util 60% mem 74217 MiB mine 1 | x06_s302 step 6400/16000
+12-20 07:15:51 util 64% mem 74217 MiB mine 1 | x06_s302 step 6500/16000
+12-20 07:16:51 util 56% mem 74217 MiB mine 1 | x06_s302 step 6550/16000
+12-20 07:17:51 util 100% mem 74217 MiB mine 1 | x06_s302 step 6600/16000
+12-20 07:18:52 util 100% mem 74217 MiB mine 1 | x06_s302 step 6700/16000
+12-20 07:19:52 util 96% mem 74217 MiB mine 1 | x06_s302 step 6750/16000
+12-20 07:20:52 util 100% mem 74217 MiB mine 1 | x06_s302 step 6800/16000
+12-20 07:21:53 util 82% mem 74217 MiB mine 1 | x06_s302 step 6900/16000
+12-20 07:22:53 util 93% mem 74217 MiB mine 1 | x06_s302 step 6950/16000
+12-20 07:23:53 util 100% mem 74217 MiB mine 1 | x06_s302 step 7000/16000
+12-20 07:24:54 util 100% mem 74217 MiB mine 1 | x06_s302 step 7100/16000
+12-20 07:25:54 util 92% mem 74217 MiB mine 1 | x06_s302 step 7150/16000
+12-20 07:26:54 util 96% mem 74217 MiB mine 1 | x06_s302 step 7200/16000
+12-20 07:27:54 util 72% mem 74217 MiB mine 1 | x06_s302 step 7300/16000
+12-20 07:28:55 util 81% mem 74217 MiB mine 1 | x06_s302 step 7350/16000
+12-20 07:29:55 util 100% mem 74217 MiB mine 1 | x06_s302 step 7400/16000
+12-20 07:30:55 util 76% mem 74217 MiB mine 1 | x06_s302 step 7450/16000
+12-20 07:31:55 util 68% mem 74217 MiB mine 1 | x06_s302 step 7550/16000
+12-20 07:32:56 util 89% mem 74217 MiB mine 1 | x06_s302 step 7600/16000
+12-20 07:33:56 util 85% mem 74217 MiB mine 1 | x06_s302 step 7650/16000
+12-20 07:34:56 util 100% mem 74217 MiB mine 1 | x06_s302 step 7700/16000
+12-20 07:35:56 util 100% mem 74217 MiB mine 1 | x06_s302 step 7800/16000
+12-20 07:36:57 util 100% mem 74217 MiB mine 1 | x06_s302 step 7850/16000
+12-20 07:37:57 util 59% mem 74217 MiB mine 1 | x06_s302 step 7900/16000
+12-20 07:38:57 util 90% mem 74217 MiB mine 1 | x06_s302 step 7950/16000
+12-20 07:39:58 util 90% mem 74217 MiB mine 1 | x06_s302 
+12-20 07:40:58 util 86% mem 74217 MiB mine 1 | x06_s302 step 8100/16000
+12-20 07:41:58 util 100% mem 74217 MiB mine 1 | x06_s302 step 8150/16000
+12-20 07:42:58 util 100% mem 74217 MiB mine 1 | x06_s302 step 8200/16000
+12-20 07:43:59 util 100% mem 74217 MiB mine 1 | x06_s302 step 8300/16000
+12-20 07:44:59 util 89% mem 74217 MiB mine 1 | x06_s302 step 8350/16000
+12-20 07:45:59 util 81% mem 74217 MiB mine 1 | x06_s302 step 8400/16000
+12-20 07:46:59 util 78% mem 74217 MiB mine 1 | x06_s302 step 8450/16000
+12-20 07:47:59 util 100% mem 74217 MiB mine 1 | x06_s302 step 8550/16000
+12-20 07:49:00 util 96% mem 74217 MiB mine 1 | x06_s302 step 8600/16000
+12-20 07:50:00 util 100% mem 74217 MiB mine 1 | x06_s302 step 8650/16000
+12-20 07:51:00 util 99% mem 74217 MiB mine 1 | x06_s302 step 8750/16000
+12-20 07:52:00 util 96% mem 74217 MiB mine 1 | x06_s302 step 8800/16000
+12-20 07:53:01 util 74% mem 74217 MiB mine 1 | x06_s302 step 8850/16000
+12-20 07:54:01 util 100% mem 74217 MiB mine 1 | x06_s302 step 8900/16000
+12-20 07:55:01 util 1% mem 74217 MiB mine 1 | x06_s302 step 9000/16000
+12-20 07:56:01 util 70% mem 74217 MiB mine 1 | x06_s302 step 9050/16000
+12-20 07:57:02 util 100% mem 74217 MiB mine 1 | x06_s302 step 9100/16000
+12-20 07:58:02 util 87% mem 74217 MiB mine 1 | x06_s302 step 9150/16000
+12-20 07:59:02 util 91% mem 74217 MiB mine 1 | x06_s302 step 9250/16000
+12-20 08:00:03 util 89% mem 74217 MiB mine 1 | x06_s302 step 9300/16000
+12-20 08:01:03 util 84% mem 74217 MiB mine 1 | x06_s302 step 9350/16000
+12-20 08:02:04 util 99% mem 74217 MiB mine 1 | x06_s302 step 9450/16000
+12-20 08:03:04 util 100% mem 74217 MiB mine 1 | x06_s302 step 9500/16000
+12-20 08:04:05 util 100% mem 74217 MiB mine 1 | x06_s302 step 9550/16000
+12-20 08:05:05 util 85% mem 74217 MiB mine 1 | x06_s302 step 9600/16000
+12-20 08:06:05 util 96% mem 74217 MiB mine 1 | x06_s302 step 9700/16000
+12-20 08:07:06 util 83% mem 74217 MiB mine 1 | x06_s302 step 9750/16000
+12-20 08:08:06 util 66% mem 74217 MiB mine 1 | x06_s302 step 9800/16000
+12-20 08:09:06 util 100% mem 74217 MiB mine 1 | x06_s302 step 9900/16000
+12-20 08:10:06 util 83% mem 74217 MiB mine 1 | x06_s302 step 9950/16000
+12-20 08:11:07 util 90% mem 74217 MiB mine 1 | x06_s302 step 10000/16000
+12-20 08:12:07 util 100% mem 74217 MiB mine 1 | x06_s302 step 10050/16000
+12-20 08:13:07 util 99% mem 74217 MiB mine 1 | x06_s302 step 10150/16000
+12-20 08:14:08 util 84% mem 74217 MiB mine 1 | x06_s302 step 10200/16000
+12-20 08:15:09 util 85% mem 74217 MiB mine 1 | x06_s302 step 10250/16000
+12-20 08:16:09 util 99% mem 74217 MiB mine 1 | x06_s302 step 10300/16000
+12-20 08:17:10 util 84% mem 74217 MiB mine 1 | x06_s302 step 10400/16000
+12-20 08:18:10 util 67% mem 74217 MiB mine 1 | x06_s302 step 10450/16000
+12-20 08:19:11 util 82% mem 74217 MiB mine 1 | x06_s302 step 10500/16000
+12-20 08:20:11 util 100% mem 74217 MiB mine 1 | x06_s302 step 10550/16000
+12-20 08:21:12 util 62% mem 74217 MiB mine 1 | x06_s302 step 10650/16000
+12-20 08:22:12 util 74% mem 74217 MiB mine 1 | x06_s302 step 10700/16000
+12-20 08:23:12 util 99% mem 74217 MiB mine 1 | x06_s302 step 10750/16000
+12-20 08:24:12 util 83% mem 74217 MiB mine 1 | x06_s302 step 10850/16000
+12-20 08:25:13 util 83% mem 74217 MiB mine 1 | x06_s302 step 10900/16000
+12-20 08:26:13 util 100% mem 74217 MiB mine 1 | x06_s302 step 10950/16000
+12-20 08:27:14 util 97% mem 74217 MiB mine 1 | x06_s302 step 11000/16000
+12-20 08:28:14 util 100% mem 74217 MiB mine 1 | x06_s302 step 11100/16000
+12-20 08:29:15 util 99% mem 74217 MiB mine 1 | x06_s302 step 11150/16000
+12-20 08:30:15 util 76% mem 74217 MiB mine 1 | x06_s302 step 11200/16000
+12-20 08:31:15 util 95% mem 74217 MiB mine 1 | x06_s302 step 11300/16000
+12-20 08:32:16 util 57% mem 74217 MiB mine 1 | x06_s302 step 11350/16000
+12-20 08:33:16 util 100% mem 74217 MiB mine 1 | x06_s302 step 11400/16000
+12-20 08:34:16 util 99% mem 74217 MiB mine 1 | x06_s302 step 11500/16000
+12-20 08:35:16 util 100% mem 74217 MiB mine 1 | x06_s302 step 11550/16000
+12-20 08:36:17 util 70% mem 74217 MiB mine 1 | x06_s302 step 11600/16000
+12-20 08:37:17 util 100% mem 74217 MiB mine 1 | x06_s302 step 11650/16000
+12-20 08:38:17 util 100% mem 74217 MiB mine 1 | x06_s302 step 11750/16000
+12-20 08:39:18 util 90% mem 74217 MiB mine 1 | x06_s302 step 11800/16000
+12-20 08:40:18 util 76% mem 74217 MiB mine 1 | x06_s302 step 11850/16000
+12-20 08:41:18 util 100% mem 74217 MiB mine 1 | x06_s302 step 11900/16000
+12-20 08:42:19 util 73% mem 74217 MiB mine 1 | x06_s302 step 12000/16000
+12-20 08:43:19 util 58% mem 74217 MiB mine 1 | x06_s302 step 12050/16000
+12-20 08:44:19 util 100% mem 74217 MiB mine 1 | x06_s302 step 12100/16000
+12-20 08:45:20 util 86% mem 74217 MiB mine 1 | x06_s302 step 12150/16000
+12-20 08:46:20 util 56% mem 74217 MiB mine 1 | x06_s302 step 12200/16000
+12-20 08:47:23 util 99% mem 74217 MiB mine 1 | x06_s302 step 12300/16000
+12-20 08:48:24 util 79% mem 74217 MiB mine 1 | x06_s302 step 12350/16000
+12-20 08:49:24 util 58% mem 74217 MiB mine 1 | x06_s302 step 12400/16000
+12-20 08:50:24 util 86% mem 74217 MiB mine 1 | x06_s302 step 12450/16000
+12-20 08:51:26 util 93% mem 74217 MiB mine 1 | x06_s302 step 12550/16000
+12-20 08:52:26 util 93% mem 74217 MiB mine 1 | x06_s302 step 12600/16000
+12-20 08:53:26 util 100% mem 74217 MiB mine 1 | x06_s302 step 12650/16000
+12-20 08:54:26 util 100% mem 74217 MiB mine 1 | x06_s302 step 12700/16000
+12-20 08:55:27 util 79% mem 74217 MiB mine 1 | x06_s302 step 12800/16000
+12-20 08:56:27 util 80% mem 74217 MiB mine 1 | x06_s302 step 12850/16000
+12-20 08:57:28 util 100% mem 74217 MiB mine 1 | x06_s302 step 12900/16000
+12-20 08:58:28 util 1% mem 74217 MiB mine 1 | x06_s302 step 13000/16000
+12-20 08:59:29 util 68% mem 74217 MiB mine 1 | x06_s302 step 13050/16000
+12-20 09:00:30 util 100% mem 74217 MiB mine 1 | x06_s302 step 13100/16000
+12-20 09:01:30 util 80% mem 74217 MiB mine 1 | x06_s302 step 13150/16000
+12-20 09:02:30 util 86% mem 74217 MiB mine 1 | x06_s302 step 13200/16000
+12-20 09:03:30 util 81% mem 74217 MiB mine 1 | x06_s302 step 13300/16000
+12-20 09:04:31 util 55% mem 74217 MiB mine 1 | x06_s302 step 13350/16000
+12-20 09:05:31 util 100% mem 74217 MiB mine 1 | x06_s302 step 13400/16000
+12-20 09:06:31 util 1% mem 74217 MiB mine 1 | x06_s302 step 13500/16000
+12-20 09:07:32 util 90% mem 74217 MiB mine 1 | x06_s302 step 13550/16000
+12-20 09:08:32 util 67% mem 74217 MiB mine 1 | x06_s302 step 13600/16000
+12-20 09:09:32 util 76% mem 74217 MiB mine 1 | x06_s302 step 13650/16000
+12-20 09:10:33 util 71% mem 74217 MiB mine 1 | x06_s302 step 13750/16000
+12-20 09:11:33 util 81% mem 74217 MiB mine 1 | x06_s302 step 13800/16000
+12-20 09:12:33 util 100% mem 74217 MiB mine 1 | x06_s302 step 13850/16000
+12-20 09:13:34 util 100% mem 74217 MiB mine 1 | x06_s302 step 13900/16000
+12-20 09:14:34 util 99% mem 74217 MiB mine 1 | x06_s302 step 14000/16000
+12-20 09:15:34 util 61% mem 74217 MiB mine 1 | x06_s302 step 14050/16000
+12-20 09:16:35 util 85% mem 74217 MiB mine 1 | x06_s302 step 14100/16000
+12-20 09:17:35 util 90% mem 74217 MiB mine 1 | x06_s302 step 14200/16000
+12-20 09:18:35 util 90% mem 74217 MiB mine 1 | x06_s302 step 14250/16000
+12-20 09:19:36 util 100% mem 74217 MiB mine 1 | x06_s302 step 14300/16000
+12-20 09:20:36 util 70% mem 74217 MiB mine 1 | x06_s302 step 14350/16000
+12-20 09:21:37 util 90% mem 74217 MiB mine 1 | x06_s302 step 14450/16000
+12-20 09:22:37 util 90% mem 74217 MiB mine 1 | x06_s302 step 14500/16000
+12-20 09:23:37 util 98% mem 74217 MiB mine 1 | x06_s302 step 14550/16000
+12-20 09:24:38 util 100% mem 74217 MiB mine 1 | x06_s302 step 14600/16000
+12-20 09:25:38 util 85% mem 74217 MiB mine 1 | x06_s302 step 14700/16000
+12-20 09:26:38 util 95% mem 74217 MiB mine 1 | x06_s302 step 14750/16000
+12-20 09:27:39 util 90% mem 74217 MiB mine 1 | x06_s302 step 14800/16000
+12-20 09:28:39 util 96% mem 74217 MiB mine 1 | x06_s302 step 14900/16000
+12-20 09:29:39 util 67% mem 74217 MiB mine 1 | x06_s302 step 14950/16000
+12-20 09:30:40 util 68% mem 74217 MiB mine 1 | x06_s302 step 15000/16000
+12-20 09:31:40 util 94% mem 74217 MiB mine 1 | x06_s302 step 15050/16000
+12-20 09:32:40 util 100% mem 74217 MiB mine 1 | x06_s302 step 15150/16000
+12-20 09:33:41 util 69% mem 74217 MiB mine 1 | x06_s302 step 15200/16000
+12-20 09:34:42 util 100% mem 74217 MiB mine 1 | x06_s302 step 15250/16000
+12-20 09:35:42 util 83% mem 74217 MiB mine 1 | x06_s302 step 15300/16000
+12-20 09:36:42 util 61% mem 74217 MiB mine 1 | x06_s302 step 15400/16000
+12-20 09:37:43 util 62% mem 74217 MiB mine 1 | x06_s302 step 15450/16000
+12-20 09:38:43 util 99% mem 74217 MiB mine 1 | x06_s302 step 15500/16000
+12-20 09:39:43 util 78% mem 74217 MiB mine 1 | x06_s302 step 15550/16000
+12-20 09:40:44 util 49% mem 74217 MiB mine 1 | x06_s302 step 15650/16000
+12-20 09:41:44 util 100% mem 74217 MiB mine 1 | x06_s302 step 15700/16000
+12-20 09:42:44 util 82% mem 74217 MiB mine 1 | x06_s302 step 15750/16000
+12-20 09:43:45 util 100% mem 74217 MiB mine 1 | x06_s302 step 15800/16000
+12-20 09:44:45 util 67% mem 74217 MiB mine 1 | x06_s302 step 15900/16000
+12-20 09:45:46 util 67% mem 74217 MiB mine 1 | x06_s302 step 15950/16000
+12-20 09:46:46 util 100% mem 36649 MiB mine 1 | x06_s302 
+12-20 09:47:46 util 7% mem 36649 MiB mine 1 | x06_s302 
+12-20 09:48:46 util 78% mem 36649 MiB mine 1 | x06_s302 
+12-20 09:49:47 util 100% mem 36651 MiB mine 1 | x06_s302 
+12-20 09:50:47 util 100% mem 38583 MiB mine 1 | x06_s302 
+12-20 09:51:47 util 98% mem 38585 MiB mine 1 | x06_s302 
+12-20 09:52:47 util 93% mem 38585 MiB mine 1 | x06_s302 
+12-20 09:53:47 util 100% mem 38587 MiB mine 1 | x06_s302 
+12-20 09:54:47 util 100% mem 38587 MiB mine 1 | x06_s302 
+12-20 09:55:48 util 100% mem 38587 MiB mine 1 | x06_s302 
+12-20 09:56:48 util 88% mem 38589 MiB mine 1 | x06_s302 
+12-20 09:57:49 util 100% mem 38589 MiB mine 1 | x06_s302 
+12-20 09:58:49 util 96% mem 38589 MiB mine 1 | x06_s302 
+12-20 09:59:49 util 96% mem 38589 MiB mine 1 | x06_s302 
+12-20 10:00:49 util 92% mem 38589 MiB mine 1 | x06_s302 
+12-20 10:01:50 util 100% mem 38591 MiB mine 1 | x06_s302 
+12-20 10:02:50 util 81% mem 27027 MiB mine 1 | x06_s302 
+12-20 10:03:50 util 100% mem 36823 MiB mine 1 | x06_s302 
+12-20 10:04:50 util 98% mem 39813 MiB mine 1 | x06_s302 
+12-20 10:05:51 util 84% mem 39813 MiB mine 1 | x06_s302 
+12-20 10:06:51 util 78% mem 41843 MiB mine 1 | x06_s302 
+12-20 10:07:51 util 98% mem 41845 MiB mine 1 | x06_s302 
+12-20 10:08:53 util 94% mem 43953 MiB mine 1 | x06_s302 
+12-20 10:09:53 util 97% mem 45009 MiB mine 1 | x06_s302 
+12-20 10:10:54 util 97% mem 45009 MiB mine 1 | x06_s302 
+12-20 10:11:54 util 100% mem 45011 MiB mine 1 | x06_s302 
+12-20 10:12:54 util 48% mem 45011 MiB mine 1 | x06_s302 
+12-20 10:13:54 util 96% mem 49229 MiB mine 1 | x06_s302 
+12-20 10:14:55 util 100% mem 49229 MiB mine 1 | x06_s302 
+12-20 10:15:55 util 83% mem 49229 MiB mine 1 | x06_s302 
+12-20 10:16:55 util 99% mem 49231 MiB mine 1 | x06_s302 
+12-20 10:17:56 util 100% mem 49233 MiB mine 1 | x06_s302 
+12-20 10:18:56 util 100% mem 49233 MiB mine 1 | x06_s302 
+12-20 10:19:56 util 93% mem 49233 MiB mine 1 | x06_s302 
+12-20 10:20:57 util 99% mem 49237 MiB mine 1 | x06_s302 
+12-20 10:21:57 util 73% mem 49237 MiB mine 1 | x06_s302 
+12-20 10:22:57 util 100% mem 49237 MiB mine 1 | x06_s302 
+12-20 10:23:57 util 98% mem 49239 MiB mine 1 | x06_s302 
+12-20 10:24:58 util 37% mem 49239 MiB mine 1 | x06_s302 
+12-20 10:25:58 util 89% mem 49239 MiB mine 1 | x06_s302 
+12-20 10:26:58 util 87% mem 49239 MiB mine 1 | x06_s302 
+12-20 10:27:59 util 81% mem 51171 MiB mine 1 | x06_s302 
+12-20 10:28:59 util 99% mem 51171 MiB mine 1 | x06_s302 
+12-20 10:29:59 util 93% mem 51173 MiB mine 1 | x06_s302 
+12-20 10:30:59 util 98% mem 51173 MiB mine 1 | x06_s302 
+12-20 10:32:00 util 98% mem 51173 MiB mine 1 | x06_s302 
+12-20 10:33:00 util 96% mem 33037 MiB mine 1 | x06_s302 
+12-20 10:34:00 util 91% mem 36877 MiB mine 1 | x06_s302 
+12-20 10:35:00 util 95% mem 42027 MiB mine 1 | x06_s302 
+12-20 10:36:00 util 88% mem 42029 MiB mine 1 | x06_s302 
+12-20 10:37:01 util 93% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:38:01 util 99% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:39:02 util 98% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:40:02 util 100% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:41:02 util 84% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:42:03 util 85% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:43:03 util 94% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:44:04 util 98% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:45:04 util 96% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:46:04 util 100% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:47:04 util 100% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:48:05 util 97% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:49:05 util 92% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:50:05 util 100% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:51:06 util 98% mem 51341 MiB mine 1 | x06_s302 
+12-20 10:52:07 util 100% mem 51343 MiB mine 1 | x06_s302 
+12-20 10:53:07 util 97% mem 51343 MiB mine 1 | x06_s302 
+12-20 10:54:07 util 100% mem 54679 MiB mine 1 | x06_s302 
+12-20 10:55:08 util 99% mem 54679 MiB mine 1 | x06_s302 
+12-20 10:56:08 util 98% mem 54679 MiB mine 1 | x06_s302 
+12-20 10:57:08 util 99% mem 54681 MiB mine 1 | x06_s302 
+12-20 10:58:08 util 95% mem 54681 MiB mine 1 | x06_s302 
+12-20 10:59:09 util 98% mem 54681 MiB mine 1 | x06_s302 
+12-20 11:00:09 util 100% mem 54681 MiB mine 1 | x06_s302 
+12-20 11:01:09 util 99% mem 54683 MiB mine 1 | x06_s302 
+12-20 11:02:10 util 98% mem 32235 MiB mine 1 | x06_s302 
+12-20 11:03:10 util 85% mem 34343 MiB mine 1 | x06_s302 
+12-20 11:04:10 util 79% mem 34343 MiB mine 1 | x06_s302 
+12-20 11:05:11 util 90% mem 34343 MiB mine 1 | x06_s302 
+12-20 11:06:11 util 78% mem 34343 MiB mine 1 | x06_s302 
+12-20 11:07:11 util 100% mem 35397 MiB mine 1 | x06_s302 
+12-20 11:08:12 util 87% mem 35397 MiB mine 1 | x06_s302 
+12-20 11:09:13 util 100% mem 35397 MiB mine 1 | x06_s302 
+12-20 11:10:13 util 91% mem 35397 MiB mine 1 | x06_s302 
+12-20 11:11:14 util 99% mem 35397 MiB mine 1 | x06_s302 
+12-20 11:12:14 util 97% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:13:14 util 100% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:14:15 util 99% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:15:15 util 100% mem 38972 MiB mine 1 | x06_s302 
+12-20 11:16:15 util 99% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:17:15 util 100% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:18:16 util 96% mem 37329 MiB mine 1 | x06_s302 
+12-20 11:19:16 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:20:17 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:21:17 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:22:17 util 6% mem 15466 MiB mine 1 | x06_s302 
+12-20 11:22:17 ALERT GPU 2 idle for 4 min (util 6%, mem 15466 MiB, my processes 1)
+12-20 11:23:18 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:24:18 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:25:19 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:26:19 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:27:19 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:28:19 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:28:19 ALERT GPU 2 idle for 10 min (util 0%, mem 7823 MiB, my processes 1)
+12-20 11:29:20 util 0% mem 7823 MiB mine 1 | x06_s302 
+12-20 11:30:20 util 0% mem 71315 MiB mine 1 | x06_s302 
+12-20 11:31:20 util 87% mem 75005 MiB mine 1 | x06_s302 
+12-20 11:32:20 util 0% mem 9104 MiB mine 0 | x06_s302 
+12-20 11:33:21 util 66% mem 73635 MiB mine 1 | x06_s302 
+12-20 11:34:21 util 99% mem 73637 MiB mine 1 | x06_s302 
+12-20 11:35:21 util 93% mem 73939 MiB mine 1 | x06_s302 
+12-20 11:36:21 util 57% mem 73939 MiB mine 1 | x06_s302 
+12-20 11:37:21 util 100% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:38:22 util 78% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:39:22 util 96% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:40:23 util 85% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:41:23 util 87% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:42:23 util 100% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:43:24 util 100% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:44:25 util 59% mem 73941 MiB mine 1 | x06_s302 
+12-20 11:45:25 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:46:25 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:47:25 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:48:26 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:49:26 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:50:26 util 95% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:51:26 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:52:27 util 93% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:53:27 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:54:27 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:55:28 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:56:28 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:57:28 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:58:29 util 79% mem 74045 MiB mine 1 | x06_s302 
+12-20 11:59:29 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:00:29 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:01:32 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:02:33 util 85% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:03:33 util 66% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:04:33 util 92% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:05:34 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:06:35 util 66% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:07:35 util 78% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:08:35 util 36% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:09:36 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:10:36 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:11:37 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:12:37 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:13:37 util 83% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:14:38 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:15:38 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:16:38 util 82% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:17:38 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:18:39 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:19:39 util 96% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:20:39 util 72% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:21:39 util 80% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:22:40 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:23:40 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:24:41 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:25:41 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:26:41 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:27:41 util 78% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:28:42 util 1% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:29:42 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:30:42 util 78% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:31:43 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:32:43 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:33:43 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:34:44 util 71% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:35:45 util 73% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:36:45 util 66% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:37:46 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:38:46 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:39:46 util 83% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:40:47 util 91% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:41:47 util 65% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:42:47 util 65% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:43:47 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:44:48 util 58% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:45:48 util 65% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:46:48 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:47:48 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:48:49 util 66% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:49:49 util 83% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:50:52 util 99% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:51:53 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:52:53 util 82% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:53:53 util 85% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:54:53 util 71% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:55:54 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:56:54 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:57:55 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:58:55 util 97% mem 74045 MiB mine 1 | x06_s302 
+12-20 12:59:55 util 82% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:00:56 util 98% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:01:56 util 62% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:02:56 util 70% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:03:57 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:04:57 util 98% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:05:59 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:06:59 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:07:59 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:08:59 util 80% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:10:00 util 91% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:11:00 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:12:00 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:13:01 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:14:01 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:15:01 util 65% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:16:02 util 65% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:17:02 util 44% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:18:03 util 84% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:19:03 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:20:04 util 59% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:21:04 util 84% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:22:04 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:23:04 util 97% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:24:05 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:25:05 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:26:05 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:27:06 util 94% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:28:06 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:29:06 util 78% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:30:06 util 87% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:31:07 util 88% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:32:07 util 76% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:33:08 util 78% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:34:08 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:35:09 util 77% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:36:09 util 93% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:37:10 util 45% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:38:10 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:39:10 util 83% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:40:11 util 71% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:41:11 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:42:11 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:43:11 util 55% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:44:12 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:45:12 util 93% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:46:12 util 90% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:47:12 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:48:13 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:49:13 util 100% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:50:14 util 89% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:51:14 util 91% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:52:15 util 84% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:53:15 util 76% mem 74045 MiB mine 1 | x06_s302 
+12-20 13:54:15 util 0% mem 1469 MiB mine 1 | x06_s302 
+12-20 13:55:15 util 66% mem 35599 MiB mine 1 | x06_s302 
+12-20 13:56:17 util 92% mem 36657 MiB mine 1 | x06_s302 
+12-20 13:57:17 util 98% mem 42523 MiB mine 1 | x06_s302 
+12-20 13:58:17 util 62% mem 44459 MiB mine 1 | x06_s302 
+12-20 13:59:18 util 95% mem 44463 MiB mine 1 | x06_s302 
+12-20 14:00:18 util 85% mem 44471 MiB mine 1 | x06_s302 
+12-20 14:01:18 util 96% mem 44473 MiB mine 1 | x06_s302 
+12-20 14:02:18 util 99% mem 44477 MiB mine 1 | x06_s302 
+12-20 14:03:19 util 92% mem 44483 MiB mine 1 | x06_s302 
+12-20 14:04:19 util 76% mem 44489 MiB mine 1 | x06_s302 
+12-20 14:05:19 util 83% mem 44497 MiB mine 1 | x06_s302 
+12-20 14:06:19 util 98% mem 44505 MiB mine 1 | x06_s302 
+12-20 14:07:20 util 91% mem 44517 MiB mine 1 | x06_s302 
+12-20 14:08:20 util 98% mem 44525 MiB mine 1 | x06_s302 
+12-20 14:09:20 util 96% mem 44539 MiB mine 1 | x06_s302 
+12-20 14:10:20 util 99% mem 32191 MiB mine 1 | x06_s302 
+12-20 14:11:20 util 94% mem 35177 MiB mine 1 | x06_s302 
+12-20 14:12:21 util 97% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:13:21 util 100% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:14:22 util 100% mem 42618 MiB mine 1 | x06_s302 
+12-20 14:15:22 util 100% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:16:23 util 95% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:17:24 util 99% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:18:24 util 97% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:19:24 util 93% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:20:25 util 100% mem 37287 MiB mine 1 | x06_s302 
+12-20 14:21:25 util 100% mem 41798 MiB mine 1 | x06_s302 
+12-20 14:22:26 util 73% mem 37289 MiB mine 1 | x06_s302 
+12-20 14:23:26 util 90% mem 37289 MiB mine 1 | x06_s302 
+12-20 14:24:26 util 93% mem 37289 MiB mine 1 | x06_s302 
+12-20 14:25:26 util 4% mem 37291 MiB mine 1 | x06_s302 
+12-20 14:26:27 util 9% mem 75985 MiB mine 1 | x06_s302 
+12-20 14:27:27 util 0% mem 78245 MiB mine 1 | x06_s302 
+12-20 14:28:27 util 0% mem 74617 MiB mine 1 | x06_s302 
+12-20 14:28:27 ALERT GPU 2 idle for 4 min (util 0%, mem 74617 MiB, my processes 1)
+12-20 14:29:27 util 91% mem 75161 MiB mine 1 | x06_s302 
+12-20 14:30:28 util 100% mem 77531 MiB mine 1 | x06_s302 
+12-20 14:31:28 util 0% mem 74027 MiB mine 1 | x06_s302 
+12-20 14:32:28 util 1% mem 79819 MiB mine 1 | x06_s302 
+12-20 14:33:29 util 1% mem 74599 MiB mine 1 | x06_s302 
+12-20 14:34:29 util 0% mem 2457 MiB mine 1 | x06_s302 
+12-20 14:34:29 ALERT GPU 2 idle for 4 min (util 0%, mem 2457 MiB, my processes 1)
+12-20 14:35:29 util 88% mem 75401 MiB mine 1 | i03_s202 
+12-20 14:36:30 util 100% mem 75401 MiB mine 1 | i03_s202 step 50/30000
+12-20 14:37:30 util 76% mem 75485 MiB mine 1 | i03_s202 step 100/30000
+12-20 14:38:30 util 78% mem 75583 MiB mine 1 | i03_s202 step 200/30000
+12-20 14:39:31 util 61% mem 75667 MiB mine 1 | i03_s202 step 250/30000
+12-20 14:40:31 util 100% mem 75667 MiB mine 1 | i03_s202 step 300/30000
+12-20 14:41:31 util 42% mem 75667 MiB mine 1 | i03_s202 step 350/30000
+12-20 14:42:32 util 92% mem 75667 MiB mine 1 | i03_s202 step 450/30000
+12-20 14:43:32 util 87% mem 75667 MiB mine 1 | i03_s202 step 500/30000
+12-20 14:44:32 util 93% mem 75667 MiB mine 1 | i03_s202 step 550/30000
+12-20 14:45:33 util 89% mem 75667 MiB mine 1 | i03_s202 step 600/30000
+12-20 14:46:33 util 89% mem 75667 MiB mine 1 | i03_s202 step 700/30000
+12-20 14:47:33 util 90% mem 75667 MiB mine 1 | i03_s202 step 750/30000
+12-20 14:48:34 util 100% mem 75667 MiB mine 1 | i03_s202 step 800/30000
+12-20 14:49:34 util 100% mem 75667 MiB mine 1 | i03_s202 step 900/30000
+12-20 14:50:34 util 100% mem 75667 MiB mine 1 | i03_s202 step 900/30000
+12-20 14:51:34 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:52:35 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:53:35 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:54:35 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:55:36 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:56:36 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:57:36 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:58:36 util 100% mem 75667 MiB mine 1 | i03_s202 
+12-20 14:59:37 util 100% mem 6059 MiB mine 1 | i03_s202 
+12-20 15:00:37 util 100% mem 6059 MiB mine 1 | i03_s202 
+12-20 15:01:37 util 100% mem 6059 MiB mine 1 | i03_s202 
+12-20 15:02:37 util 83% mem 6043 MiB mine 1 | i03_s202 
+12-20 15:03:38 util 69% mem 6045 MiB mine 1 | i03_s202 
+12-20 15:04:38 util 74% mem 14358 MiB mine 1 | i03_s202 
+12-20 15:05:38 util 62% mem 6047 MiB mine 1 | i03_s202 
+12-20 15:06:38 util 51% mem 6049 MiB mine 1 | i03_s202 
+12-20 15:07:39 util 0% mem 6067 MiB mine 1 | i03_s202 
+12-20 15:08:39 util 100% mem 72361 MiB mine 1 | i03_s202 
+12-20 15:09:40 util 100% mem 72563 MiB mine 1 | i03_s202 
+12-20 15:10:40 util 0% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:11:40 util 88% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:12:41 util 100% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:13:41 util 77% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:14:41 util 89% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:15:41 util 92% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:16:42 util 95% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:17:42 util 100% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:18:42 util 69% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:19:42 util 90% mem 72613 MiB mine 1 | i03_s202 
+12-20 15:20:43 util 87% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:21:43 util 97% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:22:44 util 86% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:23:44 util 90% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:24:44 util 81% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:25:45 util 89% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:26:45 util 75% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:27:45 util 99% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:28:46 util 51% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:29:46 util 81% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:30:46 util 85% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:31:46 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:32:47 util 68% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:33:47 util 81% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:34:47 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:35:47 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:36:47 util 92% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:37:48 util 86% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:38:48 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:39:48 util 89% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:40:48 util 88% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:41:49 util 72% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:42:49 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:43:49 util 82% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:44:50 util 75% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:45:50 util 68% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:46:50 util 90% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:47:51 util 87% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:48:51 util 62% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:49:51 util 90% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:50:52 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:51:52 util 88% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:52:52 util 100% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:53:52 util 89% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:54:53 util 89% mem 72753 MiB mine 1 | i03_s202 
+12-20 15:55:53 util 86% mem 72753 MiB mine 1 | i03_s202 

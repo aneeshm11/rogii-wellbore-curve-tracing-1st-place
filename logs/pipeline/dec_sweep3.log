@@ -1,0 +1,5 @@
+[w3 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.9107 | reweighted 0.8994 | bw:0.892 pal:0.850 rgb:0.913 rgba:0.956 | 37s
+[pad05_w3 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "pad": 0.5} | mean 0.9079 | reweighted 0.8963 | bw:0.886 pal:0.847 rgb:0.910 rgba:0.955 | 41s
+[pad1_w15 tau=0.35] DEC {"wide": 1.5, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "pad": 1.0} | mean 0.9071 | reweighted 0.8957 | bw:0.885 pal:0.849 rgb:0.909 rgba:0.954 | 49s
+[pad05_w09 tau=0.35] DEC {"wide": 0.9, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "pad": 0.5} | mean 0.9071 | reweighted 0.8958 | bw:0.885 pal:0.849 rgb:0.909 rgba:0.954 | 52s
+[pad1_w3 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "pad": 1.0} | mean 0.9073 | reweighted 0.8959 | bw:0.885 pal:0.849 rgb:0.910 rgba:0.954 | 52s

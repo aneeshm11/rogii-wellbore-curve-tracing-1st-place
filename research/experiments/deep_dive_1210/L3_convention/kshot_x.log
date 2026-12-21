@@ -1,0 +1,10 @@
+table (111442, 124), wells with folds 415 | 0s
+families >= 2 wells: 38 (358 wells) | ordered pairs 22086 | match rows 962944 | within thr 0.257 | 6s
+   [Xall] fold 0 fitted | 20s
+   [Xall] fold 0 gain share of the new features: kx_rate:0.0042 kx_cov:0.0036 kx_best:0.0095 kx_bestd:0.0050 kx_n:0.0049 | rank of kx_rate 33/103
+   [Xall] fold 1 fitted | 41s
+   [Xall] fold 2 fitted | 61s
+   [Xall] fold 3 fitted | 82s
+   [Xall] fold 4 fitted | 102s
+[Xall] AUC 0.97229 logloss 0.17607 | s2: AUC 0.97214 logloss 0.17548 | max |diff to s2| 3.97e-01 | 102s
+written /workspace/scratch/diag/L3_convention/kshot_x.parquet | 109s

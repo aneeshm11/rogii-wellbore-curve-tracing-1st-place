@@ -1,0 +1,24 @@
+single-curve windows (n_g = 1), TEST-weighted; total test loss 9.73
+                                          windows  wells  test_w  mean_S  test_loss_pts  share_of_all_test_loss
+cat                                                                                                            
+1 pred, WRONG curve (annot has no cand)       116      7  0.0103  0.0000         1.0316                  0.1060
+0 pred: dropped                                59      3  0.0068  0.0000         0.6849                  0.0704
+2+ pred, one paired                            58     16  0.0087  0.5751         0.4342                  0.0446
+0 pred: no cand                                65      3  0.0038  0.0000         0.3796                  0.0390
+1 pred, paired                               2187     81  0.1303  0.9805         0.2230                  0.0229
+2+ pred, none paired                            4      3  0.0009  0.0000         0.0875                  0.0090
+1 pred, WRONG curve (annot cand dropped)       17      3  0.0004  0.0000         0.0362                  0.0037
+single-curve window loss: top-5 wells hold 2.232 of 2.877 pts: {'fc78d0f2': 0.906, 'f8987ec5': 0.713, 'fff8a87b': 0.247, 'f2091ad8': 0.2, 'fb4c2baf': 0.166, 'fee92755': 0.153, 'f9a358ef': 0.077, 'f9deef4b': 0.058}
+excluding the 5 zero wells: 0.692
+
+count error n_pred - n_annot (clipped +-3), TEST-weighted
+      windows  test_w  mean_S  test_loss_pts
+cerr                                        
+-3         98  0.0142  0.6305         0.4942
+-2        140  0.0125  0.7259         0.4544
+-1       1224  0.0982  0.7709         2.5649
+ 0      11708  0.7611  0.9585         3.7151
+ 1       1171  0.0823  0.8566         1.3579
+ 2        226  0.0215  0.7474         0.6647
+ 3         83  0.0102  0.5733         0.4791
+windows with the right count but a wrong pairing (pairs < n_g): 537 test pts 2.163

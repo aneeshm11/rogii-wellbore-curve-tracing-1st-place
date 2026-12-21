@@ -1,0 +1,12 @@
+                     f  zfrac  z_home  z_mean  z_in  z_max   qual    msc  range     nz
+cls                                                                                   
+dip              0.915  1.000   0.826   0.824   1.0  0.968  0.988  0.889  257.0  208.0
+idle             0.963  0.994   0.770   0.760   1.0  0.960  0.992  0.900  136.0  216.0
+paired           0.999  1.000   0.946   0.942   1.0  0.984  0.994  0.895   75.0  216.0
+spurious inside  0.916  1.000   0.882   0.877   1.0  0.961  0.979  0.889   72.0  216.0
+f        AUC dip below paired 0.874 | cut that loses 0.3 % of the correct curves (0.388) catches 0.04 of the dips; 1 % (0.483): 0.15
+zfrac    AUC dip below paired 0.431 | cut that loses 0.3 % of the correct curves (0.000) catches 0.03 of the dips; 1 % (0.329): 0.21
+z_home   AUC dip below paired 0.842 | cut that loses 0.3 % of the correct curves (0.197) catches 0.02 of the dips; 1 % (0.355): 0.14
+z_mean   AUC dip below paired 0.845 | cut that loses 0.3 % of the correct curves (0.198) catches 0.01 of the dips; 1 % (0.356): 0.11
+z_in     AUC dip below paired 0.271 | cut that loses 0.3 % of the correct curves (0.000) catches 0.01 of the dips; 1 % (0.000): 0.01
+4s

@@ -1,0 +1,5 @@
+04:30:10 === ribbon (colour by colour) start | 60 regions | zoom 3 | cores [10, 15, 18, 19, 22, 28, 30, 32]
+04:30:10 preflight skipped OK
+04:30:11 model from /workspace/scratch/bundle/r53_s2000.pt step 2000 | zone head True | end head True
+04:30:12 colours listed in 0s | exact-colour regions 60 of 60 | (region, colour) crops 350 | colours per region 5.8
+04:54:39 === done 60 regions (350 colour crops) in 1467s

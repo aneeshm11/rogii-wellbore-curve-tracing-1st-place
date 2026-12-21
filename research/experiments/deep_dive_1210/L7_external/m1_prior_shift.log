@@ -1,0 +1,37 @@
+wells b12: 415 unfamiliar share 0.176 | test: 1000 unfamiliar share 0.302
+
+== b12 reliability of f (counted rows): bin -> n, mean f, paired rate
+                  n      f  paired
+b                                 
+[0.0, 0.05)   14275  0.018   0.036
+[0.05, 0.15)   4604  0.089   0.133
+[0.15, 0.25)   1690  0.192   0.245
+[0.25, 0.35)   1047  0.300   0.372
+[0.35, 0.45)    779  0.400   0.511
+[0.45, 0.55)    747  0.500   0.557
+[0.55, 0.7)    1272  0.631   0.645
+[0.7, 0.85)    2114  0.787   0.789
+[0.85, 0.95)   3606  0.912   0.882
+[0.95, 1.01)  64807  0.995   0.982
+
+== per stratum: b12 counted rows: n, mean f, paired rate (true prior), kept share; test (ALL rows, zone unknown) vs b12 ALL rows: mean f, kept share, EM prior
+mode fam  wells_b12  wells_test  b12_cnt_n  b12_cnt_meanf  b12_cnt_paired  b12_cnt_kept  b12_all_meanf  b12_all_kept  test_all_meanf  test_all_kept  test_EMprior  b12_cand_per_win  test_cand_per_win
+  bw fam         21         107       1826          0.855           0.853         0.873          0.824         0.848           0.723          0.740         0.698             4.297              4.175
+  bw unf         10          85        688          0.810           0.792         0.823          0.681         0.722           0.587          0.633         0.546             4.402              6.581
+ pal fam         12          83       1519          0.716           0.721         0.739          0.663         0.686           0.525          0.558         0.471             6.277              8.194
+ pal unf         13         101       1052          0.680           0.709         0.690          0.583         0.590           0.610          0.640         0.619             5.882              6.519
+ rgb fam        284         465      79724          0.792           0.792         0.802          0.757         0.773           0.739          0.750         0.735             7.203              7.045
+ rgb unf         45         104       8171          0.439           0.428         0.453          0.371         0.389           0.575          0.601         0.638             9.775              6.247
+rgba fam         25          43       1537          0.840           0.781         0.852          0.806         0.822           0.784          0.796         0.780             5.698              8.744
+rgba unf          5           8        424          0.768           0.752         0.781          0.728         0.736           0.465          0.470         0.404             4.167             10.641
+
+== share of candidates with 0.2 <= f < 0.6 (uncertain band), b12 all rows vs test all rows, per stratum
+bw    fam  b12 0.030  test 0.043
+bw    unf  b12 0.060  test 0.122
+pal   fam  b12 0.060  test 0.119
+pal   unf  b12 0.058  test 0.089
+rgb   fam  b12 0.048  test 0.038
+rgb   unf  b12 0.070  test 0.084
+rgba  fam  b12 0.037  test 0.033
+rgba  unf  b12 0.029  test 0.078
+ALL        b12 0.051  test 0.058

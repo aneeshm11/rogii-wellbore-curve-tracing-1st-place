@@ -1,0 +1,13 @@
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 1107 of 22415 candidates in routed wells
+16:23:57 ROUTE s13s_c04 DONE (fitted on 338729 candidates of 1474 wells -> /workspace/wo)
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 845 of 24899 candidates in routed wells
+16:24:03 ROUTE s12m_c10_c11 DONE (fitted on 350672 candidates of 1474 wells -> /workspace/wo)
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 952 of 21939 candidates in routed wells
+16:24:58 ROUTE s13s_c11 DONE (fitted on 338330 candidates of 1474 wells -> /workspace/wo)
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 987 of 22133 candidates in routed wells
+16:25:03 ROUTE s13s_c10 DONE (fitted on 345458 candidates of 1474 wells -> /workspace/wo)
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 1193 of 23397 candidates in routed wells
+16:46:05 ROUTE s13s_c05 DONE (fitted on 337686 candidates of 1474 wells -> /workspace/wo)
+routed wells: 99 of 1000 ({'pal': 60, 'bw': 35, 'rgb': 3, 'gray': 1}) | keep/drop decisions changed: 1133 of 20967 candidates in routed wells
+17:00:54 ROUTE s13s_d10 DONE (fitted on 335488 candidates of 1474 wells -> /workspace/wo)
+ROUTE BATCH1 DONE

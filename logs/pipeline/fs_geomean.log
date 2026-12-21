@@ -1,0 +1,39 @@
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+/workspace/rogii/work/tools/merge_dumps.py:98: RuntimeWarning: All-NaN slice encountered
+  spread = np.nanmax(cen, 0) - np.nanmin(cen, 0)
+415 wells, members 6 | candidates in 605424 -> clusters 120429 | seen by all members 86194 | errors 0 | 16s
+415 wells, members 6 | candidates in 605424 -> clusters 120429 | seen by all members 86194 | errors 0 | 17s
+415 wells, 120429 clusters, members 6; seen by: m0 0.85, m1 0.83, m2 0.85, m3 0.85, m4 0.82, m5 0.83 | all 0.72
+415 wells, 120429 clusters, members 6; seen by: m0 0.85, m1 0.83, m2 0.85, m3 0.85, m4 0.82, m5 0.83 | all 0.72
+[geo_mean_tol3] best tau 0.35 | mean 0.9149 | reweighted 0.9035 | bw:0.897 pal:0.852 rgb:0.918 rgba:0.956 | unfamiliar 0.8472 familiar 0.9294 | 42s
+[geo_mean_tol15] best tau 0.35 | mean 0.9149 | reweighted 0.9034 | bw:0.897 pal:0.852 rgb:0.918 rgba:0.956 | unfamiliar 0.8471 familiar 0.9293 | 44s
+GEOMEAN DONE

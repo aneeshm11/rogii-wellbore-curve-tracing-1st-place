@@ -1,0 +1,1 @@
+CC6_00                                   mean 0.9267 rew 0.9174 | bw:0.913 pal:0.875 rgb:0.929 rgba:0.964 || plain +0.335 +- 0.164 pt | rew +0.348 +- 0.133 pt | better 115 worse 159 | n 415 | per window: pairs 4.1573 missed 0.2445 spurious 0.2287 | raw 9.68 MB/well | 149s

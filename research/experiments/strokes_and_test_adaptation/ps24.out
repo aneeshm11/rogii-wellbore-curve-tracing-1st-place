@@ -1,0 +1,5 @@
+16:32:52 plain: val 415 wells -> 402 with pseudo-annotation | errors 0 | clean windows 12105/16161 | curves/well 7.4 | by mode {'rgb': 320,  | test 1000 wells -> 960 with pseudo-annotation | errors 0 | clean windows 29779/39259 | curves/well 7.4 | by mode {'rgb': 551,
+16:33:11 carve: val 415 wells -> 415 with pseudo-annotation | errors 0 | clean windows 15843/16161 | curves/well 8.4 | by mode {'rgb': 329,  | test 1000 wells -> 994 with pseudo-annotation | errors 0 | clean windows 38053/39259 | curves/well 8.7 | by mode {'rgb': 563,
+16:33:38 pseudo set s24_h06_l02: 1362 wells {'test': 960, 'val': 402} clean>=0.5 1124 clean>=0.2 1279
+16:33:38 pseudo set s24_carve: 1409 wells {'test': 994, 'val': 415} clean>=0.5 1395 clean>=0.2 1406
+16:33:38 PS24 DONE

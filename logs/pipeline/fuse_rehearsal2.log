@@ -1,0 +1,9 @@
+415 wells, 126096 clusters, members 2; seen by: m0 0.82, m1 0.93 | all 0.74
+[r2 only] best tau 0.4 | mean 0.9078 | reweighted 0.8964 | bw:0.888 pal:0.847 rgb:0.910 rgba:0.954 | 116s
+[a01 only] best tau 0.3 | mean 0.8964 | reweighted 0.8845 | bw:0.872 pal:0.837 rgb:0.898 rgba:0.949 | 228s
+[mean] best tau 0.4 | mean 0.9063 | reweighted 0.8940 | bw:0.882 pal:0.844 rgb:0.909 rgba:0.954 | 341s
+[w2:1] best tau 0.4 | mean 0.9080 | reweighted 0.8960 | bw:0.884 pal:0.847 rgb:0.911 rgba:0.955 | 450s
+[w3:1] best tau 0.35 | mean 0.9079 | reweighted 0.8963 | bw:0.886 pal:0.848 rgb:0.910 rgba:0.954 | 558s
+[present 2:1] best tau 0.5 | mean 0.9053 | reweighted 0.8928 | bw:0.881 pal:0.841 rgb:0.908 rgba:0.954 | 687s
+[present 2:1 solo0.7] best tau 0.45 | mean 0.9066 | reweighted 0.8941 | bw:0.881 pal:0.844 rgb:0.909 rgba:0.954 | 809s
+[max] best tau 0.5 | mean 0.9041 | reweighted 0.8920 | bw:0.881 pal:0.842 rgb:0.907 rgba:0.954 | 943s

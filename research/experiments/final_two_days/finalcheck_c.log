@@ -1,0 +1,13 @@
+{
+"file": "subs/s95c_pool/submission.csv.zip",
+"ids_ok": true,
+"wells": 1000,
+"empty": 0,
+"curves_max": 28,
+"points_max": 4586982,
+"points_mean": 1117887,
+"raw_gb": 14.275,
+"zip_gb": 0.701,
+"csv_md5": "0f00fc052ce46705b4db3fccd45935d6",
+"seconds": 195
+}

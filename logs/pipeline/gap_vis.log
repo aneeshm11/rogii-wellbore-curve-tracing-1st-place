@@ -1,0 +1,21 @@
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/gap_vis.py:27: RuntimeWarning: All-NaN slice encountered
+  oth = np.delete(cm, i, 0); dmin = np.nanmin(np.abs(oth - cm[i][None]), 0) if len(oth) else np.full(H, np.inf)
+146 wells, 1650 ribbon strands with a pure colour | 6s
+rows annotated 2405550 | rows inside gaps 67181 (0.027 of the span rows) | strands with at least one gap: 0.19
+own colour visible on annotated rows: 0.817 | on gap rows: 0.507
+annotated although the colour is hidden: 439818 rows (0.183 of annotated) | gap although the colour is visible: 34092 rows (0.507 of gap rows)
+strands with gaps: 317 | their gap share 0.140 | visible on gap rows: quartiles [0.1, 0.44, 0.76]

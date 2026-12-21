@@ -1,0 +1,64 @@
+{
+ "spec": {
+  "repfix": true,
+  "strip": {
+   "dir": "/workspace/scratch/fx/strip_x1_t",
+   "thr": 0.2,
+   "mode": "comb",
+   "m": 6,
+   "lim": 46,
+   "rep": 1,
+   "rep_pad": 28
+  },
+  "altl": {
+   "dir": "/workspace/scratch/fx/alt_accr_t",
+   "pad": 8
+  },
+  "jl": {
+   "dir": "/workspace/scratch/fx/join_p2_t",
+   "thr": 0.4
+  },
+  "th": {
+   "feat": "/workspace/scratch/fx/th_test",
+   "p": "/workspace/scratch/fx/th_p_t",
+   "K": 6.5,
+   "top": 0.12
+  },
+  "rk": {
+   "feat": "/workspace/scratch/fx/rk_testA",
+   "p": [
+    "/workspace/scratch/fx/rk2A_t/o0",
+    "/workspace/scratch/fx/rk2A_t/o1",
+    "/workspace/scratch/fx/rk2A_t/o2"
+   ],
+   "c0": 0.02,
+   "top": 0.18
+  },
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 8.5,
+  "wgam": 0.5,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 1110490.261,
+ "vertices_max": 4574866,
+ "raw_bytes": 14177200993,
+ "zip_bytes": 696223813,
+ "md5": "106aadfaf11f8ea1993f2443d1ae058e",
+ "builder": "fastbuild"
+}

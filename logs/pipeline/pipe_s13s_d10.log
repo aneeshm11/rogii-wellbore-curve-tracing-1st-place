@@ -1,0 +1,11 @@
+16:37:55 val merged: 415 wells, members 1 | candidates in 112760 -> clusters 112760 | seen by all members 112760 | errors 0 | 5s
+16:39:14 val table: 415 wells (dump files 415), 111442 candidates, counted by the metric 92643, paired share 0.775, 1s
+16:46:03 held-out CV: BEST s2 tau 0.3: mean 0.9158 reweighted 0.9044 | raw tau 0.6: mean 0.9121 reweighted 0.9013
+[s2 tau=0.35] mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957
+16:59:08 test merged: 1000 wells, members 1 | candidates in 267617 -> clusters 267617 | seen by all members 267617 | errors 0 | 12s
+16:59:59 test table: 1000 wells (dump files 1000), 263334 candidates, counted by the metric 0, paired share nan, 2s
+fitted on 92545 candidates of 415 wells -> /workspace/rogii/subs/s13s_d10/stage2.txt
+scored 263334 candidates of 1000 wells; mean s2 0.702, share >= 0.4: 0.715
+{'ok': 1000} | empty wells: 2 | curves/well mean 6.6 max 25 | pts/well mean 181227 max 1137087
+/workspace/rogii/subs/s13s_d10/submission.csv.zip: 507.0 MB, 1000 wells, col s2 tau 0.35 {}, 244s
+17:04:27 PIPE s13s_d10 FINISHED

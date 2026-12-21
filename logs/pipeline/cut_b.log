@@ -1,0 +1,2 @@
+[cut_rule_all tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/tiff/cut_rule_all.parquet", "cut_x": false} | mean 0.9125 | reweighted 0.9010 | bw:0.893 pal:0.850 rgb:0.915 rgba:0.956 | 42s
+[cut_all tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/tiff/cut_all.parquet", "cut_x": false} | mean 0.9053 | reweighted 0.8957 | bw:0.893 pal:0.850 rgb:0.906 rgba:0.956 | 43s

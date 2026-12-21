@@ -1,0 +1,337 @@
+==========================================================================================
+VERIFY L7_external — adversarial verification. Re-ran every measured finding with independent code in /workspace/scratch/diag/L7_external/verify/: v0_pairs, v1_f4, v2_lb, v3_xwell, v4_em, v5_dec (one official-metric run, tag L7v_em_w_0p25, cpu.sh 8), v6_calib and v7_boot (.py + .log). Also checked the web claims with direct page fetches. Verdict: the two transductive refutations (F2, F3) and the leaderboard analysis (F5, F6) hold up. F4's -0.3 pt implication is not supported and contradicts the team's own later measurements. F1's 'no public notebooks' is wrong by the team's own snapshot. F7 rests on a misread oracle. The single breakthrough candidate is over-estimated against an existing A/B test.
+- L7-F1 PARTLY | Confirmed:
+- The GitHub repo reports 0.7978 public (Curve2Former + ConvNeXt with a crowding router).
+- Its docs/dead-ends.md records small-screen gains that reversed, e.g. 'Detector adaptation gained 0.01069 on its screen and lost 0.04126 on confirmation'.
+- holys519 returns 404.
+- The host reply in 760111 (saved copy) matches: 'people sometimes make mistakes ... fb4c2baf ... part of [the challenge]'.
+
+Wrong or unverifiable:
+- 'No public notebooks' cannot have been read from the page. The Kaggle Code tab returns an empty JavaScript shell to a fetcher (title only).
+- The team's own Kaggle-CLI snapshot of 12-04 lists 3 public notebooks: a U-Net baseline (44 votes), 'U-Net + Pixel Embeddings | LB 0.5999' and a Curve-PQ validation benchmark, plus a metric notebook (/workspace/rogii/research/notebooks/kernels_list_clean.csv).
+- The new 4th forum thread is unverifiable (JavaScript-rende
+   corrected: Public notebooks: at least 3 (CLI snapshot 12-04), best stated public score 0.5999; not zero.
+- L7-F2 CONFIRMED | Fully reproduced.
+- My regenerated em_w_0p25 column matches the analyst's to 8.4e-8 (v4_em.py).
+- My own official-metric run gives per-well scores identical to the analyst's file (max |diff| 0.0): 0.9188 / 0.9074, paired -0.052 ± 0.045 plain, -0.067 ± 0.039 reweighted (v5_dec.log).
+
+Label-based check on 94,941 counted rows (wrong decisions at 0.35 / log-loss):
+- f: 5,122 / 0.1719.
+- Blend 0.25: 5,171 / 0.1735. Blend 0.5: 5,312. Full: 5,927 / 0.2095. Per (well, track) full: 6,050 / 0.2888.
+
+Robustness variants are all worse (5,171-6,024 wrong): training prior 0.759 (counted rate), a per-mode prior, MAP-EM with a Beta prior (a0 = 20 or 100).
+
+Only blends 0.5 (-0.255 ± 0.087) and 1.0 (-1.55 ± 0.38) are individually significant; the 0.25 bootstrap 95 % interval [-0.142, +0.039] includes 0.
+
+Provenance nit: m2_em_table.py on disk writes 'em_w_0.25' but the artifact has 'em_w_0p25'. The script
+   corrected: Blend 0.5: -0.255 ± 0.087 plain, -0.261 ± 0.112 reweighted (not stated by the analyst).
+- L7-F3 CONFIRMED | An independent vectorised re-implementation reproduces f_nb to 1e-15: 86.9 % of rows, 358 wells, AUC 0.9715 / 0.7308 / 0.9630 (v3_xwell.py).
+
+A stronger test than a fixed blend (grouped 5-fold logistic stacking of logit f + logit f_nb) adds nothing:
+- AUC 0.97348 → 0.97336.
+- Log-loss 0.16090 → 0.16099.
+- Wrong decisions at equal kept share 5,126 → 5,154.
+- Coefficient on logit f_nb 0.047.
+
+Caveat the analyst understated: only 1,277 of 10,335 counted rows of unfamiliar wells (12.4 %) have look-alikes in b12. So the test has almost no power in the rare families that F4 flags, where the test set has many more same-family wells than b12 (e.g. palette 869 px: 28 test vs 3 b12). 'Conclusive' applies to familiar families only. The upward-leak argument is correct in direction.
+   corrected: Stacked out-of-fold AUC 0.97348 (f) vs 0.97336 (f + f_nb); unfamiliar rows with look-alikes 1,277 / 10,335 = 12.4 %.
+- L7-F4 PARTLY | Reproduced (v1_f4.py, v6_calib.py, v7_boot.py):
+- 249 + 173 = 422 test wells in families with ≤ 2 b12 wells; 88.8 % and 43.9 % of them have fewer than 20 training wells.
+- Error share 0.486 by row sums. With the metric's equal weight per well it is 0.534, larger not smaller.
+- The uncertain-band doubling survives b12's small samples: bw unfamiliar 0.122 vs 0.060 (b12 95 % interval 0.024-0.098); palette familiar 0.119 vs 0.060 (0.037-0.083).
+- Realised 5,122 vs expected 3,676 wrong decisions.
+
+Corrections:
+- Calibration has two exceptions, not one: rgba familiar +5.9 pt and palette unfamiliar -2.9 pt.
+- Over-confidence is at both ends: below f = 0.05, 517 realised vs 251 expected. About 40 % of the 1.39× excess lies below the threshold (missed annotated curves).
+
+Not supported:
+(a) 'Test runs about 7 % above' is noise: b12 reweighted by mode × familiarity is 0.404, stratified bootstrap 95
+   corrected: Error share in ≤ 2-b12-well families: 0.534 (equal-well weighting) vs 0.486. Expected-error shift: +7 % but P = 0.16 (b12 95 % interval [0.351, 0.461]). Second-stage family-coverage cost on test ≈ 0.02-0.03 pt, not -0.3 pt; recoverable ≈ +0.01 pt, not +0.04. b12 mode × familiarity reweighted 0.9029 vs board 0.9070.
+- L7-F5 CONFIRMED | Reproduced:
+- Public-gap SDs 0.10 / 0.18-0.20 / 0.29 pt.
+- Level SD 1.11 pt.
+- 0.40 pt from research_log line 1641 (per-well SD of the difference 0.070 → 7.0/√300).
+
+P(leader ahead on the private board), my recomputation (v2_lb.py):
+- With the analyst's model, 0.77-0.92 (net inflation 0-0.2 pt; SD 0.40, or 0.48 = 7 × √(1/300 + 1/700), the correct SD for the public-minus-private gap).
+- Adding the cross-team winner's curse (Tweedie shrinkage from the density of board scores) leaves a lead of +0.43 to +0.60 pt, P ≈ 0.86-0.93.
+- So 'about 0.85' is fair.
+- Second place: P ≈ 0.63-0.71.
+
+Caveats:
+- 'Board ≈ reweighted - 0.1 pt, so calibrated' is not a calibration test. A single pipeline's public level vs the full test has SD ≈ 0.77 pt (16 pt × √(1/300 - 1/1000)). Only paired deltas test transfer: b12 predicted submission 10 exactly and under-called submission 11 by 0.18 pt.
+- Nit: m3 draws iid
+   corrected: P(leader ahead on private) 0.77-0.92 (analyst model), 0.86-0.93 (with cross-team shrinkage). Correct SD of the public-vs-private gap: 0.48 pt for a 7 pt per-well SD (0.35 for 5 pt). Public level vs full test: SD ≈ 0.77 pt.
+- L7-F6 CONFIRMED | History reproduces from the snapshots (v2_lb.py, no names printed):
+- Leader: 0.9033/56 → 0.9047/60 (12-08 08:33) → 0.9125/66; last submission 12-09 02:59.
+- Rank 7: 0.8809 → 0.9051. Rank 9: 0.8873 → 0.9042.
+- 15 teams are at 0.90 or above.
+
+Added check: the leader's team has 1 member in every snapshot, so no team merge explains the jump.
+
+Probing arithmetic re-derived from the metric: 2.85/3.5 = 0.814 → 2.85/3 = 0.95, i.e. +0.05 to +0.136 per well, /300 = +0.00017 to +0.00045 on the public mean.
+- L7-F7 PARTLY | All seven CULane rows (mF1 / F1@50 / F1@75) match the CLRNet text exactly (dl/clrnet/clrnet.txt lines 339-361).
+
+The premise misreads the team's oracle:
+- 'A 3 px shift is free' (research_log line 79) shifts the ground truth against itself.
+- For the model's actual predictions, a 2 px shift costs 0.8-2.0 pt and 3 px costs 3.5-6.7 pt ('the score is fragile', lines 597-598).
+- 4.8 % of predicted length lies beyond 4 px.
+- Repairing the 4-8 px near-misses alone is worth +0.88 / +0.93 pt (line 1965), the largest single geometry block.
+- The log attributes about 80 % of that block to identity inside bundles, and the jitter test bounds pure quantisation at about 0.1 pt. So 'nearly saturated' holds only for grid resolution, not for localisation in general.
+- A per-instance row-wise x head (CondLaneNet/CLRNet style with offset regression and Line-IoU) targets exactly this near-miss band; the ana
+   corrected: Localisation is fragile, not saturated: near-miss (4-8 px) repair +0.88 / +0.93 pt; prediction shift of 2 px costs 0.8-2.0 pt.
+- L7-F8 PARTLY | Mostly confirmed by direct fetches:
+- 2nd place: 6-model ensemble 23.37 vs best single 23.10; training labels replaced by source signals 21.67 → 22.49 dB; at most 2 px per column with sub-pixel split.
+- 5th place: docs/ABLATION_STUDY.md shows 512 → 1024 px as the largest gain (22.90 → 23.57, +0.665).
+- 1st place: 10 models; 5056×1280 / 2528×1280 inputs; TTA +0.07; Einthoven correction +0.06; remapping from high vs low resolution 23.834 vs 21.267 on one image; synthetic blank images.
+- In-house ConvNeXt-B 4:1 fusion 0.9109 / 0.8996 vs 0.9108 / 0.8994 confirmed (research_log lines 1560-1562).
+
+Errors:
+- The 1st-place table lists 6 backbone families, not 7.
+- The writeup gives no units for +0.07 / +0.06.
+- The Q7 claim that ECG 4th place used self-supervised pretraining could not be found (unverifiable).
+   corrected: 1st place: 10 models from 6 backbone families.
+- L7-F9 CONFIRMED | Core numbers confirmed from the ChartZero paper (arXiv 2605.05820):
+- IoU 0.82 vs LineFormer 0.68 vs SAM 3 0.28.
+- Instance swaps at sharp overlaps in 4.2 % of charts, merges or phantoms in clustered curves in 3.9 %.
+- Trained on 100,000 synthetic charts.
+
+The '40 % confident mistakes' figure matches research_log line 1658. The well-log conference papers (OnePetro, EarthDoc) were not checked.
+- L7-F10 PARTLY | Rule citations match the saved rules page: B.6.b 'External Data and models is acceptable unless specifically prohibited'; C.4.b no hand labelling or human prediction of test records. AGENTS.md lines 119 and 123 also match.
+
+The ceilings are estimates, not measurements:
+- 'Hand-labelling ≈ 0.95' ignores that a human could also fix the obvious keep/drop errors (spurious 'off' +1.02, duplicates +0.27 in the oracle ladder), so it is probably a low estimate.
+- 'Reachable compliantly' rests on oracle headroom, which shows headroom exists, not that it can be reached.
+- The board dynamics are the stronger support: steady climbs, 15 teams at 0.90 or above, no merge, too few submissions for probing.
+MISSED: F1 was contradicted by the team's own Kaggle-CLI snapshot: /workspace/rogii/research/notebooks/ holds 3 public notebooks (best stated 'LB 0.5999') plus a metric notebook. The Kaggle Code tab is a JavaScript shell to fetchers, so 'No notebooks found' is not evidence.
+MISSED: The local-to-board LEVEL comparison is not a calibration check. The public-draw SD of one pipeline's level vs the full test is about 0.77 pt. b12 scores 0.9080 reweighted by mode and 0.9029 by mode × familiarity, against a board of 0.9070, and the board cannot say which reweighting is right. The private level may sit about 0.4-0.5 pt lower for everyone. Only paired deltas are informative (v1_f4.log).
+MISSED: The team's own d10-era measurements bound F4. Leave-family-out costs 0.07/0.08 pt (research_log line 2064) and the mode-out proxy about -0.1 pt per mode-absent well (line 2832). F4 used the outdated submission-9 value of +0.29.
+MISSED: The closest existing test of the breakthrough candidate (g31_cst: hard wells in self-training, same parent and seed as e21) gave +0.023 ± 0.105 plain / +0.084 ± 0.140 reweighted on b12. On the board it moved 0.9065 → 0.9070, and 0.9067 at double weight (no dose-response). The log also records self-training returns of '+0.15 per cycle and falling'. The +0.2 pt estimate borrows +0.27/+0.32 from different steps (the first long self-training run, and a 3-model fusion).
+MISSED: The near-miss block (4-8 px, +0.88/+0.93 pt if repaired, research_log line 1965) is the natural target of the lane-detection lesson: per-instance row-wise x heads with sub-pixel offsets. F7 dismissed it on a misread oracle.
+MISSED: f is over-confident at both extremes. About 40 % of the 1.39× excess in wrong decisions lies below the threshold (missed annotated curves), not only at the top (v6_calib.log).
+MISSED: Cross-team winner's curse (empirical-Bayes shrinkage of board scores) was not considered. I computed it: lead +0.43 to +0.60 pt, P(ahead) 0.86-0.93, so the analyst's conclusion holds (v2_lb.log).
+MISSED: The leader's team-member count stayed at 1 in every snapshot, so a team merge does not explain the +0.78 pt jump.
+MISSED: Within the annotator-convention sub-lens, latent-annotator models (Dawid-Skene, crowd layers) and a transductive second stage fitted on test pseudo-labels per family were not considered. They are untested here; given F2, F3 and the family-prior null, the expected gain is low.
+==========================================================================================
+VERIFY Adversarial verification of L8_testside (the test set seen through our own predictions). Every key number was re-derived by my own scripts in /workspace/scratch/diag/L8_testside/verify/ (v1_estimates, v2_ladder_cells, v3_misc, v4_support, v5_testmix, v6_hybrid_dr, v7_paired_cell, v8_offset_diff, v9_ladder_wells; each has a .log). All runs were CPU only, light, on taskset cores 30-33, with nothing written outside the verify directory. The analyst's per-well statistics reproduce exactly (max difference 0) and there is no label leakage into the predictor. The arithmetic is sound. The main problems are omitted estimators, missing standard errors, the wrong null in the support test, and one central inference ('the deficit is not keep/drop') that our own oracle ladder contradicts.
+- L8-1 PARTLY | Reproduced exactly (v1): mode-reweighted 0.9080; mode x familiarity cells 0.9025; ridge_small 0.8981; KFold stratified DR 0.8948-0.8969 (ridge only; the analyst's 4-model ensemble gives 0.8956-0.8999).
+
+Problems:
+(i) Selective reporting. The analyst's own predict_wells.log also measured an importance-weighted mean of 0.8625 (bootstrap SE 4.1 pt, ESS 177) and a global DR of 0.8779; support.log gives a raw kNN of 0.9166 (b12 LOO bias +1.07 pt). All three were dropped from the 'seven estimators' without comment. Excluding them is defensible: with a random 300-well public split the board rejects IW at 5.7 SE and global DR at 3.7 SE, and IW on mode + familiarity alone gives 0.9047. But it should have been stated.
+(ii) The cell-reweighting estimators have bootstrap SE 1.1-1.2 pt (not reported). That is larger than the claimed 0.3-1.1 pt gap to the board.
+(iii) DR depends on the CV scheme. Grou
+   corrected: Board-combined full-test mean 0.904-0.906; expected private 0.902-0.905 (-0.2 to -0.5 pt vs public, SD 0.8-0.9 pt). Cell-reweighting SE 1.1-1.2 pt. Hybrid DR 0.8984 +- 0.0082. Omitted: IW 0.8625 +- 0.041, global DR 0.8779, kNN 0.9166. Public-subset SE 0.68-0.79 pt.
+- L8-2 CONFIRMED | All counts and sums were recomputed from scratch (v3) and match:
+- 249 test wells in families with no b12 well: 3.69 of 9.69 pt.
+- 76 wells with no training family: 1.29 pt.
+- Scanned: 380 wells, 4.63 pt.
+- Unfamiliar: 302 wells, 4.29 pt.
+- Scanned-unfamiliar: 190 test wells against 23 b12 wells, 2.73 pt.
+
+Caveat: the family and cell attribution comes from a predictor with out-of-fold R2 of only 0.15-0.18 that under-predicts the scanned deficit (extrapolation captures about 0%). The per-family split therefore carries model error, and the scanned share is, if anything, understated.
+- L8-3 PARTLY | The cell means are reproduced but the inference is weak (v4).
+
+Family-cluster bootstrap of the test minus b12 differences:
+- bw unfamiliar: expected errors +0.20 [95% -0.06, +0.47], clean share -0.09 [-0.26, +0.09], count instability +0.22 [-0.02, +0.48]. None is significant.
+- pal familiar: expected errors +0.50 [+0.30, +0.97], clean share -0.28 [-0.55, -0.15]. Significant, but b12 has 2 families in this cell against 3 on test (pal_869 is 34% of the test cell; pal_1010 has no b12 well), so this is family composition.
+- pal unfamiliar: count instability +0.31 [+0.07, +0.57]. Significant.
+
+Domain classifier within each mode on confidence-only statistics (no mode, familiarity or member-spread features): AUC rgb 0.512, bw 0.502, pal 0.558, all at the permutation null (95th percentile 0.54-0.63). Only pal familiar (0.667) and rgb unfamiliar (0.603, where test is MORE confident) exceed it. Th
+   corrected: No significant within-cell shift for bw. The pal familiar shift is a 3-family composition effect. Out-of-support null is about 7%, p about 0.07-0.08 for bw and pal.
+- L8-4 PARTLY | Numbers reproduced:
+- Fit on rgb/rgba, predict bw/pal: predicted minus actual +4.6 pt (bootstrap SD 2.6); share of the deficit captured has median -0.03, 90% interval [-1.16, 0.38] (v5).
+- Fit on familiar, predict unfamiliar: 29-58% captured, not 40-60%.
+- The calibration table is identical.
+
+Problem (i): 'kept precision 0.95-0.96 in every group' is false. rgb/a unfamiliar is 0.905. Averaged per well, kept precision is 0.894 (rgb/a unfamiliar) and 0.904 (scanned unfamiliar) against 0.949 and 0.968 in the familiar cells (v2).
+
+Problem (ii): the core inference 'the missing loss is coverage, tracing and zero wells, NOT keep/drop' is not supported. Source: the oracle ladder of the fused pipeline from lens L2 (ladder_f; base correlates 0.9995 with the official per-well score).
+- rgb/rgba unfamiliar: deficit against rgb/a familiar is 6.03 pt = selection 4.09 + tracing 1.61 + coverage 0.36. Thi
+   corrected: Test-mix oracle gains: keep/drop 4.07 +- 0.67, tracing 2.59, coverage 2.66. rgb/a unfamiliar deficit is 68% keep/drop. The scanned-unfamiliar split cannot be resolved on 23 wells. Per-well kept precision in unfamiliar cells about 0.89-0.90.
+- L8-5 CONFIRMED | Reproduced (v3, v5):
+- Spearman of disagreement with predicted loss 0.503 / 0.504; mean disagreement 0.0052 / 0.0072.
+- 'About 200 wells' fits: 409 / 435 wells differ at all, 165 / 197 by more than 1%, and the top 200 wells hold 84.5% / 84.6% of the disagreement.
+- The 2-3x over-representation holds for pal_869 and pal_909, but pal_1010 is only 1.3-1.5x.
+- A direct bound from the actual test files: the SD of the 14-vs-15 difference is <= 0.063 pt (public vs full test) and <= 0.089 pt (public vs private), consistent with the b12-proxy figure of 0.03-0.10 pt.
+   corrected: pal_1010 over-represented 1.3-1.5x, not 2-3x.
+- L8-6 CONFIRMED | The correlation of 0.028 reproduces on 379 wells (0.031 on absolute ratios).
+
+Extended check: a multimodal-aware version, the distance from our kept count to the nearest count used by >= 10% of the family's training wells, detects count mismatch with AUC of only 0.552 (v3, v4). Its Spearman with the score (-0.29) is fully absorbed by the existing predictor: Spearman with the out-of-fold residual is 0.035. The refutation stands, now also for multimodal family priors.
+- L8-7 PARTLY | The mechanism reproduces: 6 three-curve wells, 4.74 curves kept per window, score 0.823, together 0.26 pt of b12's mean loss.
+
+The 'hidden' size does not:
+- Half of the -4.2 +- 2.5 pt residual is one well, fab67445 (s 0.114 vs predicted 0.942, kept precision 0.18, recall 0.19). That is a wholesale wrong-curve failure, not the 3-5-curve regime.
+- Without it the residual is -2.15 +- 1.42 pt, and the median residual is +0.75 pt.
+- rgb_1650 was picked as the minimum of 15 families. Its z of -1.69 matches E[min of 15 N(0,1)] = -1.74, exactly what chance produces.
+- Random-effects shrinkage gives -1.69 pt, i.e. 0.12 pt of hidden test loss (0.16 +- 0.10 pt without the outlier), not 0.31 +- 0.18 (v3).
+   corrected: Hidden test loss in rgb_1650 about 0.12-0.16 pt, not 0.31.
+- L8-8 PARTLY | The 3 near-empty wells reproduce: empty share 1.0 / 0.86 / 0.83, fill on 59 / 25 / 20 windows, predicted 0.37-0.38. raw_14afc824.png does show the same log printed twice.
+
+But 'empty windows are 3x more frequent on test' comes entirely from these 3 wells: the window share is 0.0039 vs 0.0012, and 0.0012 vs 0.0012 (ratio 1.0) without them. Wells with at least one empty window: 2.9% vs 1.4%.
+
+The upper bound for a perfect rescue is 3 x 0.63 / 1000 = 0.19 pt, slightly above the analyst's 0.15.
+   corrected: Empty-window ratio 1.0 without the 3 wells. Bound <= 0.19 pt.
+- L8-9 PARTLY | Reproduced (v3):
+- Independent trainings: per-well SD of the difference 0.052 / 0.060; SD public-minus-private 0.36 / 0.41 pt; SD public-minus-full 0.25 / 0.29 pt.
+- E[max of 16 / 66 N(0,1)] = 1.765 / 2.354.
+- The worst 5% of b12 wells hold 34.5% of the loss and the predicted-worst 5% capture 13.2%; the two sets overlap in only 5 of 21 wells.
+
+The framing is overstated. '+0.55 pt is 1.4 SD, within reshuffle noise' tests the wrong quantity. The lead is 1.6-2.2 SD of the public-vs-full noise of a difference.
+- P(we finish above the leader on private, flat prior) = 6-14% for a per-well SD of 0.052-0.060, with a 0-0.1 pt selection correction. It reaches 16-21% only if a foreign pipeline's per-well SD were 0.08.
+- Against the 2nd team: 23-39%.
+- The selection differential is 0.10 pt at sigma 0.18 pt and 0.15-0.17 pt at the sigma of independent pipelines.
+
+The compliance reading holds: a 0.55 
+   corrected: P(private rank above leader) about 0.06-0.14; P(above 2nd) about 0.23-0.39. Selection differential 0.10-0.17 pt.
+- L8-10 CONFIRMED | Reproduced: at equal fused score the member std is lower on test by 4% (f in [0.2, 0.6): 0.2432 vs 0.2541) and by 11% (f in [0.35, 0.95): 0.1523 vs 0.1707).
+
+I also checked a confound the analyst did not. Self-training is symmetric: the pseudo-label sets of all five members (s11 / s13 / s14 / s14_carve, wells.parquet) contain 397-415 b12 wells and 962-994 test wells, so self-training does not cause the gap. The analyst's attribution to out-of-fold versus final second-stage fits is plausible but untested. The effect on the estimates is negligible (0.0001).
+- Q5(1) / breakthrough-1 premise: 'b12 SE for the scanned-unfamiliar cell is 7-9 pt, so no scanned lever can be validated' REFUTED | This confuses the SE of a cell MEAN (5.6 pt here) with the SE of a PAIRED difference between two variants on the same wells. Across 5 existing pairs of our pipelines, the paired per-well SE inside the 23-well scanned-unfamiliar cell is 0.19-1.68 pt. The minimal detectable effect (2 SE) is therefore 0.4-3.4 cell pts, or 0.07-0.64 test-weighted pts (v7).
+
+b12 can rank scanned levers worth >= ~0.3-0.6 test-weighted pt with paired tests. The only remaining concern is representativeness, and v4 finds a significant within-cell shift only in pal familiar (composition) and in pal-unfamiliar count instability.
+   corrected: Paired MDE on 23 b12 scanned-unfamiliar wells: 0.07-0.64 test-weighted pt.
+- Breakthrough-1 feasibility (hold out half of the scanned training families) PARTLY | b01-b11 hold 5,498 wells, of which 528 are scanned (9.6%) in 92 families. A random half of those families holds about 268 wells on average (4.9% of training), close to the analyst's 'about 300' and 'about 6%' (v5).
+
+Caveat: the held-out wells would have familiarity 0 for the fold model, which is harsher than the test's scanned-unfamiliar cell (mostly 1-19 training wells). Given the paired-SE result above, this set adds power but is not a prerequisite.
+   corrected: About 268 wells (4.9%).
+MISSED: Which error class holds the test-side loss. The oracle ladder of the fused pipeline already exists (L2_lossmap/ladder_f). Re-weighted to the test mode x familiarity mix (v5), perfect keep/drop is the largest block: +4.07 +- 0.67 pt. Perfect tracing is +2.59 +- 0.15 pt, coverage +2.66 pt, and '+dropped' alone (annotated candidates our second stage dropped) +1.70 +- 0.57 pt. The analyst's bleed map (Q10) names coverage and tracing as 'the substantial gains' and dismisses keep/drop; for rgb/rgba-unfamiliar wells (68% of their deficit) and for the zero well that dominates b12 palette, the second stage is the lever.
+MISSED: The scanned-unfamiliar b12 cell (23 wells) is dominated by 3 catastrophic wells (v9). One is f8987ec5, a palette well at s = 0 with all annotated curves dropped; the others are 1-2 wells with no candidates. The cell mean, the DR residual (-3.7 to -5.3 pt) and every test-loss figure for the 190-well test cell hinge on them. Per-well medians show only a tracing excess (2.8-3.5 pt vs 1.45). None of this fragility is disclosed.
+MISSED: The second stage is under-confident in its lowest score bin, most of all in scanned-unfamiliar wells. Among candidates with f <= 0.2, 12.3% are annotated against a mean f of 0.046 (2.7x); rgb/a familiar is 1.7x (from calib_mode.log). Recall lost to dropping is twice as high in unfamiliar cells (4.5-4.8% vs 2.3-2.5% of annotated curves), and unfamiliar windows carry 3.0 curves instead of 5.4, so each drop costs about 1.7x more. This is a recall leak concentrated in the cells that are 3-8x over-represented on test.
+MISSED: Paired-difference precision on b12 (v7). With paired tests the 23 b12 scanned-unfamiliar wells detect cell effects of 0.4-3.4 pt (0.07-0.64 test-weighted pt). The 'b12 cannot validate scanned levers' conclusion, and the need for a new validation set as a prerequisite, rest on using the SE of the cell mean.
+MISSED: The board is a measurement and should be combined with the b12-based estimate, not merely compared with it. The combined full-test mean is 0.904-0.906 and the expected private 0.902-0.905 (0.2-0.5 pt below public, SD 0.8-0.9 pt). The estimators that disagree strongly with the board (IW 0.8625, global DR 0.8779) were measured but omitted, and that should be disclosed.
+MISSED: The DR residual correction must match each test well's family status. Using GroupKFold-by-family residuals alone shifts DR to 0.9085 (+1.1 pt), because leave-family-out fits are biased by +1.2 pt. The hybrid (KFold for the 751 wells in b12 families, GroupKFold for the 249 without) gives 0.8984 +- 0.0082 and validates the analyst's range, but the analyst never checked this sensitivity.
+MISSED: Symmetry of self-training. All five fusion members were trained on pseudo-labels of 397-415 b12 wells and 962-994 test wells. Test-side confidence statistics are therefore comparable with b12's in this respect, a check that underpins the whole lens and was not made.
+MISSED: Statistical tests for the within-cell 'test looks harder' claims. With a family-cluster bootstrap, all of the bw claims are insignificant. pal familiar is a composition effect of 3 families (pal_869 / pal_1010 / pal_909). Within each mode, confidence-only domain AUCs are at the permutation null (0.50-0.56).
+==========================================================================================
+VERIFY L6_audit — adversarial verification of the experimental-history audit. All checks are in /workspace/scratch/diag/L6_audit/verify/ (v_gpu.py, v_pairs.py, v_st_dose.py, v_bw.py, v_c08.py, v_c08_mix.py, v_generic_ft.py). Sixteen new per-well official-metric files are in /workspace/scratch/dec/L6v_*.parquet. They come from dec_eval runs through cpu.sh, 8 cores, one at a time, on runs/merged/{chk1_c03,c07,c08; s13s_c04,c05,c10,c11,d10; s15s_d11,d12; s17s_e21,e22; s19s_g31}. Each run reproduced the score the log reports for it. The analyst's scripts (power, neff, st_history, cfg_scan, draw_share, gpu_hours, occupancy, outcome) all re-run with identical numbers. Where findings fail, the problem is interpretation, internal contradictions and evidence picked from the wrong control, not arithmetic.
+- L6-F1 PARTLY | Reproduced exactly with power.py and neff.py: n_eff 274; reweighted MDE80 0.48-0.66 for lineage pairs and 0.93 for S vs B; same-fold keep/drop tests 0.07-0.20.
+
+What fails:
+(1) In ledger.csv, 10 of the 15 'under-powered' experiments have expected effect 'not stated'. 'Expected effect below MDE' is therefore the analyst's own post-hoc label, not a property of the experiments.
+(2) 'Decided by noise' does not fit E10. ConvNeXt-B minus c03 is -0.83 +- 0.33 (z -2.5). B minus c01_r3 is -0.47 +- 0.28, with a 95 % upper bound of +0.08. E34 does not fit either: e21 minus d10 is -0.20 +- 0.11 (z -1.8).
+(3) 'The log never computed an MDE' is wrong in substance:
+- l.1159: 73 unfamiliar wells cannot resolve effects below about 1.5 pt;
+- l.1238: b12 measures first-stage changes to about 0.4 pt;
+- l.1469: differences below about 0.2 pt cannot be resolved;
+- l.1669: the harness resolves 0.15-0.2 pt.
+The
+   corrected: MDE80 0.48-0.69 reweighted is confirmed. For the B vs c01_r3 pair, SE is 0.28 and MDE80 0.78 (not 0.93). Only 5 of the 15 experiments had a stated expectation.
+- L6-F2 PARTLY | st_history.py reproduces every number. On one harness (v_st_dose.py), d10 minus c04_st is +0.39 +- 0.13 (z 3.0).
+
+The 'closed three times' story is not what the log shows:
+- c02_st was rejected at 19:40 (l.885-897) but merged into submission 4 at 21:18 (l.946-950).
+- c04_st was adopted in submissions 5-9 and never closed.
+- c05_st's 'self-training is exhausted' (l.1379) compared the 3rd generation with the 2nd. Like for like, c05 minus c04 is -0.08 +- 0.17, or -0.12 +- 0.19 on the s13s harness. The log answered its own question correctly.
+- The +0.11 at l.1481 was a like-for-like read. It was the earlier +0.35 that mixed harnesses (the log says so).
+
+The 1-bit dose argument is refuted:
+- c02_st (8k) gained +1.13 +- 0.79 on 1-bit wells.
+- d10 against its supervised grandparent c03 is -0.08 +- 0.41 on 1-bit; it only undid c04_st's loss.
+- Long runs also lose on 1-bit: d12 minus d10 -0.57 +
+   corrected: Long self-training gain over the parent, reweighted, on one harness: d10 +0.39 +- 0.13, d11 +0.58 +- 0.25, e21 +0.31 +- 0.21, g31 +0.39 +- 0.18. Against the supervised ancestors: d10 vs c03 +0.77 +- 0.23, d11 vs c10 +0.57 +- 0.21.
+- L6-F3 PARTLY | Confirmed:
+- draw shares 15.8 / 16.6 / 19.2 % (draw_share.py);
+- the boost option used once (c09_all, b12 x3);
+- hi 0.6 / lo 0.2 in every pseudo set (carve sets use the same defaults in make_pseudo.py);
+- p_bw, p_gray, scale and LR fixed in every long self-training run;
+- d10 ema_003000-012000 on disk and never dumped.
+
+Refuted: 'the rise after 6k is about 3x c03_long's fluctuation (0.386-0.402)'. On the same validation crops (px 15,925,248, n_gt 40.83):
+- c03_long's class loss spans 0.386-0.419, a range of 0.033, at least as large as d10's 0.030 rise;
+- c10_long spans 0.364-0.417;
+- e21 shows the same 6k-to-12k rise (0.349 to 0.384);
+- the log itself measured this noise as +-0.02 (l.1093);
+- d10's total validation loss and F are best at 15k (5.106 / 0.9667).
+
+Overstated: 'none of its knobs was ever varied'. Steps (2.4k-15k), init (6 parents), teacher (s04m / s06 / s11 / s13 / s14 / s14_
+   corrected: Validation class-loss ranges on shared crops: c03 0.386-0.419, c10 0.364-0.417, d10 0.345-0.375, e21 0.349-0.384.
+- L6-F4 CONFIRMED | cfg_scan.py reproduces. Constant across all GPU runs:
+- the 8 loss weights;
+- n_query 48, dec 6 / enc 2 / mask_dim 64, stride 2;
+- ema 0.999, wd 0.05, drop_path 0.1, bb_mult 0.5, blend 0.7 (fam_blend never set).
+p_bw / p_gray changed only in c08. Crop 1664 appears only in a02 / a02r. lib/targets.py augment() has no palette-like rendering.
+
+Minor: the early runs did vary w_mult (1 to 0), w_end, dup_iou (0.85 to 0) and aux_pool, and the base LR varied by phase. 'Each palette well drawn about 52 times' is ESTIMATED, since it assumes a mean batch of 9.1.
+- L6-F5 PARTLY | 15.2 GPU-hours for the 10 short runs is confirmed (outcome.py). The c08 sub-claim is refuted.
+
+'+1.23 +- 0.53' is c08 against c07 (l.1486), and c07 itself reads -0.84 +- 0.71 on unfamiliar wells against the common parent. Against c03 (v_c08.py, chk1 tables re-scored), c08 on unfamiliar is +0.84 +- 0.70 raw and +0.93 +- 0.87 with the second stage. That is the same size as:
+- g01_noaug (no flips / perm) +0.97 +- 0.71;
+- c04_st +1.43 +- 0.81;
+- c05_st +0.85 +- 0.74 (v_generic_ft.py).
+On scans of 1024 px or less, c08 is +1.22 +- 0.55, while c04_st is +1.18 +- 0.41 and c10_long +1.33 +- 0.43. So the signal is not specific to the rendering; c08 also pays -0.23 on familiar wells.
+
+The quoted '+0.19 +- 0.49 with the second stage' is the log's merge-with-c04_st read. The single c08 vs c07 with its own second stage is +1.76 +- 0.68 on unfamiliar wells.
+
+The general point (4k fine-tunes cannot reso
+   corrected: c08 minus c03 with the second stage, under test-like weights (v_c08_mix.py): mode +0.16 +- 0.24; mode x familiarity +0.17 +- 0.26; width group +0.22 +- 0.28. None significant.
+- L6-F6 PARTLY | Confirmed:
+- identical validation crops: px 17,694,720, max_bs 24, crop 1024, val seed 1234, n_gt 49.6 in both val.jsonl files;
+- 5.284 / 0.411 / 0.954 vs 5.263 / 0.416 / 0.955;
+- never dumped: no pred_* directory, and logs/early_i01.out, fuse_i01.out and fuse_e01f_i01.out are empty.
+
+Corrections:
+- At the stop the LR was 4.35e-6, 2 % of the 2e-4 peak. ema_027000.pt is effectively final, so 'stopped 2k short' does not matter and no resume is needed. A dump alone (about 0.9 GPU-hours) tests it.
+- In-training validation loss is a weak proxy. On shared crops, c03_long and d11 both end at 5.124 yet differ by 0.83 pt reweighted. c10_long has a worse validation loss than c03 yet scores +0.25.
+- Counter-evidence was left out: the log's C2 (l.1660) found an independent model shares 58 % of the whole-curve mistakes (10 % by chance), and label-free fusion lowered AUC from 0.9745 to 0.9669.
+- The '
+- L6-F7 PARTLY | The 12-04 pause used cross-run validation F (l.728), but also the 23:00 hard stop (l.729).
+
+B ran 36k steps at about 8 crops per step (about 288k crops) against c01_r3's 29.5k at about 10 (about 295k): equal samples seen. On the official harness (v_pairs.py):
+- B minus c01_r3 -0.47 +- 0.28 reweighted (z -1.7, 95 % CI -1.02 to +0.08);
+- B minus c03 -0.83 +- 0.33 (z -2.5);
+- unfamiliar wells -2.15 +- 1.00.
+So the loss is not significant, but a B advantage above +0.1 at this budget is excluded at about 95 %. The valid caveats remain: LR not tuned for B, 3 resumes, no self-training.
+   corrected: For the pair B vs c01_r3, SE is 0.28 and MDE80 0.78 (the 0.93 the analyst used belongs to the c03 vs B pair).
+- L6-F8 PARTLY | The offsets reproduce from the log tables: submissions 5, 6, 8, 9, 10 at -0.0024 / -0.0025 / -0.0029 / -0.0027 / -0.0026; submissions 11-16 at -0.0008 to -0.0015.
+
+But the under-call is one event: submission 11, 2.5 SE by the log's own SE of 0.07 pt (l.2200-2202). Submissions 12-16 share most of submission 11's predictions, so their smaller offsets are not independent replications. 'Structurally blind' is therefore a hypothesis, not a measured fact.
+
+On the 17 hard wells the SE is 0.7-2.7, so MDE80 is 2.0-7.6 pt, not 'at least 3'. The cross-fit was started (x01_f0, 9,157 steps) and paused, not 'never built'.
+- L6-F9 PARTLY | The measured numbers are confirmed:
+- training 78.58 GPU-hours from train.log 'done' lines vs 78.62 from watch.jsonl (v_gpu.py);
+- dumps 24.64;
+- per-day totals and busy 97.6 / 106.8 card-hours reproduce;
+- 247.9 hours remain to 2026-12-20 23:00 (log l.3).
+
+The interpretations need correcting:
+- '36 % dead ends' counts superseded members that were in submissions (e21 in submissions 12-14, c02_st in submission 4) and early probes. Never in any file, strictly: about 28 GPU-hours (27 %).
+- The 91 % occupancy is computed over grant windows the agent itself ended:
+  - 12-07 05:58: GPU 1 released and i01 stopped at 93 % (l.1705-1707);
+- 496 card-hours assumes two cards granted around the clock.
+   corrected: Dead ends: about 28.0 GPU-hours (27 %), not 36 %.
+- L6-F10 PARTLY | The board moves are confirmed: +0.05, +0.01, 0.00, +0.05, -0.03.
+
+But 'decoder sweeps ... all flat' is wrong for 12-06. That sweep found wide 3: +0.13 +- 0.02 local and +0.12 on the board (l.1271-1299, submission 6), a gain the analyst itself counts in F11 / E16.
+
+Submissions 9 (+0.07) and 13 (+0.04) were also below the board MDE (0.29-0.46). Uploading such files is cheap; the error was reading them as experiments.
+- L6-F11 PARTLY | The board-path arithmetic is confirmed: 0.8957 to 0.9070; shares 52 / 29 / 14 / 4 %.
+
+Refuted: 'none came from ... supervised cycles, short fine-tunes'. Every member of submission 15 descends from them (init in cfg.json):
+- d10 from c04_st, and d12 from d10;
+- d11 from c11_st, which comes from c10_long;
+- e22 from c12_long at step 9,947;
+- g31 from c05_st.
+The analyst's own outcome.py books c04 / c05 / c10 / c11 / c12 as 'final lineage'. The counterfactual (members grown from fresh parents) was never measured.
+
+The +0.32 fusion step is a fusion lever, but it is booked under self-training.
+- L6-F12 PARTLY | The leaderboard facts are confirmed: 15 teams at 0.90 or above, 6-66 submissions (median 29), one at 0.9029 with 6. The inflation arithmetic is confirmed and correctly labelled ESTIMATED.
+
+Not established: 'most of the lead is real'.
+- 0.55 pt is at most 1.8 SE. The independent-pipeline board SE of 0.31 is a lower bound when the other pipeline is a different team's.
+- Selection across teams is ignored. If about 15 teams near the top were equal, with per-team public noise of about 0.22 pt, the top score would be inflated by up to about 0.38 pt (ESTIMATED).
+
+Inaccurate: 'board used only to choose among validated files'. Submissions 12, 15 and 16 were sent to read effects b12 could not show (l.2403, 2945-2950). The final choice of 15 over 14 rests on a +0.05 difference, below the board MDE.
+
+Still allowed: this is not systematic probing, and no rule breach appears in the history.
+- L6-F13 PARTLY | (a) Confirmed: 10 duplicate pairs with 88 curves (l.1118-1123). The 'wall' also rests on about 15 controlled zero results (l.2897-2901), all on a fixed first stage, as the analyst says.
+(b) Confirmed; the log corrected itself (l.1093-1098).
+(c) Confirmed, but the ConvNeXt-B pause also had a schedule reason (l.729).
+(d) Confirmed; the 3 days include the 38-hour pause.
+(e) The confound is real but small. c05 minus c04 is -0.12 +- 0.19, while e21 minus d10 is -0.20 +- 0.11. e21's gain over its parent (+0.31 +- 0.21) is not larger than d10's (+0.39 +- 0.13) despite the fused teacher. The evidence leans against a teacher-quality lever, not for it.
+MISSED: 1-bit scans are 19.2 % of the test, and self-training does nothing for them (v_bw.py, v_st_dose.py). The supervised c10_long has the best 1-bit score of all 11 single models: 0.9008, against 0.888-0.896 for every self-trained one. Short bursts lose on 1-bit against their parent: c04 -0.61, c05 -0.67, c11 -1.00 +- 0.45. A second long round loses again: d12 minus d10 -0.57 +- 0.11. Submission 15 only ties c10 on 1-bit: -0.12 +- 0.44, 19 wells worse and 9 better. No 1-bit-specific route was ever tried: a supervised member, routing these wells, or no self-training on them. ESTIMATED value: about +0.1 pt overall if 1-bit wells gained 0.5 pt.
+MISSED: The long self-training recipe has been replicated 4 times on one harness, with gains over the parent of +0.31 to +0.58, and all single models land on a plateau of 0.902-0.905 reweighted. A second long round gives nothing (d12 -0.08 +- 0.09), and a better (fused) teacher gives nothing (e21 / e22 vs d10 -0.20 / -0.07). F2, F3 and breakthrough candidate 1 leave out this saturation evidence, so their +0.25 is optimistic.
+MISSED: Harness-version noise: re-reading the same first-stage dumps under a different second-stage / decoder version moved paired reads by about 0.27 pt. c03 to c04 read +0.11, then +0.38. c03 to c07 read +0.14, then -0.13. The per-well MDE does not include this term, so any future first-stage arm must be read in one frozen harness.
+MISSED: b12 is about 0.2 pt optimistic for self-trained pipelines. The board-minus-local offset was -0.0007 to +0.0007 for submissions 1-3 and -0.0018 to -0.0029 for submissions 4-10, exactly when b12 pseudo-labels produced by second stages fitted on b12's own labels entered training (the log's own warning, l.1008-1011). The clean protocol it proposed (test-only pseudo-labels) was never built. 'No leakage' should read: no rule breach, but a measured optimism path exists in validation.
+MISSED: i01_s77's ema_027000.pt is effectively final (LR 2 % of peak). The independent-member test is a b12 and test dump plus a fusion read, about 1 GPU-hour, not a resume. It is the cheapest unexecuted test in the history.
+MISSED: Subgroup reads from short fine-tunes of c03_long share a regression pattern. Almost any perturbation gains about 1-1.5 pt on unfamiliar or narrow wells: self-training, +24k supervised steps, no-augmentation, c08. Single-run subgroup gains of 2 SE, the basis of several 'promising directions', should not be trusted without a common-parent control.

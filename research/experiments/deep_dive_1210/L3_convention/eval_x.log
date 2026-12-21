@@ -1,0 +1,6 @@
+[L3_x_x_Xall tau=0.35] mean 0.9155 | reweighted 0.9046 | bw:0.897 pal:0.857 rgb:0.918 rgba:0.957 | 38s
+[L3_orc075_orc_conv tau=0.35] mean 0.9185 | reweighted 0.9065 | bw:0.898 pal:0.854 rgb:0.922 rgba:0.959 | 44s
+[L3_orc075_orc_vote tau=0.35] mean 0.9181 | reweighted 0.9062 | bw:0.898 pal:0.854 rgb:0.921 rgba:0.958 | 83s
+[L3_orc30_orc_conv tau=0.35] mean 0.9232 | reweighted 0.9113 | bw:0.902 pal:0.861 rgb:0.927 rgba:0.960 | 46s
+[L3_orc30_orc_vote tau=0.35] mean 0.9225 | reweighted 0.9111 | bw:0.903 pal:0.861 rgb:0.926 rgba:0.959 | 90s
+ALLDONE

@@ -1,0 +1,10 @@
+"""would the members' own models (25 % of the score) be worth refitting without the four misplaced wells?   six clean own models, averaged, at x09's candidates of b09-b11, alone and in the 75 / 25 blend"""
+import sys, time; sys.path.insert(0, "/workspace/rogii/work"); sys.path.insert(0, "/workspace/rogii/work/tools")
+import numpy as np, pandas as pd, lightgbm as lgb
+import stage2 as S
+from sklearn.metrics import roc_auc_score, log_loss
+if __name__ == "__main__":
+    t0 = time.time(); X = "/workspace/scratch/fx"; R = "/workspace/rogii/work/runs/merged"; bad = set(open(f"{X}/misplaced.txt").read().split()); F = S.FEATS; lg = lambda p: np.log(np.clip(p, 1e-4, 1 - 1e-4) / (1 - np.clip(p, 1e-4, 1 - 1e-4))); T = S.load_table(f"{R}/x09/new"); r = pd.read_parquet(f"{X}/prodnew.parquet"); assert (T[["id", "ya", "k"]].values == r[["id", "ya", "k"]].values).all(); P = []
+    for m in ("s28s_d10tr53f", "s52s_d10xr53f", "s27s_d11h", "s28s_d12t", "s28s_g31t", "s28s_e22t"):
+        v = S.load_table(f"{R}/{m}/val"); v = v[v.counted & v.paired.notna() & ~v.id.isin(bad)]; P.append(lgb.LGBMClassifier(**{**S.LGB, "n_estimators": 400, "num_leaves": 31, "min_child_samples": 60}).fit(v[F], v.paired.astype(int)).predict_proba(T[F])[:, 1]); print(m, f"{time.time() - t0:.0f}s", flush=True)
+    x = pd.read_parquet(f"{X}/s2big/l_t1600.parquet"); r = r.merge(x, on=["id", "ya", "k"], how="left"); r["clean"] = np.mean(P, 0); e = r[r.counted & r.paired.notna() & ~r.id.isin(bad)].copy(); y = e.paired.astype(int); w = 1 / e.id.map(e.groupby("id").size()); f = lambda z: (round(float(log_loss(y, np.clip(1 / (1 + np.exp(-z)), 1e-4, 1 - 1e-4), sample_weight=w)), 4), round(float(roc_auc_score(y, z, sample_weight=w)), 5)); L = lg(e.s2.values.astype(float)); print("own as in production", f(lg(e.six.values)), "| own clean", f(lg(e.clean.values)), "| pooled", f(L), "| 75 / 25 with production", f(.75 * L + .25 * lg(e.six.values)), "| 75 / 25 with clean", f(.75 * L + .25 * lg(e.clean.values)), "| 50 / 50 with clean", f(.5 * L + .5 * lg(e.clean.values)))

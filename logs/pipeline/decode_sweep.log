@@ -1,0 +1,17 @@
+415 wells from /workspace/rogii/work/runs/a01r_s1024/pred_e12vall
+[tau=0.6 wide=3.0] mean 0.8821 | reweighted 0.8721 | bw:0.867(31) pal:0.827(25) rgb:0.883(329) rgba:0.932(30) | 39s
+[tau=0.6 wide=4.0] mean 0.8808 | reweighted 0.8710 | bw:0.866(31) pal:0.826(25) rgb:0.882(329) rgba:0.932(30) | 30s
+[tau=0.6 wide=6.0] mean 0.8805 | reweighted 0.8707 | bw:0.866(31) pal:0.826(25) rgb:0.881(329) rgba:0.932(30) | 26s
+[tau=0.6 wide=8.0] mean 0.8803 | reweighted 0.8705 | bw:0.865(31) pal:0.826(25) rgb:0.881(329) rgba:0.932(30) | 25s
+[tau=0.6 wide=12.0] mean 0.8792 | reweighted 0.8695 | bw:0.864(31) pal:0.826(25) rgb:0.880(329) rgba:0.931(30) | 23s
+415 wells from /workspace/rogii/work/runs/a01r_s1024/pred_e12vall
+[tau=0.6 simplify=1.5] mean 0.8806 | reweighted 0.8707 | bw:0.865(31) pal:0.826(25) rgb:0.882(329) rgba:0.932(30) | 29s
+[tau=0.6 simplify=2.5] mean 0.8795 | reweighted 0.8696 | bw:0.864(31) pal:0.825(25) rgb:0.880(329) rgba:0.932(30) | 26s
+415 wells from /workspace/rogii/work/runs/a01r_s1024/pred_e12vall
+[tau=0.6 max_gap=1] mean 0.8807 | reweighted 0.8709 | bw:0.866(31) pal:0.826(25) rgb:0.882(329) rgba:0.932(30) | 28s
+[tau=0.6 max_gap=4] mean 0.8810 | reweighted 0.8713 | bw:0.867(31) pal:0.826(25) rgb:0.882(329) rgba:0.932(30) | 27s
+[tau=0.6 max_gap=8] mean 0.8811 | reweighted 0.8713 | bw:0.866(31) pal:0.827(25) rgb:0.882(329) rgba:0.932(30) | 27s
+415 wells from /workspace/rogii/work/runs/a01r_s1024/pred_e12vall
+[tau=0.6 max_jump=32.0] mean 0.8808 | reweighted 0.8708 | bw:0.866(31) pal:0.825(25) rgb:0.882(329) rgba:0.932(30) | 37s
+[tau=0.6 max_jump=128.0] mean 0.8807 | reweighted 0.8707 | bw:0.866(31) pal:0.825(25) rgb:0.882(329) rgba:0.932(30) | 34s
+[tau=0.6 max_jump=1000000.0] mean 0.8653 | reweighted 0.8590 | bw:0.864(31) pal:0.823(25) rgb:0.863(329) rgba:0.927(30) | 29s

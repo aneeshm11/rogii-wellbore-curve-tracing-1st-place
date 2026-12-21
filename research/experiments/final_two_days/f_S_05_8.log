@@ -1,0 +1,1 @@
+S_05_8                                   mean 0.9327 rew 0.9228 | bw:0.916 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.934 +- 0.156 pt | rew +0.882 +- 0.128 pt | better 224 worse 23 | n 415 | per window: pairs 4.1595 missed 0.2423 spurious 0.2311 | raw 10.33 MB/well | 89s

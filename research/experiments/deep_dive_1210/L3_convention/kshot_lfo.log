@@ -1,0 +1,36 @@
+table (111442, 124), wells with folds 415 | 1s
+families >= 2 wells: 38 (358 wells) | ordered pairs 22086 | match rows 962944 | within thr 0.257 | 9s
+  leave-family-out baseline fold 0 | 28s
+  leave-family-out baseline fold 1 | 53s
+  leave-family-out baseline fold 2 | 77s
+  leave-family-out baseline fold 3 | 100s
+  leave-family-out baseline fold 4 | 122s
+   [L3] fold 0 fitted | 19s
+   [L3] fold 0 gain share of the new features: kx_rate:0.0014 kx_cov:0.0018 kx_best:0.0014 kx_bestd:0.0034 kx_n:0.0020 | rank of kx_rate 76/103
+   [L3] fold 1 fitted | 44s
+   [L3] fold 2 fitted | 70s
+   [L3] fold 3 fitted | 99s
+   [L3] fold 4 fitted | 128s
+[L3] AUC 0.96378 logloss 0.18493 | s_lfo: AUC 0.96421 logloss 0.18465 | max |diff to s2| 7.80e-01 | 128s
+   [Lall] fold 0 fitted | 24s
+   [Lall] fold 0 gain share of the new features: kx_rate:0.0068 kx_cov:0.0051 kx_best:0.0014 kx_bestd:0.0058 kx_n:0.0102 | rank of kx_rate 20/103
+   [Lall] fold 1 fitted | 53s
+   [Lall] fold 2 fitted | 84s
+   [Lall] fold 3 fitted | 112s
+   [Lall] fold 4 fitted | 142s
+[Lall] AUC 0.96165 logloss 0.18979 | s_lfo: AUC 0.96421 logloss 0.18465 | max |diff to s2| 7.95e-01 | 142s
+   [Vall] fold 0 fitted | 22s
+   [Vall] fold 0 gain share of the new features: kx_rate:0.0058 kx_cov:0.0034 kx_best:0.0077 kx_bestd:0.0052 kx_n:0.0099 | rank of kx_rate 30/103
+   [Vall] fold 1 fitted | 47s
+   [Vall] fold 2 fitted | 74s
+   [Vall] fold 3 fitted | 101s
+   [Vall] fold 4 fitted | 128s
+[Vall] AUC 0.96357 logloss 0.18595 | s_lfo: AUC 0.96421 logloss 0.18465 | max |diff to s2| 8.03e-01 | 128s
+   [Pall] fold 0 fitted | 22s
+   [Pall] fold 0 gain share of the new features: kx_rate:0.0056 kx_cov:0.0040 kx_best:0.0064 kx_bestd:0.0055 kx_n:0.0095 | rank of kx_rate 31/103
+   [Pall] fold 1 fitted | 52s
+   [Pall] fold 2 fitted | 79s
+   [Pall] fold 3 fitted | 106s
+   [Pall] fold 4 fitted | 132s
+[Pall] AUC 0.96230 logloss 0.18780 | s_lfo: AUC 0.96421 logloss 0.18465 | max |diff to s2| 7.78e-01 | 132s
+written /workspace/scratch/diag/L3_convention/kshot_lfo_lfo.parquet | 653s

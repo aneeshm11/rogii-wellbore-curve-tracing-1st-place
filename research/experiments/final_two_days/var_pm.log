@@ -1,0 +1,2 @@
+PM_base                                  mean 0.9187 rew 0.9080 | bw:0.900 pal:0.863 rgb:0.921 rgba:0.958 | raw 2.95 MB/well -> test ~2.7 GB | vertices/well mean 184392 max 1042386 | 38s
+PM_K35                                   mean 0.9234 rew 0.9140 | bw:0.910 pal:0.870 rgb:0.925 rgba:0.961 | raw 9.20 MB/well -> test ~8.5 GB | vertices/well mean 712989 max 2148858 | 116s

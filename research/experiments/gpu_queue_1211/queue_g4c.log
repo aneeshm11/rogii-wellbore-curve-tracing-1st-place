@@ -1,0 +1,42 @@
+02:22:17 host restarted on GPU 4 (619 MiB)
+02:22:17 d12s launched on GPU 4 (13000 steps from runs/d12_cst)
+05:33:07 d12s finished (0 OOM skips)
+05:33:28 d12s fvall dump launched on GPU 4
+05:33:55 d12s ftest dump launched on GPU 4
+06:03:40 d12s fvall: 415 wells dumped 
+06:26:11 d12s ftest: 1000 wells dumped 
+06:26:32 host restarted on GPU 4 (619 MiB)
+06:26:32 d11h launched on GPU 4 (8000 steps from runs/d11_cst)
+08:28:35 d11h finished (0 OOM skips)
+08:28:56 d11h fvall dump launched on GPU 4
+08:29:23 d11h ftest dump launched on GPU 4
+08:58:59 d11h fvall: 415 wells dumped 
+09:20:50 d11h ftest: 1000 wells dumped 
+09:21:11 host restarted on GPU 4 (619 MiB)
+09:21:11 d10t launched on GPU 4 (8000 steps from runs/d10_cst)
+11:23:29 d10t finished (0 OOM skips)
+11:23:50 d10t fvall dump launched on GPU 4
+11:24:17 d10t ftest dump launched on GPU 4
+11:51:53 d10t fvall: 415 wells dumped 
+12:15:33 d10t ftest: 1000 wells dumped 
+12:15:55 host restarted on GPU 4 (619 MiB)
+12:15:55 e22t launched on GPU 4 (8000 steps from runs/e22_cst)
+14:17:47 e22t finished (0 OOM skips)
+14:18:11 e22t fvall dump launched on GPU 4
+14:18:39 e22t ftest dump launched on GPU 4
+14:49:06 e22t fvall: 415 wells dumped 
+15:10:47 e22t ftest: 1000 wells dumped 
+15:11:08 host restarted on GPU 4 (621 MiB)
+15:11:08 hf_stp launched on GPU 4 (13000 steps from runs/hf_r0)
+18:49:31 hf_stp finished (1 OOM skips)
+18:49:53 hf_stp fvall dump launched on GPU 4
+18:50:21 hf_stp fhf dump launched on GPU 4
+19:19:27 hf_stp fvall: 415 wells dumped 
+19:29:37 hf_stp fhf: 925 wells dumped 
+19:29:58 host restarted on GPU 4 (619 MiB)
+19:29:59 hf_stm launched on GPU 4 (13000 steps from runs/hf_r0)
+23:03:04 hf_stm finished (0 OOM skips)
+23:03:24 hf_stm fvall dump launched on GPU 4
+23:03:51 hf_stm fhf dump launched on GPU 4
+23:31:07 hf_stm fvall: 415 wells dumped 
+23:41:57 hf_stm fhf: 925 wells dumped 

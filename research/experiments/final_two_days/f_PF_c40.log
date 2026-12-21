@@ -1,0 +1,1 @@
+PF_c40                                   mean 0.9208 rew 0.9091 | bw:0.896 pal:0.862 rgb:0.924 rgba:0.959 || plain -0.256 +- 0.124 pt | rew -0.483 +- 0.121 pt | better 52 worse 203 | n 415 | per window: pairs 4.1414 missed 0.2604 spurious 0.2366 | raw 2.99 MB/well | 25s

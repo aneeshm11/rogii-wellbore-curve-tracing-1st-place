@@ -1,0 +1,14 @@
+== thr 1.5
+  s2 in [0.00,0.05) rows   9820 paired 0.043 | AUC within stratum: convention(labels) 0.532  vote(scores) 0.541  own s2 0.701
+  s2 in [0.05,0.35) rows   3458 paired 0.230 | AUC within stratum: convention(labels) 0.477  vote(scores) 0.511  own s2 0.649
+  s2 in [0.35,0.65) rows   1415 paired 0.545 | AUC within stratum: convention(labels) 0.510  vote(scores) 0.583  own s2 0.553
+  s2 in [0.65,0.95) rows   3728 paired 0.782 | AUC within stratum: convention(labels) 0.477  vote(scores) 0.539  own s2 0.630
+  s2 in [0.95,1.01) rows  59380 paired 0.982 | AUC within stratum: convention(labels) 0.416  vote(scores) 0.473  own s2 0.751
+  wrong rows with a convention 3708: convention = truth 0.357 | vote = truth 0.331 | fair coin 0.500
+== thr 3.0
+  s2 in [0.00,0.05) rows  11366 paired 0.043 | AUC within stratum: convention(labels) 0.489  vote(scores) 0.505  own s2 0.710
+  s2 in [0.05,0.35) rows   4016 paired 0.239 | AUC within stratum: convention(labels) 0.472  vote(scores) 0.493  own s2 0.645
+  s2 in [0.35,0.65) rows   1633 paired 0.555 | AUC within stratum: convention(labels) 0.471  vote(scores) 0.520  own s2 0.550
+  s2 in [0.65,0.95) rows   4202 paired 0.792 | AUC within stratum: convention(labels) 0.516  vote(scores) 0.525  own s2 0.630
+  s2 in [0.95,1.01) rows  61978 paired 0.982 | AUC within stratum: convention(labels) 0.511  vote(scores) 0.470  own s2 0.759
+  wrong rows with a convention 4162: convention = truth 0.373 | vote = truth 0.343 | fair coin 0.500

@@ -1,0 +1,31 @@
+15:36:51 d10x single: 15:31:38 held-out CV: BEST s2 tau 0.3: mean 0.9141 reweighted 0.9022 | raw tau 0.6: mean 0.9099 reweighted 0.8979
+val: wells 415 | with substitutions 152 | rows of untouched wells 30428, all identical to the base table | hybrid table written
+test: wells 1000 | with substitutions 365 | rows of untouched wells 86877, all identical to the base table | hybrid table written
+15:50:16 d10x bundle-treated single: 15:45:47 held-out CV: BEST s2 tau 0.3: mean 0.9155 reweighted 0.9032 | raw tau 0.6: mean 0.9115 reweighted 0.8995
+15:50:16    d10t bundle-treated:      12:38:36 held-out CV: BEST s2 tau 0.3: mean 0.9166 reweighted 0.9045 | raw tau 0.6: mean 0.9128 reweighted 0.9010
+15:52:04 swap s52w_1 ( d10x for their twins, held-out): [fused] best tau 0.35 | mean 0.9172 | reweighted 0.9045 | bw:0.887 pal:0.857 rgb:0.921 rgba:0.957 | unfamiliar 0.8521 familiar 0.9311 | 76s
+15:53:46 add s52a_1 (round-1 five + d10x, held-out): [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9057 | bw:0.888 pal:0.863 rgb:0.921 rgba:0.958 | unfamiliar 0.8558 familiar 0.9310 | 70s
+15:53:46    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+16:04:31 file s52a_1_pm_j256: [ADD1_j256] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 672292 max 2381385 (limit 5,000,000) | raw 8.76 GB | zip 0.653 GB | md5 98614e1c488c7667f321d6a44080a2bd | 339s
+21:21:37 d12x single: 21:16:51 held-out CV: BEST s2 tau 0.3: mean 0.9146 reweighted 0.9019 | raw tau 0.6: mean 0.9100 reweighted 0.8974
+21:23:39 swap s52w_2 ( d10x d12x for their twins, held-out): [fused] best tau 0.35 | mean 0.9171 | reweighted 0.9048 | bw:0.888 pal:0.859 rgb:0.921 rgba:0.957 | unfamiliar 0.8528 familiar 0.9308 | 91s
+21:25:41 add s52a_2 (round-1 five + d10x d12x, held-out): [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9055 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.958 | unfamiliar 0.8546 familiar 0.9313 | 81s
+21:25:41    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+00:14:08 d11x single: 00:09:50 held-out CV: BEST s2 tau 0.4: mean 0.9158 reweighted 0.9043 | raw tau 0.6: mean 0.9130 reweighted 0.9016
+00:15:36 swap s52w_3 ( d10x d12x d11x for their twins, held-out): [fused] best tau 0.35 | mean 0.9172 | reweighted 0.9050 | bw:0.889 pal:0.858 rgb:0.921 rgba:0.957 | unfamiliar 0.8524 familiar 0.9311 | 59s
+00:17:26 add s52a_3 (round-1 five + d10x d12x d11x, held-out): [fused] best tau 0.35 | mean 0.9177 | reweighted 0.9056 | bw:0.888 pal:0.861 rgb:0.921 rgba:0.958 | unfamiliar 0.8538 familiar 0.9313 | 69s
+00:17:26    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+00:28:22 file s52a_3_pm_j256: [ADD3_j256] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 671636 max 2359552 (limit 5,000,000) | raw 8.75 GB | zip 0.653 GB | md5 8c082cb03a2f17f3c50f617a3865808c | 336s
+03:08:40 e22x single: 03:03:58 held-out CV: BEST s2 tau 0.45: mean 0.9151 reweighted 0.9015 | raw tau 0.6: mean 0.9125 reweighted 0.9002
+03:10:28 swap s52w_4 ( d10x d12x d11x e22x for their twins, held-out): [fused] best tau 0.35 | mean 0.9170 | reweighted 0.9044 | bw:0.887 pal:0.858 rgb:0.921 rgba:0.958 | unfamiliar 0.8528 familiar 0.9307 | 79s
+03:12:39 add s52a_4 (round-1 five + d10x d12x d11x e22x, held-out): [fused] best tau 0.35 | mean 0.9178 | reweighted 0.9052 | bw:0.887 pal:0.859 rgb:0.921 rgba:0.959 | unfamiliar 0.8540 familiar 0.9314 | 86s
+03:12:39    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+07:35:18 g31x single: 07:30:03 held-out CV: BEST s2 tau 0.3: mean 0.9129 reweighted 0.9007 | raw tau 0.6: mean 0.9105 reweighted 0.8984
+07:38:18 swap s52w_5 ( d10x d12x d11x e22x g31x for their twins, held-out): [fused] best tau 0.35 | mean 0.9172 | reweighted 0.9043 | bw:0.886 pal:0.857 rgb:0.921 rgba:0.958 | unfamiliar 0.8515 familiar 0.9312 | 95s
+07:41:08 add s52a_5 (round-1 five + d10x d12x d11x e22x g31x, held-out): [fused] best tau 0.35 | mean 0.9179 | reweighted 0.9054 | bw:0.887 pal:0.859 rgb:0.922 rgba:0.959 | unfamiliar 0.8546 familiar 0.9315 | 105s
+07:41:08    round-1 five s40_tfocus:              [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+07:54:45 file s52a_5_pm_j256: [ADD5_j256] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 671681 max 2310436 (limit 5,000,000) | raw 8.75 GB | zip 0.652 GB | md5 c096d25ae19d6d2ff7823abcfc5051d8 | 425s
+08:02:31 file s52a_5_pm_j256_K42: [ADD5_j256K42] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 812412 max 2888030 (limit 5,000,000) | raw 10.42 GB | zip 0.679 GB | md5 6b7954d0727b3f25b6e0e6ecff48e4a2 | 462s
+08:04:32 x-only five s52_x5 (held-out): [fused] best tau 0.35 | mean 0.9172 | reweighted 0.9043 | bw:0.886 pal:0.857 rgb:0.921 rgba:0.958 | unfamiliar 0.8515 familiar 0.9312 | 89s
+08:15:58 file s52_x5_pm_j256: [X5_j256] wells 1000 | errors 0 [] | curves max 25 | vertices/well mean 670294 max 2164987 (limit 5,000,000) | raw 8.73 GB | zip 0.650 GB | md5 99bc55fea11faeb7a735b606ff4c2bb7 | 358s
+08:15:58 X BUILD DONE

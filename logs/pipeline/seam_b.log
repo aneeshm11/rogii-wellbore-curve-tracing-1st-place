@@ -1,0 +1,2 @@
+[seam_p70 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/geo/seam_cuts_p.parquet", "cut_min": 0.7} | mean 0.9152 | reweighted 0.9030 | bw:0.890 pal:0.854 rgb:0.918 rgba:0.957 | 46s
+[seam_p50 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4, "cut_file": "/workspace/scratch/geo/seam_cuts_p.parquet", "cut_min": 0.5} | mean 0.9151 | reweighted 0.9027 | bw:0.889 pal:0.853 rgb:0.918 rgba:0.956 | 41s

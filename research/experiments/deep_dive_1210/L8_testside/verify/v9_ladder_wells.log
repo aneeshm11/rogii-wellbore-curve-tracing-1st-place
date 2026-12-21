@@ -1,0 +1,48 @@
+
+scan_unf: n 23 | mean gains (pt): selection 7.73, +dropped 4.96, geometry after selection 3.05, coverage 7.04
+  top-5 wells by selection gain:
+         mode      s   base  g_sel  g_drop  g_geo_after  g_cov
+id                                                            
+f8987ec5  pal  0.000  0.000  0.772   0.772        0.028  0.200
+f7d05600   bw  0.634  0.633  0.329   0.000        0.039  0.000
+f9a358ef  pal  0.738  0.738  0.210   0.074        0.052  0.000
+ff8cf893  pal  0.826  0.824  0.136   0.074        0.023  0.017
+f86f7b26  pal  0.892  0.892  0.068   0.068        0.025  0.000
+  without the top-1 selection wells: selection 4.58, coverage 6.45, base 0.8580
+  without the top-2 selection wells: selection 3.23, coverage 6.76, base 0.8687
+  without the top-3 selection wells: selection 2.34, coverage 7.10, base 0.8752
+  without the top-1 coverage wells: selection 7.86, coverage 3.05
+  without the top-2 coverage wells: selection 4.55, coverage 2.24
+
+scan_fam: n 33 | mean gains (pt): selection 1.98, +dropped 0.59, geometry after selection 3.98, coverage 1.49
+  top-5 wells by selection gain:
+         mode      s   base  g_sel  g_drop  g_geo_after  g_cov
+id                                                            
+fecd1620  pal  0.734  0.735  0.172   0.080        0.084  0.009
+f90b24d9   bw  0.706  0.706  0.103   0.014        0.084  0.107
+fb4dcedd  pal  0.871  0.870  0.061   0.005        0.050  0.019
+fd4272b1   bw  0.885  0.878  0.049   0.001        0.067  0.005
+f7b7a1c6  pal  0.943  0.943  0.046   0.010        0.012  0.000
+  without the top-1 selection wells: selection 1.50, coverage 1.51, base 0.9273
+  without the top-2 selection wells: selection 1.22, coverage 1.21, base 0.9344
+  without the top-3 selection wells: selection 1.06, coverage 1.19, base 0.9365
+  without the top-1 coverage wells: selection 2.02, coverage 0.78
+  without the top-2 coverage wells: selection 1.75, coverage 0.46
+
+rgbx_unf: n 50 | mean gains (pt): selection 6.94, +dropped 2.13, geometry after selection 3.88, coverage 1.88
+  top-5 wells by selection gain:
+         mode      s   base  g_sel  g_drop  g_geo_after  g_cov
+id                                                            
+f2091ad8  rgb  0.194  0.197  0.776   0.000        0.027  0.000
+fff8a87b  rgb  0.000  0.000  0.388   0.363        0.175  0.437
+fe08bedf  rgb  0.611  0.610  0.279   0.123        0.105  0.007
+f525e090  rgb  0.762  0.761  0.220   0.000        0.019  0.000
+fd058a56  rgb  0.793  0.792  0.198   0.000        0.010  0.000
+  without the top-1 selection wells: selection 5.50, coverage 1.92, base 0.8863
+  without the top-2 selection wells: selection 4.81, coverage 1.05, base 0.9048
+  without the top-3 selection wells: selection 4.31, coverage 1.05, base 0.9111
+  without the top-1 coverage wells: selection 6.29, coverage 1.02
+  without the top-2 coverage wells: selection 6.36, coverage 0.66
+
+rgbx_fam reference: selection 2.85, geometry after selection 2.26, coverage 1.52, base 0.9328
+median per-well gains by cell (pt):           g_sel  g_geo_after  g_cov | cell                                | rgbx_fam   0.29         1.45    0.0 | rgbx_unf   2.39         2.15    0.0 | scan_fam   0.00         3.53    0.0 | scan_unf   1.19         2.82    0.0

@@ -1,0 +1,25 @@
+{
+ "spec": {
+  "tag": "wW_K15_D200",
+  "kind": "infl",
+  "rows": "sweep",
+  "K": 1.5,
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 8,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 200,
+  "stroke_nd": 0
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 25,
+ "vertices_mean": 452386.537,
+ "vertices_max": 3558248,
+ "raw_bytes": 6220968732,
+ "zip_bytes": 632186605,
+ "md5": "22a3b4b23e90fa78a0aebbdc9590e88f",
+ "base_identity": "40/40"
+}

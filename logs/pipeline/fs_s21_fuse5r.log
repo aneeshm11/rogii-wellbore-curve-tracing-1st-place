@@ -1,0 +1,19 @@
+415 wells | candidates 114539 -> kept 97094 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 115516 -> kept 98547 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113954 -> kept 97558 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 5 | candidates in 489299 -> clusters 116086 | seen by all members 85837 | errors 0 | 12s
+415 wells, 116086 clusters, members 5; seen by: m0 0.84, m1 0.85, m2 0.84, m3 0.84, m4 0.85 | all 0.74
+[first] best tau 0.35 | mean 0.9170 | reweighted 0.9058 | bw:0.893 pal:0.861 rgb:0.920 rgba:0.957 | unfamiliar 0.8553 familiar 0.9302 | 42s
+[fused] best tau 0.35 | mean 0.9181 | reweighted 0.9072 | bw:0.898 pal:0.861 rgb:0.921 rgba:0.957 | unfamiliar 0.8548 familiar 0.9316 | 78s
+1000 wells | candidates 266072 -> kept 224379 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells | candidates 274455 -> kept 224764 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 270484 -> kept 224128 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells | candidates 263162 -> kept 223094 (score s2 >= 0.02) | errors 0 | 9s
+1000 wells | candidates 274746 -> kept 228961 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells, members 5 | candidates in 1125326 -> clusters 269155 | seen by all members 194714 | errors 0 | 25s
+fused table written: /workspace/scratch/fs/s21_fuse5r/mtest/d/fused.parquet | rule fused | 269155 clusters of 1000 wells | mean 0.689 | share >= 0.4: 0.701
+/workspace/scratch/fs/s21_fuse5r/mtest/d/fusedf.parquet: 154 windows filled of 39241 (17 wells) | wells with a kept candidate 999 -> 1000 of 1000 | lifted scores: median 0.158
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 24 | pts/well mean 175216 max 1274466
+/workspace/rogii/subs/s21_fuse5r/submission.csv.zip: 494.3 MB, 1000 wells, col f tau 0.35 {}, 247s

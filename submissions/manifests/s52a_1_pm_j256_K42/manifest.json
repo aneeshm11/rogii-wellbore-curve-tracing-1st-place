@@ -1,0 +1,31 @@
+{
+ "spec": {
+  "tag": "ADD1_j256K42",
+  "kind": "infl",
+  "rows": "sweep",
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "a_max": 16,
+  "auto_K": true,
+  "pick": "widest",
+  "dot_len": 400,
+  "stroke_nd": 0,
+  "max_dot": 2000,
+  "K": 4.2,
+  "wgam": 1.0,
+  "dec": {
+   "max_jump": 256.0,
+   "max_gap": 8
+  }
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 26,
+ "vertices_mean": 813182.692,
+ "vertices_max": 2972638,
+ "raw_bytes": 10430302712,
+ "zip_bytes": 679597360,
+ "md5": "5e68dbf64cb6a8b2c403bd38912eb0f8",
+ "base_identity": "8/8"
+}

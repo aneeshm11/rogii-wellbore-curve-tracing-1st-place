@@ -1,0 +1,13 @@
+all wells, fused: {'base': 0.902, 'decisions': 4.074, 'tracing': 2.909, 'coverage': 2.687, 'residual': 0.157}
+all wells, d10:   {'base': 0.898, 'decisions': 4.007, 'tracing': 3.079, 'coverage': 2.898, 'residual': 0.212}
+without 4 misregistered, fused: {'base': 0.915, 'decisions': 4.041, 'tracing': 2.952, 'coverage': 1.324, 'residual': 0.159}
+the 4 wells' own test-weighted loss pts: 1.448 (coverage part 1.376)
+mode  fam2  wells  test_w  loss   dec   trc   cov
+  bw   fam     21   0.107 0.615 0.129 0.378 0.108
+  bw unfam     10   0.086 1.818 0.434 0.347 1.029
+ pal   fam     12   0.083 0.959 0.277 0.395 0.193
+ pal unfam     13   0.101 1.552 0.946 0.201 0.394
+ rgb   fam    284   0.465 3.273 1.387 1.099 0.749
+ rgb unfam     45   0.107 1.416 0.798 0.428 0.184
+rgba   fam     25   0.043 0.126 0.071 0.042 0.014
+rgba unfam      5   0.008 0.068 0.033 0.019 0.016

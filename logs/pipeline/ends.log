@@ -1,0 +1,4 @@
+2093 curve ends inside windows
+   bottom: n 1118 | prediction past the annotated end by (rows): quantiles 5/25/50/75/95 [-7.5, -1.5, 0.5, 1.5, 93.9] | within +-3 rows 0.68 | past by > 10 rows 0.12 | short by > 10 rows 0.04 | mean of the over-runs > 10: 198 rows
+   top   : n 975 | prediction past the annotated end by (rows): quantiles 5/25/50/75/95 [-10.5, -0.5, 0.5, 5.5, 357.3] | within +-3 rows 0.59 | past by > 10 rows 0.22 | short by > 10 rows 0.06 | mean of the over-runs > 10: 256 rows
+38s

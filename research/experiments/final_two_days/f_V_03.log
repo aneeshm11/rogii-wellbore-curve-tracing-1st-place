@@ -1,0 +1,1 @@
+V_03                                     mean 0.9292 rew 0.9203 | bw:0.917 pal:0.878 rgb:0.931 rgba:0.965 || plain +0.578 +- 0.089 pt | rew +0.630 +- 0.089 pt | better 219 worse 27 | n 415 | per window: pairs 4.1561 missed 0.2457 spurious 0.2582 | raw 9.85 MB/well | 70s

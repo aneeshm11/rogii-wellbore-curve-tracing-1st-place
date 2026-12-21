@@ -1,0 +1,8 @@
+05:32:06 s28s_d10t: scored 71 candidates of 1 wells | mean s2 0.375 | share >= 0.35: 0.324
+05:32:19 s52s_d10x: scored 67 candidates of 1 wells | mean s2 0.498 | share >= 0.35: 0.507
+05:32:33 s27s_d11h: scored 65 candidates of 1 wells | mean s2 0.458 | share >= 0.35: 0.446
+05:32:47 s28s_d12t: scored 59 candidates of 1 wells | mean s2 0.615 | share >= 0.35: 0.627
+05:33:01 s28s_g31t: scored 56 candidates of 1 wells | mean s2 0.508 | share >= 0.35: 0.482
+05:33:16 s28s_e22t: scored 59 candidates of 1 wells | mean s2 0.531 | share >= 0.35: 0.559
+-rw-rw-r-- 1 user user 9025 Dec 20 05:33 /workspace/scratch/fs/s64_fex2/mtest/d/fusedf.parquet
+05:33:33 MASK PIPE fex2 DONE

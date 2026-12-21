@@ -1,0 +1,140 @@
+LENS L5: leakage opportunities and distribution shift between b12, train (b01-b11) and test
+SUMMARY: No leak in the provided data can explain the leaders' +0.26 / +0.55 pt. Everything I could measure adds up to about 0.02 pt or less.
+- **Duplicate scans:** 0 of the 1,000 test scans duplicate or crop a labelled scan. This is checked image-to-image with full-resolution verification, including a same-size pass that fixed a recall gap in the first search.
+- **Curve relatives:** shared-curve matches between test and labelled wells occur exactly at the chance rate (58 wells against 58 under a depth-reversed null). b12 does show a real excess (+10 wells).
+- **Masks:** the PNGs are the polylines drawn about 3 px wide and hold nothing extra.
+- **File metadata:** it predicts annotation conventions only through bytes per pixel, which is a stand-in for image content. Ids and folders are blocks of sorted hashes.
+- **Copying relatives on b12:** worth +0.003 to +0.038 pt with a fixed rule. The organisers evidently removed duplicates and relatives from test; 12 identical pairs remain inside the labelled set.
+
+What matters is distribution shift.
+- **The test is a different draw.** bw + palette scans are 37.6 % of test against 9.6 % of b01-b11. 30 % of test wells are unfamiliar (fewer than 20 training wells of the same width and mode). 221 wells sit in 138 families with no b12 well and fewer than 20 training wells. A classifier tells train from test at AUC 0.71, and b12 from train at only 0.53.
+- **Calibration.** Re-weighting b12 by mode and familiarity gives 0.9029 ± 0.013 for submission 15; a b12-vs-test density ratio gives 0.9001. The mode-only number is 0.9080 and the public board 0.9070.
+- **Where the loss sits.** About half of the expected test loss (4.8 of 9.7 pt) is in the unfamiliar 30 %. b12 measures it with 73 wells, and 23 bw/palette unfamiliar wells cause most of the ±1.25 pt standard error.
+
+The second stage carries over to families it has never seen (family-out −0.06 ± 0.07 pt). The leaders' margin equals +0.9 / +1.8 pt on the unfamiliar wells, which is reachable within the rules. Any rule-breaking edge would have to come from hand-labelling or outside labels, not from the data.
+- L5-F1 | high | measured | pts -0.5
+   CLAIM: The test set is a deliberately different selection, not a random batch. Its composition shift is large and is not just the mode mix.
+   EVIDENCE: MEASURED with comp.py (comp.log).
+- Mode mix: every batch b01-b12 has bw 4.0-7.5 % and palette 3.2-6.2 %. Test has bw 19.2 % and palette 18.4 %; rgb is 56.9 % in test against 81.0 % in train.
+- Total-variation distance (train→test / b12→test / train→b12): mode 0.28 / 0.25 / 0.04; width bucket 0.22 / 0.17 / 0.07; (W, mode) family 0.38 / 0.38 / 0.24; export fingerprint 0.33 / 0.32 / 0.20.
+- Adversarial AUC on file metadata (5-fold LightGBM): train vs test 0.712, b12 vs test 0.640, train vs b12 0.528. Within one mode, train vs test is still bw 0.56, rgb 0.62, rgba 0.57.
+- Familiar wells (>= 20 b01-b11 wells of the same width and mode): test 69.8 %, b12 82.4 %. Wells whose family has 0 training wells: test 7.6 % (76 wells, 69 families), b12 4.8 %.
+- 221 test wells (138 families) have no b12 well and fewer than 20 training wells: rgb 86, bw 65, palette 59, rgba 7, gray 4. Largest: 1816_bw (12 test / 11 train), 889_pal (11 / 9), 949_pal (10 / 11), 1651_rgb (7 / 6), 1752_bw (5 / 4).
+- 249 test wells have a family absent from b12.
+- Big test families that b12 barely covers: 2064_bw (43 test, 1 b12), 1010_pal (28, 0), 869_pal (28, 3).
+- L5-F2 | medium | measured | pts -0.5
+   CLAIM: Re-weighting by mode only overstates submission 15's expected full-test score by about 0.5 pt. b12 cannot pin down the test level better than ±1.25 pt.
+   EVIDENCE: MEASURED with reweight.py (reweight.log); standard errors from 300 bootstraps over b12 wells.
+- Submission 15 per-well b12 scores: plain 0.9193; re-weighted by mode 0.9080 ± 0.011.
+- Finer re-weightings: mode × familiarity 0.9029 ± 0.013; mode × has_res 0.9055; mode × width × familiarity 0.9041; density ratio from a b12-vs-test classifier 0.9001 ± 0.012 (effective sample 202 wells).
+- d10 shows the same pattern: 0.9043 by mode, 0.8993 by mode × familiarity, 0.8958 by density ratio.
+- Public board: 0.9070.
+- Cell decomposition (L5 shell snippet): the test-weighted estimate has SE 1.25 pt. bw-unfamiliar (n = 10, SD 0.30) contributes 0.80 pt of it and palette-unfamiliar (n = 13) 0.75 pt.
+- The label-free regressor (predscore.py, out-of-fold R² 0.17) predicts 0.908 but under-calls the hard groups (b12 unfamiliar: actual 0.857, predicted 0.874), so it does not settle the level.
+- L5-F3 | medium | estimated | pts 2.4
+   CLAIM: Half of the expected test loss sits in the 30 % unfamiliar wells. Closing the within-mode familiarity gap would be worth about +2.4 pt, 4-9 times the leaders' margin.
+   EVIDENCE: ESTIMATED from MEASURED b12 cells (submission 15 cell means × test shares).
+- Expected test loss is 9.67 pt in total; 4.76 pt of it is in unfamiliar cells (29.8 % of wells).
+- By cell: rgb familiar 3.23 pt, bw unfamiliar 1.67, palette unfamiliar 1.66, rgb unfamiliar 1.36, palette familiar 0.96, bw familiar 0.59.
+- Gap closure within mode: bw 0.085 × (0.945 − 0.804) = 1.20 pt; rgb 0.64; palette 0.49; rgba 0.05; total 2.4 pt.
+- Score by number of b01-b11 wells in the family (b12 n / test n): 0 → 0.809 (20 / 76); 1-4 → 0.883 (29 / 108); 5-19 → 0.865 (24 / 118); 20-99 → 0.937 (94 / 278); 100+ → 0.931 (248 / 420).
+- Within-mode slope: +0.0088 ± 0.0032 per e-fold of family wells.
+- The model's own uncertainty (sum of min(f, 1 − f) per window; Spearman −0.55 with the b12 well score) is 0.69-0.98 in palette families 1010 / 869 / 909 / 949 / 889 (104 test wells, 13 b12 wells), against 0.26 in 1700_rgb.
+- L5-F4 | high | measured | pts 0
+   CLAIM: No test scan duplicates or crops a labelled scan. b12 has 3 identical training twins, and copying their annotations is worth +0.0065 pt.
+   EVIDENCE: MEASURED. No annotation was used for detection.
+- Thumbnails and full-resolution ink row profiles of all 6,913 scans: thumbs.py.
+- Every b12 or test query against every scan of the same width (±0.5 %): 1.36 M pairs, Pearson correlation at every vertical offset (dups.py).
+- 60,505 candidates verified at full resolution (dups_ver.py). Grid lines are removed first; the residual-ink distance is bimodal: ≤ 0.05 for true duplicates, ≥ 0.30 for everything else.
+- Recall fix: the offset search missed f301a88d / b11f7825 (a re-export whose waveform track renders differently; row-profile correlation 0.16). All 3,666 same-size pairs were therefore re-checked directly (samesize_ver.py).
+- Result: test → labelled 0 wells; b12 → b01-b11 3 identical wells (f36ca9af / 4d884f56, fb513517 / d2165a84, f301a88d / b11f7825); test ↔ test 1 identical pair (879a4787 / ca1ac2be).
+- Copying the twin's annotation on b12 scores 0.942 / 0.942 / 0.792 against submission 15's 0.961 / 0.895 / 0.793.
+- Residual blind spot: a crop that is also re-rendered (covered partly by L5-F5).
+- L5-F5 | high | measured | pts 0.02
+   CLAIM: Curve-level relatives between test and labelled wells occur only at the chance rate, so a retrieval leak on test is about 0. b12 does have real relatives.
+   EVIDENCE: MEASURED with rel_pred.py and rel_null.py (rel_null.log).
+- Method: chains of kept candidates from submission 15's merged dumps are matched to every annotated curve with a full-extent 256-point signature. The null is the same query reversed in depth.
+- Test (9,531 chains, 1,000 wells), wells with a match:
+  - |corr| ≥ 0.97: 110, null 112.
+  - ≥ 0.985: 58, null 58.
+  - ≥ 0.995: 13, null 14.
+  - The same holds at every shape-complexity cut, and max-|corr| quantiles equal the null to within 0.002.
+- b12 (3,766 chains), wells with a match: ≥ 0.97: 66 vs null 54; ≥ 0.985: 38 vs null 28 (excess +10 to +12).
+- Detector recall against the annotation-based list (twins/rel_b12.parquet) is 0.37-0.42. The 95 % upper bound is therefore about 37 test wells × about 0.005 per well, i.e. ≤ 0.02 pt.
+- L5-F6 | high | measured | pts 0.04
+   CLAIM: Upper bound of a retrieval leak on b12: a fixed rule gains +0.003 to +0.038 pt. The per-well oracle bound of +0.26 / +0.73 pt is almost entirely one palette well.
+   EVIDENCE: MEASURED with retr_b12.py (retr_b12_0.97.log, retr_b12_ref_0.97.log), official metric.
+- Setup: 31 b12 wells with a training relative (|corr| ≥ 0.97, detected from the b12 annotation, i.e. an oracle). Submission 15 scores 0.821 on them.
+- Copying the relative's matched curves alone: 0.142-0.150. All its curves: 0.129-0.137.
+- Our pieces that the matched copy covers, replaced by the copy: +0.003 pt plain (refined registration) / +0.038 pt (first registration).
+- Oracle per-well maximum: +0.26 pt plain / +0.73 pt re-weighted. f8987ec5 (palette) alone gives +0.23 / +0.71: ours 0.000 → 0.967, but only with the oracle's choice of the single matched curve; copying all its curves gives 0.220.
+- On b12 the re-weighting gives one palette well 0.74 % of the score.
+- L5-F7 | high | measured | pts 0
+   CLAIM: The training mask PNGs are the polylines rasterised about 3 px wide. They hold nothing the polylines do not.
+   EVIDENCE: MEASURED with masks.py (masks.log) on 30 random training wells across all batches, polylines parsed from the raw CSV.
+- Mask pixels by distance to the 1-px polyline raster: 42.7 % on it, 57.1 % at 1 px, 0.23 % at 2 px, 0 at 3 px or more.
+- 0 polyline pixels lie more than 1 px from the mask.
+- 0 wells have an extra mask component ≥ 50 px.
+- Mask pixels outside the zone (0.66 %) come entirely from polylines that leave the zone (0.29 % of the raster × about 2.3 thickness).
+- Side note: 36 % of annotated curves have fractional coordinates. The npz cache rounds them (np.rint), an error of at most 0.5 px that the tuned decoder shift absorbs.
+- L5-F8 | high | measured | pts 0
+   CLAIM: File metadata, ids and folders carry no annotation signal beyond the image content. Nothing is exploitable.
+   EVIDENCE: MEASURED with meta_signal.py and meta_ablate.py: 5-fold LightGBM on all 5,913 labelled wells.
+- n_curves: R² 0.383 from (W, H, mode); 0.620 when bytes per pixel (compressed size / pixels, an ink-density proxy) is added; 0.421 with all export tags instead (comp, rps, has_res, xres, ntags, tag set).
+- n_zone: 0.21 → 0.32 (bytes per pixel) / 0.23 (tags).
+- Misregistration (ink agreement < 0.9): AUC 0.54 → 0.59 with tags, 0.62 with both.
+- Submission 15's per-well b12 score: R² below 0 with any metadata.
+- Id-derived features change nothing.
+- Batches b01-b12 and test_images_01 / 02 are consecutive 500-id blocks of sorted hex ids, so they say nothing about the public split.
+- TIFFs carry only structural tags (no Software, DateTime, Description or XMP).
+- Conventions within 1700_rgb are the same in every batch (Kruskal p = 0.95-0.96).
+- L5-F9 | medium | measured | pts -0.07
+   CLAIM: The b12-fitted second stage carries over to families it has never seen. Removing the width and mode features changes nothing. This is not where the shift costs points.
+   EVIDENCE: MEASURED with famout.py → tools/dec_eval.py (tags L5_famout_*) and famout_cmp.py, on the d10 table at production LightGBM size.
+- Folds grouped by well reproduce production: 0.9159 / 0.9043.
+- Folds grouped by (W, mode) family: −0.061 ± 0.065 pt plain, −0.053 re-weighted. Unfamiliar wells −0.27 ± 0.16; familiar −0.02.
+- Dropping Wimg and mode_id: −0.015 ± 0.033 pt (family folds), −0.006 ± 0.028 (well folds).
+- For the 249 test wells whose family is absent from b12 this implies about −0.07 pt, already inside today's test score.
+- L5-F10 | medium | measured | pts 0
+   CLAIM: Two annotators of the same scan agree at 0.946 on average. On the three b12 wells with an identical training twin, our pipeline already matches the second annotator.
+   EVIDENCE: MEASURED with samesize_lab.py (samesize_lab.log).
+- 12 identical pairs inside b01-b12 (residual-ink distance ≤ 0.001, from 9,689 same-size pairs).
+- Each annotation scored against the other with the official metric: mean 0.946, median 0.978, SE 0.020. 9 of 12 pairs trace the same number of curves.
+- On the b12 twins, submission 15 scores 0.895 / 0.961 / 0.793; the twin annotation scores 0.942 / 0.942 / 0.792.
+- The sample is small and biased toward simple rgb/rgba scans with 1-4 curves.
+- L5-F11 | low | estimated | pts 0.06
+   CLAIM: Adding b12 to first-stage training is worth only about +0.06 pt on test.
+   EVIDENCE: ESTIMATED from the MEASURED dose-response in L5-F3 (slope 0.0088 ± 0.0032 per e-fold of family wells).
+- b12 adds on average 7.1 % more labelled wells per test well's family; 97 test wells gain ≥ 20 %; familiarity stays at 69.8 %.
+- Applying the slope per test well gives +0.064 ± 0.023 pt.
+- Counting test siblings as pseudo-labels gives +0.22 pt by the same slope, which the existing self-training already exploits.
+Q1: Not fully. The test is not a random batch. Every batch b01-b12 has bw 4-7.5 % and palette 3-6 %; test has 19.2 % and 18.4 %, and 30 % unfamiliar wells (b12: 17.6 %). The organisers also kept every duplicate and relative of the labelled scans out of test (0 duplicates, relatives at the chance rate), while 12 identical pairs remain inside the labelled set. Per the metric's docstring, the zone is the set of tracks with at least one traced curve. The test therefore rewards generalisation to unseen templates. The component that will decide the private board is the roughly 300 unfamiliar wells, which hold 4.8 of the 9.7 pt expected loss.
+Q2: Yes, for leaks. Retrieval of related scans has now been measured three ways: the 12-06 estimate, template zones, and this run's oracle copy on b12 (+0.003 to +0.038 pt) plus a search on test (nothing to retrieve). TIFF and file fingerprints carry nothing beyond image content. Both are closed with test-side evidence; stop spending effort on them.
+Q3: Under-optimised for the test distribution. Every decision is validated on a b12 that is 82 % familiar, while the test is 70 % familiar and 37.6 % bw + palette. Improvements on the cells that decide the test are below b12's resolution: 23 bw/palette unfamiliar wells account for 1.1 pt of the 1.25 pt standard error.
+Q4: Our own submissions differ consistently between b12 and the board, but the absolute level is not well calibrated. Mode-only re-weighting gives 0.9080. Mode × familiarity gives 0.9029 ± 0.013 and a b12-vs-test density ratio 0.9001 ± 0.012. The public 0.9070 sits 0.4-0.7 pt above the finer estimates, within about 0.6 SE. That fits a mildly lucky public 300, or transductive self-training paying more on test than b12 shows. Expect private about 0.900-0.907. The rank will be decided on the unfamiliar wells, where nobody's public score is precise.
+Q5: Blind spots:
+- 221 test wells (138 families) have no b12 sibling and fewer than 20 training wells; 76 have no training well of their family at all.
+- 249 test wells' families are absent from b12. The second stage copes (family-out −0.06 ± 0.07 pt), so the loss on unfamiliar wells sits in the first stage and in annotation conventions.
+- Big test families b12 barely covers: 2064_bw (43 / 1), 1010_pal (28 / 0), 869_pal (28 / 3).
+
+Leakage: none usable. Duplicates 0, relatives at chance, masks equal the polylines, metadata only proxies content, ids are random.
+
+b12 has 3 identical training twins and test has none. The resulting optimism is negligible: the twins score 0.909 against 0.919.
+Q7: - A test-shaped validation. Cross-fitted first stages over b01-b11 would give out-of-fold candidates for about 5,500 wells, 980 of them in rare families (rgb 593, palette 145, rgba 125, bw 106). That is about 13 times b12's 73 unfamiliar wells, it doubles as second-stage training data, and it can be re-weighted to the test's mode × familiarity cells.
+- Targeted work on palette families 1010 / 869 / 909 / 949 / 889: 104 test wells, 3-4 times the model's own uncertainty of 1700_rgb, only 13 b12 wells.
+Q9: Two references from this lens:
+- Two annotators of the same image agree at 0.946 mean (median 0.978, n = 12). On the three b12 twins our pipeline already equals the second annotator.
+- Closing the within-mode familiarity gap on test would be worth about +2.4 pt (ESTIMATED: bw 1.2, rgb 0.6, palette 0.5).
+The brief's oracle ladder (about +6.9 pt, about 0.99 ceiling) remains the overall bound.
+Q10: Expected test loss of submission 15, by cell (b12 cell means × test shares):
+- rgb familiar 3.2 pt (46.5 % of wells)
+- bw unfamiliar 1.67 pt (8.5 %)
+- palette unfamiliar 1.66 pt (10.1 %)
+- rgb unfamiliar 1.36 pt (10.4 %)
+- palette familiar 0.96 pt (8.3 %)
+- bw familiar 0.59 pt
+
+Per well, bw/palette unfamiliar loses about 3 times as much as rgb familiar, and it is exactly where b12 is blind.
+BT: {"idea": "Build a test-shaped validation and a larger second-stage training set from cross-fitted first stages over b01-b11. Split by well hash; this yields out-of-fold candidates on about 5,500 wells, 980 of them in rare families. Re-weight to the test's mode \u00d7 familiarity cells and report unfamiliar cells separately.", "evidence": "- The b12 test-weighted estimate has SE 1.25 pt, 1.1 of it from 23 bw/palette unfamiliar wells (L5-F2).\n- 49 % of expected test loss sits in unfamiliar cells (L5-F3).\n- The second stage is robust across families (L5-F9), so the payoff is mainly being able to see 0.3-0.5 pt gains on the wells that decide the private board, plus more second-stage training data.", "test": "- Two-fold cross-fit of the d10 recipe, then dumps of all b01-b11 wells.\n- Check that the known d10-vs-c04_st gain on unfamiliar wells (+0.64 \u00b1 0.43 on b12) replicates with a much smaller SE.\n- Refit the second stage on out-of-fold candidates and compare on b12 with fixed folds.", "allowed": true, "cost": "2 first-stage trainings (about 13-15k steps each) plus dumps of about 5,500 wells on GPU; CPU tables", "est_gain_pts": 0.3}
+BT: {"idea": "Aim the next self-training and augmentation rounds at the unfamiliar bw and palette test families: palette 1010 / 869 / 909 / 949 / 889 and bw 2064 / 1816 / 1888. Oversample their test pseudo-labels and judge each round with a family-holdout check.", "evidence": "- bw and palette unfamiliar cells hold 3.3 pt of expected test loss on 18.6 % of wells (L5-F3).\n- The pipeline's own uncertainty there is 3-4 times that of 1700_rgb, with only 13 b12 wells covering the palette group.\n- Score rises with the number of family wells (+0.0088 per e-fold; families with 0 wells score 0.81).\n- The team log shows long self-training gained +0.64 \u00b1 0.43 on unfamiliar wells.", "test": "Paired A/B on b12 unfamiliar wells plus the cross-fit validation above; it must hold within each family group, not only on average.", "allowed": true, "cost": "1-2 first-stage fine-tunes (GPU) per round", "est_gain_pts": 0.4}
+BT: {"idea": "Include b12 in first-stage training. This requires the cross-fitted second stage from the first idea, because b12 can then no longer train the second stage out of fold.", "evidence": "b12 adds 7.1 % family coverage per test well, and the dose-response slope gives +0.064 \u00b1 0.023 pt (L5-F11). Small on its own; worthwhile only as part of the cross-fit rebuild.", "test": "Train once the cross-fit pipeline exists; it can be judged only on the cross-fit validation.", "allowed": true, "cost": "1 first-stage training (GPU)", "est_gain_pts": 0.06}

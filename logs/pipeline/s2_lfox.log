@@ -1,0 +1,11 @@
+extra a: 1059 wells, 242943 labelled candidates, paired 0.597, AUC of its class score 0.9576
+extra c: 1059 wells, 222482 labelled candidates, paired 0.656, AUC of its class score 0.9593
+b12: 415 wells, 107601 labelled, paired 0.668, AUC of the class score 0.9742 | 3s
+lfo_xa     AUC 0.97623 | logloss 0.16233 | 134s
+lfo_xc     AUC 0.97816 | logloss 0.15754 | 253s
+wg_xa      AUC 0.98135 | logloss 0.15287 | 336s
+wg_xc      AUC 0.98192 | logloss 0.15090 | 411s
+lfo_xa03   AUC 0.97581 | logloss 0.16834 | 547s
+wg_xa03    AUC 0.98205 | logloss 0.15448 | 628s
+only_xa   AUC 0.97968 | 641s
+only_xc   AUC 0.97967 | 654s

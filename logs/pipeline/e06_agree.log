@@ -1,0 +1,38 @@
+5913 wells 278s
+well-level agreement quantiles: [0.745, 0.903, 0.956, 0.975, 0.992, 0.999, 1.0]
+   wells with agreement < 0.3: 7 (0.001)
+   wells with agreement < 0.4: 17 (0.003)
+   wells with agreement < 0.5: 24 (0.004)
+   wells with agreement < 0.6: 36 (0.006)
+   wells with agreement < 0.7: 54 (0.009)
+by mode (median, share < 0.5):
+      median  <lambda_0>  size
+mode                          
+bw     0.996       0.003   316
+gray   0.996       0.000    11
+pal    0.998       0.000   268
+rgb    0.999       0.005  4781
+rgba   1.000       0.002   537
+among wells < 0.5: share where a +-6/12 px shift lifts agreement above 0.7: 0.0
+            id part mode     W  n_curves     agree best_shift  best_agree
+3674  a3e5a5bc  b08  rgb  1700         6  0.000000     [0, 0]    0.000000
+4077  b4d41696  b09  rgb  1700         1  0.202755    [-6, 0]    0.213366
+3777  a881d4c9  b08  rgb  1700         1  0.215340    [-6, 0]    0.222814
+5783  fb4c2baf  b12  rgb  1700         1  0.222780    [12, 0]    0.238697
+3263  928cca03  b07  rgb  1700         1  0.253545   [-12, 0]    0.319836
+4856  d59f481c  b10  rgb  1237         4  0.283413   [-12, 0]    0.285052
+3144  8d68598f  b07  rgb  1700         2  0.298498     [0, 0]    0.298498
+4551  c91e830b  b10  rgb  1700         1  0.314677     [0, 0]    0.314677
+5416  ecc2e478  b11  rgb  1701         1  0.315677     [0, 0]    0.315677
+681   1eaa1c93  b02   bw  1888         8  0.325238    [-6, 0]    0.344523
+127   054b70fb  b01  rgb  1502         1  0.341957     [0, 0]    0.341957
+1905  562254a7  b04  rgb  1700         1  0.343781    [12, 0]    0.398132
+2895  82dbc12b  b06  rgb  1696        20  0.355716    [12, 0]    0.375172
+3344  95adf664  b07  rgb  1188         2  0.367732    [12, 0]    0.426062
+2768  7cfd85de  b06  rgb  1700         1  0.368906     [6, 0]    0.375833
+
+curves: 35771 | agreement quantiles [0.792, 0.874, 0.943, 0.976, 0.997, 1.0]
+   curves with agreement < 0.3: 0.0014
+   curves with agreement < 0.5: 0.0043
+   curves with agreement < 0.7: 0.0077
+by mode: {'bw': 0.998, 'gray': 0.999, 'pal': 1.0, 'rgb': 1.0, 'rgba': 1.0}

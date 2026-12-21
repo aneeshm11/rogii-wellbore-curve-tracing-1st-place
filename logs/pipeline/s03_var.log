@@ -1,0 +1,11 @@
+held-out: 415 wells, 108574 candidates, paired 0.661, AUC of prob 0.9557 | extra: 1059 wells, 222482 candidates, paired 0.656, AUC of prob 0.9593
+[val] AUC 0.9750 | best tau 0.45 | mean 0.9025 | reweighted 0.8920 | bw:0.886 pal:0.845 rgb:0.904 rgba:0.949
+[val+train w0.3] AUC 0.9763 | best tau 0.35 | mean 0.9027 | reweighted 0.8920 | bw:0.886 pal:0.844 rgb:0.904 rgba:0.951
+[val+train w1] AUC 0.9762 | best tau 0.3 | mean 0.9016 | reweighted 0.8913 | bw:0.886 pal:0.844 rgb:0.903 rgba:0.952
+[val 800x31] AUC 0.9760 | best tau 0.35 | mean 0.9035 | reweighted 0.8926 | bw:0.884 pal:0.846 rgb:0.905 rgba:0.952
+[val+train big w0.3] AUC 0.9782 | best tau 0.4 | mean 0.9040 | reweighted 0.8925 | bw:0.887 pal:0.840 rgb:0.906 rgba:0.948
+  val+train w0.3 vs val: plain +0.0001 +- 0.0008 | reweighted -0.0000 | wells better 69, worse 85 | by mode bw:+0.0002 pal:-0.0011 rgb:+0.0001 rgba:+0.0016
+  val+train w1 vs val: plain -0.0009 +- 0.0010 | reweighted -0.0008 | wells better 67, worse 103 | by mode bw:+0.0006 pal:-0.0014 rgb:-0.0014 rgba:+0.0028
+  val 800x31 vs val: plain +0.0010 +- 0.0006 | reweighted +0.0006 | wells better 69, worse 58 | by mode bw:-0.0016 pal:+0.0008 rgb:+0.0011 rgba:+0.0026
+  val+train big w0.3 vs val: plain +0.0015 +- 0.0011 | reweighted +0.0005 | wells better 104, worse 70 | by mode bw:+0.0013 pal:-0.0051 rgb:+0.0022 rgba:-0.0008
+done 1809s

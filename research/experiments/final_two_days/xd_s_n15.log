@@ -1,0 +1,1 @@
+s_n15                                    mean 0.8963 rew 0.8981 | bw:0.899 gray:0.768 pal:0.907 rgb:0.896 rgba:0.900 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0526 missed 0.3389 spurious 0.4298 | raw 1.49 MB/well | 66s

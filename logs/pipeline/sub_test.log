@@ -1,0 +1,27 @@
+fitted on 30260 candidates of 120 wells -> /workspace/scratch/s2_test_model.txt
+done 72s
+scored 992 candidates of 11 wells; mean s2 0.480, share >= 0.4: 0.480
+done 3s
+{'mis': 989, 'ok': 11} | empty wells: 989 | curves/well mean 0.0 max 8 | pts/well mean 394 max 155031
+          id   status
+0   003bf3a0  missing
+1   006edb3a  missing
+2   00da89e8  missing
+3   010427c0  missing
+4   0122b4c7  missing
+5   0176a9bf  missing
+6   01acbc73  missing
+7   01b2e7a1  missing
+8   01d088c8  missing
+9   020290f9  missing
+10  0216d33d  missing
+11  0310cffd  missing
+12  033ddecf  missing
+13  0376f354  missing
+14  037731d8  missing
+15  03e73814  missing
+16  042d1fc2  missing
+17  045b736e  missing
+18  04b7d549  missing
+19  04c06ec7  missing
+/workspace/scratch/sub_test/submission.csv.zip: 1.1 MB, 1000 wells, col s2 tau 0.35 {}, 1s

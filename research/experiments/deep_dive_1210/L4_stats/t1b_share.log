@@ -1,0 +1,8 @@
+weight per well relative to an rgb well: {'bw': 3.58, 'pal': 4.26, 'rgb': 1.0, 'rgba': 0.98}
+             item  rew_pt  se_rew_pt  var_share_bw  var_share_pal  var_share_rgb  var_share_rgba  se_if_test_mix_415_pt  se_if_4x_bw_pal_pt
+     level: sub15  90.804      1.106         0.335          0.516          0.145           0.004                  0.786               0.665
+     d10 -> sub15   0.379      0.113         0.496          0.277          0.216           0.011                  0.088               0.073
+      sub9 -> d10   0.258      0.175         0.309          0.297          0.391           0.003                  0.153               0.129
+    c03 -> c04_st   0.386      0.231         0.104          0.606          0.286           0.005                  0.185               0.158
+         bundle F   0.201      0.067         0.000          0.775          0.222           0.002                  0.050               0.043
+keep/drop bagging   0.012      0.072         0.089          0.465          0.441           0.005                  0.065               0.055

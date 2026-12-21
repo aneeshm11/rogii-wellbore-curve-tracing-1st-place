@@ -1,0 +1,13 @@
+zone columns [(np.float64(-22.3), np.float64(528.0)), (np.float64(1112.7), np.float64(1671.9))]
+curve 4: run 102 px, x 1112.7-1126.4, y 20880.9-20904.9; piece of 763 points, x 1034.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 4: run 56 px, x 1113.3-1118.4, y 20937.5-20976.9; piece of 763 points, x 1034.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 4: run 57 px, x 1112.8-1118.5, y 20977.7-21002.9; piece of 763 points, x 1034.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 4: run 59 px, x 1113.5-1120.4, y 21016.9-21044.9; piece of 763 points, x 1034.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 4: run 110 px, x 1113.6-1136.5, y 21052.9-21062.9; piece of 763 points, x 1034.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 399 px, x 1113.7-1136.4, y 20800.9-21112.9; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 617 px, x 1113.0-1136.4, y 21114.9-21603.6; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 230 px, x 1113.4-1136.3, y 21652.9-21786.9; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 194 px, x 1113.3-1136.5, y 21856.9-21966.9; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 263 px, x 1113.0-1136.5, y 21992.9-22148.9; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+curve 5: run 113 px, x 1112.9-1136.4, y 22352.9-22388.9; piece of 405 points, x 1028.5-1136.5, y 20800.9-22398.9, horizontal False
+runs that count: 11

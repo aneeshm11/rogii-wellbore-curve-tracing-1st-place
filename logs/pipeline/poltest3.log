@@ -1,0 +1,20 @@
+out-of-fold: 6 wells, 156 tokens (117 labelled), tokens/well median 7 max 68, 0s
+  fold 0: 3 wells -> held-out chain AUC: mean class score 0.9394 | policy 0.6613 | 3s
+  fold 1: 3 wells -> held-out chain AUC: mean class score 1.0000 | policy 0.9683 | 5s
+OUT-OF-FOLD chain AUC (ctx=1): mean class score 0.9520 -> policy 0.6341
+applied to /workspace/scratch/embtest/val: 4 wells, 61 tokens | chain AUC: mean class score 0.9399 -> policy 0.8351
+done 5s
+candidates 180 | paired share 0.622 | AUC prob 0.9299 -> stage2 0.8961 | logloss prob 0.3296 -> 0.4824
+top features by gain: ch_mean:0.362, cl_rank:0.193, es_ch:0.111, cl_loo:0.099, cl_topk:0.066, rank:0.041, es_chmin:0.031, length:0.020, es:0.017, x_max:0.009, p_prev:0.009, frac_wide:0.006, w_mean:0.005, p_next:0.004
+[prob tau=0.4] mean 0.7926 | reweighted 0.7669 | pal:0.673 rgb:0.782 rgba:0.933
+[prob tau=0.5] mean 0.7860 | reweighted 0.7609 | pal:0.673 rgb:0.775 rgba:0.921
+[prob tau=0.6] mean 0.7757 | reweighted 0.7583 | pal:0.673 rgb:0.775 rgba:0.879
+[s2 tau=0.3] mean 0.7326 | reweighted 0.6834 | pal:0.704 rgb:0.656 rgba:0.914
+[s2 tau=0.35] mean 0.7326 | reweighted 0.6834 | pal:0.704 rgb:0.656 rgba:0.914
+[s2 tau=0.4] mean 0.7349 | reweighted 0.6840 | pal:0.704 rgb:0.656 rgba:0.923
+[s2 tau=0.45] mean 0.7746 | reweighted 0.7375 | pal:0.694 rgb:0.733 rgba:0.937
+[s2 tau=0.5] mean 0.8021 | reweighted 0.7764 | pal:0.694 rgb:0.789 rgba:0.937
+[s2 tau=0.6] mean 0.7964 | reweighted 0.7696 | pal:0.694 rgb:0.779 rgba:0.933
+paired per-well gain of stage 2 (('s2', 0.5) vs ('prob', 0.4)): +0.0095 +- 0.0039 (wells improved 4, worse 0)
+BEST s2 tau 0.5: mean 0.8021 reweighted 0.7764 | raw tau 0.4: mean 0.7926 reweighted 0.7669
+done 14s

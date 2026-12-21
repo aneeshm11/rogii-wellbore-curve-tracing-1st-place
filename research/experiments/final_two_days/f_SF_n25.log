@@ -1,0 +1,1 @@
+SF_n25                                   mean 0.9229 rew 0.9107 | bw:0.899 pal:0.861 rgb:0.926 rgba:0.961 || plain -0.053 +- 0.158 pt | rew -0.324 +- 0.132 pt | better 53 worse 222 | n 415 | per window: pairs 4.1555 missed 0.2463 spurious 0.2306 | raw 3.01 MB/well | 41s

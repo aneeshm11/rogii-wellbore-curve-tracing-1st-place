@@ -1,0 +1,93 @@
+415 wells, 14650 windows, s2 >= 0.3, 145s
+              base  -xleak    -off    -dup  -partial  +dropped  selection  bestdup  geometry  sel+geo  sel+geo+cover
+mode                                                                                                                
+bw          0.8901  0.8919  0.8977  0.8927    0.8970    0.8963     0.9161   0.8903    0.9247   0.9534         0.9994
+pal         0.8530  0.8586  0.8678  0.8543    0.8576    0.8656     0.8922   0.8541    0.8831   0.9253         0.9912
+rgb         0.9120  0.9180  0.9254  0.9147    0.9161    0.9212     0.9494   0.9134    0.9376   0.9789         0.9988
+rgba        0.9554  0.9606  0.9637  0.9573    0.9576    0.9580     0.9763   0.9558    0.9686   0.9906         0.9995
+ALL plain   0.9100  0.9156  0.9227  0.9125    0.9142    0.9187     0.9454   0.9111    0.9356   0.9746         0.9984
+REWEIGHTED  0.8991  0.9042  0.9114  0.9015    0.9037    0.9080     0.9338   0.9001    0.9267   0.9647         0.9975
+
+gain of repairing one class alone (mode-reweighted | plain):
+  -xleak         +0.0051 | +0.0056
+  -off           +0.0123 | +0.0127
+  -dup           +0.0024 | +0.0025
+  -partial       +0.0046 | +0.0042
+  +dropped       +0.0089 | +0.0087
+  selection      +0.0347 | +0.0355
+  bestdup        +0.0010 | +0.0012
+  geometry       +0.0275 | +0.0257
+  sel+geo        +0.0656 | +0.0646
+  sel+geo+cover  +0.0984 | +0.0884
+
+per annotated curve: emitted 1.008 | FP beside zone 0.0088 | FP off-curve in zone 0.0219 | FP duplicate 0.0100 | FP partial 0.0080 | dropped pairable 0.0200 | no candidate 0.0176
+      fp_xleak  fp_off  fp_dup  fp_partial  fn_dropped  fn_nocand
+mode                                                             
+bw      0.0200  0.0305  0.0050      0.0187      0.0237     0.0496
+pal     0.0157  0.0261  0.0073      0.0115      0.0245     0.0355
+rgb     0.0076  0.0210  0.0102      0.0075      0.0201     0.0159
+rgba    0.0379  0.0424  0.0116      0.0084      0.0084     0.0219
+
+pairs, share of length: prediction beyond the annotated rows 0.0083 | prediction beside the annotation 0.0320 | annotated rows without prediction 0.0041 | annotation beside the prediction 0.0257
+415 wells, 14650 windows, s2 >= 0.35, 158s
+              base  -xleak    -off    -dup  -partial  +dropped  selection  bestdup  geometry  sel+geo  sel+geo+cover
+mode                                                                                                                
+bw          0.8941  0.8943  0.9020  0.8972    0.9012    0.8984     0.9181   0.8945    0.9264   0.9527         0.9992
+pal         0.8360  0.8389  0.8514  0.8390    0.8410    0.8576     0.8858   0.8369    0.8662   0.9205         0.9880
+rgb         0.9088  0.9159  0.9211  0.9112    0.9127    0.9209     0.9484   0.9102    0.9352   0.9784         0.9989
+rgba        0.9530  0.9584  0.9602  0.9555    0.9539    0.9590     0.9759   0.9541    0.9655   0.9906         1.0000
+ALL plain   0.9065  0.9127  0.9183  0.9090    0.9105    0.9182     0.9444   0.9078    0.9326   0.9739         0.9983
+REWEIGHTED  0.8948  0.8997  0.9065  0.8974    0.8993    0.9068     0.9324   0.8959    0.9223   0.9634         0.9970
+
+gain of repairing one class alone (mode-reweighted | plain):
+  -xleak         +0.0049 | +0.0062
+  -off           +0.0117 | +0.0118
+  -dup           +0.0026 | +0.0025
+  -partial       +0.0045 | +0.0040
+  +dropped       +0.0120 | +0.0116
+  selection      +0.0376 | +0.0379
+  bestdup        +0.0011 | +0.0012
+  geometry       +0.0275 | +0.0260
+  sel+geo        +0.0686 | +0.0673
+  sel+geo+cover  +0.1022 | +0.0918
+
+per annotated curve: emitted 1.001 | FP beside zone 0.0097 | FP off-curve in zone 0.0193 | FP duplicate 0.0093 | FP partial 0.0077 | dropped pairable 0.0250 | no candidate 0.0173
+      fp_xleak  fp_off  fp_dup  fp_partial  fn_dropped  fn_nocand
+mode                                                             
+bw      0.0014  0.0278  0.0059      0.0191      0.0178     0.0578
+pal     0.0068  0.0261  0.0099      0.0136      0.0282     0.0376
+rgb     0.0093  0.0187  0.0094      0.0072      0.0254     0.0152
+rgba    0.0399  0.0270  0.0129      0.0071      0.0141     0.0232
+
+pairs, share of length: prediction beyond the annotated rows 0.0083 | prediction beside the annotation 0.0304 | annotated rows without prediction 0.0065 | annotation beside the prediction 0.0303
+415 wells, 14650 windows, s2 >= 0.4, 159s
+              base  -xleak    -off    -dup  -partial  +dropped  selection  bestdup  geometry  sel+geo  sel+geo+cover
+mode                                                                                                                
+bw          0.8976  0.8976  0.9044  0.9000    0.9048    0.9034     0.9219   0.8979    0.9289   0.9561         0.9992
+pal         0.8328  0.8361  0.8454  0.8350    0.8385    0.8646     0.8924   0.8337    0.8608   0.9276         0.9884
+rgb         0.9067  0.9140  0.9181  0.9086    0.9105    0.9211     0.9475   0.9087    0.9341   0.9786         0.9985
+rgba        0.9516  0.9569  0.9586  0.9542    0.9524    0.9589     0.9754   0.9520    0.9639   0.9901         0.9994
+ALL plain   0.9048  0.9112  0.9156  0.9068    0.9088    0.9191     0.9443   0.9065    0.9314   0.9747         0.9981
+REWEIGHTED  0.8936  0.8986  0.9041  0.8957    0.8982    0.9092     0.9338   0.8950    0.9211   0.9654         0.9968
+
+gain of repairing one class alone (mode-reweighted | plain):
+  -xleak         +0.0050 | +0.0063
+  -off           +0.0105 | +0.0108
+  -dup           +0.0021 | +0.0020
+  -partial       +0.0047 | +0.0040
+  +dropped       +0.0156 | +0.0143
+  selection      +0.0402 | +0.0395
+  bestdup        +0.0014 | +0.0017
+  geometry       +0.0275 | +0.0266
+  sel+geo        +0.0718 | +0.0698
+  sel+geo+cover  +0.1032 | +0.0932
+
+per annotated curve: emitted 0.998 | FP beside zone 0.0146 | FP off-curve in zone 0.0192 | FP duplicate 0.0073 | FP partial 0.0078 | dropped pairable 0.0298 | no candidate 0.0173
+      fp_xleak  fp_off  fp_dup  fp_partial  fn_dropped  fn_nocand
+mode                                                             
+bw      0.0005  0.0269  0.0059      0.0214      0.0282     0.0519
+pal     0.0084  0.0240  0.0078      0.0157      0.0402     0.0376
+rgb     0.0146  0.0187  0.0072      0.0071      0.0299     0.0155
+rgba    0.0405  0.0264  0.0122      0.0077      0.0174     0.0251
+
+pairs, share of length: prediction beyond the annotated rows 0.0084 | prediction beside the annotation 0.0302 | annotated rows without prediction 0.0106 | annotation beside the prediction 0.0274

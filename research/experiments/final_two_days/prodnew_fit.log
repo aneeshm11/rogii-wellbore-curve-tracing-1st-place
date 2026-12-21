@@ -1,0 +1,13 @@
+s28s_d10t 800 5s
+s52s_d10x 800 10s
+s27s_d11h 800 16s
+s28s_d12t 800 23s
+s28s_g31t 800 28s
+s28s_e22t 800 34s
+d10t   log loss 0.1922 AUC 0.9700
+d11h   log loss 0.1920 AUC 0.9693
+six    log loss 0.1831 AUC 0.9708
+own12  log loss 0.1884 AUC 0.9712
+large  log loss 0.1584 AUC 0.9766
+mix50  log loss 0.1619 AUC 0.9759
+mix75  log loss 0.1587 AUC 0.9765

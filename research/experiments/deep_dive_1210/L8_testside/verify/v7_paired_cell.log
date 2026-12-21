@@ -1,0 +1,21 @@
+                        pair     cell  n_b12  mean_diff_pts  sd_per_well  SE_paired_pts  MDE_cell_pts  MDE_testweighted_pts  SE_cell_mean_pts
+ best15_f - ctrl_s13s_d10_s0 scan_unf     23          0.528        0.015          0.319         0.639                 0.121             5.611
+ best15_f - ctrl_s13s_d10_s0 scan_fam     33          0.432        0.023          0.401         0.803                 0.153             1.803
+ best15_f - ctrl_s13s_d10_s0 rgbx_unf     50          0.243        0.021          0.294         0.588                 0.066             2.653
+ best15_f - ctrl_s13s_d10_s0 rgbx_fam    309          0.333        0.016          0.089         0.178                 0.090             0.658
+  single_c03 - single_c04_st scan_unf     23         -1.196        0.052          1.088         2.176                 0.413             5.611
+  single_c03 - single_c04_st scan_fam     33          0.109        0.022          0.387         0.773                 0.147             1.803
+  single_c03 - single_c04_st rgbx_unf     50         -1.536        0.076          1.072         2.143                 0.240             2.653
+  single_c03 - single_c04_st rgbx_fam    309         -0.101        0.027          0.152         0.304                 0.155             0.658
+single_c03 - single_c10_long scan_unf     23         -0.757        0.038          0.800         1.601                 0.304             5.611
+single_c03 - single_c10_long scan_fam     33         -0.453        0.022          0.386         0.772                 0.147             1.803
+single_c03 - single_c10_long rgbx_unf     50         -0.092        0.037          0.528         1.056                 0.118             2.653
+single_c03 - single_c10_long rgbx_fam    309         -0.034        0.030          0.170         0.340                 0.173             0.658
+     single_c03 - single_e01 scan_unf     23          0.683        0.080          1.676         3.352                 0.637             5.611
+     single_c03 - single_e01 scan_fam     33          0.776        0.020          0.343         0.686                 0.130             1.803
+     single_c03 - single_e01 rgbx_unf     50          2.826        0.088          1.238         2.476                 0.277             2.653
+     single_c03 - single_e01 rgbx_fam    309          0.573        0.043          0.243         0.485                 0.247             0.658
+           bag_s0 - bag_sbag scan_unf     23          0.228        0.009          0.194         0.388                 0.074             5.611
+           bag_s0 - bag_sbag scan_fam     33         -0.302        0.010          0.171         0.342                 0.065             1.803
+           bag_s0 - bag_sbag rgbx_unf     50          0.115        0.021          0.302         0.604                 0.068             2.653
+           bag_s0 - bag_sbag rgbx_fam    309          0.018        0.013          0.075         0.151                 0.077             0.658

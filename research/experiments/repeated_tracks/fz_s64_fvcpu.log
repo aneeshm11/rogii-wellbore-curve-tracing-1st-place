@@ -1,0 +1,9 @@
+18:23:41 s64_fvcpu: 6 members, weights [2,2,2,2,2,2], tau 0.35: s28s_d10t_fvcpu s52s_d10x_fvcpu s27s_d11h_fvcpu s28s_d12t_fvcpu s28s_g31t_fvcpu s28s_e22t_fvcpu 
+18:23:50 test merged: 5 wells, members 6 | candidates in 1666 -> clusters 344 | seen by all members 226 | errors 0 | 0s
+5 wells | candidates 283 -> kept 263 (score s2 >= 0.02) | errors 0 | 0s
+5 wells, members 6 | candidates in 1666 -> clusters 344 | seen by all members 226 | errors 0 | 0s
+fused table written: /workspace/scratch/fs/s64_fvcpu/mtest/d/fused.parquet | rule fused | 344 clusters of 5 wells | mean 0.561 | share >= 0.4: 0.578
+/workspace/scratch/fs/s64_fvcpu/mtest/d/fusedf.parquet: 6 windows filled of 144 (2 wells) | wells with a kept candidate 5 -> 5 of 5 | lifted scores: median 0.244
+{'mis': 995, 'ok': 5} | empty wells: 995 | curves/well mean 0.0 max 3 | pts/well mean 297 max 113905
+/workspace/rogii/subs/s64_fvcpu/submission.csv.zip: 0.8 MB, 1000 wells, col f tau 0.35 {}, 1s
+18:23:57 FUSE s64_fvcpu FINISHED -> /workspace/rogii/subs/s64_fvcpu/submission.csv.zip

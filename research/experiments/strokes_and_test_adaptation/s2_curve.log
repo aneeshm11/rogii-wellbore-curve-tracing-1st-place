@@ -1,0 +1,8 @@
+table 92545 counted candidates in 415 wells | 4s
+r 1.00 seed 0: train wells/fold ~332 | AUC 0.9721 | mean 0.9159 rew 0.9043 | 75s
+r 0.50 seed 0: train wells/fold ~166 | AUC 0.9702 | mean 0.9143 rew 0.9025 | vs r=1: -0.158 +- 0.100 pt | 140s
+r 0.50 seed 1: train wells/fold ~166 | AUC 0.9697 | mean 0.9136 rew 0.9022 | vs r=1: -0.231 +- 0.101 pt | 205s
+r 0.50 seed 2: train wells/fold ~166 | AUC 0.9695 | mean 0.9145 rew 0.9022 | vs r=1: -0.135 +- 0.092 pt | 269s
+r 0.25 seed 0: train wells/fold ~83 | AUC 0.9688 | mean 0.9141 rew 0.9033 | vs r=1: -0.180 +- 0.102 pt | 328s
+r 0.25 seed 1: train wells/fold ~83 | AUC 0.9691 | mean 0.9149 rew 0.9044 | vs r=1: -0.098 +- 0.089 pt | 387s
+r 0.25 seed 2: train wells/fold ~83 | AUC 0.9673 | mean 0.9116 rew 0.9012 | vs r=1: -0.433 +- 0.132 pt | 445s

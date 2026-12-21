@@ -1,0 +1,6 @@
+19:53:39 base: base                                     mean 0.8888 rew 0.8698 | bw:0.816 gray:0.779 pal:0.865 rgb:0.882 rgba:0.962 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | raw 1.72 MB/w
+s31like - base: n 925 | plain +0.302 +- 0.038 | rew +0.348 +- 0.043 | halves +0.328 / +0.278 | bw:+0.81 gray:+2.35 pal:+0.12 rgb:+0.27 rgba:+0.16
+s32 - s31like: n 925 | plain +0.052 +- 0.030 | rew +0.083 +- 0.029 | halves +0.019 / +0.082 | bw:+0.00 gray:-0.18 pal:+0.05 rgb:+0.14 rgba:-0.10
+s33 - s32: n 925 | plain +0.002 +- 0.040 | rew -0.001 +- 0.047 | halves -0.036 / +0.038 | bw:-0.02 gray:-0.05 pal:-0.04 rgb:+0.02 rgba:+0.01
+s33_j1000 - s33: n 925 | plain -0.005 +- 0.015 | rew -0.002 +- 0.018 | halves -0.020 / +0.008 | bw:+0.01 gray:-0.00 pal:-0.01 rgb:-0.00 rgba:-0.02
+20:05:36 YARD GRAY DONE

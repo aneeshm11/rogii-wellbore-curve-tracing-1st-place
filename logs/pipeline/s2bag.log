@@ -1,0 +1,25 @@
+single_0: fitted (28s)
+single_1: fitted (56s)
+single_2: fitted (84s)
+bag: fitted (451s)
+single_0: AUC 0.98070 | logloss 0.16446
+single_1: AUC 0.98084 | logloss 0.16408
+single_2: AUC 0.98081 | logloss 0.16407
+bag: AUC 0.98094 | logloss 0.16277
+[single_0 tau=0.3] mean 0.9103 | reweighted 0.8992
+[single_0 tau=0.35] mean 0.9103 | reweighted 0.8988
+[single_0 tau=0.4] mean 0.9101 | reweighted 0.8986
+[single_1 tau=0.3] mean 0.9100 | reweighted 0.8988
+[single_1 tau=0.35] mean 0.9104 | reweighted 0.8994
+[single_1 tau=0.4] mean 0.9104 | reweighted 0.8990
+[single_2 tau=0.3] mean 0.9104 | reweighted 0.8995
+[single_2 tau=0.35] mean 0.9108 | reweighted 0.8995
+[single_2 tau=0.4] mean 0.9106 | reweighted 0.8990
+[bag tau=0.3] mean 0.9103 | reweighted 0.8992
+[bag tau=0.35] mean 0.9106 | reweighted 0.8995
+[bag tau=0.4] mean 0.9108 | reweighted 0.8995
+BEST single_0 tau 0.3: mean 0.9103 reweighted 0.8992 | vs single_0: +0.0000 +- 0.0000, reweighted +0.0000
+BEST single_1 tau 0.35: mean 0.9104 reweighted 0.8994 | vs single_0: +0.0001 +- 0.0005, reweighted +0.0003
+BEST single_2 tau 0.35: mean 0.9108 reweighted 0.8995 | vs single_0: +0.0005 +- 0.0004, reweighted +0.0003
+BEST bag tau 0.35: mean 0.9106 reweighted 0.8995 | vs single_0: +0.0003 +- 0.0004, reweighted +0.0004
+S2BAG FINISHED 913s

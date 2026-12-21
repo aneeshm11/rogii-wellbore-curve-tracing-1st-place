@@ -1,0 +1,11 @@
+waitrun hf_bp 13000
+dump hf_bp fvall,fhf
+wait /workspace/scratch/q1211/decision_g3.txt GO
+train hf_dash hf_r0 13000 {"init":"/workspace/rogii/work/runs/hf_r0/final.pt","lr":0.0001,"warmup":300,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet","pseudo":"/workspace/rogii/work/pseudo/yd_plushard","pseudo_min_clean":0.2,"seed":111,"p_dash":0.15}
+dump hf_dash fvall,fhf
+train d12t d12_cst 8000 {"init":"/workspace/rogii/work/runs/d12_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve_t","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":72}
+dump d12t fvall,ftest
+train g31t g31_cst 8000 {"init":"/workspace/rogii/work/runs/g31_cst/final.pt","lr":0.0001,"warmup":300,"pseudo":"/workspace/rogii/work/pseudo/s24_carve_t","pseudo_min_clean":0.2,"boost_part":{"ptest":2.0},"seed":73}
+dump g31t fvall,ftest
+train hf_sth hf_r0 13000 {"init":"/workspace/rogii/work/runs/hf_r0/final.pt","lr":0.0001,"warmup":300,"exclude_ids":"/workspace/scratch/plan/hf925_ids.parquet","pseudo":"/workspace/rogii/work/pseudo/yd_plushard","pseudo_min_clean":0.2,"seed":111}
+dump hf_sth fvall,fhf

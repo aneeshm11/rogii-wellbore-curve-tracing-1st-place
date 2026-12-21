@@ -1,0 +1,13 @@
+== s05dry_c03e16 | threshold 0.35 | end cut ''
+[prob tau=0.6] mean 0.8979 | reweighted 0.8876 | bw:0.888 pal:0.835 rgb:0.899 rgba:0.949
+BEST s2 tau 0.35: mean 0.9062 reweighted 0.8941 | raw tau 0.6: mean 0.8979 reweighted 0.8876
+[tau_end=None] mean 0.9062 | reweighted 0.8941 | bw:0.885 pal:0.842 rgb:0.908 rgba:0.956
+[tau_end=0.5] mean 0.9017 | reweighted 0.8890 | bw:0.881 pal:0.833 rgb:0.904 rgba:0.953 | vs no cut -0.0045 +- 0.0010 (wells better 41, worse 114)
+[tau_end=0.7] mean 0.9037 | reweighted 0.8910 | bw:0.882 pal:0.835 rgb:0.906 rgba:0.957 | vs no cut -0.0025 +- 0.0009 (wells better 43, worse 78)
+[tau_end=0.85] mean 0.9053 | reweighted 0.8926 | bw:0.882 pal:0.838 rgb:0.908 rgba:0.957 | vs no cut -0.0008 +- 0.0004 (wells better 45, worse 56)
+[tau_end=0.95] mean 0.9064 | reweighted 0.8939 | bw:0.883 pal:0.841 rgb:0.909 rgba:0.957 | vs no cut +0.0002 +- 0.0003 (wells better 50, worse 26)
+fitted on 105888 candidates of 415 wells -> /workspace/rogii/subs/s05dry_c03e16/stage2.txt
+scored 304388 candidates of 1000 wells; mean s2 0.611, share >= 0.4: 0.624
+{'ok': 1000} | empty wells: 1 | curves/well mean 6.6 max 26 | pts/well mean 110788 max 874900
+/workspace/rogii/subs/s05dry_c03e16/s2/submission.csv.zip: 327.5 MB, 1000 wells, col s2 tau 0.35 {}, 149s
+PIPELINE s05dry_c03e16 FINISHED 20:59:06

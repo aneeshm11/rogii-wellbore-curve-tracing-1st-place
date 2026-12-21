@@ -1,0 +1,20 @@
+SD_team 5.4 pt. P_now = probability that WE finish above that team on private with submission 15 as is.
+        team  N_eff  sd_div  P_now  need_pt_p50  need_pt_p80  need_pt_p90
+#1 0.9125@66      6   3.400  0.147        0.419        0.755        0.930
+#1 0.9125@66      6   5.400  0.235        0.310        0.672        0.861
+#1 0.9125@66      6   1.400  0.081        0.530        0.850        1.018
+#1 0.9125@66     66   5.400  0.445        0.057        0.406        0.588
+#2 0.9096@65     16   1.400  0.287        0.213        0.532        0.699
+#2 0.9096@65     16   3.400  0.436        0.063        0.396        0.570
+#2 0.9096@65     65   3.400  0.472        0.027        0.360        0.534
+#4 0.9068@29      7   3.400  0.658        0.000        0.173        0.348
+#4 0.9068@29      7   1.400  0.547        0.000        0.275        0.442
+#5 0.9061@28     10   1.400  0.628        0.000        0.196        0.363
+#5 0.9061@28     10   3.400  0.742        0.000        0.077        0.251
+#6 0.9052@21      5   1.400  0.696        0.000        0.125        0.293
+#7 0.9051@36     14   3.400  0.797        0.000        0.004        0.180
+true gain +0.0 pt: P(1st among these 7) 0.074 | P(top 2) 0.244 | P(top 3) 0.471 | expected rank 3.79
+true gain +0.2 pt: P(1st among these 7) 0.195 | P(top 2) 0.468 | P(top 3) 0.713 | expected rank 2.84
+true gain +0.4 pt: P(1st among these 7) 0.385 | P(top 2) 0.701 | P(top 3) 0.883 | expected rank 2.09
+true gain +0.6 pt: P(1st among these 7) 0.608 | P(top 2) 0.872 | P(top 3) 0.965 | expected rank 1.57
+true gain +0.8 pt: P(1st among these 7) 0.795 | P(top 2) 0.959 | P(top 3) 0.993 | expected rank 1.25

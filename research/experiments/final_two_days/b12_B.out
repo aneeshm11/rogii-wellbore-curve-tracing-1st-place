@@ -1,0 +1,1 @@
+B_full                                   mean 0.9339 rew 0.9236 | bw:0.917 pal:0.878 rgb:0.937 rgba:0.967 || plain +1.049 +- 0.168 pt | rew +0.964 +- 0.148 pt | better 237 worse 41 | n 415 | per window: pairs 4.1595 missed 0.2423 spurious 0.2302 | raw 14.03 MB/well | 93s

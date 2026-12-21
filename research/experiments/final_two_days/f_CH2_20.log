@@ -1,0 +1,1 @@
+CH2_20                                   mean 0.9328 rew 0.9229 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.942 +- 0.156 pt | rew +0.896 +- 0.128 pt | better 225 worse 23 | n 415 | per window: pairs 4.1595 missed 0.2423 spurious 0.2309 | raw 10.04 MB/well | 73s

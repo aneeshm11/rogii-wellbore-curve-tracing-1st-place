@@ -1,0 +1,1 @@
+e_j256                                   mean 0.9083 rew 0.9087 | bw:0.907 gray:0.836 pal:0.914 rgb:0.908 rgba:0.916 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0829 missed 0.3086 spurious 0.3972 | raw 22.99 MB/well | 348s

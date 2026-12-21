@@ -1,0 +1,13 @@
+d_gap4                                   mean 0.8968 rew 0.8
+d_gap16                                  mean 0.8967 rew 0.8
+d_jump512                                mean 0.8959 rew 0.8
+d_wide4                                  mean 0.8956 rew 0.8
+d_sx0                                    mean 0.8963 rew 0.8
+d_wide2                                  mean 0.8968 rew 0.8
+d_sym6                                   mean 0.8951 rew 0.8
+d_sx10                                   mean 0.8964 rew 0.8
+d_sy14                                   mean 0.8954 rew 0.8
+d_simp4                                  mean 0.8968 rew 0.8
+d_simp12                                 mean 0.8967 rew 0.8
+d_tau40                                  mean 0.8963 rew 0.8
+08:49:40 DECQ DONE

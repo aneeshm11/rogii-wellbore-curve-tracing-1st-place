@@ -1,0 +1,22 @@
+415 wells -> 399 with pseudo-annotation | errors 0 | clean windows 9937/16161 | curves/well 9.2 | by mode {'rgb': 317, 'bw': 31, 'rgba': 29, 'pal': 22} | 5s
+wells with pseudo-annotation 399 of 415 | scored windows 14384 | clean share 0.630
+clean windows: n 9065 | window score 0.9366 | pairs/annotated 0.9737 | missed/annotated 0.0263 | spurious/emitted 0.0426 | mean F of pairs 0.9577
+other windows: n 5319 | window score 0.0000 | pairs/annotated 0.0000 | missed/annotated 1.0000 | spurious/emitted 1.0000 | mean F of pairs 0.0000
+      windows  wells   score  missed  spur    n_g
+mode                                             
+bw        488     31  0.9092      88    73   1389
+pal       296     21  0.9048      59    40    857
+rgb      7897    315  0.9388     822  1430  34184
+rgba      384     29  0.9500      17    79    994
+clean share by mode: {'bw': 0.72, 'pal': 0.608, 'rgb': 0.623, 'rgba': 0.696}
+415 wells -> 339 with pseudo-annotation | errors 0 | clean windows 6773/16161 | curves/well 7.8 | by mode {'rgb': 269, 'bw': 27, 'rgba': 26, 'pal': 17} | 4s
+wells with pseudo-annotation 339 of 415 | scored windows 13049 | clean share 0.478
+clean windows: n 6234 | window score 0.9529 | pairs/annotated 0.9830 | missed/annotated 0.0170 | spurious/emitted 0.0311 | mean F of pairs 0.9669
+other windows: n 6815 | window score 0.0000 | pairs/annotated 0.0000 | missed/annotated 1.0000 | spurious/emitted 1.0000 | mean F of pairs 0.0000
+      windows  wells   score  missed  spur    n_g
+mode                                             
+bw        400     27  0.9340      42    33   1037
+pal       236     16  0.9122      47    18    636
+rgb      5273    264  0.9564     244   515  17645
+rgba      325     25  0.9493       9    69    802
+clean share by mode: {'bw': 0.709, 'pal': 0.628, 'rgb': 0.453, 'rgba': 0.691}

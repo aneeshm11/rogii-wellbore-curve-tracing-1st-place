@@ -1,0 +1,13 @@
+grep: /workspace/rogii/work/logs/pg_hf_r0t_mval.log: No such file or directory
+19:53:23 val merged: 
+grep: /workspace/rogii/work/logs/pg_hf_r0t_tval.log: No such file or directory
+19:53:23 val table: 
+19:53:38 test merged: 1000 wells, members 1 | candidates in 290654 -> clusters 290654 | seen by all members 290654 | errors 0 | 12s
+20:00:37 held-out CV: BEST s2 tau 0.4: mean 0.9054 reweighted 0.8913 | raw tau 0.6: mean 0.8996 reweighted 0.8857
+[s2 tau=0.35] mean 0.9052 | reweighted 0.8912 | bw:0.870 pal:0.841 rgb:0.909 rgba:0.953
+20:00:42 test table: 1000 wells (dump files 1000), 286208 candidates, counted by the metric 0, paired share nan, 3s
+fitted on 101101 candidates of 415 wells -> /workspace/rogii/subs/hf_r0t/stage2.txt
+scored 286208 candidates of 1000 wells; mean s2 0.635, share >= 0.4: 0.645
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.2 max 25 | pts/well mean 168498 max 1002459
+/workspace/rogii/subs/hf_r0t/submission.csv.zip: 478.0 MB, 1000 wells, col s2 tau 0.35 {}, 234s
+20:05:01 PIPE hf_r0t FINISHED

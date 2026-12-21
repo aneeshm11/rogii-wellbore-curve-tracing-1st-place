@@ -1,0 +1,14 @@
+  all joins 64-256 px                          joins  637226 | true 0.925 | +4.540 pt | without the 2 best wells +4.353 | wells better 391 worse 2
+  all joins 256-512 px                         joins   33795 | true 0.469 | +0.329 pt | without the 2 best wells +0.283 | wells better 237 worse 4
+  all joins 512-1000 px                        joins    6803 | true 0.166 | +0.017 pt | without the 2 best wells +0.010 | wells better 34 worse 10
+  all joins 1000-9999 px                       joins     901 | true 0.022 | +0.003 pt | without the 2 best wells -0.000 | wells better 4 worse 4
+  AUC all 0.900 | longer than 256 px 0.875
+  longer than 256 px and p >= 0.2              joins   29348 | true 0.504 | +0.344 pt | without the 2 best wells +0.298 | wells better 238 worse 4
+  longer than 256 px and p >= 0.35             joins   26993 | true 0.549 | +0.336 pt | without the 2 best wells +0.291 | wells better 238 worse 2
+  longer than 256 px and p >= 0.5              joins   24560 | true 0.585 | +0.326 pt | without the 2 best wells +0.281 | wells better 237 worse 2
+  longer than 256 px and p >= 0.65             joins   21388 | true 0.628 | +0.312 pt | without the 2 best wells +0.266 | wells better 234 worse 2
+  longer than 256 px and p >= 0.8              joins   17432 | true 0.685 | +0.286 pt | without the 2 best wells +0.241 | wells better 221 worse 2
+  64-256 px and p < 0.05 (would be cut)        joins     629 | true 0.021 | +0.000 pt | without the 2 best wells -0.000 | wells better 2 worse 2
+  64-256 px and p < 0.1 (would be cut)         joins    2011 | true 0.005 | +0.000 pt | without the 2 best wells +0.000 | wells better 8 worse 2
+  64-256 px and p < 0.2 (would be cut)         joins    3393 | true 0.026 | +0.001 pt | without the 2 best wells +0.001 | wells better 17 worse 3
+  main inputs: {'w0': 0.261, 'w1': 0.151, 'W': 0.06, 'src_any': 0.049, 'same_well': 0.048, 'f': 0.045, 'src': 0.039, 'xr': 0.038, 'back': 0.032, 'Lrel': 0.03}

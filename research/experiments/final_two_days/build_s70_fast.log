@@ -1,0 +1,2 @@
+single-copy override: 24 wells
+[fastbuild] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 720489 max 2400544 (limit 5,000,000) | raw 9.36 GB | zip 0.665 GB | md5 bf14697d1f60e5993344c50c9f9a4f4d | built in 309s, total 364s

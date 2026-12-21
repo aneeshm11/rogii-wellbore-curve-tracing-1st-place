@@ -1,0 +1,1 @@
+CF_4_49_05                               mean 0.9326 rew 0.9228 | bw:0.917 pal:0.879 rgb:0.935 rgba:0.965 || plain +0.923 +- 0.155 pt | rew +0.883 +- 0.127 pt | better 223 worse 25 | n 415 | per window: pairs 4.1591 missed 0.2427 spurious 0.2327 | raw 10.03 MB/well | 96s

@@ -1,0 +1,31 @@
+415 wells, 14650 windows, f >= 0.35, 179s
+              base  -xleak    -off    -dup  -partial  +dropped  selection  bestdup  geometry  sel+geo  sel+geo+cover
+mode                                                                                                                
+bw          0.8971  0.8971  0.9030  0.9015    0.9033    0.9021     0.9204   0.8977    0.9328   0.9582         0.9996
+pal         0.8589  0.8620  0.8712  0.8602    0.8632    0.9062     0.9273   0.8606    0.8881   0.9609         0.9940
+rgb         0.9214  0.9270  0.9319  0.9237    0.9253    0.9325     0.9569   0.9230    0.9437   0.9828         0.9992
+rgba        0.9579  0.9630  0.9657  0.9602    0.9593    0.9607     0.9780   0.9584    0.9702   0.9920         1.0000
+ALL plain   0.9185  0.9234  0.9285  0.9209    0.9224    0.9307     0.9539   0.9199    0.9415   0.9803         0.9990
+REWEIGHTED  0.9070  0.9111  0.9169  0.9096    0.9113    0.9232     0.9455   0.9084    0.9327   0.9745         0.9984
+
+gain of repairing one class alone (mode-reweighted | plain):
+  -xleak         +0.0040 | +0.0050
+  -off           +0.0098 | +0.0101
+  -dup           +0.0025 | +0.0024
+  -partial       +0.0043 | +0.0039
+  +dropped       +0.0162 | +0.0122
+  selection      +0.0384 | +0.0355
+  bestdup        +0.0014 | +0.0015
+  geometry       +0.0257 | +0.0230
+  sel+geo        +0.0674 | +0.0619
+  sel+geo+cover  +0.0913 | +0.0805
+
+per annotated curve: emitted 1.001 | FP beside zone 0.0067 | FP off-curve in zone 0.0182 | FP duplicate 0.0086 | FP partial 0.0076 | dropped pairable 0.0249 | no candidate 0.0135
+      fp_xleak  fp_off  fp_dup  fp_partial  fn_dropped  fn_nocand
+mode                                                             
+bw      0.0005  0.0241  0.0055      0.0182      0.0209     0.0432
+pal     0.0073  0.0178  0.0052      0.0115      0.0381     0.0313
+rgb     0.0062  0.0177  0.0088      0.0072      0.0250     0.0118
+rgba    0.0367  0.0309  0.0103      0.0058      0.0096     0.0193
+
+pairs, share of length: prediction beyond the annotated rows 0.0083 | prediction beside the annotation 0.0236 | annotated rows without prediction 0.0048 | annotation beside the prediction 0.0202

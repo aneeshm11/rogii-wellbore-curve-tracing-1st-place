@@ -1,0 +1,9 @@
+wait /workspace/rogii/work/runs/c05_st/pred_ftest/predict.log ===.done
+train t31_st c04_st 2400 {"init":"/workspace/rogii/work/runs/c03_long/final.pt","pseudo":"/workspace/rogii/work/pseudo/s12_h06_l02","seed":31}
+wait /workspace/rogii/work/logs/mk_pseudo3.log PSEUDO3.DONE
+train d11_cst d10_cst 13000 {"init":"/workspace/rogii/work/runs/c11_st/final.pt","pseudo":"/workspace/rogii/work/pseudo/s13_h06_l02","seed":21}
+dump d11_cst fvall,ftest
+train e21_cst d10_cst 13000 {"init":"/workspace/rogii/work/runs/c05_st/final.pt","pseudo":"/workspace/rogii/work/pseudo/s14_h06_l02","seed":31}
+dump e21_cst fvall,ftest
+train g31_cst d10_cst 13000 {"init":"/workspace/rogii/work/runs/c05_st/final.pt","pseudo":"/workspace/rogii/work/pseudo/s14_carve","pseudo_min_clean":0.2,"seed":31}
+dump g31_cst fvall,ftest

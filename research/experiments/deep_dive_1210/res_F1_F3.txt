@@ -1,0 +1,248 @@
+==========================================================================================
+TASK F3: the fusion rule for clusters that not every member proposed. Tested on the merge of submission 15's five members (fs/s24_fuse5g/mval/d; d10F:d11:d12:g31:e22 = 2:1:1:1:1, geometry of the first member) over the 415 held-out b12 wells. Official metric, paired per well against production (bundle/rib_pair.py convention), plain / reweighted (test mode mix) / test-weighted (mode x familiarity), with standard errors.
+SUMMARY: MEASURED: no rule beats production by >= 3 SE; none has a positive point estimate. Production reproduces submission 15 exactly (0.9193 / 0.9080; per-well max |diff| 0.0).
+I tested 19 fixed rules (present, present with higher thresholds, present only for clusters seen by >= 2 members, absent-member weight lambda 0.5-2, penalty per absent member, imputation, minimum support n >= 3/4/5, max, a separate threshold for partial clusters, n-specific thresholds) and 2 cross-fitted learned rules.
+- Best: lambda = 1.25 at -0.000 +- 0.009 plain / -0.001 +- 0.007 reweighted.
+- The 'present' rule loses -0.281 +- 0.058 / -0.322 +- 0.084 (z -4.8 / -3.8).
+- With true presence (re-merged with rescoring floor 0) it still loses -0.337 +- 0.097 / -0.302 +- 0.084.
+- Choosing the rule by cross-validation (fixed folds), globally or per mode, costs -0.004 to -0.08 reweighted.
+Absence of a member is strong evidence against a candidate, and production's arithmetic already follows the equal-probability contour. The L2 estimate of ~0.36 test pt of non-unanimous false drops cannot be recovered by fusion: relaxing the rule flips 1,584 drops to keeps, of which only 20.8% are paired.
+Ceiling (label oracles, not allowed bounds): perfect decisions on partial clusters would give +1.08 plain / +1.48 reweighted (palette +4.6, unfamiliar +2.9). Fixing only where some member was right gives +0.45 / +0.47, the most any member-selection rule could ever reach. Rules and learned stackers capture none of it. Verdict: the fusion-rule lever is closed. Per-well files: /workspace/scratch/fuse/mval_F3_<rule>.parquet (32 files); scripts and logs: /workspace/scratch/diag/F3_fusionrule/.
+- F3-1 | high | measured | pts 0
+   CLAIM: No fusion rule beats production by >= 3 SE, and none has a positive point estimate. Production (absent member = 0, 2:1:1:1:1, tau 0.35) sits at the optimum of every family tested on the SAME merged dump.
+   EVIDENCE: Script: /workspace/scratch/diag/F3_fusionrule/b1_eval.py (adapted copy of tools/fuse_eval.py, same ens_p loading and stage2.score_with), run with cpu.sh 8; logs b1_prod.log and b1_rules.log. Production check: 0.9193 / 0.9080; per-well max |diff| against dec/best15_f_0.35.parquet is 0.0. Paired differences against production (c1_compare.py prod, confirmed by bundle/rib_pair.py in c2_ribpair.log), plain / reweighted in pt:
+- lambda 1.25: -0.000 +- 0.009 / -0.001 +- 0.007
+- n >= 3: -0.006 +- 0.009 / -0.003 +- 0.007
+- lambda 1.5: -0.010 +- 0.013 / -0.011 +- 0.011
+- lambda 0.75: -0.019 +- 0.012 / -0.036 +- 0.024
+- impute absent at 0.1: -0.023 +- 0.013 / -0.037 +- 0.024
+- lambda 0.5: -0.049 +- 0.019 / -0.046 +- 0.020
+- present minus 0.10 per absent member: -0.054 +- 0.016 / -0.070 +- 0.026
+- n >= 4: -0.042 +- 0.025 / -0.075 +- 0.045
+- lambda 2: -0.099 +- 0.078 / -0.080 +- 0.058
+- separate threshold 0.45 for partial clusters: -0.107 / -0.079
+- present minus 0.20 per absent member: -0.096 / -0.089
+- partial clusters need present mean >= 0.7: -0.163 / -0.175
+- n = 5 only: -0.406 +- 0.109 / -0.462 +- 0.138
+- max member score: -0.709 +- 0.128 / -0.715 +- 0.148
+Selection-corrected (fixed GroupKFold folds of geo/seam_ctrl.py; choose on 4 folds, apply to the 5th): best global rule -0.0
+- F3-2 | high | measured | pts -0.32
+   CLAIM: The 'present' rule (divide by the weights of the members that saw the candidate) is significantly WORSE than production, also with a re-tuned threshold, also when only clusters seen by >= 2 members use it, and worst on unfamiliar wells (the larger share of test).
+   EVIDENCE: b1_rules.log, c1_compare_prod.log and c2_ribpair.log:
+- present: 0.9165 / 0.9048, i.e. -0.281 +- 0.058 plain (z -4.8), -0.322 +- 0.084 reweighted (z -3.8), -0.357 +- 0.089 test-weighted; 108 wells worse, 32 better.
+- Global threshold 0.45: -0.226 +- 0.054 / -0.247 +- 0.064. Threshold 0.55: -0.299 +- 0.105 / -0.320 +- 0.109.
+- present only for clusters seen by >= 2 members (solo factor 0): -0.125 +- 0.036 / -0.131 +- 0.049.
+By familiarity (c4_familiarity.log): unfamiliar -0.70 +- 0.22 vs familiar -0.19 +- 0.05 plain; by mode, palette loses most (-0.65 plain). With 30% unfamiliar wells on test against 17.6% on b12, the expected test loss is about -0.34 plain-equivalent (ESTIMATED from the two group means).
+- F3-3 | high | measured | pts 0
+   CLAIM: Absence of a member is strong evidence against a candidate, and the production weighting already follows the equal-probability contour. Rules that are looser or stricter than production both lose.
+   EVIDENCE: a1_patterns.py / a1_patterns.log: calibration of the paired rate on counted, labelled clusters against the weighted mean score of the members that proposed them.
+- Present mean 0.9-1.0: paired rate 0.979 / 0.855 / 0.716 / 0.400 / 0.151 for 5 / 4 / 3 / 2 / 1 members.
+- Present mean 0.5-0.6: 0.563 / 0.454 / 0.351 / 0.194 / 0.063.
+- At equal score, clusters that lack d10F (the weight-2 member) are far weaker (present mean 0.5-0.6: 0.149 without vs 0.391 with).
+The partial clusters production keeps sit at the break-even: 1,344 labelled, 59.4% paired (4 members 63%, 3 members 51%, 2 members 47%). They are worth +0.41 plain / +0.46 reweighted (rule 'n = 5 only'), and +0.99 on unfamiliar wells.
+The official lambda curve (reweighted pt) peaks at production: lambda 0: -0.322; 0.5: -0.046; 0.75: -0.036; 1: 0; 1.25: -0.001; 1.5: -0.011; 2: -0.080.
+The approximate screen (a2_screen.log, L2 impact convention) agrees: every family is at or below production, and even in-sample n-specific thresholds lose (official: -0.094 / -0.076).
+- F3-4 | high | measured | pts 0
+   CLAIM: The L2 verifier's ~0.36 test pt of non-unanimous false drops among partial clusters cannot be recovered by any fusion rule. Cross-fitted learned rules, using member scores plus presence, or adding 97 merged-table features plus window and chain context, do not beat production either.
+   EVIDENCE: Relaxing toward 'present' flips 1,584 labelled drops to keeps, of which only 20.8% are paired. By number of members proposing the cluster, those flips number 653 / 487 / 316 / 128 for 1 / 2 / 3 / 4 members (a1_patterns.log).
+Learned rules: b2_stack.py (LightGBM; fixed folds; the keep threshold of each fold is chosen by nested CV on the other four folds), scored with b1_eval.py (c3_stack_eval.log):
+- A (member scores + presence): 0.9180 / 0.9066, i.e. -0.132 +- 0.082 plain / -0.143 +- 0.067 reweighted.
+- B (A + stage2 features of the merged table + production context): 0.9188 / 0.9077, i.e. -0.046 +- 0.043 / -0.036 +- 0.045.
+Mean within-fold AUC on labelled partial clusters (c6_auc_folds.log): production score 0.815, A 0.810, B 0.822. B's edge comes from one fold and does not turn into a metric gain.
+- F3-5 | high | measured | pts 0
+   CLAIM: Ceiling of the fusion lever (label oracles; NON-allowed bounds): perfect decisions on partial clusters would give +1.08 plain / +1.48 reweighted, concentrated on palette and unfamiliar wells. A perfect choice among existing member decisions would give only +0.45 / +0.47. Nothing reachable with the current members' information captures any of it.
+   EVIDENCE: a6_oracle_cols.py writes the oracle columns; official scores via b1_eval.py (c3_stack_eval.log); breakdowns in c1_compare_prod.log and c5_oracle_modes.log.
+- Every partial-cluster decision right: 0.9301 / 0.9229, i.e. +1.082 +- 0.222 plain / +1.483 +- 0.573 reweighted / +1.514 +- 0.557 test-weighted; 155 wells better, 0 worse. By mode: palette +4.56, rgb +0.95, bw +0.43, rgba +0.28. Unfamiliar +2.88 vs familiar +0.70.
+- Fixed only where at least one member decided right: 0.9238 / 0.9128, i.e. +0.452 +- 0.057 / +0.473 +- 0.067 (palette +0.88, unfamiliar +0.83).
+The L2 'any member right' oracle over ALL clusters was +1.09 reweighted (L2 verify/v2_member_oracles.log), so about 0.47 of it sits in partial clusters. The rest of this block (about 1 pt reweighted) is decisions that no member gets right.
+- F3-6 | high | measured | pts 0
+   CLAIM: tools/fuse_eval.py's 'present' option conflates 'never proposed' with 'proposed but second-stage score < 0.02' (the rescoring floor). Re-merging with floor 0 (true presence) leaves the verdict unchanged.
+   EVIDENCE: a4_floor.log: the 0.02 floor removed 12.6-15.0% of each member's candidates before the merge (10.3-12.3k counted per member, 97% of them unpaired).
+Floor-0 re-merge (b3_floor0.sh; same members, tables and merge settings; floor0/build.log, a7_floor0_presence.log): 146,028 clusters; 76,017 member entries with 0 < p < 0.02 now count as present; all-five clusters rise from 86,051 to 90,563.
+Paired against the floor-0 production rule (c1_compare_f0.log):
+- The floor-0 merge itself versus submission 15: -0.027 +- 0.016 plain / -0.032 +- 0.020 reweighted.
+- present (true presence): -0.337 +- 0.097 (z -3.5) / -0.302 +- 0.084 (z -3.6); 118 wells worse, 36 better.
+- present only for clusters seen by >= 2 members: -0.171 / -0.136.
+- lambda 0.5 / 0.75 / 1.25 and n >= 3: all within -0.02.
+- n >= 4: -0.058 / -0.098.
+- Cross-validated rule choice: -0.014 +- 0.009 reweighted.
+- F3-7 | medium | measured | pts 0
+   CLAIM: Label-free transfer check: each rule changes decisions on the 1,000 test wells at about the same rate as on b12, so the held-out verdict should transfer. Nothing points to a different optimum on test.
+   EVIDENCE: a3_testside.log (decisions recomputed from p0..p4 of the shared test and held-out tables, without fill):
+- Decision flips per well, test / b12 ratio 0.97-1.25 (present 5.9 vs 5.3; lambda 0.75 0.70 vs 0.73; n >= 3 0.17 vs 0.17).
+- Share of partial clusters: 27.5% on test vs 25.7% on b12; 36.5% in unfamiliar test wells.
+- Production keeps 4.5 partial clusters per test well vs 4.2 on b12.
+The direction on test is ESTIMATED from the familiarity split of F3-2 ('present' loses about 3.7x more on unfamiliar wells).
+RECOMMENDATION: 1. Keep the production rule (2:1:1:1:1, absent member = 0, tau 0.35) for both final files, and close the fusion-rule lever. That covers presence-based rules, penalties, support floors, per-mode variants and stackers on member scores: their measured gain is <= 0, and the cross-validated choice is -0.004 +- 0.006 reweighted. Never use the 'present' option of tools/fuse_eval.py; it costs about 0.3 pt, more on unfamiliar wells, with or without true presence.
+2. The partial-cluster block is real but needs new evidence, not new arithmetic. Perfect decisions there are worth +1.5 reweighted (not allowed oracle), mostly on palette (+4.6) and unfamiliar wells (+2.9). Even a perfect choice among existing member decisions is capped at +0.47. Neither the five members' scores nor the merged-table features separate these decisions: AUC 0.815 for production vs at most 0.822 learned, with no metric gain.
+3. So the only path is members whose errors are not shared: for example the never-dumped independent ConvNeXt-S i01_s77, or first-stage training aimed at palette and unfamiliar templates.
+4. Gate any such member on CPU before paying for test dumps: add its held-out scores to the partial-cluster stacker (b2_stack.py, fixed folds), require a clear within-fold AUC gain over 0.815, then an official paired gain of >= 3 SE via b1_eval.py and c1_compare.py (about 15 min CPU).
+5. If a sixth member joins the fusion, rerun b1_eval.py on the new merge, since the best absent-member weight could move; expect at most +-0.01 pt.
+==========================================================================================
+TASK F1: attribute the largest unexplained tracing block. This is the non-extent part (+1.116 reweighted) of the perfect-tracing stake of submission 15, counted on kept pairs in windows with fewer than 6 annotated curves (b12 held-out, 415 wells). Classes: (a) horizontal travel, (b) strand switch, (c) off-ink annotation, (d) 4-8 px lateral offset, (e) other. Each class gets an oracle stake, broken down by mode, plus example crops. Then decide which GPU arm, if any, targets the largest class.
+SUMMARY: The block reproduces: repairing every in-row miss gives +1.122 ± 0.111 rew (+0.888 ± 0.091 plain), and L9's own accounting gives exactly +1.116. The predicted side is worth +0.580 and the annotated side +0.508. The data are 5.0 M unmatched in-row points (3.15 M predicted, 1.85 M annotated) in 18,706 pairs across 305 wells.
+
+Class stakes, each class repaired alone (window formula; exact for these oracles; checked against the official metric for the two largest classes):
+- (a) horizontal travel: +0.590 ± 0.075
+- (d) 4-8 px offsets: +0.313 ± 0.046
+- (b) strand switch: +0.102 ± 0.027
+- (e) other: +0.086 ± 0.023
+- (c) off-ink annotation: +0.038 ± 0.009
+- The five sum to +1.128, so the classes are almost additive.
+
+What the two big classes are:
+- **(a) is mostly annotated horizontal travel that the prediction does not draw** (+0.398), i.e. wrap-around joins drawn across the track over paper. Annotated travel of 400 px or more is recalled only 31.5 % of the time (1-bit: 18 %). When the model does draw such a line it is right 94 % of the time.
+- **(d) is thick-ink sweep geometry, not row-wise x error.** 99 % of its predicted points sit on sweep rows. All unmatched predicted points on narrow (steep) rows together are worth only +0.011.
+
+CPU tests of fixes for (a), all on the official metric:
+- Joining the model's existing jump cuts, with the joins chosen from the labels (upper bound), gives +0.147 rew in these windows and +0.176 over all windows.
+- Joining every jump loses -0.081. A geometric heuristic gives +0.010.
+- Lowering the mask threshold on long-travel rows adds nothing (+0.008; +0.012 even with label-chosen rows). The missing joins are absent from the masks, not just below the cut.
+
+Verdict:
+- A row-wise x head has nothing to target here.
+- A join/horizontal-travel arm is the only arm aimed at the largest class: expected +0.05 to +0.15 rew (estimate).
+- A cheaper CPU join selector should come first; its ceiling is +0.18.
+- Realistically about +0.1 to +0.2 of this block's +1.12 is recoverable. The rest is annotator convention: invisible joins, and where the line sits inside thick 1-bit strokes. This block is not the breakthrough.
+- F1-1 | high | measured | pts 1.12
+   CLAIM: The block reproduces, and five classes account for it almost additively: (a) horizontal travel +0.590, (d) 4-8 px offsets +0.313, (b) strand switch +0.102, (e) other +0.086, (c) off-ink annotation +0.038 reweighted pt. Horizontal travel is the largest class.
+   EVIDENCE: MEASURED with f1_extract.py (cpu.sh 8) and f1_classify2.py (log f1_classify2.log), all in /workspace/scratch/diag/F1_tracing/.
+
+Setup:
+- Pairs and decode follow L9 exactly; pair F matches L9 with diff 0.
+- 5,003,448 in-row unmatched points (3,152,882 predicted, 1,850,566 annotated) in 18,706 pairs, 305 wells.
+- Classes are assigned with precedence a > c > d > b > e.
+- Stakes use the window formula (f1lib.py). It is exact here because only the F of already-assigned pairs rises.
+- Paired per well with rib_pair weighting.
+
+Totals:
+- All points repaired together: +1.122 ± 0.111 rew / +0.888 ± 0.091 plain.
+- On the extent-repaired state: +1.116, exactly L9's block.
+- Predicted side alone +0.580 ± 0.076; annotated side alone +0.508 ± 0.069 (f1_explore.log).
+
+Each class alone (rew / plain):
+| class | rew | plain |
+|---|---|---|
+| a | +0.590 ± 0.075 | +0.507 ± 0.060 |
+| d | +0.313 ± 0.046 | +0.200 ± 0.028 |
+| b | +0.102 ± 0.027 | +0.069 ± 0.014 |
+| e | +0.086 ± 0.023 | +0.080 ± 0.029 |
+| c | +0.038 ± 0.009 | +0.037 ± 0.011 |
+Sum +1.128.
+
+Per mode, contribution to rew (pt of the mode mean in brackets):
+- a: bw +0.182 (+0.94), pal +0.123 (+0.66), rgb +0.253 (+0.44), rgba +0.032 (+0.62).
+- d: bw +0.197 (+1.02), pal +0.035, rgb +0.079, rgba +0.002.
+- b: pal +0.048 (+0.26), rgb +0.031
+- F1-2 | high | measured | pts 0.47
+   CLAIM: The largest class is annotated horizontal travel the prediction does not draw, mainly wrap-around joins drawn across the track over paper: +0.398 rew oracle in these windows, +0.467 over all windows. The model under-draws full-width joins: 31.5 % recall, but 94 % precision when it does draw them.
+   EVIDENCE: MEASURED.
+
+Split of class a:
+- Annotation side (the annotation travels at least 50 px within ±1.5 rows; the prediction does not follow): +0.398 ± 0.062 rew.
+  - Own travel of 150 px or more: +0.291.
+  - Own travel of 400 px or more: +0.109.
+  - More than 3 px from any ink: +0.150. Many joins count as 'on ink' only because they run along grid lines.
+- Prediction side of a: +0.126 (thick near-horizontal strokes).
+- Unwrapped stretches (partner at least half a track away): +0.055.
+
+Official-metric check (f1_official.py addG_a; logs f1_official.log, rib_pair): splicing these annotated points into the paired candidate gives +0.385 ± 0.064 rew / +0.354 ± 0.054 plain, 110 wells better and 0 worse. Runs shorter than 50 px are dropped by the metric, so this sits slightly below the window formula.
+
+All windows (f1_httot.py, log f1_httot.log), annotated travel repaired:
+- 50 px or more: +0.467 ± 0.063 rew (rgb +0.227, pal +0.115, bw +0.093, rgba +0.031).
+- 150 px or more: +0.334.
+- 400 px or more: +0.118.
+- Windows with 6 or more curves add only +0.077.
+
+Recall of annotated in-row points by the annotation's own travel (windows < 6):
+| travel | recall |
+|---|---|
+| < 50 px | 0.996 |
+| 50-150 px | 0.979 |
+| 150-400 px | 0.858 |
+| ≥ 400 px | 0.315 |
+For 400 px or more by mode: bw 0.181, pal 0.
+- F1-3 | high | measured | pts 0.18
+   CLAIM: Decoder joins on CPU: a perfect selector over the model's existing jump cuts is worth +0.15 to +0.18 rew (official). Simple rules fail. A lower mask threshold recovers nothing: the missing joins are not in the masks.
+   EVIDENCE: MEASURED, official metric, b12, paired (f1_join.py; log f1_join.log, rib_pair). Base reproduces submission 15 exactly (0 wells changed).
+
+Joining across max_jump cuts of kept candidates:
+- Joins chosen from the labels (NOT ALLOWED upper bound), windows < 6 only: +0.147 ± 0.033 rew / +0.140 ± 0.031 plain. 47 better / 0 worse; 3,179 joins, 1.02 M px; about 37 % of the class-a annotated-side stake.
+- Same, all windows: +0.176 ± 0.033 / +0.165 ± 0.031. 64 better / 0 worse; 6,028 true joins out of 44,454 jump cuts (13.6 %).
+- Every jump joined: -0.081 ± 0.062 rew (50 better / 65 worse).
+- Allowed heuristic (both ends at the candidate's x-extremes, jump at least 60 % of its range): +0.010 ± 0.037.
+
+ESTIMATED from these three runs: a true join is worth about 4.4× a false one, so a learned selector breaks even at about 19 % precision. The heuristic runs at roughly 22 % precision and 30 % recall.
+
+Mask-threshold test (f1_thr.py, log f1_thr.log). It uses c05_st, the only b12 dump that stores intervals at other thresholds. Rows whose 0.3 / 0.4 interval is at least 150 px and at least 100 px wider than at 0.5 take that interval:
+- 0.3: +0.008 ± 0.004 rew.
+- 0.4: +0.004 ± 0.001.
+- 0.3 with rows chosen from the labels: +0.012 ± 0.003.
+So an inference-only re-dump at another threshold canno
+- F1-4 | high | measured | pts 0.31
+   CLAIM: The second class (d, 4-8 px) is thick-ink sweep geometry on 1-bit scans, not centre-line error. A row-wise x head has essentially nothing to target in this block (+0.011 rew at most).
+   EVIDENCE: MEASURED.
+
+Where class d sits:
+- 99 % of d's predicted points lie on sweep rows (paired mask interval wider than 3 px).
+- d on sweep rows: +0.290 ± 0.044 rew (bw +0.192). On sweeps wider than 8 px: +0.213 (bw +0.152).
+- d on narrow, steep rows: +0.004 ± 0.001.
+- Every unmatched predicted point on a narrow row, any class: +0.011 ± 0.002.
+- The sweep mechanism across classes (predicted point on a sweep row, on ink, same blob as the annotation or within 8 px): +0.483 ± 0.072 rew (bw +0.275, i.e. +1.43 pt of the bw mean). Its points are 41 % d, 27 % a, 24 % e.
+
+Official realizations (f1_official.py; f1_official.log and f1_official2.log, rib_pair):
+- Class-d points moved onto the annotation, path kept connected: +0.304 ± 0.046 rew (77 better / 0 worse). Window formula: +0.293.
+- Connected delete: +0.268 ± 0.042. Window formula: +0.283.
+- Cutting the same points out of the polyline: -0.248 ± 0.059 (12 better / 35 worse). Fragments shorter than 50 px are dropped by the metric's MIN_LEN rule together with their matched points.
+
+The research log (lines 1615-1616) already measured allowed decoders here as negative: trimming outer blob rows, medial and single-pass decoders.
+
+Crops viewed (10): viz_r2/dP_*, viz_r3/d2bw_*, d2pal_*, d2rgb_*, viz_r2/aP_*.
+- The decoder sweeps every 2-row mask
+- F1-5 | medium | measured | pts 0.1
+   CLAIM: Strand switches, other errors and off-ink annotation are small (+0.10, +0.09, +0.04 rew). Bundle identity is not what drives this block.
+   EVIDENCE: MEASURED (f1_classify2.log).
+
+- b, strand switch: +0.102 ± 0.027 rew, mostly palette (pal +0.048).
+- e, other: +0.086 ± 0.023, of which +0.076 is thick-stroke corners more than 8 px from the line.
+- c, off-ink annotation outside class a: +0.038 ± 0.009.
+- Off-ink annotation inside class a: +0.150 (mostly the invisible joins in F1-2).
+- Another annotated curve lies within 4 px of only 6.1 % of the unmatched predicted points and 7.7 % of the unmatched annotated points (L9 found 6 %).
+
+Crops viewed:
+- b (4): f878882d, prediction on a different curve about 200 px away; f186d295 and fe4cb2fe, annotation cutting across paper or smoothing an ink step; f0cabf86, spike tips beyond a grid line. So b mixes real switches with annotation shortcuts.
+- e (2): fb4691d0, f186d295.
+- c (2): f07c1a02, annotation wandering off a thick stroke; f3f2f63c, annotation extrapolated past the track edge.
+- F1-6 | medium | estimated | pts 0.15
+   CLAIM: GPU arms for this block: a join/horizontal-travel arm is the only one aimed at the largest class, worth about +0.05 to +0.15 rew. A row-wise x head is worth about 0, and a thick-stroke arm at most about +0.05. Run a CPU join selector first; no arm is justified until it succeeds.
+   EVIDENCE: ESTIMATED from the MEASURED numbers above.
+
+Join / horizontal-travel arm:
+- Target: annotated horizontal-travel oracle +0.467 rew over all windows.
+- About +0.18 of it is joins between pieces the model already draws. That part needs a selector, not a GPU (F1-3).
+- The rest needs joins the model does not paint even below the mask threshold (F1-3).
+- Past attempts to learn invisible conventions (end/extent heads) lost score.
+- If such an arm recovered a third of the remaining roughly +0.29, minus the cost of false joins, it would give about +0.05 to +0.10, or +0.15 at best.
+- A 1-bit/palette-only version covers only about 45 % of the class-a annotated-side stake (bw +0.089, pal +0.090 of +0.398). 1-bit full-width-join recall (0.18) is the worst of any mode.
+- Gains of this size are not resolvable as a full first-stage change on b12 (about 0.5 pt resolution per L6). They are resolvable as a geometry-only transplant onto production decisions, where paired SE is about 0.03-0.06 (the join oracle had SE 0.033).
+
+Row-wise x head: measured ceiling +0.011 (F1-4).
+
+Thick-ink arm: oracle +0.48, but where the line sits inside a stroke is annotator convention (edge vs centre, shortcuts), and allowed decoders were negative. At most about +0.05.
+RECOMMENDATION: Do not request GPUs for this block yet.
+
+1. **CPU first: a learned join selector** over the 44,454 jump cuts the decoder already makes in kept candidates on b12.
+   - Inputs per cut: jump length relative to the candidate's x-range over the window and its chain, whether the ends lie at the candidate's extremes, whether the far piece is short, ink at both ends, colour or style change across the jump, mode, and the zone-head column probabilities.
+   - Train with the fixed 5-fold GroupKFold. Insert joins with f1_join.py's merge (the polyline stays connected). Score with the official metric, paired per well.
+   - Ceiling: +0.176 rew over all windows with perfect selection. Break-even precision is about 19 %. Expected +0.05 to +0.10. Measurable at SE about 0.03. Cost: a few CPU hours.
+2. **GPU only if the selector gives at least +0.05 rew.** That would show wrap joins can be predicted from geometry.
+   - Then run one join-painting arm: a d10 fine-tune of about 2-3k steps, up-weighting target rows whose interval is 150 px or wider (or an explicit per-row travel head).
+   - Evaluate it by transplanting its geometry onto the production decisions, paired per well. Abort if the gain is below +0.05 at step 2k.
+   - Expected +0.05 to +0.15. Make it all-mode, not 1-bit/palette only.
+3. **Spend nothing on a row-wise x head** (measured ceiling +0.011) **or a thick-stroke arm.** Their +0.31 / +0.48 oracles sit in sweeps over thick 1-bit ink, where the line follows annotator convention. Simply cutting those points out of the polyline loses -0.25 rew officially.
+4. Treat this block as closed for breakthroughs: realistically +0.1 to +0.2 of its +1.12 oracle is recoverable. Keep/drop decisions and coverage remain the larger levers.
+
+Scripts, logs and crops are in /workspace/scratch/diag/F1_tracing/:
+- f1_extract.py, f1_classify2.py, f1_explore.py, f1_join.py, f1_official.py, f1_httot.py, f1_thr.py
+- f1_viz.py and f1_pick.py, with crops in viz_r1/, viz_r2/ and viz_r3/
+- per-well results in res/

@@ -1,0 +1,1 @@
+PF_b                                     mean 0.9210 rew 0.9097 | bw:0.899 pal:0.862 rgb:0.924 rgba:0.959 || plain -0.238 +- 0.118 pt | rew -0.428 +- 0.107 pt | better 54 worse 196 | n 415 | per window: pairs 4.1558 missed 0.2460 spurious 0.2488 | raw 3.01 MB/well | 24s

@@ -1,0 +1,2 @@
+JS512_t03                                mean 0.9244 rew 0.9142 | bw:0.911 pal:0.865 rgb:0.927 rgba:0.963 || plain +0.515 +- 0.053 pt | rew +0.611 +- 0.060 pt | better 232 worse 31 | raw 9.54 MB/well -> test ~8.8 GB | vertices/well mean 743238 max 3029790 | 111s
+JS512_t015                               mean 0.9244 rew 0.9142 | bw:0.911 pal:0.865 rgb:0.927 rgba:0.963 || plain +0.516 +- 0.053 pt | rew +0.614 +- 0.060 pt | better 233 worse 32 | raw 9.54 MB/well -> test ~8.8 GB | vertices/well mean 743692 max 3029790 | 113s

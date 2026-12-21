@@ -1,0 +1,29 @@
+fitted on 37745 candidates of 142 wells -> /workspace/scratch/lc/m_0.12.txt
+done 7s
+scored 139229 candidates of 415 wells; mean s2 0.593, share >= 0.4: 0.603
+done 3s
+[lc_a01_0.12 tau=0.3] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8864 | reweighted 0.8744 | bw:0.866 pal:0.822 rgb:0.889 rgba:0.934 | 34s
+[lc_a01_0.12 tau=0.35] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8863 | reweighted 0.8744 | bw:0.865 pal:0.824 rgb:0.889 rgba:0.933 | 62s
+[lc_a01_0.12 tau=0.4] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8858 | reweighted 0.8741 | bw:0.865 pal:0.825 rgb:0.888 rgba:0.934 | 90s
+fitted on 70887 candidates of 276 wells -> /workspace/scratch/lc/m_0.25.txt
+done 6s
+scored 139229 candidates of 415 wells; mean s2 0.590, share >= 0.4: 0.598
+done 4s
+[lc_a01_0.25 tau=0.3] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8906 | reweighted 0.8785 | bw:0.865 pal:0.831 rgb:0.892 rgba:0.947 | 30s
+[lc_a01_0.25 tau=0.35] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8897 | reweighted 0.8777 | bw:0.865 pal:0.829 rgb:0.892 rgba:0.943 | 55s
+[lc_a01_0.25 tau=0.4] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8890 | reweighted 0.8770 | bw:0.865 pal:0.829 rgb:0.891 rgba:0.942 | 80s
+fitted on 124139 candidates of 532 wells -> /workspace/scratch/lc/m_0.5.txt
+done 11s
+scored 139229 candidates of 415 wells; mean s2 0.591, share >= 0.4: 0.600
+done 4s
+[lc_a01_0.5 tau=0.3] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8926 | reweighted 0.8806 | bw:0.867 pal:0.833 rgb:0.895 rgba:0.946 | 29s
+[lc_a01_0.5 tau=0.35] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8930 | reweighted 0.8808 | bw:0.866 pal:0.834 rgb:0.895 rgba:0.947 | 55s
+[lc_a01_0.5 tau=0.4] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8925 | reweighted 0.8805 | bw:0.866 pal:0.834 rgb:0.894 rgba:0.948 | 80s
+fitted on 242943 candidates of 1059 wells -> /workspace/scratch/lc/m_1.0.txt
+done 17s
+scored 139229 candidates of 415 wells; mean s2 0.594, share >= 0.4: 0.603
+done 3s
+[lc_a01_1.0 tau=0.3] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8929 | reweighted 0.8813 | bw:0.869 pal:0.835 rgb:0.895 rgba:0.948 | 32s
+[lc_a01_1.0 tau=0.35] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8934 | reweighted 0.8815 | bw:0.869 pal:0.833 rgb:0.895 rgba:0.948 | 60s
+[lc_a01_1.0 tau=0.4] DEC {"wide": 4.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75} | mean 0.8935 | reweighted 0.8812 | bw:0.869 pal:0.830 rgb:0.896 rgba:0.949 | 88s
+LC_DONE

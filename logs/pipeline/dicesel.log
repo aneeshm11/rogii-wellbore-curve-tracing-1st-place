@@ -1,0 +1,10 @@
+dice: kept 84078 | fixed cut at calibrated 0.42 keeps 84182 | decisions that differ: 570 (3s)
+dice_u: kept 84095 | fixed cut at calibrated 0.42 keeps 84182 | decisions that differ: 593 (5s)
+dice_all: kept 83927 | fixed cut at calibrated 0.42 keeps 84182 | decisions that differ: 991 (7s)
+[s2 tau=0.35] mean 0.9107 | reweighted 0.8994 | vs fixed threshold: +0.0000 +- 0.0000 (better 0, worse 0)
+[pc tau=0.42] mean 0.9105 | reweighted 0.8993 | vs fixed threshold: -0.0001 +- 0.0002 (better 20, worse 22)
+[pc tau=0.5] mean 0.9096 | reweighted 0.8984 | vs fixed threshold: -0.0010 +- 0.0005 (better 46, worse 47)
+[dice tau=0.5] mean 0.9103 | reweighted 0.8989 | vs fixed threshold: -0.0004 +- 0.0004 (better 37, worse 49)
+[dice_u tau=0.5] mean 0.9101 | reweighted 0.8989 | vs fixed threshold: -0.0005 +- 0.0004 (better 39, worse 47)
+[dice_all tau=0.5] mean 0.9104 | reweighted 0.8989 | vs fixed threshold: -0.0003 +- 0.0004 (better 41, worse 53)
+DICESEL FINISHED 177s

@@ -1,0 +1,11 @@
+kept counted candidates: 73716 | unpaired: 4320
+   zw_out > 0.5: 733 kept candidates, annotated share 0.742
+   zw_out > 0.3: 1441 kept candidates, annotated share 0.753
+   zl_out > 0.5: 666 kept candidates, annotated share 0.730
+   zfrac < 0.5: 604 kept candidates, annotated share 0.692
+   zw_mean < 0.3: 203 kept candidates, annotated share 0.680
+[base] mean 0.9026 | reweighted 0.8920 | bw:0.886 pal:0.844 rgb:0.904 rgba:0.949
+[drop zw_out > 0.5] mean 0.8954 | reweighted 0.8869 | bw:0.886 pal:0.845 rgb:0.895 rgba:0.951 | vs base -0.0073 (better 20, worse 36)
+[drop zl_out > 0.5] mean 0.8959 | reweighted 0.8866 | bw:0.886 pal:0.840 rgb:0.896 rgba:0.948 | vs base -0.0067 (better 19, worse 62)
+[drop zw_out > 0.3] mean 0.8953 | reweighted 0.8868 | bw:0.886 pal:0.845 rgb:0.895 rgba:0.952 | vs base -0.0073 (better 53, worse 41)
+[drop zw_mean < 0.3] mean 0.9003 | reweighted 0.8904 | bw:0.886 pal:0.844 rgb:0.902 rgba:0.949 | vs base -0.0023 (better 9, worse 18)

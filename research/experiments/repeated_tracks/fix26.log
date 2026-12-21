@@ -1,0 +1,14 @@
+1df7d603 P 331 copies 2 | windows 103 | kept 103 (1.00/window) | gate g of kept: quantiles 10/50/90 [0.91, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0
+56cbab7f P 252 copies 2 | windows 36 | kept 88 (2.44/window) | gate g of kept: quantiles 10/50/90 [0.81, 0.92, 0.95] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 14, of them g < 0.5: 0
+          windows  kept_before  kept_after
+id                                        
+1df7d603      103          103         103
+56cbab7f       36           88          88
+windows filled by the largest gate: 0
+f2091ad8 P 351 copies 2 | windows 6 | kept 24 (4.00/window) | gate g of kept: quantiles 10/50/90 [0.97, 0.98, 0.99] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 2, of them g < 0.5: 0 | on annotation 6 (g median 0.98, g < 0.5: 0) | off annotation 18 (g median 0.98, g < 0.5: 0)
+          windows  kept_before  kept_after
+id                                        
+f2091ad8        6           24          24
+windows filled by the largest gate: 0
+test wells 26 | held-out wells 8
+01:14:14 FIX26 DONE

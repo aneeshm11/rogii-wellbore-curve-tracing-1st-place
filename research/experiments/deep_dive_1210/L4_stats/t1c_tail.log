@@ -1,0 +1,12 @@
+reweighted loss 9.20 pt; wells with s < 0.5: 8 (3.0 % of test weight) holding 27.9 % of the loss
+worst   1 wells (by weighted loss): 0.74 pt = 8.0 % of the loss; modes {'pal': 1}
+worst   3 wells (by weighted loss): 1.76 pt = 19.1 % of the loss; modes {'pal': 2, 'bw': 1}
+worst   5 wells (by weighted loss): 2.18 pt = 23.7 % of the loss; modes {'pal': 3, 'bw': 2}
+worst  10 wells (by weighted loss): 3.08 pt = 33.5 % of the loss; modes {'pal': 5, 'bw': 3, 'rgb': 2}
+worst  20 wells (by weighted loss): 4.21 pt = 45.8 % of the loss; modes {'pal': 9, 'rgb': 6, 'bw': 5}
+worst  40 wells (by weighted loss): 5.37 pt = 58.4 % of the loss; modes {'rgb': 17, 'pal': 13, 'bw': 9, 'rgba': 1}
+one public well moving 0 -> 1 changes a 300-well mean by 0.333 pt
+per-well score percentiles 1/5/10/25/50: [0.016 0.723 0.793 0.905 0.965]
+expected public wells with s < 0.2: 6.7
+expected public wells with s < 0.5: 8.9
+expected public wells with s < 0.7: 14.4

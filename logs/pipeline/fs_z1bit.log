@@ -1,0 +1,13 @@
+415 wells | candidates 112949 -> kept 97653 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 113618 -> kept 97340 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 117849 -> kept 98760 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 115516 -> kept 98547 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 124851 -> kept 102413 (score s2 >= 0.02) | errors 0 | 4s
+415 wells | candidates 113885 -> kept 97915 (score s2 >= 0.02) | errors 0 | 4s
+415 wells, members 6 | candidates in 592628 -> clusters 121384 | seen by all members 85056 | errors 0 | 14s
+415 wells, 121384 clusters, members 6; seen by: m0 0.80, m1 0.81, m2 0.80, m3 0.81, m4 0.81, m5 0.84 | all 0.70
+[z1_s15] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 44s
+[z1_c10w1] best tau 0.35 | mean 0.9185 | reweighted 0.9074 | bw:0.899 pal:0.859 rgb:0.921 rgba:0.958 | unfamiliar 0.8555 familiar 0.9319 | 83s
+[z1_c10w2] best tau 0.35 | mean 0.9183 | reweighted 0.9073 | bw:0.900 pal:0.859 rgb:0.921 rgba:0.958 | unfamiliar 0.8539 familiar 0.9320 | 122s
+[z1_c10only] best tau 0.35 | mean 0.9119 | reweighted 0.9000 | bw:0.895 pal:0.845 rgb:0.914 rgba:0.958 | unfamiliar 0.8375 familiar 0.9277 | 158s
+MANY z1bit DONE

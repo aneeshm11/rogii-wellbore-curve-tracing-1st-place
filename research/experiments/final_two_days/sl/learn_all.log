@@ -1,0 +1,22 @@
+107185 candidates in 415 wells; counted 89706 | true 73067 | kept now 73221 of which true 70259 | dropped but true 2808
+value now +42.689 pt | perfect decisions +45.859 pt | lost in wrongly kept 1.434, in wrongly dropped 1.737
+AUC of the present score 0.9524
+score and context weighted AUC 0.9459
+  score and context                  p >= 0.3: -0.3440 +- 0.1197 | w/o 2 best -0.3909 | 50/125
+  score and context                  p >= 0.35: -0.2004 +- 0.1027 | w/o 2 best -0.2454 | 48/107
+  score and context                  p >= 0.4: -0.1731 +- 0.0951 | w/o 2 best -0.2016 | 43/93
+  score and context                  p >= 0.45: -0.0599 +- 0.0541 | w/o 2 best -0.0864 | 41/75
+  score and context                  p >= 0.5: +0.0086 +- 0.0267 | w/o 2 best -0.0097 | 49/61
+with image features weighted AUC 0.9463
+  with image features                p >= 0.3: -0.3622 +- 0.1235 | w/o 2 best -0.4215 | 47/123
+  with image features                p >= 0.35: -0.2740 +- 0.1066 | w/o 2 best -0.3189 | 42/109
+  with image features                p >= 0.4: -0.2154 +- 0.1003 | w/o 2 best -0.2560 | 39/94
+  with image features                p >= 0.45: -0.1248 +- 0.0656 | w/o 2 best -0.1445 | 38/76
+  with image features                p >= 0.5: -0.0416 +- 0.0374 | w/o 2 best -0.0552 | 44/74
+score + image only weighted AUC 0.9477
+  score + image only                 p >= 0.3: -0.3767 +- 0.0681 | w/o 2 best -0.3992 | 50/139
+  score + image only                 p >= 0.35: -0.2025 +- 0.0494 | w/o 2 best -0.2218 | 44/113
+  score + image only                 p >= 0.4: -0.1326 +- 0.0421 | w/o 2 best -0.1506 | 46/97
+  score + image only                 p >= 0.45: -0.0956 +- 0.0377 | w/o 2 best -0.1064 | 35/84
+  score + image only                 p >= 0.5: -0.0626 +- 0.0342 | w/o 2 best -0.0734 | 34/75
+{'f': 0.513, 'same_f': 0.166, 'rank': 0.135, 'zc': 0.025, 'n_kept': 0.018, 'nw': 0.017, 'cov': 0.017, 'W': 0.015, 'zfrac': 0.011, 'near_f': 0.01, 'dr': 0.01, 'qual': 0.008, 'xrel': 0.006, 'wig': 0.006}

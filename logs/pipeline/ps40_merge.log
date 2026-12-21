@@ -1,0 +1,1 @@
+pseudo set /workspace/rogii/work/pseudo/s40_carve_raw: 1407 wells | by source {'test': 992, 'val': 415} | clean_frac >= 0.5: 1396 {'rgb': 886, 'bw': 221, 'pal': 206, 'rgba': 79, 'gray': 4}

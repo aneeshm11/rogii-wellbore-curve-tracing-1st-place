@@ -1,0 +1,44 @@
+  f,z_bey,z_in: (1-f)*z_beyond net > 0.0                           cut  10062 | +0.046 +- 0.066 | w/o 2 best -0.027 | 22/137
+  f,z_bey,z_in: (1-f)*z_beyond net > 0.05                          cut   3736 | +0.020 +- 0.016 | w/o 2 best +0.005 | 19/69
+  f,z_bey,z_in: (1-z_own)*z_beyond net > 0.0                       cut  33413 | -0.428 +- 0.078 | w/o 2 best -0.511 | 19/376
+  f,z_bey,z_in: (1-z_own)*z_beyond net > 0.05                      cut   6760 | +0.017 +- 0.069 | w/o 2 best -0.059 | 22/163
+  f,z_bey,z_in: (1-f*z_own)*z_beyond net > 0.0                     cut  35424 | -0.470 +- 0.087 | w/o 2 best -0.567 | 17/382
+  f,z_bey,z_in: (1-f*z_own)*z_beyond net > 0.05                    cut  10206 | -0.028 +- 0.071 | w/o 2 best -0.106 | 23/221
+  f,z_bey,z_in: min(1-f,1-z_own)*z_beyond net > 0.0                cut   9487 | +0.061 +- 0.065 | w/o 2 best -0.012 | 20/105
+  f,z_bey,z_in: min(1-f,1-z_own)*z_beyond net > 0.05               cut   2204 | +0.034 +- 0.015 | w/o 2 best +0.019 | 16/24
+  fw_kept,zw_bey,zw_in: (1-f)*z_beyond net > 0.0                   cut  12252 | +0.039 +- 0.073 | w/o 2 best -0.048 | 21/128
+  fw_kept,zw_bey,zw_in: (1-f)*z_beyond net > 0.05                  cut   3076 | +0.028 +- 0.015 | w/o 2 best +0.012 | 16/33
+  fw_kept,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.0               cut  42422 | -0.630 +- 0.086 | w/o 2 best -0.719 | 15/385
+  fw_kept,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.05              cut  13188 | -0.036 +- 0.070 | w/o 2 best -0.112 | 19/178
+  fw_kept,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.0             cut  44224 | -0.688 +- 0.095 | w/o 2 best -0.784 | 14/386
+  fw_kept,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.05            cut  16213 | -0.096 +- 0.072 | w/o 2 best -0.172 | 19/206
+  fw_kept,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.0        cut  12172 | +0.042 +- 0.073 | w/o 2 best -0.044 | 21/126
+  fw_kept,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.05       cut   2820 | +0.031 +- 0.015 | w/o 2 best +0.015 | 15/25
+  fw_own,zw_bey,zw_in: (1-f)*z_beyond net > 0.0                    cut  55224 | -1.570 +- 0.114 | w/o 2 best -1.665 | 16/382
+  fw_own,zw_bey,zw_in: (1-f)*z_beyond net > 0.05                   cut  45771 | -1.182 +- 0.095 | w/o 2 best -1.255 | 17/374
+  fw_own,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.0                cut  42422 | -0.630 +- 0.086 | w/o 2 best -0.719 | 15/385
+  fw_own,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.05               cut  13188 | -0.036 +- 0.070 | w/o 2 best -0.112 | 19/178
+  fw_own,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.0              cut  58835 | -1.845 +- 0.125 | w/o 2 best -1.940 | 15/388
+  fw_own,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.05             cut  50972 | -1.452 +- 0.109 | w/o 2 best -1.541 | 16/380
+  fw_own,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.0         cut  40871 | -0.564 +- 0.084 | w/o 2 best -0.653 | 15/379
+  fw_own,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.05        cut  12303 | -0.019 +- 0.069 | w/o 2 best -0.092 | 18/172
+  f,zw_bey,zw_in: (1-f)*z_beyond net > 0.0                         cut  10070 | +0.042 +- 0.062 | w/o 2 best -0.027 | 22/139
+  f,zw_bey,zw_in: (1-f)*z_beyond net > 0.05                        cut   3677 | +0.012 +- 0.014 | w/o 2 best -0.002 | 17/71
+  f,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.0                     cut  42422 | -0.630 +- 0.086 | w/o 2 best -0.719 | 15/385
+  f,zw_bey,zw_in: (1-z_own)*z_beyond net > 0.05                    cut  13188 | -0.036 +- 0.070 | w/o 2 best -0.112 | 19/178
+  f,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.0                   cut  43856 | -0.672 +- 0.095 | w/o 2 best -0.770 | 15/386
+  f,zw_bey,zw_in: (1-f*z_own)*z_beyond net > 0.05                  cut  15967 | -0.093 +- 0.072 | w/o 2 best -0.169 | 22/227
+  f,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.0              cut   9665 | +0.055 +- 0.062 | w/o 2 best -0.014 | 20/110
+  f,zw_bey,zw_in: min(1-f,1-z_own)*z_beyond net > 0.05             cut   2859 | +0.022 +- 0.013 | w/o 2 best +0.009 | 14/29
+  fw_kept,z_bey,z_in: (1-f)*z_beyond net > 0.0                     cut  12256 | +0.033 +- 0.072 | w/o 2 best -0.051 | 22/129
+  fw_kept,z_bey,z_in: (1-f)*z_beyond net > 0.05                    cut   3214 | +0.023 +- 0.014 | w/o 2 best +0.008 | 16/37
+  fw_kept,z_bey,z_in: (1-z_own)*z_beyond net > 0.0                 cut  33413 | -0.428 +- 0.078 | w/o 2 best -0.511 | 19/376
+  fw_kept,z_bey,z_in: (1-z_own)*z_beyond net > 0.05                cut   6760 | +0.017 +- 0.069 | w/o 2 best -0.059 | 22/163
+  fw_kept,z_bey,z_in: (1-f*z_own)*z_beyond net > 0.0               cut  36657 | -0.491 +- 0.089 | w/o 2 best -0.588 | 17/379
+  fw_kept,z_bey,z_in: (1-f*z_own)*z_beyond net > 0.05              cut  10653 | -0.028 +- 0.071 | w/o 2 best -0.105 | 22/205
+  fw_kept,z_bey,z_in: min(1-f,1-z_own)*z_beyond net > 0.0          cut  11651 | +0.045 +- 0.071 | w/o 2 best -0.033 | 22/118
+  fw_kept,z_bey,z_in: min(1-f,1-z_own)*z_beyond net > 0.05         cut   2054 | +0.031 +- 0.014 | w/o 2 best +0.016 | 15/20
+fe437dcb {'f': 0.98, 'fw_kept': 0.957, 'z_home': 0.942, 'z_in': 0.933, 'z_bey': 0.785, 'z_strip': 0.877, 'zw_in': 0.879, 'zw_bey': 0.726, 'e': 0.075, 'fw_bey': 1.0} value 0.023
+f39b0dc2 {'f': 0.951, 'fw_kept': 0.903, 'z_home': 0.906, 'z_in': 0.905, 'z_bey': 0.802, 'z_strip': 0.871, 'zw_in': 0.871, 'zw_bey': 0.76, 'e': 0.073, 'fw_bey': 0.994} value 0.023
+f2c15f2a {'f': 0.984, 'fw_kept': 0.987, 'z_home': 0.912, 'z_in': 0.901, 'z_bey': 0.777, 'z_strip': 0.86, 'zw_in': 0.878, 'zw_bey': 0.744, 'e': 0.028, 'fw_bey': 0.978} value 0.034
+fa96019f {'f': 0.582, 'fw_kept': 0.503, 'z_home': 0.408, 'z_in': 0.422, 'z_bey': 0.593, 'z_strip': 0.63, 'zw_in': 0.299, 'zw_bey': 0.521, 'e': 0.013, 'fw_bey': 0.962} value 0.004

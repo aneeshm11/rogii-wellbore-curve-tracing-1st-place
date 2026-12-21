@@ -1,0 +1,2 @@
+best15_f: b12 plain 0.9193 | mode-reweighted 0.9080 | cells mxu 0.9025 (test wells covered 1000) | cells scxfb 0.9038 (test wells covered 1000) | cells mxfb 0.9039 (test wells covered 1000) | board 0.9070
+ctrl_s13s_d10_s0: b12 plain 0.9159 | mode-reweighted 0.9043 | cells mxu 0.8989 (test wells covered 1000) | cells scxfb 0.9001 (test wells covered 1000) | cells mxfb 0.9003 (test wells covered 1000) | board 0.9017

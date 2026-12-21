@@ -1,0 +1,6 @@
+OMP_WAIT_POLICY=PASSIVE | fit+predict 19.1s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780
+OMP_WAIT_POLICY=<unset> | fit+predict 4.9s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780
+OMP_WAIT_POLICY=<unset> | fit+predict 7.1s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780
+OMP_WAIT_POLICY=PASSIVE | fit+predict 19.0s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780
+OMP_WAIT_POLICY=<unset> | fit+predict 5.3s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780
+OMP_WAIT_POLICY=PASSIVE | fit+predict 21.1s | rows 74036 | max |p - s2| 0.00e+00 | sum p 14258.640780

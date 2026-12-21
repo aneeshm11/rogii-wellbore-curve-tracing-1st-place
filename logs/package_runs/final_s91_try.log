@@ -1,0 +1,65 @@
+
+===== cell 0 start 04:09:33 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s91_try/code | /workspace/scratch/repro_run/final_s91_try/work
+===== cell 0 done in 0s
+
+===== cell 1 start 04:09:33 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 04:09:33 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 04:09:33 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 04:09:33 UTC
+models: /workspace/rogii/repro/artifacts_s90/models | bundle strands: /workspace/rogii/repro/artifacts_s90/bundle
+===== cell 4 done in 0s
+
+===== cell 5 start 04:09:33 UTC
+===== cell 5 done in 0s
+===== cell 6 skipped (results of an identical earlier run are in place)
+
+===== cell 7 start 04:09:33 UTC
+s24_fuse5g: 5 members | 333s | /workspace/scratch/repro_run/final_s91_try/out/s24_fuse5g/submission.csv.zip | csv md5 f22dd4b1ff2c6637d1d1708dab31e347
+===== cell 7 done in 350s
+
+===== cell 8 start 04:15:23 UTC
+test-adapted members: ['d10t', 'd10x', 'd11h', 'd12t', 'g31t', 'e22t']
+===== cell 8 done in 0s
+===== cell 9 skipped (results of an identical earlier run are in place)
+
+===== cell 10 start 04:15:23 UTC
+s52a_1_t: 6 members | 345s | /workspace/scratch/repro_run/final_s91_try/out/s52a_1_t/submission.csv.zip | csv md5 ed15bf176528caa07cf50d29b058d95e
+===== cell 10 done in 362s
+
+===== cell 11 start 04:21:24 UTC
+repeated-track scans: 34 (26 in the test set)
+===== cell 11 done in 503s
+
+===== cell 12 start 04:29:47 UTC
+row, stretch, join and strip tables: 1373s
+===== cell 12 done in 1392s
+
+===== cell 13 start 04:52:59 UTC
+rk_train_0 | option 0: rows 1916109 | AUC 0.8449 | hit share above quantile 0.00:0.9808 0.50:0.9967 0.75:0.9983 0.90:0.9988 | 595s
+th_train | curves 8967, rows 566524 | hit share 0.9487 | AUC 0.7503 | mean hit share of every curve's best quarter 0.9676 | 19s
+alt_sel |   test: 211383 of 328883 runs accepted (0.643); held-out 0.638
+join_sel |   test: long joins accepted 35893 of 60426 (0.594); held-out 0.434
+split_sel |   test: 12977 of 162426 strips left out (0.080); held-out 0.067
+strip_sel |   test: 6041 of 162426 strips left out (0.037); held-out 0.034
+rankers and selectors: 1523s
+===== cell 13 done in 1523s
+
+===== cell 14 start 05:18:23 UTC
+final_s91_try | [fastbuild] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 784021 max 3779517 (limit 5,000,000) | raw 10.19 GB | zip 0.657 GB | md5 eb7fdf474ae2630860e7a5d7eca3d475 | built in 130s, total 190s | 193s
+final_s91_try_nostroke | [fastbuild] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 183071 max 1264545 (limit 5,000,000) | raw 2.94 GB | zip 0.512 GB | md5 bcdf43ad4b6f44613ac8962d92ea744a | built in 44s, total 68s | 73s
+===== cell 14 done in 266s
+
+===== cell 15 start 05:22:49 UTC
+/workspace/scratch/repro_run/final_s91_try/out/final_s91_try/submission.csv.zip: 0.657 GB zip | wells 1000 | curves/well max 26 | points/well max 3779517 | csv md5 56b2f435d47328e8b41b65cf37972971
+/workspace/scratch/repro_run/final_s91_try/out/final_s91_try_nostroke/submission.csv.zip: 0.512 GB zip | wells 1000 | curves/well max 26 | points/well max 1264545 | csv md5 7c033c3956a80a30cd42a6a6003fe2c2
+===== cell 15 done in 718s
+
+===== NOTEBOOK DONE in 5114s

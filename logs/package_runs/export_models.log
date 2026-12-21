@@ -1,0 +1,22 @@
+c01_r3 {'step': 24000, 'mb': 231, 'ema_identical': True}
+c03_long {'step': 22000, 'mb': 231, 'ema_identical': True}
+c04_st {'step': 2400, 'mb': 231, 'ema_identical': True}
+c05_st {'step': 3000, 'mb': 231, 'ema_identical': True}
+c10_long {'step': 24000, 'mb': 231, 'ema_identical': True}
+c11_st {'step': 2400, 'mb': 231, 'ema_identical': True}
+c12_long {'step': 9947, 'mb': 231, 'ema_identical': True}
+d10_cst {'step': 15000, 'mb': 231, 'ema_identical': True}
+d11_cst {'step': 13000, 'mb': 231, 'ema_identical': True}
+d12_cst {'step': 13000, 'mb': 231, 'ema_identical': True}
+g31_cst {'step': 13000, 'mb': 231, 'ema_identical': True}
+e22_cst {'step': 13000, 'mb': 231, 'ema_identical': True}
+r51_rib {'step': 5000, 'mb': 231, 'ema_identical': True}
+r53_ribc {'step': 5000, 'mb': 231, 'ema_identical': True}
+d10t {'step': 8000, 'mb': 231, 'ema_identical': True}
+d10x {'step': 8000, 'mb': 231, 'ema_identical': True}
+d11h {'step': 8000, 'mb': 231, 'ema_identical': True}
+d12t {'step': 8000, 'mb': 231, 'ema_identical': True}
+g31t {'step': 8000, 'mb': 231, 'ema_identical': True}
+e22t {'step': 8000, 'mb': 231, 'ema_identical': True}
+a01r_init_r3 {'step': 5500, 'mb': 230, 'ema_identical': True}
+EXPORT DONE

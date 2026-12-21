@@ -1,0 +1,9 @@
+[std] b12: 415 wells, 64488 strips, saved curves 215 in 40 wells, perfect choice +0.266 pt | new: 1499 wells, 259438 strips, saved 1417 in 184 wells, perfect +0.249 pt, all flagged -0.971
+1) trained on b12, applied to the new wells, old inputs, std strips
+     0.05: +0.078+-0.024 (w/o 5 best +0.035; 97/174)
+     0.1: +0.082+-0.022 (w/o 5 best +0.042; 95/101)
+     0.15: +0.072+-0.020 (w/o 5 best +0.033; 89/73)
+     0.2: +0.069+-0.019 (w/o 5 best +0.031; 83/61)
+     0.25: +0.066+-0.018 (w/o 5 best +0.030; 78/45)
+     0.3: +0.065+-0.018 (w/o 5 best +0.030; 75/35)
+     0.4: +0.062+-0.018 (w/o 5 best +0.027; 69/25)

@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/fastscore.py", line 7, in <module>
+    import alt_var as A
+  File "/workspace/scratch/fx/alt_var.py", line 9, in <module>
+    import variants_g1 as V
+  File "/workspace/scratch/g1/variants_g1.py", line 16, in <module>
+    KM = L.load_scores(os.environ["G1_TABLE"], os.environ.get("G1_COL", "f")) if os.environ.get("G1_TABLE") else L.load_scores()
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/diag/L1_metric/l1lib.py", line 51, in load_scores
+    t = pd.read_parquet(path, columns=["id", "ya", "k", col])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 667, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 267, in read
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 140, in _get_path_or_handle
+    handles = get_handle(
+              ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/common.py", line 882, in get_handle
+    handle = open(handle, ioargs.mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/fs/s24_fuse5g/mval/d/fused.parquet'
+PF_old                                   mean 0.9205 rew 0.9095 | bw:0.899 pal:0.864 rgb:0.923 rgba:0.958 || plain -0.287 +- 0.103 pt | rew -0.443 +- 0.086 pt | better 17 worse 199 | n 415 | per window: pairs 4.1564 missed 0.2454 spurious 0.2473 | raw 2.99 MB/well | 24s

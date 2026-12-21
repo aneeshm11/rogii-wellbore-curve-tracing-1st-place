@@ -1,0 +1,1 @@
+[wg_fp tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9118 | reweighted 0.9013 | bw:0.898 pal:0.851 rgb:0.914 rgba:0.957 | 41s

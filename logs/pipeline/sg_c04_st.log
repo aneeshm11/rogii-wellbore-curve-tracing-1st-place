@@ -1,0 +1,4 @@
+415 wells, 115745 candidates, labelled 95786 | cell weights: min 0.66 max 3.53 | 1s
+base           AUC 0.97454 | logloss 0.17851 | weighted logloss 0.18834 | 34s
+replication of the production score: corr 1.00000 | decisions that differ at 0.35: 0 of 115745
+[single_c04_st tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9116 | reweighted 0.9004 | bw:0.890 pal:0.854 rgb:0.914 rgba:0.956 | 40s

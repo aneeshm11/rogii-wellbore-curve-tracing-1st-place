@@ -1,0 +1,5 @@
+wait /workspace/scratch/q1211/queue_g4.log hf_r0 finished
+dump hf_r0 fvall,fhf,ftest
+wait /workspace/scratch/q1211/queue_g4.log QUEUE
+dump hf_r0 fhf,ftest
+dump hf_r0 fvall

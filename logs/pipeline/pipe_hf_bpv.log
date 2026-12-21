@@ -1,0 +1,10 @@
+05:07:00 val merged: 415 wells, members 1 | candidates in 114984 -> clusters 114984 | seen by all members 114984 | errors 0 | 5s
+05:08:22 val table: 415 wells (dump files 415), 113885 candidates, counted by the metric 94219, paired share 0.760, 1s
+05:08:32 test merged: 925 wells, members 1 | candidates in 164557 -> clusters 164557 | seen by all members 164557 | errors 0 | 7s
+05:15:34 held-out CV: BEST s2 tau 0.35: mean 0.9096 reweighted 0.8956 | raw tau 0.5: mean 0.9059 reweighted 0.8924
+[s2 tau=0.35] mean 0.9096 | reweighted 0.8956 | bw:0.879 pal:0.840 rgb:0.914 rgba:0.954
+05:15:38 test table: 925 wells (dump files 925), 162744 candidates, counted by the metric 115835, paired share 0.633, 2s
+fitted on 94130 candidates of 415 wells -> /workspace/rogii/subs/hf_bpv/stage2.txt
+scored 162744 candidates of 925 wells; mean s2 0.593, share >= 0.4: 0.615
+/workspace/rogii/subs/hf_bpv/submission.csv.zip: 0.0 MB, 1000 wells, col s2 tau 0.35 {}, 0s
+05:15:56 PIPE hf_bpv FINISHED

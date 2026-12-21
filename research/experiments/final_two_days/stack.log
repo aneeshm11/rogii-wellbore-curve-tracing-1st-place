@@ -1,0 +1,8 @@
+rows 641541 without first-pass score 127158 | chain columns ['ch', 'trk']
+inputs 34 9s
+first pass                         all (0.1539, 0.9777) | test mix (0.1571, 0.9779) | by batch [(0.1716, 0.9743), (0.1402, 0.9818), (0.1595, 0.9767), (0.1422, 0.9785)] | 10s
+second pass, 15 leaves x 300       all (0.1464, 0.9785) | test mix (0.1514, 0.9785) | by batch [(0.1615, 0.9742), (0.136, 0.9824), (0.1506, 0.9786), (0.1355, 0.9805)] | 41s
+second pass, 15 leaves x 300 + first, mean all (0.1473, 0.9789) | test mix (0.1515, 0.9789) | by batch [(0.1633, 0.9754), (0.1353, 0.9829), (0.1524, 0.9785), (0.1361, 0.9802)] | 41s
+second pass, 7 leaves x 400        all (0.1462, 0.9785) | test mix (0.1514, 0.9784) | by batch [(0.1607, 0.974), (0.1365, 0.9824), (0.1501, 0.9785), (0.1354, 0.9807)] | 72s
+second pass, 7 leaves x 400 + first, mean all (0.1471, 0.9788) | test mix (0.1514, 0.9788) | by batch [(0.163, 0.9752), (0.1354, 0.9829), (0.1522, 0.9784), (0.136, 0.9803)] | 73s
+main inputs {'z': 0.58, 'prob': 0.199, 'ch_mean': 0.092, 'cl_med': 0.017, 'z_dn': 0.015, 'z_up': 0.015, 'ch_max': 0.011, 'well_doubt': 0.007, 'trk_width': 0.007, 'well_sum': 0.007}

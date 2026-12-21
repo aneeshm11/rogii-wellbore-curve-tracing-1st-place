@@ -1,0 +1,1 @@
+pseudo set /workspace/rogii/work/pseudo/yd_plus: 2265 wells | by source {'test': 974, 'hf': 888, 'val': 403} | clean_frac >= 0.5: 1798 {'rgb': 1050, 'pal': 261, 'bw': 253, 'rgba': 226, 'gray': 8}

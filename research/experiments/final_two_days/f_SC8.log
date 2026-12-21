@@ -1,0 +1,1 @@
+SC8                                      mean 0.9324 rew 0.9221 | bw:0.915 pal:0.877 rgb:0.935 rgba:0.967 || plain +0.900 +- 0.157 pt | rew +0.816 +- 0.128 pt | better 216 worse 28 | n 415 | per window: pairs 4.1603 missed 0.2415 spurious 0.2283 | raw 14.79 MB/well | 111s

@@ -1,0 +1,27 @@
+loaded 4 (514383, 98)
+base                             all (0.1555, 0.9767) | test mix (0.1587, 0.9769) | bw (0.1579, 0.9779) pal (0.1721, 0.9765) rgb (0.1562, 0.9764) rgba (0.1336, 0.9781) | 129s
+col 0.3                          all (0.1546, 0.9769) | test mix (0.1574, 0.9772) | bw (0.1557, 0.9785) pal (0.1698, 0.9773) rgb (0.1558, 0.9763) rgba (0.1305, 0.9797) | 132s
+wells sqrt                       all (0.1542, 0.9777) | test mix (0.1577, 0.9779) | bw (0.1567, 0.9787) pal (0.1724, 0.9775) rgb (0.1552, 0.9772) rgba (0.1288, 0.9809) | 133s
+wells sqrt, col 0.3              all (0.1539, 0.9777) | test mix (0.1571, 0.9779) | bw (0.1569, 0.9783) pal (0.1699, 0.9776) rgb (0.155, 0.9772) rgba (0.1294, 0.9807) | 127s
+FAILED ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/core/frame.py", line 3113, in to_parquet
+    return to_parquet(
+           ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 480, in to_parquet
+    impl.write(
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 228, in write
+    self.api.parquet.write_table(
+  File "/workspace/env/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1987, in write_table
+    with ParquetWriter(
+         ^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1076, in __init__
+    sink = self.file_handle = filesystem.open_output_stream(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/_fs.pyx", line 913, in pyarrow._fs.FileSystem.open_output_stream
+  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+IsADirectoryError: [Errno 21] Failed to open local file '/workspace/scratch/fx/s2big/x_wells_sqrt_col_0.3_1500.parquet'. Detail: [errno 21] Is a directory
+

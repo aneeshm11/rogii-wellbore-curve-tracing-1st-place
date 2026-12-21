@@ -1,0 +1,88 @@
+f17006da: 16 annotated pieces | exact pairs [(1, 4, np.float64(0.989)), (9, 12, np.float64(0.995))]
+   curve 0: alone in 37264 rows: black 1.00
+   curve 2: alone in 26421 rows: red 0.54 white 0.37 grey 0.09
+   curve 4: alone in 21910 rows: green 0.97
+   curve 1: alone in 21806 rows: green 0.98
+   curve 7: alone in 15257 rows: red 0.68 white 0.26
+   curve 6: alone in 7283 rows: black 0.54 white 0.32 grey 0.07 blue 0.07
+   curve 3: alone in 5876 rows: blue 0.65 white 0.28
+   curve 5: alone in 5323 rows: blue 0.57 white 0.34 grey 0.07
+   curve 9: alone in 552 rows: green 1.00
+   curve 12: alone in 552 rows: green 1.00
+   curve 13: alone in 453 rows: blue 0.62 white 0.29 grey 0.09
+   curve 14: alone in 257 rows: black 0.53 white 0.41
+   curve 11: alone in 212 rows: blue 0.64 white 0.33
+   curve 15: alone in 39 rows: red 0.74 white 0.26
+   curve 8: alone in 22 rows
+   curve 10: alone in 3 rows
+f4e68982: 16 annotated pieces | exact pairs [(0, 7, np.float64(1.0)), (8, 15, np.float64(1.0))]
+   curve 0: alone in 6213 rows: black 1.00
+   curve 7: alone in 6213 rows: black 1.00
+   curve 6: alone in 4352 rows: red 0.70 white 0.26
+   curve 2: alone in 3602 rows: blue 0.70 white 0.24
+   curve 3: alone in 3176 rows: green 1.00
+   curve 4: alone in 2689 rows: blue 0.63 white 0.31
+   curve 1: alone in 2511 rows: red 0.55 white 0.39
+   curve 5: alone in 1773 rows: black 0.58 white 0.32 grey 0.09
+   curve 14: alone in 1508 rows: red 0.68 white 0.29
+   curve 8: alone in 993 rows: black 1.00
+   curve 15: alone in 993 rows: black 1.00
+   curve 9: alone in 228 rows: red 0.54 white 0.33 grey 0.11
+   curve 13: alone in 113 rows: black 0.45 white 0.40
+   curve 11: alone in 91 rows: green 0.88 red 0.07
+   curve 10: alone in 85 rows: blue 0.56 white 0.25 red 0.07
+   curve 12: alone in 65 rows: blue 0.60 white 0.22 black 0.09
+f26c04e8: 8 annotated pieces | exact pairs [(0, 4, np.float64(0.914))]
+   curve 7: alone in 6076 rows: red 0.66 white 0.26 grey 0.06
+   curve 3: alone in 3563 rows: blue 0.65 white 0.27
+   curve 6: alone in 2219 rows: black 0.57 white 0.31 grey 0.08
+   curve 4: alone in 2180 rows: green 0.95
+   curve 1: alone in 2027 rows: black 0.97
+   curve 0: alone in 1930 rows: green 0.85 white 0.11
+   curve 5: alone in 1809 rows: blue 0.61 white 0.31
+   curve 2: alone in 663 rows: red 0.49 white 0.37 grey 0.08
+f3890f3f: 14 annotated pieces | exact pairs []
+   curve 5: alone in 1961 rows: black 0.57 white 0.36 grey 0.07
+   curve 12: alone in 923 rows: black 0.56 white 0.38
+   curve 7: alone in 489 rows: black 0.99
+   curve 3: alone in 463 rows: green 0.96
+   curve 10: alone in 236 rows: green 0.84 white 0.11
+   curve 6: alone in 219 rows: red 0.53 white 0.39 grey 0.08
+   curve 0: alone in 164 rows: black 0.84 white 0.14
+   curve 11: alone in 60 rows: blue 0.57 white 0.43
+   curve 13: alone in 30 rows: white 0.50 red 0.50
+   curve 8: alone in 16 rows
+   curve 1: alone in 10 rows
+   curve 4: alone in 3 rows
+   curve 2: alone in 1 rows
+   curve 9: alone in 0 rows
+f3420edc: 14 annotated pieces | exact pairs []
+   curve 4: alone in 49455 rows: yellow 1.00
+   curve 3: alone in 21274 rows: green 1.00
+   curve 5: alone in 20649 rows: cyan 1.00
+   curve 0: alone in 17566 rows: black 1.00
+   curve 2: alone in 12209 rows: blue 1.00
+   curve 6: alone in 11644 rows: magenta 1.00
+   curve 1: alone in 10635 rows: red 0.98
+   curve 11: alone in 281 rows: yellow 1.00
+   curve 7: alone in 127 rows: black 1.00
+   curve 9: alone in 30 rows: blue 1.00
+   curve 10: alone in 27 rows
+   curve 12: alone in 17 rows
+   curve 8: alone in 10 rows
+   curve 13: alone in 0 rows
+ffacae6f: 14 annotated pieces | exact pairs []
+   curve 0: alone in 6303 rows: black 0.99
+   curve 4: alone in 3362 rows: red 0.58 white 0.26
+   curve 6: alone in 2464 rows: red 0.42 white 0.28 blue 0.11 black 0.07 grey 0.06
+   curve 1: alone in 2352 rows: green 0.81 blue 0.10
+   curve 3: alone in 2235 rows: white 0.42 black 0.35 blue 0.10 grey 0.08
+   curve 5: alone in 1269 rows: blue 0.60 white 0.21 red 0.06
+   curve 2: alone in 1019 rows: blue 0.35 white 0.20 black 0.20 red 0.15 grey 0.07
+   curve 9: alone in 1010 rows: black 0.44 white 0.41 other 0.09
+   curve 10: alone in 722 rows: white 0.30 blue 0.30 other 0.28 black 0.06
+   curve 11: alone in 609 rows: green 0.63 other 0.15 black 0.08 red 0.07
+   curve 8: alone in 367 rows: red 0.44 other 0.29 white 0.19
+   curve 7: alone in 283 rows: black 0.79 other 0.16
+   curve 13: alone in 119 rows: other 0.37 red 0.30 white 0.22 grey 0.08
+   curve 12: alone in 76 rows: other 0.32 blue 0.24 red 0.16 white 0.16

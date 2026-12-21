@@ -1,0 +1,5 @@
+08:59:41 val merged: 415 wells, members 2 | candidates in 239945 -> clusters 133973 | seen by all members 105972 | errors 0 | 8s
+09:01:12 val table: 415 wells (dump files 415), 130745 candidates, counted by the metric 107687, paired share 0.669, 1s
+09:08:09 held-out CV: BEST s2 tau 0.35: mean 0.9113 reweighted 0.8996 | raw tau 0.5: mean 0.9061 reweighted 0.8951
+[s2 tau=0.35] mean 0.9113 | reweighted 0.8996 | bw:0.896 pal:0.844 rgb:0.914 rgba:0.955
+09:08:09 PIPE chk_c03_c05 VAL FINISHED

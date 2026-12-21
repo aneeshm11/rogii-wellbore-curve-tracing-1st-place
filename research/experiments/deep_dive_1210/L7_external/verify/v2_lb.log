@@ -1,0 +1,41 @@
+current top 12 (rank, score, subs, members):
+ Rank  Score  SubmissionCount  nmem
+    1 0.9125               66     1
+    2 0.9096               65     1
+    3 0.9070               16     1
+    4 0.9068               29     1
+    5 0.9061               28     1
+    6 0.9052               21     1
+    7 0.9051               36     1
+    8 0.9046               66     1
+    9 0.9042               20     1
+   10 0.9041               16     1
+   11 0.9033               22     1
+   12 0.9031               40     1
+leaderboard_2026-12-04.csv 0.8903/45/1 0.9020/35/1 - 0.8997/20/1
+eaderboard_2026-12-04_1135.csv 0.8903/45/1 0.9020/35/1 0.8779/2/1 0.8997/20/1
+eaderboard_2026-12-04_1842.csv 0.8949/48/1 0.9020/35/1 0.8913/3/1 0.9017/21/1
+eaderboard_2026-12-04_2255.csv 0.8949/48/1 0.9020/35/1 0.8957/5/1 0.9017/21/1
+eaderboard_2026-12-06_1320.csv 0.8957/51/1 0.9079/41/1 0.8957/5/1 0.9033/22/1
+rboard-2026-12-07T21:37:29.csv 0.9033/56/1 0.9088/50/1 0.9049/11/1 0.9033/22/1
+rboard-2026-12-08T02:09:43.csv 0.9047/60/1 0.9091/53/1 0.9049/12/1 0.9033/22/1
+rboard-2026-12-08T06:28:31.csv 0.9047/60/1 0.9093/55/1 0.9065/14/1 0.9033/22/1
+rboard-2026-12-08T08:33:43.csv 0.9047/60/1 0.9093/55/1 0.9070/15/1 0.9033/22/1
+rboard-2026-12-10T14:57:39.csv 0.9125/66/1 0.9096/65/1 0.9070/16/1 0.9068/29/1
+
+teams on the board: 410 ; >= 0.90: 15 ; >= 0.905: 7 ; median 0.6854
+top-15 public scores: [0.9125, 0.9096, 0.907, 0.9068, 0.9061, 0.9052, 0.9051, 0.9046, 0.9042, 0.9041, 0.9033, 0.9031, 0.9029, 0.9023, 0.9012] SD of top 15 0.28 pt
+
+SD of gap estimates for per-well SD of difference sd_d (pt):
+  sd_d 5.0: public mean vs infinite population 0.29 | public vs full-1000 mean 0.24 | public gap - private gap 0.35
+  sd_d 7.0: public mean vs infinite population 0.40 | public vs full-1000 mean 0.34 | public gap - private gap 0.48
+observed public gap leader - us: 0.55 pt
+  net selection inflation 0.0, SD 0.40: P(leader ahead on private) = 0.915
+  net selection inflation 0.0, SD 0.48: P(leader ahead on private) = 0.874
+  net selection inflation 0.1, SD 0.40: P(leader ahead on private) = 0.870
+  net selection inflation 0.1, SD 0.48: P(leader ahead on private) = 0.826
+  net selection inflation 0.2, SD 0.40: P(leader ahead on private) = 0.809
+  net selection inflation 0.2, SD 0.48: P(leader ahead on private) = 0.767
+  Tweedie (KDE bw 0.2 pt, sig 0.28 pt): posterior mean leader 0.9106 (shrink 0.19 pt), 2nd 0.9071 (shrink 0.25), us 0.9046 (shrink 0.24) -> lead +0.60 pt; P(ahead) ~ 0.93
+  Tweedie (KDE bw 0.3 pt, sig 0.28 pt): posterior mean leader 0.9102 (shrink 0.23 pt), 2nd 0.9075 (shrink 0.21), us 0.9056 (shrink 0.14) -> lead +0.46 pt; P(ahead) ~ 0.87
+  Tweedie (KDE bw 0.4 pt, sig 0.28 pt): posterior mean leader 0.9103 (shrink 0.22 pt), 2nd 0.9080 (shrink 0.16), us 0.9060 (shrink 0.10) -> lead +0.43 pt; P(ahead) ~ 0.86

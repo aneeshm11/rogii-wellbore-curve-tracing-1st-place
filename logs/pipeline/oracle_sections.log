@@ -1,0 +1,3 @@
+[as predicted] extra pieces 0 | mean 0.8379 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base +0.0000 +- 0.0000 (better 0, worse 0)
+[cut along annotated sections] extra pieces 611 | mean 0.8440 | bw:0.835 pal:0.809 rgb:0.860 rgba:0.880 | vs base +0.0062 +- 0.0032 (better 42, worse 7)
+   largest gains: {'f372c9fd': 0.342, 'f1ee2331': 0.045, 'fd500561': 0.04, 'f90b24d9': 0.038, 'faca7584': 0.032, 'f7db99f8': 0.031, 'fb02dad8': 0.027, 'f216bb3c': 0.024}

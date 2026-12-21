@@ -1,0 +1,10 @@
+06:55:31 === a01_s1024 start | cores [2, 6, 7, 10, 13, 14, 16, 17, 19, 21] | process
+06:55:31 preflight {'avail_gb': 732.1, 'load1': 22.0, 'ncpu': 176, 'gpu': 3, 'gpu_used_gb': 1.4, 'gpu_total_gb': 79.6} OK
+06:55:32 dropped 23 training wells with annotation/ink agreement < 0.5
+06:55:32 train wells 5475 | val wells 415
+06:55:33 params 60.2 M
+06:57:14 step 50/14000 loss 179.142 cls 2.367 bce 4.456 dice 0.948 row 4.068 mult 1.141 sem 5.229 good 0.10 F 0.102 gn 1121.8 lr 1.25e-05 | 5.0 img/s data 0.01 | gpu 70.5G rss 19.3G
+06:58:12 step 100/14000 loss 125.887 cls 1.660 bce 2.818 dice 0.827 row 2.366 mult 0.136 sem 3.766 good 0.37 F 0.367 gn 1524.2 lr 2.50e-05 | 6.5 img/s data 0.01 | gpu 70.5G rss 19.4G
+06:59:21 step 150/14000 loss 104.110 cls 1.105 bce 2.386 dice 0.756 row 1.914 mult 0.135 sem 2.319 good 0.52 F 0.485 gn 994.9 lr 3.75e-05 | 7.0 img/s data 0.00 | gpu 70.5G rss 19.5G
+07:00:06 STOP: stop file
+07:00:09 === done at step 196, 276s, peak rss 19.6 GB

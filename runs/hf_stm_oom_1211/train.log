@@ -1,0 +1,115 @@
+01:06:26 --- launch
+01:06:27 === hf_stm start | cores [13, 33, 38, 47, 49, 55, 118, 151, 165, 173] | process
+01:06:27 preflight {'avail_gb': 765.1, 'load1': 78.4, 'ncpu': 176, 'gpu': 4, 'gpu_used_gb': 9.0, 'gpu_total_gb': 79.6} OK
+01:06:27 dropped 23 training wells with annotation/ink agreement < 0.5
+01:06:27 excluded 923 training wells listed in hf925_ids.parquet (925 ids)
+01:06:27 pseudo-annotated wells added: 1105 ({'rgb': 703, 'bw': 180, 'pal': 158, 'rgba': 60, 'gray': 4})
+01:06:27 train wells 5657 | val wells 415
+01:06:29 init from /workspace/rogii/work/runs/hf_r0/final.pt: <All keys matched successfully>
+01:06:29 params 60.4 M
+01:08:01 step 50/13000 loss 31.615 cls 0.303 bce 0.716 dice 0.286 row 0.306 mult 0.000 sem 0.927 zone 0.474 end 0.000 mp 0.00 good 0.99 F 0.970 gn 110.4 lr 1.67e-05 | 5.9 img/s data 0.06 | gpu 76.3G rss 254.6G
+01:08:52 step 100/13000 loss 30.379 cls 0.232 bce 0.695 dice 0.282 row 0.310 mult 0.000 sem 0.897 zone 0.359 end 0.000 mp 0.00 good 0.99 F 0.976 gn 111.0 lr 3.33e-05 | 7.4 img/s data 0.04 | gpu 76.3G rss 254.5G
+01:09:44 step 150/13000 loss 30.306 cls 0.301 bce 0.678 dice 0.274 row 0.278 mult 0.000 sem 0.881 zone 0.358 end 0.000 mp 0.00 good 0.99 F 0.968 gn 90.2 lr 5.00e-05 | 8.1 img/s data 0.03 | gpu 76.3G rss 254.5G
+01:10:45 step 200/13000 loss 30.005 cls 0.278 bce 0.669 dice 0.271 row 0.279 mult 0.000 sem 0.864 zone 0.356 end 0.000 mp 0.00 good 1.00 F 0.972 gn 119.8 lr 6.67e-05 | 8.3 img/s data 0.02 | gpu 76.3G rss 254.5G
+01:11:35 step 250/13000 loss 29.683 cls 0.281 bce 0.663 dice 0.267 row 0.270 mult 0.000 sem 0.878 zone 0.360 end 0.000 mp 0.00 good 1.00 F 0.975 gn 118.9 lr 8.33e-05 | 8.7 img/s data 0.02 | gpu 76.3G rss 254.5G
+01:12:26 step 300/13000 loss 33.244 cls 0.336 bce 0.739 dice 0.292 row 0.339 mult 0.000 sem 0.917 zone 0.334 end 0.000 mp 0.00 good 0.99 F 0.963 gn 137.3 lr 1.00e-04 | 8.9 img/s data 0.02 | gpu 76.3G rss 254.6G
+01:13:14 OOM at step 346 (batch (10, 1024, 1728, 3), K 11); skipped [1]
+01:13:15 OOM at step 347 (batch (13, 1024, 1280, 3), K 6); skipped [2]
+01:13:15 OOM at step 348 (batch (10, 1024, 1728, 3), K 11); skipped [3]
+01:13:15 OOM at step 349 (batch (10, 1024, 1728, 3), K 11); skipped [4]
+01:13:16 OOM at step 350 (batch (10, 1024, 1728, 3), K 12); skipped [5]
+01:13:16 OOM at step 351 (batch (13, 1024, 1280, 3), K 5); skipped [6]
+01:13:16 OOM at step 352 (batch (8, 1024, 2048, 3), K 4); skipped [7]
+01:13:16 OOM at step 353 (batch (13, 1024, 1280, 3), K 9); skipped [8]
+01:13:17 OOM at step 354 (batch (10, 1024, 1728, 3), K 9); skipped [9]
+01:13:17 OOM at step 355 (batch (8, 1024, 2048, 3), K 8); skipped [10]
+01:13:17 OOM at step 356 (batch (16, 1024, 1024, 3), K 8); skipped [11]
+01:13:17 OOM at step 357 (batch (11, 1024, 1472, 3), K 9); skipped [12]
+01:13:18 OOM at step 358 (batch (10, 1024, 1728, 3), K 11); skipped [13]
+01:13:18 OOM at step 359 (batch (13, 1024, 1280, 3), K 7); skipped [14]
+01:13:18 OOM at step 360 (batch (8, 1024, 2048, 3), K 6); skipped [15]
+01:13:19 OOM at step 361 (batch (11, 1024, 1472, 3), K 10); skipped [16]
+01:13:19 OOM at step 362 (batch (10, 1024, 1728, 3), K 10); skipped [17]
+01:13:19 OOM at step 363 (batch (10, 1024, 1728, 3), K 22); skipped [18]
+01:13:19 OOM at step 364 (batch (10, 1024, 1728, 3), K 11); skipped [19]
+01:13:20 OOM at step 365 (batch (8, 1024, 2048, 3), K 7); skipped [20]
+01:13:20 OOM at step 366 (batch (15, 1024, 1152, 3), K 9); skipped [21]
+01:13:20 OOM at step 367 (batch (13, 1024, 1280, 3), K 7); skipped [22]
+01:13:20 OOM at step 368 (batch (10, 1024, 1728, 3), K 11); skipped [23]
+01:13:21 OOM at step 369 (batch (13, 1024, 1280, 3), K 6); skipped [24]
+01:13:21 OOM at step 370 (batch (10, 1024, 1728, 3), K 11); skipped [25]
+01:13:21 OOM at step 371 (batch (8, 1024, 2048, 3), K 5); skipped [26]
+01:13:22 OOM at step 372 (batch (19, 1024, 896, 3), K 7); skipped [27]
+01:13:22 OOM at step 373 (batch (13, 1024, 1280, 3), K 9); skipped [28]
+01:13:22 OOM at step 374 (batch (10, 1024, 1728, 3), K 11); skipped [29]
+01:13:22 OOM at step 375 (batch (10, 1024, 1728, 3), K 12); skipped [30]
+01:13:23 OOM at step 376 (batch (8, 1024, 2048, 3), K 8); skipped [31]
+01:13:23 OOM at step 377 (batch (10, 1024, 1728, 3), K 11); skipped [32]
+01:13:23 OOM at step 378 (batch (10, 1024, 1728, 3), K 11); skipped [33]
+01:13:24 OOM at step 379 (batch (10, 1024, 1728, 3), K 12); skipped [34]
+01:13:24 OOM at step 380 (batch (10, 1024, 1728, 3), K 11); skipped [35]
+01:13:24 OOM at step 381 (batch (10, 1024, 1728, 3), K 10); skipped [36]
+01:13:24 OOM at step 382 (batch (13, 1024, 1280, 3), K 12); skipped [37]
+01:13:25 OOM at step 383 (batch (10, 1024, 1728, 3), K 12); skipped [38]
+01:13:25 OOM at step 384 (batch (8, 1024, 2048, 3), K 6); skipped [39]
+01:13:25 OOM at step 385 (batch (11, 1024, 1472, 3), K 11); skipped [40]
+01:13:25 OOM at step 386 (batch (10, 1024, 1728, 3), K 10); skipped [41]
+01:13:26 OOM at step 387 (batch (10, 1024, 1728, 3), K 6); skipped [42]
+01:13:26 OOM at step 388 (batch (8, 1024, 2048, 3), K 11); skipped [43]
+01:13:26 OOM at step 389 (batch (10, 1024, 1728, 3), K 11); skipped [44]
+01:13:27 OOM at step 390 (batch (16, 1024, 1024, 3), K 9); skipped [45]
+01:13:27 OOM at step 391 (batch (19, 1024, 896, 3), K 8); skipped [46]
+01:13:27 OOM at step 392 (batch (8, 1024, 2048, 3), K 6); skipped [47]
+01:13:28 OOM at step 393 (batch (16, 1024, 1024, 3), K 9); skipped [48]
+01:13:28 OOM at step 394 (batch (10, 1024, 1728, 3), K 11); skipped [49]
+01:13:28 OOM at step 395 (batch (10, 1024, 1728, 3), K 11); skipped [50]
+01:13:29 OOM at step 396 (batch (10, 1024, 1728, 3), K 11); skipped [51]
+01:13:29 EXCEPTION
+Traceback (most recent call last):
+  File "/workspace/rogii/work/runs/hf_stm/src/xlib_hf_stm/train.py", line 243, in main
+    out = model(x, mp=mp)
+          ^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/runs/hf_stm/src/xlib_hf_stm/model.py", line 182, in forward
+    fe = self.features(x)
+         ^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/runs/hf_stm/src/xlib_hf_stm/model.py", line 156, in features
+    s = self.stem(xn)
+        ^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/container.py", line 250, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/container.py", line 250, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 548, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/conv.py", line 543, in _conv_forward
+    return F.conv2d(
+           ^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 810.00 MiB. GPU 0 has a total capacity of 79.11 GiB of which 468.94 MiB is free. Including non-PyTorch memory, this process has 78.64 GiB memory in use. Of the allocated memory 71.97 GiB is allocated by PyTorch, and 5.07 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+

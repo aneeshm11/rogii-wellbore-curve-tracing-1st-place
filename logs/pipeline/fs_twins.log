@@ -1,0 +1,11 @@
+415 wells | candidates 117113 -> kept 99775 (score base >= 0.02) | errors 0 | 4s
+415 wells | candidates 133584 -> kept 102789 (score s2 >= 0.02) | errors 0 | 5s
+415 wells | candidates 116529 -> kept 99988 (score base >= 0.02) | errors 0 | 5s
+415 wells, members 3 | candidates in 302552 -> clusters 110882 | seen by all members 91357 | errors 0 | 8s
+415 wells, 110882 clusters, members 3; seen by: m0 0.93, m1 0.90, m2 0.90 | all 0.82
+[prod] best tau 0.4 | mean 0.9128 | reweighted 0.9017 | bw:0.896 pal:0.851 rgb:0.915 rgba:0.957 | unfamiliar 0.8462 familiar 0.9270 | 130s
+[p+c05 2:1] best tau 0.35 | mean 0.9133 | reweighted 0.9023 | bw:0.898 pal:0.851 rgb:0.916 rgba:0.956 | unfamiliar 0.8453 familiar 0.9278 | 257s
+[p+c05 1:1] best tau 0.3 | mean 0.9126 | reweighted 0.9018 | bw:0.897 pal:0.852 rgb:0.915 rgba:0.956 | unfamiliar 0.8432 familiar 0.9274 | 384s
+[p+c05+c04 2:1:1] best tau 0.4 | mean 0.9136 | reweighted 0.9025 | bw:0.896 pal:0.853 rgb:0.916 rgba:0.955 | unfamiliar 0.8471 familiar 0.9279 | 510s
+[c05 alone] best tau 0.35 | mean 0.9115 | reweighted 0.9002 | bw:0.893 pal:0.851 rgb:0.914 rgba:0.956 | unfamiliar 0.8420 familiar 0.9263 | 636s
+TWINS DONE

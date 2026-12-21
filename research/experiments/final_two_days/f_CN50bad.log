@@ -1,0 +1,1 @@
+CN50bad                                  mean 0.9319 rew 0.9215 | bw:0.914 pal:0.876 rgb:0.935 rgba:0.967 || plain +0.857 +- 0.160 pt | rew +0.756 +- 0.135 pt | better 202 worse 36 | n 415 | per window: pairs 4.1521 missed 0.2497 spurious 0.2363 | raw 16.00 MB/well | 118s

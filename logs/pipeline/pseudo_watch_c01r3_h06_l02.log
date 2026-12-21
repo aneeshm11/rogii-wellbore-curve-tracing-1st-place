@@ -1,0 +1,31 @@
+candidates 310826 | paired share 0.233 | AUC prob 0.9902 -> stage2 0.9942 | logloss prob 0.1182 -> 0.0736
+top features by gain: prob:0.671, ens_pmax:0.121, trk_in_topK:0.086, ens_p2:0.010, rank:0.008, zfrac:0.007, ens_pmin:0.006, n_dup_hi:0.005, wl_nconf:0.004, p_next:0.004, wl_ncand:0.003, n_parts:0.003, zw_out:0.003, cl_frac90:0.003
+[prob tau=0.4] mean 0.8888 | reweighted 0.8800 | bw:0.880 pal:0.835 rgb:0.888 rgba:0.947
+[prob tau=0.5] mean 0.8909 | reweighted 0.8816 | bw:0.881 pal:0.835 rgb:0.891 rgba:0.949
+[prob tau=0.6] mean 0.8923 | reweighted 0.8826 | bw:0.882 pal:0.834 rgb:0.893 rgba:0.947
+[s2 tau=0.3] mean 0.9002 | reweighted 0.8893 | bw:0.883 pal:0.841 rgb:0.902 rgba:0.950
+[s2 tau=0.35] mean 0.9008 | reweighted 0.8903 | bw:0.885 pal:0.842 rgb:0.902 rgba:0.950
+[s2 tau=0.4] mean 0.9012 | reweighted 0.8904 | bw:0.884 pal:0.842 rgb:0.903 rgba:0.950
+[s2 tau=0.45] mean 0.9006 | reweighted 0.8896 | bw:0.884 pal:0.839 rgb:0.902 rgba:0.949
+[s2 tau=0.5] mean 0.8997 | reweighted 0.8883 | bw:0.884 pal:0.835 rgb:0.902 rgba:0.949
+[s2 tau=0.6] mean 0.8976 | reweighted 0.8866 | bw:0.883 pal:0.835 rgb:0.899 rgba:0.949
+paired per-well gain of stage 2 (('s2', 0.4) vs ('prob', 0.6)): +0.0089 +- 0.0015 (wells improved 163, worse 61)
+done 326s
+fitted on 310826 candidates of 415 wells -> /workspace/scratch/pw_c01r3_h06_l02/stage2_valonly.txt
+done 15s
+scored 993928 candidates of 1000 wells; mean s2 0.188, share >= 0.4: 0.191
+done 10s
+415 wells -> 389 with pseudo-annotation | errors 0 | clean windows 10046/16161 | curves/well 9.1 | by mode {'rgb': 305, 'bw': 31, 'rgba': 28, 'pal': 25} | 10s
+1000 wells -> 936 with pseudo-annotation | errors 0 | clean windows 25825/39259 | curves/well 8.6 | by mode {'rgb': 534, 'bw': 188, 'pal': 160, 'rgba': 50, 'gray': 4} | 21s
+wells with pseudo-annotation 389 of 415 | scored windows 14037 | clean share 0.657
+clean windows: n 9219 | window score 0.9361 | pairs/annotated 0.9722 | missed/annotated 0.0278 | spurious/emitted 0.0404 | mean F of pairs 0.9603
+other windows: n 4818 | window score 0.0000 | pairs/annotated 0.0000 | missed/annotated 1.0000 | spurious/emitted 1.0000 | mean F of pairs 0.0000
+      windows  wells   score  missed  spur    n_g
+mode                                             
+bw        526     31  0.9231      91    56   1635
+pal       373     24  0.9001      97    59   1232
+rgb      7913    298  0.9378     929  1488  36958
+rgba      407     28  0.9528      20    70   1088
+clean share by mode: {'bw': 0.776, 'pal': 0.74, 'rgb': 0.643, 'rgba': 0.745}
+pseudo set /workspace/rogii/work/pseudo/c01r3_h06_l02: 1325 wells | by source {'test': 936, 'b12_oof': 389} | clean_frac >= 0.5: 957 {'rgb': 590, 'bw': 173, 'pal': 138, 'rgba': 53, 'gray': 3}
+16:39:58 pseudo/current -> c01r3_h06_l02

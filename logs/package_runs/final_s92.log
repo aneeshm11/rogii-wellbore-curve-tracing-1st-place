@@ -1,0 +1,89 @@
+
+===== cell 0 start 07:27:32 UTC
+3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s92/code | /workspace/scratch/repro_run/final_s92/work
+===== cell 0 done in 0s
+
+===== cell 1 start 07:27:32 UTC
+===== cell 1 done in 0s
+
+===== cell 2 start 07:27:32 UTC
+inputs ok
+===== cell 2 done in 0s
+
+===== cell 3 start 07:27:32 UTC
+===== cell 3 done in 0s
+
+===== cell 4 start 07:27:32 UTC
+models: /workspace/rogii/repro/artifacts_s92/models | bundle strands: /workspace/rogii/repro/artifacts_s92/bundle
+===== cell 4 done in 0s
+
+===== cell 5 start 07:27:32 UTC
+===== cell 5 done in 0s
+
+===== cell 6 start 07:27:32 UTC
+s13s_d10: ['d10_cst'] | 564s | held-out BEST s2 tau 0.3: mean 0.9158 reweighted 0.9044 | raw tau 0.6: mean 0.9121 reweighted 0.9013
+d10r53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44768 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s20s_d10r53f: ['d10r53f_cst'] | 425s | held-out BEST s2 tau 0.3: mean 0.9175 reweighted 0.9058 | raw tau 0.5: mean 0.9140 reweighted 0.9029
+test: wells 1000 | with substitutions 365 | rows of untouched wells 87245, all identical to the base table | hybrid table written
+s15s_d11: ['d11_cst'] | 477s | held-out BEST s2 tau 0.35: mean 0.9160 reweighted 0.9049 | raw tau 0.6: mean 0.9119 reweighted 0.9006
+s15s_d12: ['d12_cst'] | 514s | held-out BEST s2 tau 0.3: mean 0.9159 reweighted 0.9039 | raw tau 0.6: mean 0.9126 reweighted 0.9011
+s19s_g31: ['g31_cst'] | 1110s | held-out BEST s2 tau 0.3: mean 0.9148 reweighted 0.9045 | raw tau 0.6: mean 0.9109 reweighted 0.8996
+s17s_e22: ['e22_cst'] | 502s | held-out BEST s2 tau 0.3: mean 0.9149 reweighted 0.9035 | raw tau 0.6: mean 0.9121 reweighted 0.9000
+===== cell 6 done in 3633s
+
+===== cell 7 start 08:28:05 UTC
+s24_fuse5g: 5 members | 372s | /workspace/scratch/repro_run/final_s92/out/s24_fuse5g/submission.csv.zip | csv md5 f22dd4b1ff2c6637d1d1708dab31e347
+===== cell 7 done in 388s
+
+===== cell 8 start 08:34:34 UTC
+test-adapted members: ['d10t', 'd10x', 'd11h', 'd12t', 'g31t', 'e22t']
+===== cell 8 done in 0s
+
+===== cell 9 start 08:34:34 UTC
+s28s_d10t: ['d10t'] | 565s | held-out BEST s2 tau 0.3: mean 0.9161 reweighted 0.9045 | raw tau 0.6: mean 0.9110 reweighted 0.8997
+s52s_d10x: ['d10x'] | 538s | held-out BEST s2 tau 0.3: mean 0.9141 reweighted 0.9022 | raw tau 0.6: mean 0.9099 reweighted 0.8979
+s27s_d11h: ['d11h'] | 541s | held-out BEST s2 tau 0.35: mean 0.9177 reweighted 0.9057 | raw tau 0.6: mean 0.9137 reweighted 0.9027
+s28s_d12t: ['d12t'] | 507s | held-out BEST s2 tau 0.35: mean 0.9127 reweighted 0.9006 | raw tau 0.5: mean 0.9116 reweighted 0.9010
+s28s_g31t: ['g31t'] | 560s | held-out BEST s2 tau 0.3: mean 0.9137 reweighted 0.9008 | raw tau 0.6: mean 0.9108 reweighted 0.8976
+s28s_e22t: ['e22t'] | 647s | held-out BEST s2 tau 0.3: mean 0.9131 reweighted 0.9013 | raw tau 0.6: mean 0.9117 reweighted 0.8996
+d10tr53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 44834 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s28s_d10tr53f: ['d10tr53f_cst'] | 469s | held-out BEST s2 tau 0.3: mean 0.9166 reweighted 0.9045 | raw tau 0.6: mean 0.9128 reweighted 0.9010
+test: wells 1000 | with substitutions 365 | rows of untouched wells 84704, all identical to the base table | hybrid table written
+d10xr53f_cst 1000 wells | regions 8936, substituted 8936 in 365 wells (geometry transplanted to 45046 base candidates; unfiltered fallback in 2084 regions; unfiltered strands added beside colour strands 0) | base 
+s52s_d10xr53f: ['d10xr53f_cst'] | 493s | held-out BEST s2 tau 0.3: mean 0.9155 reweighted 0.9032 | raw tau 0.6: mean 0.9115 reweighted 0.8995
+test: wells 1000 | with substitutions 365 | rows of untouched wells 86877, all identical to the base table | hybrid table written
+s60s_i02: ['i02_s201'] | 590s | held-out BEST s2 tau 0.35: mean 0.9101 reweighted 0.8983 | raw tau 0.6: mean 0.9081 reweighted 0.8960
+===== cell 9 done in 4993s
+
+===== cell 10 start 09:57:46 UTC
+s52a_1_t: 6 members | 374s | /workspace/scratch/repro_run/final_s92/out/s52a_1_t/submission.csv.zip | csv md5 ed15bf176528caa07cf50d29b058d95e
+===== cell 10 done in 391s
+
+===== cell 11 start 10:04:17 UTC
+repeated-track scans: 35 (27 in the test set)
+===== cell 11 done in 774s
+
+===== cell 12 start 10:17:11 UTC
+row, stretch, join and strip tables: 1488s
+with the unseen wells of x09_s301: 3113s
+===== cell 12 done in 3133s
+
+===== cell 13 start 11:09:24 UTC
+rk_train_0 | option 0: rows 1916109 | AUC 0.8449 | hit share above quantile 0.00:0.9808 0.50:0.9967 0.75:0.9983 0.90:0.9988 | 55s
+th_train | curves 8967, rows 566524 | hit share 0.9487 | AUC 0.7503 | mean hit share of every curve's best quarter 0.9676 | 22s
+alt_sel |   test: 211377 of 328877 runs accepted (0.643); held-out 0.638
+join_sel |   test: long joins accepted 35893 of 60426 (0.594); held-out 0.434
+split_sel |   test: 23179 of 162426 strips left out (0.143); held-out 0.135
+strip_sel |   test: 13018 of 162426 strips left out (0.080); held-out 0.076
+rankers and selectors: 1110s
+===== cell 13 done in 1110s
+
+===== cell 14 start 11:27:55 UTC
+final_s92 | [fastbuild] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 1110490 max 4574866 (limit 5,000,000) | raw 14.18 GB | zip 0.696 GB | md5 6d9f745bbbcc66c951a29b444609b416 | built in 151s, total 232s | 236s
+===== cell 14 done in 236s
+
+===== cell 15 start 11:31:51 UTC
+/workspace/scratch/repro_run/final_s92/out/final_s92/submission.csv.zip: 0.696 GB zip | wells 1000 | curves/well max 26 | points/well max 4574866 | csv md5 ad4a0273a062881989902871bd3ac888
+===== cell 15 done in 857s
+
+===== NOTEBOOK DONE in 15516s

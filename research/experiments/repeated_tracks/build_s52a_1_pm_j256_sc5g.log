@@ -1,0 +1,4 @@
+single-copy override: 5 wells
+sample_submission ids 1000 (unique 1000) | wells with candidates 1000
+base frame vs uploaded submission 15: byte-identical 8/8 | 30s
+[None] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 674275 max 2381385 (limit 5,000,000) | raw 8.79 GB | zip 0.655 GB | md5 e48e1de9f712b483fea6b8ac854c7c91 | 344s

@@ -1,0 +1,5 @@
+tolerant-F grouping thr None: targets 19648 from 19648 curve-windows (0.000 merged away, 0 multi targets) | score all 0.99975 | random30 0.99973 | bundle wells 0.99978
+tolerant-F grouping thr 0.98: targets 16799 from 19648 curve-windows (0.145 merged away, 1862 multi targets) | score all 0.99406 | random30 0.99804 | bundle wells 0.98741
+tolerant-F grouping thr 0.95: targets 15334 from 19648 curve-windows (0.220 merged away, 2498 multi targets) | score all 0.98602 | random30 0.99527 | bundle wells 0.97060
+tolerant-F grouping thr 0.9: targets 13786 from 19648 curve-windows (0.298 merged away, 2973 multi targets) | score all 0.97345 | random30 0.98890 | bundle wells 0.94769
+tolerant-F grouping thr 0.8: targets 11879 from 19648 curve-windows (0.395 merged away, 3187 multi targets) | score all 0.94873 | random30 0.97303 | bundle wells 0.90823

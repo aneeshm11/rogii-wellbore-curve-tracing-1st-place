@@ -1,0 +1,3 @@
+cells with < 10 b12 wells used: 9 of 20 | b12 wells in them: 28 (+ borrowed)
+test share in thin cells: 0.194 | predicted test loss in thin cells: 3.402 of 9.730 pts (35.0%)
+b12 wells in thin cells: 28 | their test-weighted loss pts: 3.418 | of which fc78d0f2 + f7d05600 + f8987ec5: 2.036

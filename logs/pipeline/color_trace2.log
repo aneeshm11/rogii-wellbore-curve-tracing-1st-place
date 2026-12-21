@@ -1,0 +1,17 @@
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+/workspace/scratch/bundle/color_trace2.py:56: RuntimeWarning: All-NaN slice encountered
+  dmin = np.nanmin(np.abs(oth - cm[q][None]), 0) if len(oth) else np.full(H, np.inf)
+106 wells, 3600 strands | 12s

@@ -1,0 +1,6 @@
+x_wells_sqrt_col_0.3               {'t35': 0.9144, 't40': 0.9148} | 1474 wells | 273s
+Exception ignored in: <function Pool.__del__ at 0x147661bb4fe0>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

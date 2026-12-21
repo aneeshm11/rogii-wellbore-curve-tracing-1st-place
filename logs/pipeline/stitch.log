@@ -1,0 +1,6 @@
+[no stitching] merges 0 | mean 0.8379 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base +0.0000 +- 0.0000 (better 0, worse 0)
+[gap2 dx2 ov8] merges 2 | mean 0.8378 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base -0.0001 +- 0.0001 (better 0, worse 1)
+[gap4 dx3 ov8] merges 3 | mean 0.8378 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base -0.0001 +- 0.0001 (better 0, worse 1)
+[gap2 dx2 ov2] merges 1 | mean 0.8378 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base -0.0001 +- 0.0001 (better 0, worse 1)
+[gap8 dx4 ov16] merges 4 | mean 0.8378 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base -0.0001 +- 0.0001 (better 0, worse 1)
+[gap2 dx1 ov8 tau.15] merges 6 | mean 0.8378 | bw:0.827 pal:0.796 rgb:0.857 rgba:0.880 | vs base -0.0001 +- 0.0001 (better 0, worse 1)

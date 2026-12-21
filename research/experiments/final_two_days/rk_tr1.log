@@ -1,0 +1,9 @@
+rows 1449151 | hit share 0.9804 | 2s
+out-of-fold AUC 0.8228 | 1 - q alone nan | 52s
+  hit share of the rows above the 0.50 quantile of p: 0.9957
+  hit share of the rows above the 0.70 quantile of p: 0.9983
+  hit share of the rows above the 0.80 quantile of p: 0.9991
+  hit share of the rows above the 0.90 quantile of p: 0.9993
+  hit share of the rows above the 0.95 quantile of p: 0.9996
+gain: {'f': 0.134, 'col_sd': 0.097, 'nrows': 0.094, 'n_agree': 0.09, 'dc_max': 0.078, 'tort': 0.075, 'wshare': 0.068, 'swp': 0.054, 'n12': 0.036, 'col_s': 0.034, 'near': 0.028, 'mode': 0.027, 'n_pres': 0.025, 'xm': 0.024, 'dc_mean': 0.02, 'ink_full': 0.02}
+RANKER DONE | 114s

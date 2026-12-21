@@ -1,0 +1,1 @@
+989d9497 P 341 copies 2 | windows 23 | kept 31 (1.35/window) | gate g of kept: quantiles 10/50/90 [0.97, 1.0, 1.0] | kept with g < 0.5: 0 | straight (x std < 3 px) kept 0, of them g < 0.5: 0

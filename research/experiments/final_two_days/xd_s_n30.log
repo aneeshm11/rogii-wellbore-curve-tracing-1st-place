@@ -1,0 +1,1 @@
+s_n30                                    mean 0.8806 rew 0.8841 | bw:0.889 gray:0.762 pal:0.896 rgb:0.878 rgba:0.892 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0417 missed 0.3498 spurious 0.4353 | raw 1.27 MB/well | 69s

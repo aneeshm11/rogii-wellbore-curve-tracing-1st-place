@@ -1,0 +1,27 @@
+fold 0: 1317941 rows | 5s
+fitted | 122s
+fold 0 done | 125s
+fold 1: 1248630 rows | 5s
+fitted | 132s
+fold 1 done | 135s
+fold 2: 1389842 rows | 5s
+fitted | 117s
+fold 2 done | 118s
+fold 3: 1297588 rows | 4s
+fitted | 91s
+fold 3 done | 93s
+fold 4: 1321388 rows | 4s
+fitted | 91s
+fold 4 done | 94s
+s20s_d10r53f: written
+s15s_d11: written
+s15s_d12: written
+s19s_g31: written
+s17s_e22: written
+s28s_d10tr53f: written
+s52s_d10xr53f: written
+s27s_d11h: written
+s28s_d12t: written
+s28s_g31t: written
+s28s_e22t: written
+POOL JOB DONE 568s

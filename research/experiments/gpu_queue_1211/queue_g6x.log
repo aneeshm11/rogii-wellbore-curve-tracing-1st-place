@@ -1,0 +1,96 @@
+12:27:13 host restarted on GPU 6 (621 MiB)
+12:27:14 d10x launched on GPU 6 (8000 steps from runs/d10_cst)
+14:30:17 d10x finished (0 OOM skips)
+14:30:37 d10x fvall dump launched on GPU 6
+14:31:04 d10x ftest dump launched on GPU 6
+15:00:20 d10x fvall: 415 wells dumped 
+15:22:01 d10x ftest: 1000 wells dumped 
+15:22:22 host restarted on GPU 6 (621 MiB)
+15:22:22 d10y launched on GPU 6 (8000 steps from runs/d10_cst)
+17:22:55 d10y finished (0 OOM skips)
+17:23:16 d10y fvall dump launched on GPU 6
+17:23:43 d10y ftest dump launched on GPU 6
+17:52:29 d10y fvall: 415 wells dumped 
+18:14:29 d10y ftest: 1000 wells dumped 
+18:14:51 host restarted on GPU 6 (621 MiB)
+18:14:51 d12x launched on GPU 6 (8000 steps from runs/d12_cst)
+20:15:24 d12x finished (0 OOM skips)
+20:15:44 d12x fvall dump launched on GPU 6
+20:16:11 d12x ftest dump launched on GPU 6
+20:44:37 d12x fvall: 415 wells dumped 
+21:07:08 d12x ftest: 1000 wells dumped 
+21:07:29 host restarted on GPU 6 (621 MiB)
+21:07:29 d11x launched on GPU 6 (8000 steps from runs/d11_cst)
+23:09:17 d11x finished (0 OOM skips)
+23:09:38 d11x fvall dump launched on GPU 6
+23:10:05 d11x ftest dump launched on GPU 6
+23:38:31 d11x fvall: 415 wells dumped 
+00:00:51 d11x ftest: 1000 wells dumped 
+00:01:11 host restarted on GPU 6 (621 MiB)
+00:01:12 e22x launched on GPU 6 (8000 steps from runs/e22_cst)
+02:02:45 e22x finished (0 OOM skips)
+02:03:05 e22x fvall dump launched on GPU 6
+02:03:32 e22x ftest dump launched on GPU 6
+02:33:08 e22x fvall: 415 wells dumped 
+02:54:48 e22x ftest: 1000 wells dumped 
+02:55:10 host restarted on GPU 6 (621 MiB)
+02:55:10 g31x launched on GPU 6 (8000 steps from runs/g31_cst)
+06:16:11 g31x finished (0 OOM skips)
+06:16:38 g31x fvall dump launched on GPU 6
+06:17:06 g31x ftest dump launched on GPU 6
+06:49:39 g31x fvall: 415 wells dumped 
+07:21:37 g31x ftest: 1000 wells dumped 
+07:21:58 host restarted on GPU 6 (621 MiB)
+07:21:59 d10z launched on GPU 6 (8000 steps from runs/d10_cst)
+09:28:36 d10z finished (0 OOM skips)
+09:28:58 d10z fvall dump launched on GPU 6
+09:29:26 d10z ftest dump launched on GPU 6
+09:59:32 d10z fvall: 415 wells dumped 
+10:22:23 d10z ftest: 1000 wells dumped 
+10:22:45 host restarted on GPU 6 (619 MiB)
+10:22:46 d12z launched on GPU 6 (8000 steps from runs/d12_cst)
+12:29:36 d12z finished (0 OOM skips)
+12:30:02 d12z fvall dump launched on GPU 6
+12:30:30 d12z ftest dump launched on GPU 6
+12:59:06 d12z fvall: 415 wells dumped 
+13:22:57 d12z ftest: 1000 wells dumped 
+13:23:19 host restarted on GPU 6 (619 MiB)
+13:23:19 d11z launched on GPU 6 (8000 steps from runs/d11_cst)
+15:30:09 d11z finished (0 OOM skips)
+15:30:30 d11z fvall dump launched on GPU 6
+15:30:58 d11z ftest dump launched on GPU 6
+15:59:54 d11z fvall: 415 wells dumped 
+16:22:14 d11z ftest: 1000 wells dumped 
+16:22:35 host restarted on GPU 6 (619 MiB)
+16:22:36 e22z launched on GPU 6 (8000 steps from runs/e22_cst)
+18:25:39 e22z finished (0 OOM skips)
+18:25:59 e22z fvall dump launched on GPU 6
+18:26:26 e22z ftest dump launched on GPU 6
+18:55:02 e22z fvall: 415 wells dumped 
+19:17:53 e22z ftest: 1000 wells dumped 
+19:18:14 host restarted on GPU 6 (619 MiB)
+19:18:15 g31z launched on GPU 6 (8000 steps from runs/g31_cst)
+21:22:03 g31z finished (0 OOM skips)
+21:22:23 g31z fvall dump launched on GPU 6
+21:22:51 g31z ftest dump launched on GPU 6
+21:50:16 g31z fvall: 415 wells dumped 
+22:14:17 g31z ftest: 1000 wells dumped 
+22:14:38 host restarted on GPU 6 (619 MiB)
+22:14:39 d10k launched on GPU 6 (4000 steps from runs/d10_cst)
+23:17:25 d10k finished (0 OOM skips)
+23:17:46 d10k fvall dump launched on GPU 6
+23:18:12 d10k ftest dump launched on GPU 6
+23:46:08 d10k fvall: 415 wells dumped 
+00:09:19 d10k ftest: 1000 wells dumped 
+00:09:40 host restarted on GPU 6 (621 MiB)
+00:09:40 d12k launched on GPU 6 (4000 steps from runs/d12_cst)
+01:12:57 d12k finished (0 OOM skips)
+01:13:17 d12k fvall dump launched on GPU 6
+01:13:45 d12k ftest dump launched on GPU 6
+01:41:51 d12k fvall: 415 wells dumped 
+02:05:01 d12k ftest: 1000 wells dumped 
+02:05:23 host restarted on GPU 6 (621 MiB)
+02:05:23 d10n launched on GPU 6 (8000 steps from runs/d10_cst)
+04:06:11 d10n finished (0 OOM skips)
+04:06:32 d10n fvall dump launched on GPU 6
+04:07:00 d10n ftest dump launched on GPU 6

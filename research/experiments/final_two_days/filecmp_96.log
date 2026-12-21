@@ -1,0 +1,18 @@
+agreement mean 1.0000 | identical (> 0.9995) 1000 | below 0.98 / 0.95 / 0.9 / 0.8: [0, 0, 0, 0] | curves per well 6.37 6.37 | 375s
+          agree  na  nb
+id                     
+fc547a88    1.0   3   3
+fc6c8a8b    1.0   2   2
+fd0773e0    1.0   2   2
+fd54733d    1.0   2   2
+fd7f4124    1.0   2   2
+fd955ce3    1.0   9   9
+fdc0d9df    1.0   7   7
+fe0b849a    1.0   7   7
+fabc84bc    1.0   3   3
+fb5ab967    1.0   2   2
+fb76fb68    1.0  11  11
+fb7f9c06    1.0  11  11
+fb87d269    1.0   4   4
+fbae65db    1.0   6   6
+fbe1d625    1.0   2   2

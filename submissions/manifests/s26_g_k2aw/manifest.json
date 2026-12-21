@@ -1,0 +1,21 @@
+{
+ "spec": {
+  "tag": "infl_sw_K2_d16_xm16_aw_auto",
+  "kind": "infl",
+  "rows": "sweep",
+  "K": 2,
+  "dend": 16,
+  "xmargin": 16,
+  "a_mode": "aw",
+  "auto_K": true
+ },
+ "wells": 1000,
+ "errors": [],
+ "curves_max": 25,
+ "vertices_mean": 993222.139,
+ "vertices_max": 4354520,
+ "raw_bytes": 16171767879,
+ "zip_bytes": 992064231,
+ "md5": "3f4ed982e2a2cba1e7ca9b69ae2e25da",
+ "base_identity": "40/40"
+}

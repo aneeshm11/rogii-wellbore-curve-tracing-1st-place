@@ -1,0 +1,6 @@
+250_trees                          {'t35': 0.9109, 't40': 0.9107, 't45': 0.91} | 1474 wells | 498s
+Exception ignored in: <function Pool.__del__ at 0x1485a379d120>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

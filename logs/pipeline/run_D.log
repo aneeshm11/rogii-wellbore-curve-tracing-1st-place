@@ -1,0 +1,13 @@
+03:49:50 s21_fuse5r: 5 members, weights [2,1,1,1,1], tau 0.35: d10r51 s15s_d11 s15s_d12 s17s_e21 s17s_e22 
+03:50:20 val merged: 415 wells, members 5 | candidates in 489299 -> clusters 116086 | seen by all members 85837 | errors 0 | 12s
+[first] best tau 0.35 | mean 0.9170 | reweighted 0.9058 | bw:0.893 pal:0.861 rgb:0.920 rgba:0.957 | unfamiliar 0.8553 familiar 0.9302 | 42s
+[fused] best tau 0.35 | mean 0.9181 | reweighted 0.9072 | bw:0.898 pal:0.861 rgb:0.921 rgba:0.957 | unfamiliar 0.8548 familiar 0.9316 | 78s
+03:52:34 test merged: 1000 wells, members 5 | candidates in 1125326 -> clusters 269155 | seen by all members 194714 | errors 0 | 25s
+1000 wells | candidates 274746 -> kept 228961 (score s2 >= 0.02) | errors 0 | 10s
+1000 wells, members 5 | candidates in 1125326 -> clusters 269155 | seen by all members 194714 | errors 0 | 25s
+fused table written: /workspace/scratch/fs/s21_fuse5r/mtest/d/fused.parquet | rule fused | 269155 clusters of 1000 wells | mean 0.689 | share >= 0.4: 0.701
+/workspace/scratch/fs/s21_fuse5r/mtest/d/fusedf.parquet: 154 windows filled of 39241 (17 wells) | wells with a kept candidate 999 -> 1000 of 1000 | lifted scores: median 0.158
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 24 | pts/well mean 175216 max 1274466
+/workspace/rogii/subs/s21_fuse5r/submission.csv.zip: 494.3 MB, 1000 wells, col f tau 0.35 {}, 247s
+03:56:51 FUSE s21_fuse5r FINISHED -> /workspace/rogii/subs/s21_fuse5r/submission.csv.zip
+RUN D DONE

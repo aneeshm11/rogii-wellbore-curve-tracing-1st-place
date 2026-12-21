@@ -1,0 +1,4 @@
+20:29:58 dumps done, GPU 2 at 4347 MiB -> submitting i03_s202
+20:30:01 params 60.4 M
+20:31:26 step 50/30000 loss 167.825 cls 2.205 bce 4.127 dice 0.936 row 3.863 mult 0.000 sem 5.152 zone 0.661 end 6.860 mp 0.00 good 0.10 F 0.107 gn 1454.2 lr 2.00e-05 | 5.8 img/s data 0.04 | gpu 68.9G
+20:31:28 NEXT I03 DONE

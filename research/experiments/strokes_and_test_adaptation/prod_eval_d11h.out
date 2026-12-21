@@ -1,0 +1,6 @@
+09:07:19 single s27s_d11h: 09:07:19 held-out CV: BEST s2 tau 0.35: mean 0.9177 reweighted 0.9057 | raw tau 0.6: mean 0.9137 reweighted 0.9027
+09:07:19    (d11 single s15s_d11: BEST s2 tau 0.35: mean 0.9160 reweighted 0.9049 | raw tau 0.6: mean 0.9119 reweighted 0.9006)
+09:09:11 fusion s37_d11h (held-out): [fused] best tau 0.35 | mean 0.9191 | reweighted 0.9075 | bw:0.898 pal:0.858 rgb:0.922 rgba:0.958 | unfamiliar 0.8561 familiar 0.9325 | 82s
+09:09:11 reference s24 fused:          [fused] best tau 0.35 | mean 0.9193 | reweighted 0.9080 | bw:0.900 pal:0.859 rgb:0.922 rgba:0.958 | unfamiliar 0.8567 familiar 0.9326 | 93s
+09:09:11 PROD EVAL D11H DONE
+09:32:50 D11H TEST SIDE DONE

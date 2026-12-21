@@ -1,0 +1,26 @@
+13:20:50 waiting for 'hf_r0' in queue_g4.log
+13:20:50 dump hf_r0: no final.pt - skipped
+13:21:05 waiting for 'QUEUE' in queue_g4.log
+18:34:16 hf_r0 fhf dump launched on GPU 4
+18:34:43 hf_r0 ftest dump launched on GPU 4
+19:42:01 hf_r0 fhf: 925 wells dumped 
+19:53:11 hf_r0 ftest: 1000 wells dumped 
+19:53:21 waiting for 'retries' in predict.log
+20:06:37 hf_sth launched on GPU 4 (13000 steps from runs/hf_r0)
+20:47:08 hf_sth FAILED:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl 
+20:47:08 hf_sth did not finish - queue continues
+20:47:08 dump hf_sth: no final.pt - skipped
+20:47:08 hf_stp launched on GPU 4 (13000 steps from runs/hf_r0)
+20:47:24 hf_stp FAILED: RuntimeError: preflight failed: {'avail_gb': 790.1, 'load1': 40.7, 'ncpu': 176, 'gpu': 4, 'gpu_used_gb': 77.7, 'gpu_total_gb': 79.6}  
+20:47:24 hf_stp did not finish - queue continues
+20:47:24 dump hf_stp: no final.pt - skipped
+20:47:24 hf_sth2 launched on GPU 4 (13000 steps from runs/hf_r0)
+00:26:50 hf_sth2 finished (0 OOM skips)
+00:27:12 hf_sth2 fvall dump launched on GPU 4
+00:27:39 hf_sth2 fhf dump launched on GPU 4
+00:56:15 hf_sth2 fvall: 415 wells dumped 
+01:06:15 hf_sth2 fhf: 925 wells dumped 
+01:06:26 hf_stm launched on GPU 4 (13000 steps from runs/hf_r0)
+01:13:41 hf_stm FAILED:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/workspace/env/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl 
+01:13:41 hf_stm did not finish - queue continues
+01:13:41 dump hf_stm: no final.pt - skipped

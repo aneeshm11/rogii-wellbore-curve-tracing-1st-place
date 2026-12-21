@@ -1,0 +1,19 @@
+40 wells from /workspace/rogii/work/runs/a01r_s1024/pred_q2kb
+[tau=0.4 alpha=None use_qual=False] mean 0.7410 | reweighted 0.7464 | bw:0.805(12) pal:0.601(10) rgb:0.767(15) rgba:0.824(3) | 3s
+[tau=0.4 alpha=None use_qual=True] mean 0.7446 | reweighted 0.7509 | bw:0.805(12) pal:0.605(10) rgb:0.773(15) rgba:0.824(3) | 3s
+[tau=0.4 alpha=0.5 use_qual=False] mean 0.7408 | reweighted 0.7488 | bw:0.791(12) pal:0.607(10) rgb:0.774(15) rgba:0.822(3) | 3s
+[tau=0.4 alpha=0.5 use_qual=True] mean 0.7454 | reweighted 0.7561 | bw:0.782(12) pal:0.614(10) rgb:0.786(15) rgba:0.829(3) | 3s
+[tau=0.4 alpha=0.0 use_qual=False] mean 0.7255 | reweighted 0.7331 | bw:0.766(12) pal:0.600(10) rgb:0.757(15) rgba:0.822(3) | 3s
+[tau=0.4 alpha=0.0 use_qual=True] mean 0.7261 | reweighted 0.7341 | bw:0.755(12) pal:0.616(10) rgb:0.758(15) rgba:0.822(3) | 3s
+[tau=0.5 alpha=None use_qual=False] mean 0.7462 | reweighted 0.7531 | bw:0.804(12) pal:0.608(10) rgb:0.777(15) rgba:0.824(3) | 2s
+[tau=0.5 alpha=None use_qual=True] mean 0.7468 | reweighted 0.7550 | bw:0.797(12) pal:0.613(10) rgb:0.781(15) rgba:0.824(3) | 2s
+[tau=0.5 alpha=0.5 use_qual=False] mean 0.7450 | reweighted 0.7564 | bw:0.778(12) pal:0.615(10) rgb:0.788(15) rgba:0.829(3) | 3s
+[tau=0.5 alpha=0.5 use_qual=True] mean 0.7465 | reweighted 0.7590 | bw:0.771(12) pal:0.623(10) rgb:0.793(15) rgba:0.829(3) | 3s
+[tau=0.5 alpha=0.0 use_qual=False] mean 0.7122 | reweighted 0.7183 | bw:0.751(12) pal:0.594(10) rgb:0.738(15) rgba:0.822(3) | 2s
+[tau=0.5 alpha=0.0 use_qual=True] mean 0.7009 | reweighted 0.7019 | bw:0.746(12) pal:0.593(10) rgb:0.711(15) rgba:0.829(3) | 2s
+[tau=0.6 alpha=None use_qual=False] mean 0.7472 | reweighted 0.7562 | bw:0.795(12) pal:0.612(10) rgb:0.783(15) rgba:0.828(3) | 3s
+[tau=0.6 alpha=None use_qual=True] mean 0.7446 | reweighted 0.7549 | bw:0.785(12) pal:0.611(10) rgb:0.785(15) rgba:0.828(3) | 2s
+[tau=0.6 alpha=0.5 use_qual=False] mean 0.7380 | reweighted 0.7494 | bw:0.768(12) pal:0.611(10) rgb:0.781(15) rgba:0.829(3) | 2s
+[tau=0.6 alpha=0.5 use_qual=True] mean 0.7243 | reweighted 0.7310 | bw:0.764(12) pal:0.603(10) rgb:0.753(15) rgba:0.829(3) | 2s
+[tau=0.6 alpha=0.0 use_qual=False] mean 0.6931 | reweighted 0.6958 | bw:0.745(12) pal:0.567(10) rgb:0.709(15) rgba:0.822(3) | 2s
+[tau=0.6 alpha=0.0 use_qual=True] mean 0.6656 | reweighted 0.6600 | bw:0.737(12) pal:0.545(10) rgb:0.656(15) rgba:0.829(3) | 2s

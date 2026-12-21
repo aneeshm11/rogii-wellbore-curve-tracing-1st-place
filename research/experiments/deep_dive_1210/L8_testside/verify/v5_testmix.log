@@ -1,0 +1,20 @@
+(a) base: b12 plain 0.9185 | mode-reweighted 0.9071 | test-cell-reweighted 0.9015
+(a) oracle gain of each repair alone (points), b12 plain vs mode-reweighted vs re-weighted to the test mode x familiarity mix:
+               b12_plain_gain  mode_rew_gain  test_cell_rew_gain  test_cell_rew_SE
+base                     0.00           0.00                0.00              0.00
+-xleak                   0.50           0.40                0.41              0.10
+-off                     1.01           0.98                1.03              0.18
+-dup                     0.24           0.25                0.28              0.11
+-partial                 0.39           0.43                0.45              0.12
++dropped                 1.22           1.62                1.70              0.57
+selection                3.55           3.84                4.07              0.67
+geometry                 2.30           2.56                2.59              0.15
+sel+geo                  6.19           6.74                7.03              0.72
+sel+geo+cover            8.05           9.13                9.69              1.16
+
+(b) actual-worst 10 % (42 wells) hold 49.3% of the loss; predicted-worst 10 % hold 27.2%
+(b) fit on rgb/rgba -> predict bw/pal (ridge a=50, 12 feats, 500 bootstraps): predicted - actual +4.63 pt (SD 2.56); deficit 4.48 pt (SD 2.69); share captured median -0.03, 90 % interval [-1.16, 0.38]
+(c) agree_14_15: rms per-well disagreement 0.0130 -> if |score difference| <= disagreement, SD(public - full) <= 0.063 pt, SD(public - private) <= 0.089 pt
+(c) agree_11_12: rms per-well disagreement 0.0201 -> if |score difference| <= disagreement, SD(public - full) <= 0.097 pt, SD(public - private) <= 0.139 pt
+
+(d) b01-b11: 5498 wells, scanned (bw/pal) 528 (9.6%) in 92 families; largest families {'bw_2064': 58, 'bw_1888': 54, 'bw_1960': 43, 'pal_1010': 37, 'pal_909': 32}; half the families by a random draw hold on average 268 wells (4.9% of training wells)

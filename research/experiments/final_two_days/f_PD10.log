@@ -1,0 +1,1 @@
+PD10                                     mean 0.9331 rew 0.9230 | bw:0.916 pal:0.878 rgb:0.936 rgba:0.967 || plain +0.971 +- 0.158 pt | rew +0.903 +- 0.129 pt | better 224 worse 29 | n 415 | per window: pairs 4.1610 missed 0.2408 spurious 0.2281 | raw 16.01 MB/well | 113s

@@ -1,0 +1,5 @@
+16:04:28 full fusion: 16:03:59 full fusion s40_tfocus: [fused] best tau 0.35 | mean 0.9190 | reweighted 0.9064 | bw:0.887 pal:0.862 rgb:0.923 rgba:0.958 | unfamiliar 0.8553 familiar 0.9326 | 75s
+16:13:12 j512: base frame vs uploaded submission 15: byte-identical 8/8 | 33s [TF5pm_j512] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 669421 max 2375554 (limit 5,000,000) | raw 8.73 GB | zip 0.653 GB | md5 1efabbecef2a61b287686750195736f2 | 520s 
+16:19:00 j256: base frame vs uploaded submission 15: byte-identical 8/8 | 32s [TF5pm_j256] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 673299 max 2414842 (limit 5,000,000) | raw 8.77 GB | zip 0.654 GB | md5 d45ea3a966a94692bec1af3793f97121 | 344s 
+16:25:57 full-mode: base frame vs uploaded submission 15: byte-identical 40/40 | 35s [TF5full_j512] wells 1000 | errors 0 [] | curves max 26 | vertices/well mean 666295 max 2370692 (limit 5,000,000) | raw 8.71 GB | zip 0.660 GB | md5 7f8577e347e1d270eb048fdb710312da | 413s 
+16:25:57 TF5 PERMODE DONE

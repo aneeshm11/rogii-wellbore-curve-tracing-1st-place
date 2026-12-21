@@ -1,0 +1,7 @@
+371 wells, 33338 gap events inside kept candidates | 122s
+label: same annotated object across the gap 15226 | different objects (seam) 6179 | unmatched side 11933 | wells with seams 188
+errors: 59 ["ValueError('not enough values to unpack (expected 3, got 2)')", "ValueError('not enough values to unpack (expected 3, got 2)')", "ValueError('not enough values to unpack (expected 3, got 2)')"]
+328 wells, 27595 gap events inside kept candidates | 102s
+label: no seam 18868 (of them: one object with its own gap 3018 , strand ambiguity 5158 ) | seam (object above ends, object below starts) 676 in 108 wells | unmatched side 8051
+371 wells, 33338 gap events inside kept candidates | 104s
+label: no seam 20623 (of them: one object with its own gap 3288 , strand ambiguity 5397 ) | seam (object above ends, object below starts) 782 in 132 wells | unmatched side 11933

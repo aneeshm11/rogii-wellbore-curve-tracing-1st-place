@@ -1,0 +1,48 @@
+parts: {'b01': 500, 'b02': 500, 'b03': 500, 'b04': 500, 'b05': 500, 'b06': 500, 'b07': 500, 'b08': 499, 'b09': 500, 'b10': 499, 'b11': 500, 'b12': 415}
+test rows 1000 | test modes {'rgb': 569, 'bw': 192, 'pal': 184, 'rgba': 51, 'gray': 4}
+train wells (b01-b11) 5498 | b12 415
+b12 wells with score: 415 | plain mean 0.91929
+mode means {'bw': 0.8996, 'pal': 0.8594, 'rgb': 0.9222, 'rgba': 0.958} | n {'rgb': 329, 'bw': 31, 'rgba': 30, 'pal': 25}
+mode-only reweighted: 0.90804 (normalised over modes present)
+unfamiliar share test 0.302 b12 0.176
+weights sum 1.0
+TEST mode x fam5 estimate: 0.90270  (analyst 0.9027)
+max |my weight - analyst weight| = 0.00e+00
+test-weighted loss pts 9.730
+top-10 share 0.367 top-30 share 0.552 | plain-loss share of same top-30 0.358
+zero-score wells: 5 ['f8987ec5', 'fb4c2baf', 'fc78d0f2', 'fee92755', 'fff8a87b'] | test-pts 2.261 share 0.232 | plain pts 1.205
+thin cells (<10 b12 wells): 8 cells, 28 wells, test share 0.195, loss pts 3.418 (35.1%)
+mode  fam  
+bw    0          3
+      1-4        4
+      20-99     21
+      5-19       3
+pal   0          1
+      1-4        4
+      20-99     12
+      5-19       8
+rgb   0         16
+      1-4       18
+      100+     237
+      20-99     47
+      5-19      11
+rgba  1-4        3
+      100+      11
+      20-99     14
+      5-19       2
+top-12 wells by test-weighted loss:
+         mode    fam  fam_n     W       s       w      tl
+id                                                       
+fc78d0f2   bw    1-4      2  1814  0.0000  0.0098  0.9819
+f8987ec5  pal   5-19      7   960  0.0000  0.0071  0.7125
+f372c9fd  pal  20-99     29   869  0.4660  0.0069  0.3694
+f7d05600   bw   5-19     14  1792  0.6340  0.0093  0.3416
+fff8a87b  rgb      0      0  2772  0.0000  0.0025  0.2475
+f2091ad8  rgb      0      0   840  0.1938  0.0025  0.1995
+f9a358ef  pal    1-4      4   940  0.7376  0.0073  0.1921
+fecd1620  pal  20-99     32   909  0.7342  0.0069  0.1839
+fa9f6fd6  pal   5-19     17   868  0.7569  0.0071  0.1732
+fb4c2baf  rgb   100+   2040  1700  0.0000  0.0017  0.1658
+fee92755  rgb  20-99     74  1836  0.0000  0.0015  0.1532
+f90b24d9   bw  20-99     54  1888  0.7064  0.0051  0.1496
+LOO influence on the estimate (pts; negative = the well pulls the estimate down): {'fc78d0f2': np.float64(-0.91), 'f8987ec5': np.float64(-0.65), 'f372c9fd': np.float64(-0.32), 'f7d05600': np.float64(-0.29), 'fff8a87b': np.float64(-0.21), 'f2091ad8': np.float64(-0.16), 'f9a358ef': np.float64(-0.14), 'fecd1620': np.float64(-0.11)}

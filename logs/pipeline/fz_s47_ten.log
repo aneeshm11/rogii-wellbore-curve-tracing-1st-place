@@ -1,0 +1,5 @@
+09:28:29 s47_ten: 10 members, weights [2,1,1,1,1,2,1,1,1,1], tau 0.35: d10tr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t d10r53fh s15s_d11 s15s_d12 s19s_g31 s17s_e22 
+09:29:22 val merged: 415 wells, members 10 | candidates in 979355 -> clusters 126952 | seen by all members 82717 | errors 0 | 20s
+[first] best tau 0.35 | mean 0.9175 | reweighted 0.9053 | bw:0.887 pal:0.861 rgb:0.921 rgba:0.953 | unfamiliar 0.8525 familiar 0.9314 | 44s
+[fused] best tau 0.35 | mean 0.9184 | reweighted 0.9061 | bw:0.889 pal:0.861 rgb:0.922 rgba:0.957 | unfamiliar 0.8543 familiar 0.9320 | 83s
+09:30:48 FUSE s47_ten VAL FINISHED

@@ -1,0 +1,25 @@
+import numpy as np, pandas as pd
+D = "/workspace/scratch/fx/rd"
+R = pd.read_parquet(f"{D}/rows_all.parquet"); P = pd.read_parquet(f"{D}/pairs.parquet")
+R = R.join(P[["P", "R", "F", "n_p"]], on="pi")
+rp = R.rp.values.astype(np.int32)
+R["agr"] = np.where(rp >= 254, -1, rp & 15); R["npr"] = np.where(rp >= 254, -1, rp >> 4)
+R["ab"] = np.where(rp == 255, "single-member", np.where(rp == 254, "no sidecar", np.where(R.npr == 0, "rep only at row",
+          np.where(R.agr == R.npr, np.where(R.npr >= 4, "all agree (>=4 others)", "all agree (1-3 others)"), np.where(R.agr == 0, "none agree", "some agree")))))
+prod = (R.w > 3) & (R.d >= 16) & (R.xm >= 16)
+print("MEMBER AGREEMENT: row-centre hit rate / rows (M), all pairs and low-precision pairs (P < 0.9):")
+t = R.groupby("ab").agg(rows=("hc", "size"), hit=("hc", "mean"))
+tl = R[R.P < 0.9].groupby("ab").agg(rows_lowP=("hc", "size"), hit_lowP=("hc", "mean"))
+tt = t.join(tl); tt["rows"] = (tt.rows / 1e6).round(2); tt["rows_lowP"] = (tt.rows_lowP / 1e6).round(3)
+print(tt.round(4).to_string())
+m = rp < 254
+print("\nby number of AGREEING other members (multi-member clusters): hit rate all / low-P")
+print(R[m].groupby("agr").agg(rows=("hc", "size"), hit=("hc", "mean")).join(R[m & (R.P < 0.9)].groupby("agr").agg(rows_lowP=("hc", "size"), hit_lowP=("hc", "mean"))).round(4).to_string())
+print("\nlow-P pairs, production sites only: stroke hit by agreement class")
+print(R[(R.P < 0.9) & prod].groupby("ab").agg(rows=("hs", "size"), stroke_hit=("hs", "mean")).round(4).to_string())
+print("\nfull agreement (>=4 others) x crowding x width, low-P pairs: hit / rows(k)")
+f = R[(R.P < 0.9) & (R.agr == R.npr) & (R.npr >= 4)].copy()
+f["cb"] = np.where(f.n4 > 0, "crowd4", np.where(f.n12 > 0, "near12", "alone")); f["wb"] = pd.cut(f.w, [-1, 3, 6, 12, 1e9], labels=["<=3", "3-6", "6-12", ">12"])
+print(f.pivot_table(index="wb", columns="cb", values="hc", aggfunc="mean", observed=True).round(4).to_string())
+print((f.pivot_table(index="wb", columns="cb", values="hc", aggfunc="size", observed=True) / 1e3).round(0).to_string())
+R[["agr", "npr"]].to_parquet(f"{D}/rows_agree.parquet")

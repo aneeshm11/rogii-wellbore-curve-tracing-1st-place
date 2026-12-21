@@ -1,0 +1,68 @@
+  f fold 0 step 20/1461 loss 0.6374 | 5s
+  f fold 0 step 200/1461 loss 0.1928 | 7s
+  f fold 0 step 400/1461 loss 0.1649 | 10s
+  f fold 0 step 600/1461 loss 0.1688 | 13s
+  f fold 0 step 800/1461 loss 0.1492 | 16s
+  f fold 0 step 1000/1461 loss 0.1460 | 19s
+  f fold 0 step 1200/1461 loss 0.1354 | 21s
+  f fold 0 step 1400/1461 loss 0.1333 | 24s
+f fold 0: 1461 steps | AUC 0.97205 log loss 0.1732 | memory 2 GB | 25s
+  f fold 1 step 20/1487 loss 1.3838 | 25s
+  f fold 1 step 200/1487 loss 0.2131 | 28s
+  f fold 1 step 400/1487 loss 0.1734 | 30s
+  f fold 1 step 600/1487 loss 0.1667 | 33s
+  f fold 1 step 800/1487 loss 0.1609 | 35s
+  f fold 1 step 1000/1487 loss 0.1505 | 38s
+  f fold 1 step 1200/1487 loss 0.1386 | 40s
+  f fold 1 step 1400/1487 loss 0.1301 | 43s
+f fold 1: 1487 steps | AUC 0.96779 log loss 0.1788 | memory 2 GB | 44s
+  f fold 2 step 20/1460 loss 0.2441 | 44s
+  f fold 2 step 200/1460 loss 0.1840 | 47s
+  f fold 2 step 400/1460 loss 0.1738 | 49s
+  f fold 2 step 600/1460 loss 0.1640 | 52s
+  f fold 2 step 800/1460 loss 0.1548 | 54s
+  f fold 2 step 1000/1460 loss 0.1410 | 57s
+  f fold 2 step 1200/1460 loss 0.1317 | 59s
+  f fold 2 step 1400/1460 loss 0.1209 | 61s
+f fold 2: 1460 steps | AUC 0.97649 log loss 0.1715 | memory 2 GB | 62s
+  f fold 3 step 20/1455 loss 0.6266 | 63s
+  f fold 3 step 200/1455 loss 0.1924 | 65s
+  f fold 3 step 400/1455 loss 0.1697 | 67s
+  f fold 3 step 600/1455 loss 0.1615 | 70s
+  f fold 3 step 800/1455 loss 0.1552 | 72s
+  f fold 3 step 1000/1455 loss 0.1471 | 75s
+  f fold 3 step 1200/1455 loss 0.1350 | 77s
+  f fold 3 step 1400/1455 loss 0.1302 | 80s
+f fold 3: 1455 steps | AUC 0.97198 log loss 0.1762 | memory 2 GB | 80s
+  f fold 4 step 20/1459 loss 0.7397 | 81s
+  f fold 4 step 200/1459 loss 0.1900 | 83s
+  f fold 4 step 400/1459 loss 0.1661 | 85s
+  f fold 4 step 600/1459 loss 0.1611 | 88s
+  f fold 4 step 800/1459 loss 0.1534 | 90s
+  f fold 4 step 1000/1459 loss 0.1479 | 93s
+  f fold 4 step 1200/1459 loss 0.1382 | 95s
+  f fold 4 step 1400/1459 loss 0.1274 | 98s
+f fold 4: 1459 steps | AUC 0.97426 log loss 0.1666 | memory 2 GB | 98s
+  fe fold 0 step 20/1461 loss 0.6019 | 99s
+  fe fold 0 step 200/1461 loss 0.1897 | 101s
+  fe fold 0 step 400/1461 loss 0.1590 | 104s
+  fe fold 0 step 600/1461 loss 0.1630 | 106s
+  fe fold 0 step 800/1461 loss 0.1366 | 109s
+  fe fold 0 step 1000/1461 loss 0.1258 | 111s
+  fe fold 0 step 1200/1461 loss 0.1030 | 114s
+  fe fold 0 step 1400/1461 loss 0.0977 | 117s
+fe fold 0: 1461 steps | AUC 0.97271 log loss 0.1824 | memory 2 GB | 118s
+  fe fold 1 step 20/1487 loss 2.3522 | 118s
+  fe fold 1 step 200/1487 loss 0.2365 | 120s
+  fe fold 1 step 400/1487 loss 0.1721 | 122s
+  fe fold 1 step 600/1487 loss 0.1583 | 125s
+  fe fold 1 step 800/1487 loss 0.1483 | 127s
+EXCEPTION Traceback (most recent call last):
+  File "/workspace/scratch/fx/pol/net2.py", line 73, in <module>
+    for f in FOLDS: run(v, f)
+                    ^^^^^^^^^
+  File "/workspace/scratch/fx/pol/net2.py", line 56, in run
+    ww = WT[g] * (~pad); loss = (TF.binary_cross_entropy_with_logits(o.float(), Y[g], reduction="none") * ww).sum() / (mw * 6000); opt.zero_grad(); loss.backward(); nn.utils.clip_grad_norm_(net.parameters(), 1.0); opt.step(); k += 1; lo_ = loss.detach() if k == 1 else lo_.lerp(loss.detach(), .02); (say(f"  {v} fold {f} step {k}/{total} loss {float(lo_):.4f}") if k % 200 == 0 or k == 20 else None); assert not os.path.exists(f"{P0}/STOP"), "stop file"; e_ = min(.998, (k + 1) / (k + 10))
+                                                                                                                                                                                                                                                                                                                                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: stop file
+ | 128s

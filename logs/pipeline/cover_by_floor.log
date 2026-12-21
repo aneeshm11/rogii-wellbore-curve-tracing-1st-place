@@ -1,0 +1,13 @@
+unfamiliar (<20): wells 73 | annotated curve-windows 5306
+   floor                   0.500   0.200   0.050   0.020   0.010   0.005   0.002
+   reachable (well mean)  0.9082  0.9181  0.9403  0.9552  0.9624  0.9648  0.9670
+   candidates per window     3.9     4.5     7.2    10.5    13.8    17.4    21.7
+familiar (20+): wells 342 | annotated curve-windows 67989
+   floor                   0.500   0.200   0.050   0.020   0.010   0.005   0.002
+   reachable (well mean)  0.9637  0.9705  0.9754  0.9793  0.9828  0.9841  0.9847
+   candidates per window     4.9     5.3     6.6     8.8    11.4    14.8    19.4
+ALL: wells 415 | annotated curve-windows 73295
+   floor                   0.500   0.200   0.050   0.020   0.010   0.005   0.002
+   reachable (well mean)  0.9539  0.9613  0.9692  0.9751  0.9792  0.9807  0.9816
+   candidates per window     4.7     5.1     6.7     9.1    11.8    15.3    19.8
+done 325s

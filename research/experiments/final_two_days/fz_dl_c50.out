@@ -1,0 +1,5 @@
+10:26:43 dl_c50: 6 members, weights [2,2,2,2,2,2], tau 0.35,0.4: d10tr53fh d10xr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t 
+10:27:15 val merged: 415 wells, members 6 | candidates in 597403 -> clusters 120417 | seen by all members 86749 | errors 0 | 13s
+[first] best tau 0.35 | mean 0.9179 | reweighted 0.9055 | bw:0.885 pal:0.863 rgb:0.922 rgba:0.956 | unfamiliar 0.8524 familiar 0.9318 | 89s
+[fused] best tau 0.4 | mean 0.9185 | reweighted 0.9061 | bw:0.887 pal:0.862 rgb:0.922 rgba:0.959 | unfamiliar 0.8555 familiar 0.9319 | 168s
+10:30:07 FUSE dl_c50 VAL FINISHED

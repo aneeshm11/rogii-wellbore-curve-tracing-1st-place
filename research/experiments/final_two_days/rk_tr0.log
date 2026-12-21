@@ -1,0 +1,9 @@
+rows 1449151 | hit share 0.9802 | 2s
+out-of-fold AUC 0.8392 | 1 - q alone 0.7804 | 60s
+  hit share of the rows above the 0.50 quantile of p: 0.9961
+  hit share of the rows above the 0.70 quantile of p: 0.9980
+  hit share of the rows above the 0.80 quantile of p: 0.9984
+  hit share of the rows above the 0.90 quantile of p: 0.9990
+  hit share of the rows above the 0.95 quantile of p: 0.9995
+gain: {'q_smooth': 0.136, 'f': 0.095, 'q_mean': 0.089, 'q': 0.083, 'col_sd': 0.074, 'tort': 0.065, 'q_min3': 0.065, 'nrows': 0.065, 'wshare': 0.051, 'swp': 0.031, 'col_s': 0.024, 'dc_max': 0.024, 'near': 0.022, 'xm': 0.018, 'dend': 0.016, 'mode': 0.015}
+RANKER DONE | 126s

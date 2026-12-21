@@ -1,0 +1,6 @@
+07:50:47 === probe | physical gpu 4 used 1.5/79.6 GB | torch 2.9.1+cu128 | NVIDIA H100 80GB HBM3
+07:50:59    phases per step: forward 0.243s loss 0.196s backward+step 0.495s
+07:51:00 B=10 1024x1728 K=8: train 0.908s/it (11.0 img/s) peak alloc 67.1G reserved 71.3G | infer 0.240s (41.7 img/s) peak 17.0G
+07:51:06 B=12 1024x1728: FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 1.90 GiB. GPU 0 has a total capacity of 79.11 GiB of which 796.94 MiB is free. Including non-PyTorch mem
+07:51:13 B=14 1024x1728: FAILED OutOfMemoryError('CUDA out of memory. Tried to allocate 2.03 GiB. GPU 0 has a total capacity of 79.11 GiB of which 1.42 GiB is free. Including non-PyTorch memor
+07:51:13 === probe done

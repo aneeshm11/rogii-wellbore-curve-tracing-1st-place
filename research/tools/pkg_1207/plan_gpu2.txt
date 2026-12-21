@@ -1,0 +1,8 @@
+wait /workspace/rogii/work/logs/chain_side.log SIDE.FINISHED
+wait /workspace/rogii/work/logs/mk_pseudo3.log PSEUDO3.DONE
+train d12_cst d10_cst 13000 {"init":"/workspace/rogii/work/runs/d10_cst/final.pt","pseudo":"/workspace/rogii/work/pseudo/s13_h06_l02","seed":22}
+dump d12_cst fvall,ftest
+train e22_cst d10_cst 13000 {"init":"/workspace/rogii/work/runs/c12_long/final.pt","pseudo":"/workspace/rogii/work/pseudo/s14_h06_l02","seed":32}
+dump e22_cst fvall,ftest
+train h32_all d10_cst 13000 {"init":"/workspace/rogii/work/runs/c04_st/final.pt","pseudo":"/workspace/rogii/work/pseudo/s14p_test","val_part":null,"val_every":0,"seed":32}
+dump h32_all ftest

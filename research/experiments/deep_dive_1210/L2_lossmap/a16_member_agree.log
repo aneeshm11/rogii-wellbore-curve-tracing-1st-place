@@ -1,0 +1,38 @@
+counted labelled candidates 94941; fused errors 5122 (approx test pts 5.131)
+fused errors by number of members (of 5) that decided right:
+         size    sum  share
+n_right                    
+0        3134  3.729  0.727
+1        1015  0.705  0.137
+2         724  0.542  0.106
+3         239  0.150  0.029
+4          10  0.006  0.001
+fused score of the errors: FP (kept, unannotated) quantiles {0.1: 0.432, 0.25: 0.575, 0.5: 0.844, 0.75: 0.985, 0.9: 0.997}
+                           FN (dropped, annotated) quantiles {0.1: 0.014, 0.25: 0.045, 0.5: 0.118, 0.75: 0.222, 0.9: 0.305}
+confident errors (FP with f >= 0.8 or FN with f <= 0.1): 50.3% of errors, 66.0% of their test impact
+  member p0: errors 5608, approx test pts 5.382
+  member p1: errors 5733, approx test pts 5.854
+  member p2: errors 5560, approx test pts 5.883
+  member p3: errors 5865, approx test pts 5.647
+  member p4: errors 5841, approx test pts 6.034
+  fused f: errors 5122, approx test pts 5.131 | majority vote: 5.173 | oracle 'any member right' would leave 3.729
+ens_n distribution among errors: {1.0: 286, 2.0: 389, 3.0: 553, 4.0: 694, 5.0: 3200}
+
+unanimous AND confident errors: 2505 candidates, approx test pts 3.338 (65.1% of the error impact)
+                        size    sum
+etype cls                          
+FN    always annotated   327  0.834
+      mixed              467  0.295
+FP    mixed              756  1.050
+      never annotated    955  1.159
+            err_pts  unan_conf_pts  share
+mode fam2                                
+bw   fam      0.154          0.059  0.383
+     unfam    0.941          0.848  0.901
+pal  fam      0.312          0.155  0.498
+     unfam    1.002          0.726  0.725
+rgb  fam      1.697          0.966  0.569
+     unfam    0.908          0.510  0.562
+rgba fam      0.078          0.052  0.670
+     unfam    0.040          0.022  0.546
+unanimous confident errors sit in 189 wells; top-10 hold 59.0%; top-30 78.6%

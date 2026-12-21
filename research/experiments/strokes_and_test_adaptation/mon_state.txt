@@ -1,0 +1,9 @@
+/workspace/scratch/q1211/queue_g6x.log 96
+/workspace/scratch/q1211/queue_g5.log 47
+/workspace/scratch/g1/m_build.out 0
+/workspace/scratch/g1/n_build.out 0
+/workspace/scratch/g1/big_s62.out 0
+/workspace/scratch/g1/big_s63.out 0
+/workspace/scratch/g1/s62_k5.out 0
+/workspace/scratch/g1/build_1216_prep.out 3
+/workspace/scratch/g1/autosubmit_1216.out 0

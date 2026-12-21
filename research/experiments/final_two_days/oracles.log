@@ -1,0 +1,8 @@
+windows 14650 | missed 2872 | dup-fixable 875 | removable duplicates 661 | near 479 | 175s
+  S        plain 91.891 (+0.000) | rew 90.838 (+0.000) | bw:+0.00 pal:+0.00 rgb:+0.00 rgba:+0.00
+  S_dup    plain 92.194 (+0.303) | rew 91.211 (+0.373) | bw:+0.04 pal:+1.05 rgb:+0.30 rgba:+0.01
+  S_dedup  plain 92.171 (+0.280) | rew 91.092 (+0.254) | bw:+0.24 pal:+0.13 rgb:+0.30 rgba:+0.25
+  S_near   plain 92.500 (+0.608) | rew 91.636 (+0.798) | bw:+2.11 pal:+0.47 rgb:+0.52 rgba:+0.17
+  S_all    plain 93.088 (+1.197) | rew 92.269 (+1.431) | bw:+2.40 pal:+1.67 rgb:+1.12 rgba:+0.45
+dup cases: 875 | the copied prediction was already paired: 875 | F_dup mean 0.841 | wells 93
+  top wells: {'f4597a02': 63, 'ff1851db': 61, 'f17006da': 58, 'f26c04e8': 56, 'f436829a': 49, 'fe8c0a9c': 47, 'fffda170': 38, 'f3f57333': 30, 'faa07c27': 27, 'f4e68982': 23, 'f377fc26': 21, 'fb9dbb1f': 19}

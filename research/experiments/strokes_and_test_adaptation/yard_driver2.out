@@ -1,0 +1,10 @@
+19:42:14 dumps of hf_r0 present: 415 / 925
+19:50:22 pipeline hf_r0v: 19:49:58 held-out CV: BEST s2 tau 0.4: mean 0.9054 reweighted 0.8913 | raw tau 0.6: mean 0.8996 reweighted 0.8857
+19:52:07 yardstick R0 on 925 wells: [yard_hf_r0.parquet] wells scored 925 of 925 (solution rows 925) | mean 0.8888 | test-mode reweighted 0.8698 | bw:0.816(112) gray:0.779(7) pal:0.865(142) rgb:0.882(453) rgba:0.962(211) | 101s
+19:53:44 yardstick R0 on b12 (OOF keep/drop): [yard_hf_r0_b12.parquet] wells scored 415 of 415 (solution rows 415) | mean 0.9052 | test-mode reweighted 0.8912 | bw:0.870(31) pal:0.841(25) rgb:0.909(329) rgba:0.953(30) | 94s
+20:05:01 pipeline hf_r0t (test side): 20:05:01 PIPE hf_r0t FINISHED
+20:06:22 pseudo set yd_minus: 1377 wells {'test': 974, 'val': 403} clean>=0.5 1105 clean>=0.2 1305
+20:06:23 pseudo set yd_plus: 2265 wells {'test': 974, 'hf': 888, 'val': 403} clean>=0.5 1798 clean>=0.2 2134
+20:06:23 pseudo set yd_plushard: 2328 wells {'test': 996, 'hf': 920, 'val': 412} clean>=0.5 2269 clean>=0.2 2311
+20:06:23 arms appended: GPU 4 hf_sth, hf_stp, hf_sth2, hf_stm | GPU 3 (after hf_r1) hf_bp, hf_dash
+20:06:23 YARD DRIVER DONE

@@ -1,0 +1,17 @@
+03:21:22 checkpoint /workspace/rogii/work/runs/r51_rib/final.pt present; GPU 2: 7095 MiB
+03:21:22 entry /workspace/rogii/work/runs/r51_rib/rib_r51.py
+host says: OK
+03:22:02 gt crops: 03:21:52 === done 237 crops in 28s
+[r51] 215 ribbon crops in 79 wells, 1569 annotated strands | min prob 0.0 | 1s
+candidates from                              cands/crop strands paired mean F of pairs best-F per strand
+production dump (full window), centre +0.5         10.3          0.978          0.9143            0.9076
+production dump, centre +1.0 (old reading)         10.3          0.978          0.9154            0.9093
+specialist, zoomed crop                            10.5          0.983          0.9157            0.9106
+paired per crop, sum F of pairs / strands: production 0.8876 | specialist 0.8942 | difference +0.0066 +- 0.0025 | crops better 50, worse 26
+specialist run width 3.62 px
+03:23:36 val regions: 03:23:31 === done 4394 crops in 96s
+03:23:45 val dump: 415 wells | regions 4394, substituted 4394 in 159 wells | base candidates removed 41167, specialist strands added 42946 | candidates 112760 -> 114539 | 6s
+03:31:42 pipeline: 03:31:42 held-out CV: BEST s2 tau 0.35: mean 0.9170 reweighted 0.9058 | raw tau 0.5: mean 0.9129 reweighted 0.9019 [s2 tau=0.35] mean 0.9170 | reweighted 0.9058 | bw:0.893 pal:0.861 rgb:0.920 rgba:0.957 
+03:31:42 test regions: 03:27:09 === done 9570 crops in 215s
+03:31:58 test dump: 1000 wells | regions 9570, substituted 9570 in 417 wells | base candidates removed 83442, specialist strands added 86309 | candidates 267617 -> 270484 | 13s
+03:31:58 RIB CHAIN r51 DONE

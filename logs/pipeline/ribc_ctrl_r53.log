@@ -1,0 +1,22 @@
+[ctrl_base_s20s_d10r53_s0 tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9159 | reweighted 0.9043 | bw:0.895 pal:0.854 rgb:0.919 rgba:0.957 | 43s
+[ctrl_s20s_d10r53_sA tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9161 | reweighted 0.9038 | bw:0.895 pal:0.850 rgb:0.919 rgba:0.956 | 45s
+[ctrl_s20s_d10r53_sB tau=0.35] DEC {"wide": 3.0, "max_gap": 2, "max_jump": 64.0, "simplify": 0.75, "sx": -0.5, "sy": 0.4} | mean 0.9156 | reweighted 0.9039 | bw:0.895 pal:0.853 rgb:0.918 rgba:0.957 | 40s
+--- fitted on the substituted table (sB) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9156 | plain -0.029 +- 0.088 pt | reweighted -0.031 +- 0.083 pt | better 77 worse 72
+reweighted levels: a 0.9043 b 0.9039
+wells with substituted regions     n  152 | a 0.8935 b 0.8953 | plain +0.178 +- 0.203 pt | reweighted +0.106 +- 0.225 pt | better 66 worse 47
+wells without (refit noise only)   n  263 | a 0.9288 b 0.9273 | plain -0.148 +- 0.073 pt | reweighted -0.099 +- 0.053 pt | better 11 worse 25
+contribution to the total: substituted wells plain +0.065 pt, reweighted +0.035 pt | other wells plain -0.094 pt, reweighted -0.066 pt
+  substituted, rgb                 n  135 | a 0.8960 b 0.8980 | plain +0.204 +- 0.220 pt | reweighted +0.204 +- 0.219 pt | better 60 worse 38
+  substituted, rgba                n    5 | a 0.9066 b 0.9097 | plain +0.315 +- 1.026 pt | reweighted +0.315 +- 0.917 pt | better 3 worse 1
+  substituted, pal                 n   12 | a 0.8602 b 0.8584 | plain -0.173 +- 0.626 pt | reweighted -0.173 +- 0.599 pt | better 3 worse 8
+--- base models applied to the substituted candidates (sA) against the base (s0)
+all wells                          n  415 | a 0.9159 b 0.9161 | plain +0.023 +- 0.063 pt | reweighted -0.046 +- 0.058 pt | better 59 worse 55
+reweighted levels: a 0.9043 b 0.9038
+wells with substituted regions     n  152 | a 0.8935 b 0.8942 | plain +0.063 +- 0.171 pt | reweighted -0.139 +- 0.173 pt | better 59 worse 55
+wells without (refit noise only)   n  263 | a 0.9288 b 0.9288 | plain +0.000 +- 0.000 pt | reweighted +0.000 +- 0.000 pt | better 0 worse 0
+contribution to the total: substituted wells plain +0.023 pt, reweighted -0.046 pt | other wells plain +0.000 pt, reweighted +0.000 pt
+  substituted, rgb                 n  135 | a 0.8960 b 0.8977 | plain +0.168 +- 0.185 pt | reweighted +0.168 +- 0.185 pt | better 55 worse 47
+  substituted, rgba                n    5 | a 0.9066 b 0.9025 | plain -0.410 +- 0.957 pt | reweighted -0.410 +- 0.856 pt | better 2 worse 1
+  substituted, pal                 n   12 | a 0.8602 b 0.8509 | plain -0.924 +- 0.361 pt | reweighted -0.924 +- 0.346 pt | better 2 worse 7
+RIB CTRL s20s_d10r53 DONE

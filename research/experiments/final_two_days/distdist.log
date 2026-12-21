@@ -1,0 +1,4 @@
+pairs 70398 | precision-side loss by distance band (pt plain, first order):
+  4-6 px: 0.518 | 6-8 px: 0.151 | 8-12 px: 0.128 | 12-24 px: 0.166 | 24-48 px: 0.145 | >48 px: 0.060 | total 1.168
+recall-side loss by distance band (pt plain, first order):
+  4-6 px: 0.135 | 6-8 px: 0.077 | 8-12 px: 0.091 | 12-24 px: 0.134 | 24-48 px: 0.123 | >48 px: 0.052 | total 0.614

@@ -1,0 +1,9 @@
+35 wells | candidates 3387 -> kept 2744 (score s2 >= 0.02) | errors 0 | 0s
+35 wells | candidates 3536 -> kept 2765 (score s2 >= 0.02) | errors 0 | 0s
+35 wells | candidates 3200 -> kept 2658 (score s2 >= 0.02) | errors 0 | 0s
+35 wells | candidates 3191 -> kept 2773 (score s2 >= 0.02) | errors 0 | 0s
+35 wells | candidates 3266 -> kept 2801 (score s2 >= 0.02) | errors 0 | 0s
+35 wells | candidates 3720 -> kept 2732 (score s2 >= 0.02) | errors 0 | 0s
+35 wells, members 6 | candidates in 16473 -> clusters 3394 | seen by all members 2319 | errors 0 | 1s
+fused table written: /workspace/scratch/repro_run/final_s92/tmp/fs/single_copy/mtest/d/fused.parquet | rule fused | 3394 clusters of 35 wells | mean 0.605 | share >= 0.4: 0.646
+/workspace/scratch/repro_run/final_s92/tmp/fs/single_copy/mtest/d/fusedf.parquet: 33 windows filled of 1517 (5 wells) | wells with a kept candidate 35 -> 35 of 35 | lifted scores: median 0.292

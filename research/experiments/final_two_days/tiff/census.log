@@ -1,0 +1,102 @@
+6913 files
+errors: 0
+
+n_pages:
+test     False  True 
+n_pages              
+1         5913   1000
+
+n_series:
+test      False  True 
+n_series              
+1          5913   1000
+
+orientation:
+test         False  True 
+orientation              
+NaN           5913   1000
+
+photometric:
+test         False  True 
+photometric              
+MINISBLACK     327    196
+PALETTE        268    184
+RGB           5318    620
+
+compression:
+test         False  True 
+compression              
+CCITTFAX4      316    192
+LZW           5597    808
+
+bits:
+test  False  True 
+bits              
+1       316    192
+8      5597    808
+
+spp:
+test  False  True 
+spp               
+1       595    380
+3      4781    569
+4       537     51
+
+planar:
+test    False  True 
+planar              
+CONTIG   5913   1000
+
+tiled:
+test   False  True 
+tiled              
+0       5913   1000
+
+resunit:
+test     False  True 
+resunit              
+2          786    195
+None      5127    805
+
+subfile:
+test     False  True 
+subfile              
+None      5913   1000
+
+extras:
+test                            False  True 
+extras                                      
+(<EXTRASAMPLE.UNASSALPHA: 2>,)    537     51
+None                             5376    949
+
+fillorder:
+test       False  True 
+fillorder              
+None        5913   1000
+
+pagenum:
+test     False  True 
+pagenum              
+None      5913   1000
+
+bigtiff:
+test     False  True 
+bigtiff              
+0         5913   1000
+
+byteorder:
+test       False  True 
+byteorder              
+<           5913   1000
+
+resolution tags: present 981 | xres != yres: 0
+/workspace/scratch/fx/tiff/census.py:60: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  print(T[T.xres.notna()].groupby("test").apply(lambda g: g[["xres", "yres"]].round(2).value_counts().head(12)).to_string()[:1800])
+xres   1.0
+yres   1.0
+test      
+False  786
+True   195
+
+all tag codes present (count of files):
+[('256:ImageWidth', 6913), ('257:ImageLength', 6913), ('258:BitsPerSample', 6913), ('259:Compression', 6913), ('262:PhotometricInterpretation', 6913), ('273:StripOffsets', 6913), ('278:RowsPerStrip', 6913), ('279:StripByteCounts', 6913), ('284:PlanarConfiguration', 6913), ('277:SamplesPerPixel', 5938), ('282:XResolution', 981), ('283:YResolution', 981), ('296:ResolutionUnit', 981), ('338:ExtraSamples', 588), ('320:ColorMap', 452)]

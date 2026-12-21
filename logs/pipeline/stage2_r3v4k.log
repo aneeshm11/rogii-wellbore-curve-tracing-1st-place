@@ -1,0 +1,22 @@
+120 wells from /workspace/rogii/work/runs/c01_r3/pred_v4k
+[tau=0.5 zmin=0.0] mean 0.8580 | reweighted 0.8595 | bw:0.857(31) pal:0.823(25) rgb:0.868(57) rgba:0.909(7) | 10s
+[tau=0.5 zmin=0.3] mean 0.8563 | reweighted 0.8573 | bw:0.857(31) pal:0.825(25) rgb:0.863(57) rgba:0.907(7) | 9s
+[tau=0.5 zmin=0.5] mean 0.8560 | reweighted 0.8570 | bw:0.857(31) pal:0.825(25) rgb:0.863(57) rgba:0.907(7) | 9s
+[tau=0.6 zmin=0.0] mean 0.8611 | reweighted 0.8628 | bw:0.859(31) pal:0.824(25) rgb:0.872(57) rgba:0.916(7) | 9s
+[tau=0.6 zmin=0.3] mean 0.8591 | reweighted 0.8602 | bw:0.859(31) pal:0.826(25) rgb:0.867(57) rgba:0.914(7) | 9s
+[tau=0.6 zmin=0.5] mean 0.8586 | reweighted 0.8597 | bw:0.859(31) pal:0.826(25) rgb:0.866(57) rgba:0.914(7) | 11s
+120 wells, 39550 candidates, counted by the metric 32497, paired share 0.528, 65s
+done 65s
+candidates 32401 | paired share 0.528 | AUC prob 0.9728 -> stage2 0.9762 | logloss prob 0.2663 -> 0.2008
+top features by gain: prob:0.513, rank:0.207, ch_mean:0.066, n_dup_hi:0.018, maxF_hi:0.016, n_p50:0.015, Wimg:0.011, qual:0.011, zfrac:0.009, n_parts:0.007, m2:0.007, c_g:0.007, ch_len:0.007, n_dup_any:0.006
+[prob tau=0.4] mean 0.8558 | reweighted 0.8569 | bw:0.855 pal:0.826 rgb:0.863 rgba:0.907
+[prob tau=0.5] mean 0.8580 | reweighted 0.8595 | bw:0.857 pal:0.823 rgb:0.868 rgba:0.909
+[prob tau=0.6] mean 0.8611 | reweighted 0.8628 | bw:0.859 pal:0.824 rgb:0.872 rgba:0.916
+[s2 tau=0.3] mean 0.8626 | reweighted 0.8651 | bw:0.857 pal:0.823 rgb:0.878 rgba:0.905
+[s2 tau=0.35] mean 0.8624 | reweighted 0.8647 | bw:0.858 pal:0.822 rgb:0.877 rgba:0.907
+[s2 tau=0.4] mean 0.8615 | reweighted 0.8638 | bw:0.857 pal:0.821 rgb:0.876 rgba:0.909
+[s2 tau=0.45] mean 0.8613 | reweighted 0.8635 | bw:0.857 pal:0.820 rgb:0.875 rgba:0.913
+[s2 tau=0.5] mean 0.8609 | reweighted 0.8631 | bw:0.857 pal:0.819 rgb:0.875 rgba:0.915
+[s2 tau=0.6] mean 0.8562 | reweighted 0.8580 | bw:0.856 pal:0.815 rgb:0.868 rgba:0.906
+paired per-well gain of stage 2 (('s2', 0.3) vs ('prob', 0.6)): +0.0015 +- 0.0018 (wells improved 43, worse 30)
+done 183s

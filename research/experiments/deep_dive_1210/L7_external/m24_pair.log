@@ -1,0 +1,9 @@
+== L7_m2_em_w_0p25 vs base
+all wells                          n  415 | a 0.9193 b 0.9188 | plain -0.052 +- 0.045 pt | reweighted -0.067 +- 0.039 pt | better 22 worse 50
+reweighted levels: a 0.9080 b 0.9074
+== L7_m2_em_wt_0p25 vs base
+all wells                          n  415 | a 0.9193 b 0.9185 | plain -0.079 +- 0.059 pt | reweighted -0.127 +- 0.089 pt | better 26 worse 52
+reweighted levels: a 0.9080 b 0.9068
+== L7_m4_xw_15 vs base
+all wells                          n  415 | a 0.9193 b 0.9193 | plain -0.003 +- 0.024 pt | reweighted -0.001 +- 0.021 pt | better 25 worse 43
+reweighted levels: a 0.9080 b 0.9080

@@ -1,0 +1,6 @@
+x06 mix75  {'t35': 0.9085, 't40': 0.9087} | 1483 wells | 282s
+Exception ignored in: <function Pool.__del__ at 0x14c371ab0ae0>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

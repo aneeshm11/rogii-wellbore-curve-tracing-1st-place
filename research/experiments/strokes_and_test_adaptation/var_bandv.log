@@ -1,0 +1,2 @@
+BV_h4                                    mean 0.9098 rew 0.8963 | bw:0.873 pal:0.851 rgb:0.914 rgba:0.954 || plain -0.950 +- 0.062 pt | rew -1.173 +- 0.090 pt | better 40 worse 344 | raw 9.64 MB/well -> test ~8.9 GB | vertices/well mean 750907 max 2329437 | 109s
+BV_h8                                    mean 0.8174 rew 0.7972 | bw:0.729 pal:0.762 rgb:0.824 rgba:0.883 || plain -10.187 +- 0.213 pt | rew -11.087 +- 0.344 pt | better 1 worse 409 | raw 6.56 MB/well -> test ~6.0 GB | vertices/well mean 488390 max 1681497 | 93s

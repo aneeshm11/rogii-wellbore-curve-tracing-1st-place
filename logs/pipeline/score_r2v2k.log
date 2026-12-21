@@ -1,0 +1,5 @@
+120 wells from /workspace/rogii/work/runs/b02_r2/pred_v2k
+[use_mult=False zmin=0.0] mean 0.8259 | reweighted 0.8268 | bw:0.822(31) pal:0.797(25) rgb:0.831(57) rgba:0.906(7) | 10s
+[use_mult=False zmin=0.5] mean 0.8238 | reweighted 0.8241 | bw:0.822(31) pal:0.799(25) rgb:0.826(57) rgba:0.906(7) | 10s
+[use_mult=True zmin=0.0] mean 0.8313 | reweighted 0.8331 | bw:0.821(31) pal:0.801(25) rgb:0.841(57) rgba:0.906(7) | 9s
+[use_mult=True zmin=0.5] mean 0.8292 | reweighted 0.8304 | bw:0.821(31) pal:0.804(25) rgb:0.836(57) rgba:0.906(7) | 10s

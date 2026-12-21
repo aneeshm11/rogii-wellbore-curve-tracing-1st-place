@@ -1,0 +1,2 @@
+w1_K4                                    mean 0.9220 rew 0.9110 | bw:0.905 pal:0.861 rgb:0.925 rgba:0.960 || plain +0.267 +- 0.029 pt | rew +0.292 +- 0.029 pt | better 158 worse 19 | vertices/well mean 1009114 max 4513820 | 167s
+w2_K4                                    mean 0.9215 rew 0.9103 | bw:0.902 pal:0.861 rgb:0.924 rgba:0.960 || plain +0.226 +- 0.039 pt | rew +0.228 +- 0.051 pt | better 147 worse 43 | vertices/well mean 810526 max 4090176 | 143s

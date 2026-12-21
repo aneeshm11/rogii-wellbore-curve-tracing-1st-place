@@ -1,0 +1,10 @@
+64488 strips; saved curves 222, worth 0.577 pt
+  all strips                         strips  64488 | -2.565 pt | without the 2 best wells -2.758 | wells better 18 worse 393
+  strips under 3 % of the path       strips  26177 | -0.093 pt | without the 2 best wells -0.180 | wells better 21 worse 362
+  selector, p >= 0.3                 strips   2807 | +0.305 pt | without the 2 best wells +0.139 | wells better 19 worse 61
+  selector, p >= 0.4                 strips   1962 | +0.239 pt | without the 2 best wells +0.109 | wells better 19 worse 41
+  selector, p >= 0.5                 strips   1432 | +0.189 pt | without the 2 best wells +0.082 | wells better 19 worse 27
+  selector, p >= 0.6                 strips    955 | +0.123 pt | without the 2 best wells +0.046 | wells better 16 worse 21
+  selector, p >= 0.7                 strips    650 | +0.072 pt | without the 2 best wells +0.027 | wells better 12 worse 14
+  selector, p >= 0.8                 strips    387 | +0.016 pt | without the 2 best wells +0.001 | wells better 10 worse 9
+  main inputs: {'f': 0.19, 'dark': 0.16, 'room': 0.103, 'e': 0.088, 'dz': 0.084, 'f_bey': 0.052, 'z_bey': 0.038, 'd_bey': 0.033, 'line': 0.029, 'srows': 0.025, 'z_strip': 0.024, 'slen': 0.018}

@@ -1,0 +1,1 @@
+FL0_4                                    mean 0.9233 rew 0.9114 | bw:0.899 pal:0.863 rgb:0.927 rgba:0.961 || plain -0.011 +- 0.150 pt | rew -0.259 +- 0.123 pt | better 57 worse 208 | n 415 | per window: pairs 4.1569 missed 0.2449 spurious 0.2351 | raw 3.02 MB/well | 42s

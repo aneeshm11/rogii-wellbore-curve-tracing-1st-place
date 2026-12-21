@@ -1,0 +1,16 @@
+medians per cell (label-free statistics of submission 15):
+mode  fam2  n_test  n_b12  unc_test  unc_b12  dis_test  dis_b12  kept_per_win_test  kept_per_win_b12  f_kept_test  f_kept_b12
+  bw   fam     107     21    0.0500   0.0266    0.0400   0.0266             2.1176            2.1176       0.9900      0.9899
+  bw unfam      85     10    0.2413   0.1957    0.1045   0.0757             3.4054            2.9786       0.9258      0.9258
+gray unfam       4      0    0.2916      NaN    0.1971      NaN             2.1875               NaN       0.8920         NaN
+ pal   fam      83     12    0.2870   0.1112    0.1606   0.0660             4.0000            3.3901       0.8883      0.9488
+ pal unfam     101     13    0.1325   0.2147    0.0577   0.0992             4.0000            3.0323       0.9485      0.9345
+ rgb   fam     465    284    0.0853   0.1024    0.0442   0.0520             4.0000            3.3659       0.9751      0.9693
+ rgb unfam     104     45    0.1582   0.2533    0.1045   0.1125             3.0000            4.0000       0.9465      0.9036
+rgba   fam      43     25    0.1026   0.0370    0.0364   0.0127             3.0000            2.0000       0.9747      0.9917
+rgba unfam       8      5    0.1420   0.1724    0.1018   0.0698             3.6087            2.6364       0.9202      0.9415
+b12: spearman(s, unc) = -0.333 (p 3.2e-12)
+b12: spearman(s, dis) = -0.312 (p 7.9e-11)
+b12: spearman(s, kept_per_win) = -0.432 (p 2.6e-20)
+b12: spearman(s, f_kept) = +0.442 (p 3.1e-21)
+label-free predictor (OLS on b12: s ~ unc + dis + mode) applied to the 1,000 test wells: mean predicted s 0.9077 | same predictor on b12 0.9193 (b12 actual 0.9193); unfam test 0.8899 / fam test 0.9154

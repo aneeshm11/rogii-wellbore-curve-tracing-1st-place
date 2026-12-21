@@ -1,0 +1,1 @@
+NSe                                      mean 0.9215 rew 0.9101 | bw:0.899 pal:0.863 rgb:0.924 rgba:0.961 || plain -0.191 +- 0.108 pt | rew -0.388 +- 0.095 pt | better 54 worse 204 | n 415 | per window: pairs 4.1527 missed 0.2491 spurious 0.2464 | raw 2.98 MB/well | 23s

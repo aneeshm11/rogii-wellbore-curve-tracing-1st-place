@@ -1,0 +1,64 @@
+[
+ {
+  "model": "r51_rib",
+  "lib": "v_c47f97b9",
+  "cfg": {
+   "bucket": true,
+   "zoom": 3,
+   "keep_p": 0.05,
+   "cores": 6,
+   "need_gpu_gb": 16,
+   "ckpt": "{MODELS}/r51_rib/final.pt"
+  },
+  "jobs": [
+   {
+    "crops_table": "{ART}/bundle/regions_val_d10_ok.parquet",
+    "out": "r51_val"
+   },
+   {
+    "crops_table": "{ART}/bundle/regions_test_d10_ok.parquet",
+    "out": "r51_test"
+   }
+  ]
+ },
+ {
+  "model": "r53_ribc",
+  "lib": "v_5f4cd7a6",
+  "cfg": {
+   "bucket": true,
+   "zoom": 3,
+   "keep_p": 0.05,
+   "cores": 6,
+   "need_gpu_gb": 16,
+   "hl_dim": 0.0,
+   "ckpt": "{MODELS}/r53_ribc/final.pt"
+  },
+  "jobs": [
+   {
+    "crops_table": "{ART}/bundle/regions_val_d10_ok.parquet",
+    "out": "r53_val_col",
+    "by_color": true
+   }
+  ]
+ },
+ {
+  "model": "r53_ribc",
+  "lib": "v_5f4cd7a6",
+  "cfg": {
+   "bucket": true,
+   "zoom": 3,
+   "keep_p": 0.05,
+   "cores": 6,
+   "need_gpu_gb": 16,
+   "hl_dim": 0.0,
+   "ckpt": "{MODELS}/r53_ribc/final.pt"
+  },
+  "jobs": [
+   {
+    "crops_table": "{ART}/bundle/regions_test_d10_ok.parquet",
+    "out": "r53_test_col",
+    "by_color": true
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+wells read 415 | curves in the zone 5516 | within 200 px of some curve-type word: 0.355
+annotated and kept: 2579 curves, near a type word 0.460
+kept but annotated nowhere: 185 curves in 78 wells, near a type word 0.276 (51 curves in 25 wells) | words: {'AMP': 20, 'GR': 19, 'TENS': 12, 'CCL': 12, 'DEN': 7, 'NEU': 6, 'GAS': 5, 'DT': 5, 'CALI': 4, 'RESS': 3}
+annotated but dropped everywhere: 161 curves in 65 wells, near a type word 0.298 (48 curves) | words: {'AMP': 20, 'GAS': 13, 'GR': 8, 'TENS': 6, 'CCL': 4, 'WOB': 4, 'NEU': 4, 'DEN': 4, 'DCOR': 3, 'CALI': 3}

@@ -1,0 +1,27 @@
+fitted on 93894 candidates of 415 wells -> /workspace/rogii/subs/hf_stpv/stage2.txt
+done 7s
+scored 165937 candidates of 925 wells; mean s2 0.578, share >= 0.4: 0.595
+done 4s
+{'mis': 1000} | empty wells: 1000 | curves/well mean 0.0 max 0 | pts/well mean 0 max 0
+          id   status
+0   003bf3a0  missing
+1   006edb3a  missing
+2   00da89e8  missing
+3   010427c0  missing
+4   0122b4c7  missing
+5   0176a9bf  missing
+6   01acbc73  missing
+7   01b2e7a1  missing
+8   01d088c8  missing
+9   020290f9  missing
+10  0216d33d  missing
+11  0310cffd  missing
+12  033ddecf  missing
+13  0376f354  missing
+14  037731d8  missing
+15  03e73814  missing
+16  042d1fc2  missing
+17  045b736e  missing
+18  04b7d549  missing
+19  04c06ec7  missing
+/workspace/rogii/subs/hf_stpv/submission.csv.zip: 0.0 MB, 1000 wells, col s2 tau 0.35 {}, 0s

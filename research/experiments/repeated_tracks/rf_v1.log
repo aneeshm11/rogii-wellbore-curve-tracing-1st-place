@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/g1/variants_g1.py", line 55, in <module>
+    import repfix as REPFIX
+ModuleNotFoundError: No module named 'repfix'
+RF_v1                                    mean 0.9241 rew 0.9145 | bw:0.910 pal:0.870 rgb:0.926 rgba:0.961 | raw 9.29 MB/well -> test ~8.5 GB | vertices/well mean 718551 max 2148858 | 123s

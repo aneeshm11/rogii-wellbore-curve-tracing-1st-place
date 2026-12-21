@@ -1,0 +1,12 @@
+in use, left out: nothing
+checkpoint_in_package      30 entries      30 files |   23.9 GB, of that only here   23.9 GB
+upload_copy                 1 entries   54999 files |   22.1 GB, of that only here    0.0 GB
+predictions               130 entries   67024 files |   17.0 GB, of that only here   11.5 GB
+candidate_tables           67 entries   27588 files |   11.3 GB, of that only here   11.3 GB
+feature_tables            154 entries   56088 files |   11.1 GB, of that only here   11.1 GB
+submission_zip             16 entries      21 files |    8.3 GB, of that only here    5.0 GB
+fusions                    17 entries   25144 files |    5.2 GB, of that only here    5.2 GB
+dropped_weights             2 entries      65 files |    1.9 GB, of that only here    1.9 GB
+total 100.9 GB, only here 70.0 GB
+deleted and logged in /workspace/rogii/progress/deleted_1220.tsv | 9s | not deleted: nothing
+16:02:55 TIDY 1 DONE

@@ -1,0 +1,25 @@
+{
+  "id": "hazard1919/0-6818-verified-public-ranked-lab-rogii-2",
+  "id_no": 152843627,
+  "title": "0.6818 Verified Public Ranked Lab \u2014 ROGII-2",
+  "code_file": "0-6818-verified-public-ranked-lab-rogii-2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "asimandia/rogii-wellbore-test"
+  ],
+  "kernel_sources": [
+    "mufasasimon/rogii-u-net-pixel-embeddings-lb-0-5999"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,11 @@
+held-out: 415 wells, 108574 candidates, paired 0.661, AUC of prob 0.9557 | extra: 1059 wells, 222482 candidates, paired 0.656, AUC of prob 0.9593
+[val 800x31] AUC 0.9760 | best tau 0.35 | mean 0.9035 | reweighted 0.8926 | bw:0.884 pal:0.846 rgb:0.905 rgba:0.952
+[val+train iw 800x31] AUC 0.9781 | best tau 0.35 | mean 0.9031 | reweighted 0.8924 | bw:0.886 pal:0.844 rgb:0.905 rgba:0.949
+   [val+train blur0.7 800x31] AUC of the blurred class score on training wells: 0.9535
+[val+train blur0.7 800x31] AUC 0.9778 | best tau 0.3 | mean 0.9024 | reweighted 0.8918 | bw:0.887 pal:0.843 rgb:0.904 rgba:0.949
+   [val+train blur1.5 big] AUC of the blurred class score on training wells: 0.9337
+[val+train blur1.5 big] AUC 0.9784 | best tau 0.4 | mean 0.9034 | reweighted 0.8920 | bw:0.887 pal:0.839 rgb:0.906 rgba:0.948
+  val+train iw 800x31 vs val 800x31: plain -0.0004 +- 0.0009 | reweighted -0.0002 | wells better 83, worse 72 | by mode bw:+0.0023 pal:-0.0016 rgb:-0.0003 rgba:-0.0030
+  val+train blur0.7 800x31 vs val 800x31: plain -0.0011 +- 0.0009 | reweighted -0.0008 | wells better 75, worse 76 | by mode bw:+0.0030 pal:-0.0030 rgb:-0.0013 rgba:-0.0025
+  val+train blur1.5 big vs val 800x31: plain -0.0001 +- 0.0010 | reweighted -0.0006 | wells better 98, worse 63 | by mode bw:+0.0025 pal:-0.0063 rgb:+0.0004 rgba:-0.0033
+done 1002s

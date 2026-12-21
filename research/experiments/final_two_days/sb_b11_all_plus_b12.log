@@ -1,0 +1,29 @@
+Traceback (most recent call last):
+  File "<string>", line 8, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/scratch/fx/s2batch.py", line 21, in <module>
+    mean, pw = S.score_with(f"{R}/x09/new", T, "s2", tau, sol[~sol.id.isin(bad)], pool=pool); s = pd.Series(pw).dropna(); r.append((tau, round(float(s[~s.index.isin(bad)].mean()), 4)))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/tools/stage2.py", line 518, in score_with
+    mean, pw = mt.score_frames(sol[sol.id.isin(sub.id)], sub, n_jobs=8)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/work/lib/mt.py", line 124, in score_frames
+    pw = M().score_per_well(sol, sub, "id", chunk=chunk, n_jobs=n_jobs)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/rogii/data/metric.py", line 540, in score_per_well
+    raise ParticipantVisibleError(f"unknown ids in submission, e.g. {sorted(map(str, unknown))[:3]}")
+rogii_metric.ParticipantVisibleError: unknown ids in submission, e.g. ['dbd11721', 'dfb7b514', 'e185bc07']
+Exception ignored in: <function Pool.__del__ at 0x14f6b2da0180>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'
+b11 all_plus_b12     training wells  1396 | AUC 0.9753 logloss 0.1615 | 55s fast
+b11 all_plus_b12     training wells  1396 | AUC 0.9753 logloss 0.1615 (wells equal) | score by threshold [(0.35, 0.9098), (0.4, 0.9094), (0.45, 0.9091)] | 208s
+Exception ignored in: <function Pool.__del__ at 0x150e110dc180>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 271, in __del__
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 393, in put
+AttributeError: 'NoneType' object has no attribute 'dumps'

@@ -1,0 +1,35 @@
+==============================================================================================================
+TOPIC 765028 | Rules clarification: AI coding tools and prize eligibility | by Ershov Ivan  | posted 2026-12-04 20:42 | votes 0 | comments 0 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/765028
+Could the hosts clarify two participation points? 
+ 
+ May a registered individual use AI coding assistants extensively to develop and test a solution, provided competition data stays in the approved environment, the entrant retains control of the account, and the solution follows all data and licensing rules? Is a disclosure required? 
+ Can the sponsor issue the USD prizes to otherwise eligible participants residing in Russia, subject to the restrictions in the rules? If yes, which payout methods are available? 
+ 
+ Thank you.
+------------------------------------------------------------
+==============================================================================================================
+TOPIC 769281 | Clarification on paid LLM/VLM APIs and reproducibility (Section B6/B7) | by azamat1ch | posted 2026-12-17 16:43 | votes 1 | comments 1 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/769281
+Hi @asimandia , quick clarification on Section B(6) and the "no labels from anywhere but a model" rule in AGENTS.md: 
+ 
+ Are automated calls to public paid LLM/VLM APIs allowed as part of inference or pseudo-labeling on test images, or must all models be local open-weights checkpoints? 
+ Under Section B(7), if a solution uses a public VLM/LLM (either open-weights or API) whose outputs have slight run-to-run variance, is exact bit-for-bit reproduction required, or is reproducing the score within normal variance sufficient? 
+ 
+ Thanks!
+------------------------------------------------------------
+- [2026-12-18 09:06] Pizzaboi (v1): Not allowed as a part of inference or pseudolabeling of test images 
+ Yes, we are not seeking bit-exactness, but reproducibility
+==============================================================================================================
+TOPIC 760111 | Strange trace examples | by I_luv_magick | posted 2026-11-18 15:27 | votes 1 | comments 1 | forum ROGII Wellbore curves recognition | /competitions/rogii-2-wellbore-curve-tracing/discussion/760111
+I've found the following traces in the data, which seem to disagree with the lines on the graphs; wondering if I did something wrong or if the data is a bit scuffed over there:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Bonus: the jumping lines where I am unsure if they are intended or not:
+------------------------------------------------------------
+- [2026-11-18 17:16] Pizzaboi (v4): Thanks for the write-up! You did nothing wrong: people annotated this data, and people sometimes make mistakes. We checked fb4c2baf independently and the trace really doesn't follow the curve. Some scans have such artefacts, and dealing with them is part of the challenge. The "jumping lines" are intended: a curve that leaves its track and re-enters on the other side is joined across the track and counts as one curve.

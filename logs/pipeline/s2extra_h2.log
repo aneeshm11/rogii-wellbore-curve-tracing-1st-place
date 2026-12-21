@@ -1,0 +1,14 @@
+rows without extra features: 0 of 130811
+AUC on counted candidates: second-stage input score 0.9742 | ctx_p 0.8370 | ctx_f 0.7860
+base: AUC 0.98076 | top by gain: ens_p2:0.310, prob:0.186, ens_pmin:0.106, ens_p3:0.076, ens_p1:0.032, trk_in_topK:0.016, p_next:0.016, ens_pmax:0.011
+extra: AUC 0.98107 | top by gain: ens_p2:0.272, prob:0.186, ens_p3:0.127, ens_pmin:0.097, ens_p1:0.036, trk_in_topK:0.018, p_next:0.016, ctx_q_ch:0.010
+[base tau=0.3] mean 0.9102 | reweighted 0.8991
+[base tau=0.35] mean 0.9107 | reweighted 0.8994
+[base tau=0.4] mean 0.9106 | reweighted 0.8994
+[extra tau=0.3] mean 0.9110 | reweighted 0.8996
+[extra tau=0.35] mean 0.9112 | reweighted 0.8998
+[extra tau=0.4] mean 0.9111 | reweighted 0.8995
+extra - base at tau 0.3: plain +0.0008 +- 0.0009 | reweighted +0.0005 | better 55, worse 50
+extra - base at tau 0.35: plain +0.0006 +- 0.0009 | reweighted +0.0004 | better 53, worse 49
+extra - base at tau 0.4: plain +0.0005 +- 0.0009 | reweighted +0.0002 | better 55, worse 48
+S2EXTRA FINISHED 295s

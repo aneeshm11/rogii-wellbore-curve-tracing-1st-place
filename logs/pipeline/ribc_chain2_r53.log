@@ -1,0 +1,12 @@
+05:17:40 checkpoint /workspace/rogii/work/runs/r53_ribc/final.pt present; GPU 2: 7119 MiB
+05:17:41 entry /workspace/rogii/work/runs/r53_ribc/ribc_r53.py
+host says: OK
+05:18:31 gt_col: 05:18:30 === done 206 regions (1178 colour crops) in 45s
+05:18:51 gt: 05:18:46 === done 237 crops in 14s
+== strand read, prob >= 0.3, exact-colour annotated crops
+199 crops, 1485 annotated strands | prob >= 0.3 | pairing tolerance 3.0 px, F >= 0.5
+production                     candidates/crop   7.7 | strands paired 0.965 | mean F of pairs 0.9162 | sum F / strands 0.8841 | extra candidates/crop 0.52 | per crop vs production +0.0000 +- 0.0000
+specialist unfiltered          candidates/crop   7.7 | strands paired 0.966 | mean F of pairs 0.9183 | sum F / strands 0.8874 | extra candidates/crop 0.47 | per crop vs production +0.0035 +- 0.0055
+colour by colour               candidates/crop   7.4 | strands paired 0.905 | mean F of pairs 0.9409 | sum F / strands 0.8515 | extra candidates/crop 0.64 | per crop vs production -0.0352 +- 0.0090
+colour + unpaired unfiltered   candidates/crop   8.2 | strands paired 0.972 | mean F of pairs 0.9366 | sum F / strands 0.9107 | extra candidates/crop 0.92 | per crop vs production +0.0260 +- 0.0048
+unfiltered strands added per crop 0.78

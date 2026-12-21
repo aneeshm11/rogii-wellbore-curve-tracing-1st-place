@@ -1,0 +1,8 @@
+== s09_e01 | threshold 0.3 | end cut ''
+[prob tau=0.6] mean 0.8955 | reweighted 0.8836 | bw:0.880 pal:0.826 rgb:0.897 rgba:0.947
+BEST s2 tau 0.3: mean 0.8982 reweighted 0.8869 | raw tau 0.6: mean 0.8955 reweighted 0.8836
+fitted on 101482 candidates of 415 wells -> /workspace/rogii/subs/s09_e01/stage2.txt
+scored 297408 candidates of 1000 wells; mean s2 0.621, share >= 0.4: 0.631
+{'ok': 1000} | empty wells: 0 | curves/well mean 6.5 max 27 | pts/well mean 173692 max 1353598
+/workspace/rogii/subs/s09_e01/s2/submission.csv.zip: 479.2 MB, 1000 wells, col s2 tau 0.3 {}, 213s
+PIPELINE s09_e01 FINISHED 03:02:25

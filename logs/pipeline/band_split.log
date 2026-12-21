@@ -1,0 +1,13 @@
+1284 training wells with interior blank bands, 7789 bands 2s
+curve x band events: continues as one object 20411 | ends above and another starts below (split) 1345 | only ends 821 | only starts 8360
+by band height (rows):
+            cont  split  end_only  start_only  split_share
+hb                                                        
+(1, 2]      6552   1251       649        8044     0.160323
+(2, 4]      7914     32        87         227     0.004027
+(4, 8]      2924      5        29          32     0.001707
+(8, 16]      906      0         6          10     0.000000
+(16, 32]    1256      1         3           1     0.000796
+(32, 64]     551     55        37          35     0.090759
+(64, 5000]   308      1        10          11     0.003236
+per well (>= 3 crossings): wells 394 | always split (>= 0.9): 129 | never (<= 0.1): 261 | mixed: 4

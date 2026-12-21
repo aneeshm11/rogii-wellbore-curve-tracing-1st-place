@@ -1,0 +1,4 @@
+x9k_base                                 mean 0.9029 rew 0.9045 | bw:0.905 gray:0.778 pal:0.914 rgb:0.902 rgba:0.910 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0690 missed 0.3226 spurious 0.4209 | raw 16.
+x9k_cv20                                 mean 0.9046 rew 0.9057 | bw:0.905 gray:0.780 pal:0.913 rgb:0.904 rgba:0.911 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0680 missed 0.3235 spurious 0.4059 | raw 16.
+x9k_cv12                                 mean 0.9045 rew 0.9056 | bw:0.904 gray:0.780 pal:0.913 rgb:0.904 rgba:0.911 || plain +nan +- nan pt | rew +0.000 +- 0.000 pt | better 0 worse 0 | n 1499 | per window: pairs 4.0675 missed 0.3240 spurious 0.4050 | raw 16.
+07:40:56 X9K DONE

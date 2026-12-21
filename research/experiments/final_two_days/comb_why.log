@@ -1,0 +1,20 @@
+strips at p >= .25: 1783 | unmatched curves with a zone edge within 60 px of their extreme: 378
+depth of the zone edge behind the curve's extreme, quantiles: [0.8, 7.3, 9.5, 22.4, 26.5, 42.5, 54.3, 54.6, 59.1]
+          size  median   max
+id                          
+f2c15f2a    32    24.3  30.3
+fa688535    30    46.3  58.6
+fe437dcb    25    23.0  29.0
+fcc01064    22    29.6  55.2
+f39b0dc2    20    22.4  28.4
+fa96019f    18    27.0  49.0
+fe229c7e    16    23.1  59.1
+f859c593    14     9.5  11.5
+f4c6b153    13    45.0  49.0
+ffc792e7    11    54.5  54.5
+f8e9202e    11    54.4  58.4
+f3b69f19    10    22.0  54.3
+fafcfafd    10    36.8  54.3
+f7b7a1c6    10    22.8  29.9
+f70f482a     9    12.4  53.6
+fbbb3808     8    41.5  56.5

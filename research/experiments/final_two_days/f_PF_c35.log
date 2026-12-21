@@ -1,0 +1,1 @@
+PF_c35                                   mean 0.9208 rew 0.9096 | bw:0.899 pal:0.863 rgb:0.924 rgba:0.960 || plain -0.254 +- 0.124 pt | rew -0.439 +- 0.109 pt | better 54 worse 201 | n 415 | per window: pairs 4.1570 missed 0.2448 spurious 0.2539 | raw 3.01 MB/well | 25s

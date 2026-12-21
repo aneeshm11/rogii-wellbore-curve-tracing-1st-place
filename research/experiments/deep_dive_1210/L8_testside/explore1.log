@@ -1,0 +1,73 @@
+             spearman  pearson
+feat                          
+ek_pw          -0.554   -0.297
+exp_err_pw     -0.550   -0.343
+cand_pw        -0.521   -0.340
+frag_k_sh      -0.513   -0.304
+n_chain_k      -0.500   -0.111
+flip_pw        -0.466   -0.299
+ed_pw          -0.457   -0.353
+kstd_mean      -0.455   -0.302
+unc_pw         -0.452   -0.281
+trk_sur_abs    -0.448   -0.233
+err_k_pk       -0.442   -0.315
+kept_pw        -0.432   -0.067
+nk_mean        -0.419   -0.068
+nk_std         -0.414   -0.179
+kin_pw         -0.412   -0.066
+cnt_dev        -0.410   -0.248
+mid_k_sh       -0.407   -0.254
+kflip_sh       -0.407   -0.272
+dup_k_sh       -0.401   -0.008
+cnt_off        -0.388   -0.223
+pstd_mean      -0.384   -0.212
+unc_share_L    -0.363   -0.095
+unc_share      -0.337   -0.104
+err_d_pk       -0.337   -0.430
+near_d_pk      -0.326   -0.254
+n_cand         -0.317   -0.209
+flip_share     -0.312   -0.132
+iso_k_sh       -0.286   -0.039
+lowq_k_sh      -0.232   -0.103
+n_kept         -0.224    0.051
+unf            -0.174   -0.204
+zunc_k_sh      -0.173   -0.222
+inz_share      -0.118    0.096
+empty_share    -0.046   -0.368
+W              -0.040   -0.020
+kin_sh         -0.034   -0.026
+n_trk          -0.031    0.072
+H              -0.022    0.036
+n_win          -0.022    0.035
+n_zlook        -0.021    0.044
+kept_zfrac      0.013    0.003
+fam_near        0.042    0.102
+fam_w           0.050    0.079
+fam             0.052    0.079
+lfam            0.052    0.151
+kept_jit        0.082   -0.061
+win_cover       0.119    0.067
+col_k_sh        0.128    0.078
+kept_wmean      0.130    0.007
+f_mean          0.400    0.445
+clean_share     0.415    0.234
+fmax_mean       0.420    0.415
+kf_mean         0.442    0.315
+kept_qual_L     0.473    0.262
+score summary b12: {'count': 415.0, 'mean': 0.9193, 'std': 0.1416, 'min': 0.0, '25%': 0.9053, '50%': 0.9648, '75%': 0.9923, 'max': 1.0}
+bw b12 n=31 s=0.8996 test n=192
+      unc_share  pstd_mean  flip_share  clean_share  exp_err_pw  err_d_pk  near_d_pk  mid_k_sh  kept_pw  cnt_off  cnt_dev     unf    lfam  empty_share
+b12      0.0368     0.0326      0.0669       0.8593      0.2266    0.0110     0.0133    0.0393   3.1090   0.1374   0.2967  0.3226  2.9268       0.0023
+test     0.0491     0.0379      0.0846       0.8078      0.3498    0.0266     0.0376    0.0517   3.3104   0.1769   0.3664  0.4427  2.7481       0.0022
+pal b12 n=25 s=0.8594 test n=184
+      unc_share  pstd_mean  flip_share  clean_share  exp_err_pw  err_d_pk  near_d_pk  mid_k_sh  kept_pw  cnt_off  cnt_dev     unf    lfam  empty_share
+b12      0.0470     0.0489      0.1077       0.7564      0.4728    0.0420     0.0605    0.0387   3.9823   0.2727   0.4951  0.5200  2.6384       0.0000
+test     0.0887     0.0559      0.1347       0.6275      0.7186    0.0492     0.0824    0.0873   4.4759   0.2781   0.6935  0.5489  2.4767       0.0005
+rgb b12 n=329 s=0.9222 test n=569
+      unc_share  pstd_mean  flip_share  clean_share  exp_err_pw  err_d_pk  near_d_pk  mid_k_sh  kept_pw  cnt_off  cnt_dev     unf    lfam  empty_share
+b12      0.0590     0.0417      0.0945       0.7288      0.4213    0.0287     0.0413    0.0523   5.1276   0.1825   0.3318  0.1368  5.5519       0.0013
+test     0.0509     0.0356      0.0795       0.7664      0.3758    0.0577     0.0651    0.0500   4.8609   0.1701   0.3094  0.1828  5.2564       0.0058
+rgba b12 n=30 s=0.9580 test n=51
+      unc_share  pstd_mean  flip_share  clean_share  exp_err_pw  err_d_pk  near_d_pk  mid_k_sh  kept_pw  cnt_off  cnt_dev     unf    lfam  empty_share
+b12      0.0496     0.0289      0.0666       0.8367      0.1921    0.0206     0.0327    0.0406   3.0673   0.1878   0.2606  0.1667  3.9609       0.0000
+test     0.0537     0.0334      0.0713       0.7251      0.3510    0.0294     0.0414    0.0459   5.0844   0.1830   0.2396  0.1569  3.9067       0.0006

@@ -1,0 +1,5 @@
+10:52:51 dl_P1_q100: 6 members, weights [2,2,2,2,2,2], tau 0.35,0.4: d10tr53fh d10xr53fh s27s_d11h s28s_d12t s28s_g31t s28s_e22t 
+10:53:21 val merged: 415 wells, members 6 | candidates in 618679 -> clusters 127639 | seen by all members 88158 | errors 0 | 13s
+[first] best tau 0.35 | mean 0.9166 | reweighted 0.9046 | bw:0.884 pal:0.864 rgb:0.920 rgba:0.956 | unfamiliar 0.8510 familiar 0.9306 | 66s
+[fused] best tau 0.4 | mean 0.9177 | reweighted 0.9056 | bw:0.887 pal:0.863 rgb:0.921 rgba:0.959 | unfamiliar 0.8533 familiar 0.9315 | 129s
+10:55:33 FUSE dl_P1_q100 VAL FINISHED

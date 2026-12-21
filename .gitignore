@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+rogii_data/
+rogii_artifacts/
+run_*/
+*.zip

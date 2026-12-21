@@ -1,0 +1,47 @@
+15:00:32 host restarted on GPU 5 (619 MiB)
+15:00:33 d10g launched on GPU 5 (4000 steps from runs/d10_cst)
+16:03:04 d10g finished (0 OOM skips)
+16:03:26 d10g fvall dump launched on GPU 5
+16:03:53 d10g ftest dump launched on GPU 5
+16:32:59 d10g fvall: 415 wells dumped 
+16:55:40 d10g ftest: 1000 wells dumped 
+16:56:01 host restarted on GPU 5 (619 MiB)
+16:56:02 d12g launched on GPU 5 (4000 steps from runs/d12_cst)
+17:58:48 d12g finished (0 OOM skips)
+17:59:08 d12g fvall dump launched on GPU 5
+17:59:36 d12g ftest dump launched on GPU 5
+18:29:22 d12g fvall: 415 wells dumped 
+18:50:42 d12g ftest: 1000 wells dumped 
+18:51:03 host restarted on GPU 5 (619 MiB)
+18:51:04 d11g launched on GPU 5 (4000 steps from runs/d11_cst)
+19:53:50 d11g finished (0 OOM skips)
+19:54:12 d11g fvall dump launched on GPU 5
+19:54:40 d11g ftest dump launched on GPU 5
+20:25:46 d11g fvall: 415 wells dumped 
+20:46:07 d11g ftest: 1000 wells dumped 
+20:46:28 host restarted on GPU 5 (619 MiB)
+20:46:28 e22g launched on GPU 5 (4000 steps from runs/e22_cst)
+21:48:00 e22g finished (0 OOM skips)
+21:48:22 e22g fvall dump launched on GPU 5
+21:48:49 e22g ftest dump launched on GPU 5
+22:20:45 e22g fvall: 415 wells dumped 
+22:40:15 e22g ftest: 1000 wells dumped 
+22:40:36 host restarted on GPU 5 (619 MiB)
+22:40:37 g31g launched on GPU 5 (4000 steps from runs/g31_cst)
+23:43:23 g31g finished (0 OOM skips)
+23:43:44 g31g fvall dump launched on GPU 5
+23:44:11 g31g ftest dump launched on GPU 5
+00:11:46 g31g fvall: 415 wells dumped 
+00:35:37 g31g ftest: 1000 wells dumped 
+00:35:58 host restarted on GPU 5 (621 MiB)
+00:35:59 d10q launched on GPU 5 (2000 steps from runs/d10_cst)
+01:07:45 d10q finished (0 OOM skips)
+01:08:06 d10q fvall dump launched on GPU 5
+01:08:33 d10q ftest dump launched on GPU 5
+01:36:49 d10q fvall: 415 wells dumped 
+02:00:00 d10q ftest: 1000 wells dumped 
+02:00:21 host restarted on GPU 5 (621 MiB)
+02:00:21 d10m launched on GPU 5 (8000 steps from runs/d10_cst)
+04:03:09 d10m finished (0 OOM skips)
+04:03:31 d10m fvall dump launched on GPU 5
+04:03:58 d10m ftest dump launched on GPU 5

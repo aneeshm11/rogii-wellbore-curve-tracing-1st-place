@@ -1,0 +1,9 @@
+table (111442, 124), wells with folds 415 | 1s
+families >= 2 wells: 38 (358 wells) | ordered pairs 22086 | match rows 962944 | within thr 0.257 | 8s
+   [base] fold 0 fitted | 26s
+   [base] fold 1 fitted | 49s
+   [base] fold 2 fitted | 73s
+   [base] fold 3 fitted | 99s
+   [base] fold 4 fitted | 126s
+[base] AUC 0.97214 logloss 0.17548 | s2: AUC 0.97214 logloss 0.17548 | max |diff to s2| 0.00e+00 | 126s
+written /workspace/scratch/diag/L3_convention/kshot_chk.parquet | 134s
