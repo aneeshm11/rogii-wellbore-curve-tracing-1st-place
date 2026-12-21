@@ -91,7 +91,7 @@ For readers who want to study or change the last steps without running the whole
 
 ## `submissions/` - all files
 
-`all/NN_name.zip` are the 50 files as uploaded to Kaggle, `not_submitted/` two variants of the final file (without the third helper model; strokes with factor 8.5). Scores, content and checksums: [submission table](tables/submissions.md).
+`all/NN_name.zip` are the 50 files as uploaded to Kaggle, `not_submitted/` two variants of the final file (without the third helper model; strokes with factor 8.5). `keep_drop_models.tar` holds the LightGBM keep/drop models of the earlier files and of candidates that were only tested, one folder per name in `submissions/manifests/`, with the curve counts per well (`*.stats.csv`). Scores, content and checksums: [submission table](tables/submissions.md).
 
 ## `research_tables/` - raw results of the experiments
 
@@ -105,9 +105,15 @@ d = 100 * (b - a); print(f"{d.mean():+.3f} +- {d.std() / len(d) ** .5:.3f} point
 
 Tables that carry positions or labels from the annotations are left out.
 
+## `research_predictions/` - more output of the bundle specialist
+
+`r53_ribc` on the held-out wells in three other settings: all colours at once (`val`), the colour pass on 4,047 regions with only two close curves (`val2_col`), and the union of bundles and pairs (`val_colG`). The final file does not use them: tracing ordinary pairs colour by colour gained 0.01 points ([experiment catalogue](04_experiments.md)).
+
 ## `logs/`
 
-Complete log folders of the final run and of the acceptance test described in the [reproduction guide](06_reproduction.md#verification).
+- `usage_per_run.tar`: memory of the process, free memory of the machine and GPU memory every 30 seconds, one file per training run.
+- `acceptance_run.tar`: all logs of the test described under [verification](06_reproduction.md#verification).
+- `checksums.sha256` in the main folder lists the SHA-256 of every file.
 
 ## Licence
 

@@ -109,4 +109,18 @@ The submissions before 12 December were built by queues of single scripts, not b
 
 ## Verification
 
-@@VERIFICATION@@
+What we checked after the competition, from the position of somebody who only has this repository, the public dataset and the competition data (21 December 2026):
+
+| Check | Result |
+|---|---|
+| Fresh Python environment from `solution/requirements.txt` | installs and imports |
+| `get_artifacts.py --what cpu` without a login | 12 GB in under 2 minutes |
+| Preparation from the raw scans (`RUN_PREP=True`) | all 6,913 image stores **byte-identical** to the ones used in the competition, annotation tables equal; 37 minutes |
+| `make_bundle_tables.py` | all three tables equal to the originals |
+| Published checkpoints | all tensors bit-identical to the trained ones; only the folder names in the stored configuration were replaced by neutral ones |
+| Package `s84` (file 49) | CSV rebuilt **bit for bit** on 20 December |
+| Package `s52a1_with_strokes` (files 31 and 39) | CSV rebuilt **bit for bit** on 15 December |
+| Package `s81_s82` (file 48) | 0 of 1,000 wells differ |
+| **Final package `s96_pool` (file 50), complete run** | <!-- accept -->running, result will be added here<!-- /accept --> |
+
+**One table is not exactly repeatable.** `prep/agree.py` measures for every training well how well annotation and ink agree, on randomly placed windows whose seed depends on Python's string hash and therefore changes with every start. Only training uses it, to leave out wells with a low agreement; the final file does not depend on it.<!-- agree --><!-- /agree --> Set `PYTHONHASHSEED=0` if you want the same table every time.

@@ -1057,10 +1057,11 @@ Generated from the first line of documentation of every script. Folders are expl
 | `align_all.py` | Displacement of the annotation relative to the ink, per well: 6 chunks of 1600 rows along the two most informative curves; best (dy, dx) in +-600 x +-80 px. Output: one row per (well, curve, chunk). |
 | `nocand.py` | Why does an annotated curve-window have no candidate (F >= 0.5)? Reference merged dump, b12, by scan type. For every annotated curve-window: best F / precision / recall over all candidates (floor 0.05), share of its points within 4 px of ANY candidate, share o |
 
-## `research/experiments/package_builders` (57 scripts)
+## `research/experiments/package_builders` (58 scripts)
 
 | Script | What it does |
 |---|---|
+| `agree_test.sh` |  |
 | `cmp_dumps.py` | Compares two dump folders array by array (tooling only). python cmp_dumps.py <dir_a> <dir_b> |
 | `cmp_tables.py` | Compares a re-run pipeline's tables with the original ones (tooling only). python cmp_tables.py <run_work_dir> <pipeline name> [...] |
 | `drypar.py` |  |

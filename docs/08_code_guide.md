@@ -11,6 +11,8 @@ research/
   library_versions/       all 41 versions that training and prediction runs actually used (used_by.json maps them)
   tools/                  command-line tools: tables, second stage, fusion, pseudo-labels, analyses
   eda/                    first look at the data, oracles of the metric
+  prep/                   first version of the image store script
+  notes/                  literature review, notes on an earlier competition of the organisers
   experiments/            everything else, by phase
 journal/                  the research log day by day
 logs/                     logs of pipelines, package runs, storage clean-ups
@@ -59,7 +61,8 @@ The packages were generated from the research scripts: comments removed, absolut
 | `repeated_tracks` | 19-20 Dec | detectors, single-copy run, gate |
 | `final_two_days` | 19-20 Dec | everything of the last two days: ranker, fill, joins, edges, helper models, pooled keep/drop model |
 | `package_builders` | 15-20 Dec | generators of the packages, notebook runners, checks |
-| `heldout_families_plan`, `twins`, `board_and_forum_readers`, `board_watcher` | | small helpers |
+| `package_drafts` | 20 Dec | three drafts of the final package that were not submitted: the files that differ from `solution/` |
+| `twins`, `board_and_forum_readers`, `board_watcher` | | small helpers |
 
 A one-line description of each of the scripts: [index](tables/scripts.md).
 
