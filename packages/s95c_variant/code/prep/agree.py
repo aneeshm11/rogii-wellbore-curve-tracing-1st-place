@@ -52,6 +52,7 @@ if __name__ == "__main__":
     with get_context("fork").Pool(8) as pool:
         res = pool.map(one, w.id.tolist(), chunksize=8)
     d = pd.DataFrame(res).merge(w[["id", "part", "mode", "W", "H", "n_curves"]], on="id")
+    os.makedirs(os.environ["RG_WORK"] + "/eda/out", exist_ok=True)
     d.to_parquet(os.environ["RG_WORK"] + "/eda/out/e06_agree.parquet")
     if "err" in d.columns: print("errors:", int(d.err.notna().sum()))
     print(f"{len(d)} wells {time.time() - t0:.0f}s")

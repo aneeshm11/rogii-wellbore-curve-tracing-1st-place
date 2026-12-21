@@ -5,7 +5,7 @@ Five levels, from "look at the file" to "train everything". Each one says what y
 | Level | You need | Time | Result |
 |---|---|---|---|
 | [A. Use the files](#a-use-the-submission-files) | a browser | minutes | all 50 submission files |
-| [B. Rebuild the final file](#b-rebuild-the-final-file-cpu) | CPU machine, 64 GB RAM, ~250 GB disk | ~1 h preparation + ~5 h | `s96_pool` from the published predictions |
+| [B. Rebuild the final file](#b-rebuild-the-final-file-cpu) | CPU machine, 128 GB RAM, ~250 GB disk | ~1 h preparation + ~5 h | `s96_pool` from the published predictions |
 | [C. Run the tracing models yourself](#c-run-the-tracing-models-gpu) | + one GPU with 40 GB or more | + ~1 day | predictions, then level B |
 | [D. Train the models](#d-train-the-models-gpu) | + one GPU with 80 GB | + about 5 days on one card | all 24 models |
 | [E. Earlier submissions](#e-earlier-submissions) | as B | 2-5 h each | `s84`, `s82`, `s81`, `s75`, `s52a1` |
@@ -82,14 +82,13 @@ One model needs 35 to 50 minutes for the 1,000 test wells on an H100 and about 3
 
 ```bash
 python reproduce/get_artifacts.py rogii_artifacts --what train
-python research/experiments/bundle_strands/mk_ribbon_table.py            # bundle regions from the annotations, for r51 / r53
-python research/experiments/bundle_strands/strand_colors.py              # ink colours of the strands, for r53
+python reproduce/make_bundle_tables.py run_final/work rogii_artifacts/bundle        # bundle regions and strand colours from the annotations, needs the preparation of level B
 bash reproduce/run.sh solution rogii_data rogii_artifacts run_train RUN_PREP=True RUN_DUMPS=True RUN_TRAIN=True
 ```
 
 - `solution/code/configs/lineage.json` holds parent, steps, learning rate, seed, label set and library version of all 24 models; `solution/code/libv/` holds the exact code version each was trained with. We checked that every version starts and trains from this package.
 - About 10 images per second on an H100 with 70 GB of memory: 8,000 steps take 2 hours, 30,000 steps 8 hours.
-- The two scripts for the bundle tables read their paths from the top of the file. The tables are derived from the annotations and therefore not part of our dataset.
+- `make_bundle_tables.py` writes the training tables of `r51_rib` and `r53_ribc`. They are derived from the annotations and therefore not part of our dataset; the script reproduces ours exactly.
 - Expect run-to-run differences: two seeds of the same recipe differed by 0.65 points on unfamiliar layouts, while fusions of five models were stable within 0.2.
 
 ## E. Earlier submissions

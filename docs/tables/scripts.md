@@ -1119,6 +1119,24 @@ Generated from the first line of documentation of every script. Folders are expl
 | `upload_artifacts_v2.sh` | 12-19: the 12-15 artifacts dataset (55k small files, zipped directories) never became available on Kaggle (403 after 4 days). |
 | `upload_datasets.sh` |  |
 
+## `research/experiments/package_drafts` (13 scripts)
+
+| Script | What it does |
+|---|---|
+| `s91_try/code/final/alt_sel.py` |  |
+| `s91_try/code/final/alt_var.py` |  |
+| `s91_try/code/final/mask_score.py` |  |
+| `s91_try/code/final/repfix.py` |  |
+| `s91_try/code/lib/guard.py` |  |
+| `s91_try/code/tools/stage2.py` |  |
+| `s94/code/final/alt_var.py` |  |
+| `s94/code/final/mask_score.py` |  |
+| `s94/code/final/repfix.py` |  |
+| `s94/code/lib/guard.py` |  |
+| `s94/code/tools/stage2.py` |  |
+| `s95/code/final/pool.py` |  |
+| `s95/code/lib/guard.py` |  |
+
 ## `research/experiments/repeated_tracks` (69 scripts)
 
 | Script | What it does |

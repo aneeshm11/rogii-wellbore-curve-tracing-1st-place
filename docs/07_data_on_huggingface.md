@@ -13,11 +13,12 @@ Everything too large for git is in the dataset **[aneeshm44/rogii-wellbore-curve
 | `pseudo/` | 7 | 11.3 GB | seven sets of machine labels used for self-training |
 | `extra/` | 4 | 0.0 GB | lists of the wells each helper model never saw |
 | `final_stage/` | 75 | 12.0 GB | test-side results and learned models of the final run |
-| `submissions/` | 52 | 30.9 GB | all 50 submission files and two variants |
+| `submissions/` | 53 | 31.1 GB | all 50 submission files, two variants, keep/drop models of the earlier files |
 | `research_tables/` | 14 | 0.2 GB | raw results of the experiments, mostly scores per well |
-| `logs/` | 0 | 0.0 GB | logs of the final run and the preparation |
+| `research_predictions/` | 3 | 0.2 GB | further predictions of the bundle specialist on the held-out wells |
+| `logs/` | 1 | 0.0 GB | GPU and memory usage of every training run, logs of the package runs |
 
-Total: 66 GB.
+Total: 67 GB.
 <!-- /tree -->
 
 ## `models/` - 24 networks and the start point

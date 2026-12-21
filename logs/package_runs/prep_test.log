@@ -1,2 +1,55 @@
 3.12.13 | /workspace/rogii/data | /workspace/rogii/repro/final_s96/code | /workspace/scratch/repro_run/prep_test/work
 prep/parse_ann.py 65s
+prep/build_store.py 2109s
+Traceback (most recent call last):
+  File "/workspace/scratch/repro_tools/prep_test.py", line 5, in <module>
+    for s, a in (("prep/parse_ann.py", ()), ("prep/build_store.py", (8,)), ("prep/agree.py", ())): t = time.time(); g["run"](s, *a, log=g["log_of"]("prep")); print(s, f"{time.time() - t:.0f}s", flush=True)
+                                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<cell 1>", line 43, in run
+  File "<cell 1>", line 39, in wait
+RuntimeError: prep/agree.py () failed (1)
+0/6913  raw 852 GB -> 13.9 GB  x61  842s  rss 13.4 GB avail 851 GB
+3000/6913  raw 930 GB -> 15.0 GB  x62  914s  rss 16.5 GB avail 851 GB
+3250/6913  raw 1020 GB -> 16.2 GB  x63  997s  rss 15.0 GB avail 848 GB
+3500/6913  raw 1097 GB -> 17.7 GB  x62  1076s  rss 16.9 GB avail 842 GB
+3750/6913  raw 1187 GB -> 19.0 GB  x62  1162s  rss 14.4 GB avail 845 GB
+4000/6913  raw 1264 GB -> 20.6 GB  x61  1236s  rss 11.9 GB avail 853 GB
+4250/6913  raw 1338 GB -> 21.8 GB  x61  1306s  rss 12.9 GB avail 849 GB
+4500/6913  raw 1425 GB -> 23.0 GB  x62  1388s  rss 13.0 GB avail 849 GB
+4750/6913  raw 1509 GB -> 24.2 GB  x62  1469s  rss 12.6 GB avail 850 GB
+5000/6913  raw 1589 GB -> 25.3 GB  x63  1545s  rss 16.2 GB avail 848 GB
+5250/6913  raw 1671 GB -> 26.7 GB  x62  1625s  rss 15.0 GB avail 851 GB
+5500/6913  raw 1751 GB -> 27.9 GB  x63  1699s  rss 17.3 GB avail 846 GB
+5750/6913  raw 1827 GB -> 29.2 GB  x63  1769s  rss 15.5 GB avail 849 GB
+6000/6913  raw 1911 GB -> 30.4 GB  x63  1848s  rss 13.6 GB avail 852 GB
+6250/6913  raw 1990 GB -> 31.6 GB  x63  1917s  rss 17.2 GB avail 848 GB
+6500/6913  raw 2071 GB -> 32.7 GB  x63  1990s  rss 18.6 GB avail 842 GB
+6750/6913  raw 2150 GB -> 33.8 GB  x64  2060s  rss 15.9 GB avail 849 GB
+DONE 6913/6913 raw 2199 GB -> 34.4 GB, errors 0, 2108s, peak rss 22.1 GB
+Traceback (most recent call last):
+  File "<string>", line 5, in <module>
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/rogii/repro/final_s96/code/prep/agree.py", line 55, in <module>
+    d.to_parquet(os.environ["RG_WORK"] + "/eda/out/e06_agree.parquet")
+  File "/workspace/env/lib/python3.12/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/core/frame.py", line 3113, in to_parquet
+    return to_parquet(
+           ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 480, in to_parquet
+    impl.write(
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 198, in write
+    path_or_handle, handles, filesystem = _get_path_or_handle(
+                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/parquet.py", line 140, in _get_path_or_handle
+    handles = get_handle(
+              ^^^^^^^^^^^
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/workspace/env/lib/python3.12/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: '/workspace/scratch/repro_run/prep_test/work/eda/out'
+
